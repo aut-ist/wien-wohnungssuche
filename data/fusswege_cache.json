@@ -38810,5 +38810,177 @@
    671,
    839
   ]
+ },
+ "48.22058,16.34064": {
+  "Aumannplatz": [
+   996,
+   1245
+  ],
+  "Yppengasse": [
+   691,
+   862
+  ],
+  "Skodagasse": [
+   891,
+   1114
+  ],
+  "Sommarugagasse": [
+   845,
+   1056
+  ],
+  "Vinzenzgasse": [
+   676,
+   845
+  ],
+  "Blumengasse": [
+   630,
+   786
+  ],
+  "Währinger Straße-Volksoper": [
+   765,
+   956
+  ],
+  "Brünnlbadgasse": [
+   703,
+   879
+  ],
+  "Eduardgasse": [
+   304,
+   380
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   499,
+   624
+  ],
+  "Alser Straße": [
+   408,
+   510
+  ],
+  "Elterleinplatz": [
+   666,
+   831
+  ],
+  "Hernalser Gürtel": [
+   625,
+   782
+  ],
+  "Kutschkergasse": [
+   696,
+   867
+  ],
+  "Lazarettgasse": [
+   909,
+   1137
+  ],
+  "Martinstraße": [
+   604,
+   750
+  ],
+  "Michelbeuern-AKH": [
+   308,
+   385
+  ],
+  "Palffygasse": [
+   430,
+   535
+  ]
+ },
+ "48.21408,16.34489": {
+  "Rathaus": [
+   884,
+   1105
+  ],
+  "Schottenfeldgasse": [
+   693,
+   866
+  ],
+  "Yppengasse": [
+   632,
+   790
+  ],
+  "Skodagasse": [
+   342,
+   428
+  ],
+  "Strozzigasse": [
+   851,
+   1064
+  ],
+  "Thaliastraße": [
+   772,
+   965
+  ],
+  "Theater in der Josefstadt": [
+   707,
+   883
+  ],
+  "Blindengasse": [
+   489,
+   611
+  ],
+  "Lerchenfelder Straße": [
+   698,
+   873
+  ],
+  "Lederergasse": [
+   572,
+   715
+  ],
+  "Brunnengasse": [
+   936,
+   1170
+  ],
+  "Brunnenmarkt": [
+   736,
+   920
+  ],
+  "Brünnlbadgasse": [
+   152,
+   190
+  ],
+  "Albertgasse": [
+   370,
+   462
+  ],
+  "Alser Straße": [
+   382,
+   478
+  ],
+  "Florianigasse": [
+   178,
+   223
+  ],
+  "Hernalser Gürtel": [
+   287,
+   359
+  ],
+  "Josefstädter Straße": [
+   481,
+   602
+  ],
+  "Landesgerichtsstraße": [
+   726,
+   908
+  ],
+  "Lange Gasse": [
+   475,
+   594
+  ],
+  "Laudongasse": [
+   283,
+   354
+  ],
+  "Lazarettgasse": [
+   731,
+   914
+  ],
+  "Michelbeuern-AKH": [
+   776,
+   969
+  ],
+  "Palffygasse": [
+   700,
+   875
+  ]
  }
 }

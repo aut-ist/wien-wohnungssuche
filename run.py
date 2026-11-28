@@ -1356,6 +1356,10 @@ def build():
             if ga is not None and gb is not None and ga is not gb:
                 ga.extend(gb)
                 gruppen.remove(gb)
+            elif ga is not None and gb is None and b in listings and not any(b in (r.get("vorgaenger") or []) for r in ga):
+                # Ziel länger offline (nicht mehr in "aktiv"): als frühere Nummer mitführen, damit Nest/Papierkorb weiter
+                # gelten (2026-11-28: Breitenfelder Gasse 3 am 01.11. weggeworfen, seit 11.11. mit neuen Nummern zurück)
+                ga[0] = {**ga[0], "vorgaenger": list(ga[0].get("vorgaenger") or []) + [b]}
     gleich_wie_anwenden()
     _m = load_json(DATA / "markierungen.json", {})
     bt_zugeordnet = _bautraeger_einsortieren(gruppen, [r for r in aktiv if r.get("bt_projekt")], listings,
@@ -1632,21 +1636,32 @@ def build():
     weg = [dict(listings[i], id=i) for i in korb if i in listings and not korb_status.get(i, {}).get("offline")]
     for w in karte:
         ids = set(w["ids"])
-        if w["status"] == "raus" or w.get("offline") or ids & korb or not _neu_rc(w):
+        # alle sichtbaren Wohnungen, nicht nur neue (2026-11-28: Breitenfelder Gasse 3 seit 11.11. und Kettenbrückengasse 8 seit
+        # 15.11. waren Kopien weggeworfener Inserate); Nest-Wohnungen nicht: dort hat das Paar bewusst eine Kopie weggeworfen
+        # und das Original behalten (Kreuzgasse 30/11, Johann-Strauß-Gasse 22)
+        if w["status"] == "raus" or w.get("offline") or ids & korb or ids & nest:
             continue
         treffer = None
         for i in w["ids"]:
             r = listings.get(i) or {}
             mk = ((r.get("anbieter") or "").split() or [""])[0].lower()
-            if not mk or not r.get("flaeche"):
+            if not r.get("flaeche"):
                 continue
             for x in weg:
                 hx, hr = _hwb(x), _hwb(r)
-                if (((x.get("anbieter") or "").split() or [""])[0].lower() == mk and x.get("zimmer") == r.get("zimmer")
-                        and x.get("plz") == r.get("plz") and x.get("flaeche") and abs(x["flaeche"] - r["flaeche"]) <= 1.5
-                        and ((hx is not None and hr is not None and abs(hx - hr) <= 0.05 * max(hx, 1))
-                             or ((hx is None or hr is None)
-                                 and abs((x.get("preis") or 0) - (r.get("preis") or 0)) <= 0.03 * (r.get("preis") or 1)))):
+                if not (x.get("zimmer") == r.get("zimmer") and x.get("plz") == r.get("plz") and x.get("flaeche")
+                        and abs(x["flaeche"] - r["flaeche"]) <= 1.5):
+                    continue
+                gleicher_hwb = hx is not None and hr is not None and abs(hx - hr) <= 0.05 * max(hx, 1)
+                gleicher_preis = abs((x.get("preis") or 0) - (r.get("preis") or 0)) <= 0.03 * (r.get("preis") or 1)
+                gleicher_makler = bool(mk) and ((x.get("anbieter") or "").split() or [""])[0].lower() == mk
+                gleicher_stock = not x.get("stockwerk") or not r.get("stockwerk") or str(x["stockwerk"]) == str(r["stockwerk"])
+                # Preis und Stock müssen passen: in Neubauten teilen alle Einheiten den Energieausweis (Leopold-Ernst-Gasse 10,
+                # Adonia: Nachbarwohnungen mit fast gleicher Fläche); anderer Makler nur mit gleichem Energieausweis
+                # (Kettenbrückengasse 8: Dr. Max Huber / teamneunzehn)
+                stock_belegt = bool(x.get("stockwerk")) and bool(r.get("stockwerk")) and gleicher_stock
+                if gleicher_preis and gleicher_stock and (gleicher_hwb or (gleicher_makler and (hx is None or hr is None)
+                                                                         and stock_belegt)):
                     treffer = x["id"]
                     break
             if treffer:

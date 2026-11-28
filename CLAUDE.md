@@ -168,6 +168,17 @@ und auf einer teilbaren Karte (GitHub Pages, `docs/`) zeigen.
   STRASSENGRAPHOGD für "Sackgasse"), Orthofoto (mapsneu.wien.gv.at bmaporthofoto30cm) gegen Fensterblick und Dachform,
   Nordpfeil im Grundriss + Straßenachse, Wikimedia-Commons-Fotos der Nachbarhäuser. "genau" nur mit Beleg (Dokument oder
   eindeutiges Foto), sonst "ungefaehr" mit Gegenproben; nie raten.
+  Deep Research 2026-11-28 (4 von 4 Häusern gefunden, 3 frühere "ungefähr" waren FALSCH): PDFs immer mit der ganzen Seite
+  rendern (PyMuPDF `page.get_pixmap(clip=page.mediabox)` bzw. CropBox ignorieren): das Schriftfeld "Breitenfelder Gasse 3 /
+  Tür 11" lag außerhalb des sichtbaren Ausschnitts; GEBAEUDEINFOOGD-Baujahre können falsch sein (Graf-Starhemberg-Gasse 27
+  ist ein Nachkriegsbau, als Gründerzeit geführt), darum jede Hausnummer auf einem Fassadenfoto mit Google Street View
+  vergleichen (Portal, Nummernschild, Nachbarhäuser; so wurde es Johann-Strauß-Gasse 27); alte, gelöschte Inserate derselben
+  Wohnung im Internet-Archiv (web.archive.org) suchen: deren Kartenpunkt war exakt (Lambrechtgasse 16 statt 10);
+  derStandard-Privatinserate hängen oft Einreichpläne an; 360°-Touren (Ogulo: api.ogulo.com/tour/viewer?short_code=… ->
+  tour.json auf S3) liefern Panoramen: Höhenwinkel eines bekannten Turms (AKH ~127 m über Wiener Null, FMZKBKMOGD-Höhen)
+  ergibt den Abstand, der Fensterblick die Straße gegenüber (Schumanngasse 16: Sichtziegelfassade + Lutherkirche).
+  Doppelte weggeworfener Wohnungen: "gleich_wie" auch auf ein seit Wochen offline Inserat setzen (wird als frühere Nummer
+  mitgeführt, der Papierkorb gilt weiter); bei Nest-Wohnungen nicht: dort hat das Paar bewusst eine Kopie weggeworfen.
 - Bis zum Haus, jedes Mal (Saad 2026-11-24, genervt: "warum muss ich das immer wieder schreiben?"): Ergebnis der Recherche ist
   IMMER ein Haus mit Hausnummer und dessen Koordinaten, "genau" mit Beleg, sonst "ungefaehr" mit dem wahrscheinlichsten Haus; nur
   Straße oder selbst geschätzte Koordinaten zählen nicht. Ursache am 2026-11-24: die Cloud-Routine (lief auf Sonnet) erreicht

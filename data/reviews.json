@@ -1472,17 +1472,17 @@
  },
  "wh-1584819564": {
   "lage": {
-   "adresse": null,
-   "lat": 48.21415,
-   "lon": 16.3432,
-   "sicherheit": "ungefaehr",
-   "begruendung": "Grundriss (H.S. Immomakler) zeigt Tür 11 straßenseitig zur 'Breitenfelder Gasse', Text: 'nächst Albertplatz', zwischen Alser Straße und Albertgasse; Haus 1901/1909 mit Relieffassade, DG ausgebaut, Halbstocklift. Hausnummer nirgends genannt (weekend.at/immmo-Kopien offline, 410). Kandidaten: Breitenfelder Gasse ca. 7–16 rund um Albertplatz (OSM)."
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
   },
   "zustand": {
    "ergebnis": "ok",
    "begruendung": "Erstbezug nach \"2025/26 erfolgten Generalsanierung\", verfügbar sofort"
   },
-  "datum": "2026-10-28"
+  "datum": "2026-11-28"
  },
  "wh-2086863147": {
   "lage": {
@@ -2328,13 +2328,14 @@
  },
  "is-820359656049": {
   "lage": {
-   "adresse": null,
-   "lat": 48.21415,
-   "lon": 16.3432,
-   "sicherheit": "ungefaehr",
-   "begruendung": "Grundriss (H.S. Immomakler) zeigt Tür 11 straßenseitig zur 'Breitenfelder Gasse', Text: 'nächst Albertplatz', zwischen Alser Straße und Albertgasse; Haus 1901/1909 mit Relieffassade, DG ausgebaut, Halbstocklift. Hausnummer nirgends genannt (weekend.at/immmo-Kopien offline, 410). Kandidaten: Breitenfelder Gasse ca. 7–16 rund um Albertplatz (OSM)."
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
   },
-  "datum": "2026-10-28"
+  "datum": "2026-11-28",
+  "gleich_wie": "wh-1584819564"
  },
  "wh-911842825": {
   "lage": {
@@ -11930,11 +11931,11 @@
  },
  "wh-988212014": {
   "lage": {
-   "adresse": "Schumanngasse 42",
-   "sicherheit": "ungefaehr",
-   "lat": 48.221462,
-   "lon": 16.337489,
-   "begruendung": "Inserat ohne Adresse (nur 18. Bezirk, \"Adresse auf Anfrage\"), Punkt bis 263 m versetzt; Baujahr 2013, Tiefgarage (Stellplatz 17), DG-Maisonette mit Dachterrasse, Fernwärme, HWB 28,6: am ehesten ein Nachkriegs-/Neubau mit TG im Kreis; Schumanngasse 42 ist das nächste Wohnhaus \"nach 1945\" in 1180 am Portalpunkt (41 m). Schwach belegt; Alternativen: Antonigasse 29, Schumanngasse 34/32, Dempschergasse 5"
+   "adresse": "Schumanngasse 16",
+   "lat": 48.220578,
+   "lon": 16.340643,
+   "sicherheit": "genau",
+   "begruendung": "Neubau Schumanngasse 16 = Martinstraße 34 (Agora-Referenz '1180 Wien, Schumanngasse 16 – Neubauprojekt mit 20 Wohneinheiten und 21 Garagenstellplätzen', passt zu TG-Platz 17; Fernwärme-Anlage Wien Energie an dieser Adresse). Ogulo-360°-Tour (RE/MAX-Objekt 2699/1899) ausgelesen: Terrassenpanorama zeigt den AKH-Bettenturm unter ca. 9,6° Höhenwinkel = ca. 390 m Abstand (Schumanngasse 42 usw. nur ca. 5,4°, ausgeschlossen), Terrasse nach OSO; Wohnzimmerfenster blickt auf die gelbe Sichtziegel-Fassade Martinstraße 27/29 mit der roten Lutherkirche (Martinstraße 25) links. Kein Dokument nennt die Adresse, aber eindeutiger Abgleich. Top offen (DG-Maisonette im Trakt Martinstraße)"
   },
   "datum": "2026-11-28"
  },
@@ -33748,13 +33749,13 @@
  },
  "wh-1662267813": {
   "lage": {
-   "adresse": "Lambrechtgasse 10",
-   "sicherheit": "ungefaehr",
-   "lat": 48.190514,
-   "lon": 16.364823,
-   "begruendung": "Früheres Inserat derselben Wohnung (Lambrechtgasse, ca. 122 m², Loggia 3,25 m² wie im Plan, Nähe WKO/Palais Schönburg); in der Lambrechtgasse passen nur 8A und 10 (Bau nach 1945, 6 Geschoße, Inserat: Baujahr 1970, 6 Etagen); Alternative Nr. 8A"
+   "adresse": "Lambrechtgasse 16",
+   "lat": 48.1910656,
+   "lon": 16.36407612,
+   "sicherheit": "genau",
+   "begruendung": "Eckhaus Lambrechtgasse 16 = Mostgasse 13 (nicht Nr. 10): früheres Inserat derselben Wohnung bei KRATZER (Archiv web.archive.org/web/20260617182551/https://www.kratzer-immobilien.at/objekt/16471408: 122,42 m², Loggia 3,25 m², 3. Liftstock, Baujahr 1970, Öl-Zentralheizung, 'nahe Cissy-Kraner-Platz und Palais Schönburg', 'südwestseitig ausgerichtete Loggia'), Kartenpunkt dort 18 m neben Nr. 16; PlanetHome-Foto 24 zeigt dasselbe lila Nachkriegs-Eckhaus mit Loggiensträngen wie EDEX-Inserat wh-899489261 aus diesem Haus (Ecke Mostgasse, Blick Cissy-Kraner-Platz, ebenfalls Ölheizung); GEBAEUDEINFOOGD: nach 1945, 7 Geschoße (EG+6); 8A und 10 sind keine Eckhäuser. Top offen (3. Stock, Loggia-Strang Richtung Nr. 14 vermutet)"
   },
-  "datum": "2026-11-27",
+  "datum": "2026-11-28",
   "heizung": {
    "ergebnis": "kein_gas",
    "begruendung": "\"Zentralheizung, Ölheizung, Energieträger Öl\" laut Portalfeldern"
@@ -33901,13 +33902,13 @@
  },
  "is-503773980514": {
   "lage": {
-   "adresse": "Lambrechtgasse 10",
-   "sicherheit": "ungefaehr",
-   "lat": 48.190514,
-   "lon": 16.364823,
-   "begruendung": "Früheres Inserat derselben Wohnung (Lambrechtgasse, ca. 122 m², Loggia 3,25 m² wie im Plan, Nähe WKO/Palais Schönburg); in der Lambrechtgasse passen nur 8A und 10 (Bau nach 1945, 6 Geschoße, Inserat: Baujahr 1970, 6 Etagen); Alternative Nr. 8A"
+   "adresse": "Lambrechtgasse 16",
+   "lat": 48.1910656,
+   "lon": 16.36407612,
+   "sicherheit": "genau",
+   "begruendung": "Eckhaus Lambrechtgasse 16 = Mostgasse 13 (nicht Nr. 10): früheres Inserat derselben Wohnung bei KRATZER (Archiv web.archive.org/web/20260617182551/https://www.kratzer-immobilien.at/objekt/16471408: 122,42 m², Loggia 3,25 m², 3. Liftstock, Baujahr 1970, Öl-Zentralheizung, 'nahe Cissy-Kraner-Platz und Palais Schönburg', 'südwestseitig ausgerichtete Loggia'), Kartenpunkt dort 18 m neben Nr. 16; PlanetHome-Foto 24 zeigt dasselbe lila Nachkriegs-Eckhaus mit Loggiensträngen wie EDEX-Inserat wh-899489261 aus diesem Haus (Ecke Mostgasse, Blick Cissy-Kraner-Platz, ebenfalls Ölheizung); GEBAEUDEINFOOGD: nach 1945, 7 Geschoße (EG+6); 8A und 10 sind keine Eckhäuser. Top offen (3. Stock, Loggia-Strang Richtung Nr. 14 vermutet)"
   },
-  "datum": "2026-11-27"
+  "datum": "2026-11-28"
  },
  "is-257828476930": {
   "lage": {
@@ -33944,7 +33945,15 @@
    "ergebnis": "ok",
    "begruendung": "\"DIE ERSTBEZUGWOHNUNG TOP 11\", \"2025/26 erfolgten Generalsanierung\"; \"Originalzustand renoviert\" betrifft nur das Stiegenhaus"
   },
-  "datum": "2026-11-26"
+  "datum": "2026-11-28",
+  "lage": {
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
+  },
+  "gleich_wie": "wh-1584819564"
  },
  "is-750579866976": {
   "lage": {
@@ -35228,33 +35237,38 @@
  },
  "wh-849272944": {
   "lage": {
-   "adresse": "Graf-Starhemberg-Gasse 27",
-   "sicherheit": "ungefaehr",
-   "lat": 48.188835,
-   "lon": 16.371256,
-   "begruendung": "Fassadenfoto aller drei Betterhomes-Inserate zeigt Hausnummer 27 (Gründerzeithaus, rechts Nachbar ohne Stuck); Entfernungen laut Inserat (Hbf 650 m, Drasche-Park 500 m, Belvedere 800 m, Naschmarkt 1,3 km, Oper 1,8 km) passen von allen Nr. 27 in 1040/1050/1100 nur zur Graf-Starhemberg-Gasse 27 (Abweichung je ca. 30-200 m; nächste: Schönburgstraße 27 deutlich schlechter); GEBAEUDEINFOOGD 1848-1918, Nr. 25 nach 1945. Straßenname nicht im Foto lesbar"
+   "adresse": "Johann-Strauß-Gasse 27/5",
+   "lat": 48.18790809,
+   "lon": 16.36811963,
+   "sicherheit": "genau",
+   "begruendung": "Hochparterre Top 5 (77,85 m², Hofgarten 37,67 m²). Fassadenfoto aller Betterhomes-Inserate (cache.willhaben.at …944_-567136295.jpg) = Street View Johann-Strauß-Gasse 27 (Rundbogenportal mit '27', ovales Nummernschild, beiger Nachbar Nr. 29 Ecke Seisgasse); dieselbe Kombination privat auf derStandard ds-15312405 'Johann Strauss Gasse 27' um 789.000 € mit Einreichplänen (Hochparterre Top 5 WNF 77,85 m², Garten Top 5 37,67 m²; Erdgeschoß Top 2 NFL 75,13 m²). Graf-Starhemberg-Gasse 27 war falsch (dort Nachkriegsbau)."
   },
   "datum": "2026-11-28"
  },
  "wh-2121790420": {
   "lage": {
-   "adresse": "Graf-Starhemberg-Gasse 27",
-   "sicherheit": "ungefaehr",
-   "lat": 48.188835,
-   "lon": 16.371256,
-   "begruendung": "Fassadenfoto aller drei Betterhomes-Inserate zeigt Hausnummer 27 (Gründerzeithaus, rechts Nachbar ohne Stuck); Entfernungen laut Inserat (Hbf 650 m, Drasche-Park 500 m, Belvedere 800 m, Naschmarkt 1,3 km, Oper 1,8 km) passen von allen Nr. 27 in 1040/1050/1100 nur zur Graf-Starhemberg-Gasse 27 (Abweichung je ca. 30-200 m; nächste: Schönburgstraße 27 deutlich schlechter); GEBAEUDEINFOOGD 1848-1918, Nr. 25 nach 1945. Straßenname nicht im Foto lesbar"
+   "adresse": "Johann-Strauß-Gasse 27/2",
+   "lat": 48.18790809,
+   "lon": 16.36811963,
+   "sicherheit": "genau",
+   "begruendung": "Souterrain Top 2. Fassadenfoto aller Betterhomes-Inserate (cache.willhaben.at …944_-567136295.jpg) = Street View Johann-Strauß-Gasse 27 (Rundbogenportal mit '27', ovales Nummernschild, beiger Nachbar Nr. 29 Ecke Seisgasse); dieselbe Kombination privat auf derStandard ds-15312405 'Johann Strauss Gasse 27' um 789.000 € mit Einreichplänen (Hochparterre Top 5 WNF 77,85 m², Garten Top 5 37,67 m²; Erdgeschoß Top 2 NFL 75,13 m²). Graf-Starhemberg-Gasse 27 war falsch (dort Nachkriegsbau)."
   },
-  "datum": "2026-11-28"
+  "datum": "2026-11-28",
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Geschäftslokal, keine Wohnung: Einreichplan 'TOP 2 NFL. 75,13 m2' mit Räumen 'Geschäftslokal 23,01', 'Geschäftslokal 12,29', 'Lager 15,70', 'Waschküche/Lager 19,22', keine Wohnnutzfläche; Titel 'GESCHÄFTSLOKAL ODER BÜRO IM SOUTTERRAIN'. Der Garten gehört zu Top 5. Als Wohnung nur zusammen mit Top 5 (ds-15312405) interessant."
+  }
  },
  "wh-2146523080": {
   "lage": {
-   "adresse": "Graf-Starhemberg-Gasse 27",
-   "sicherheit": "ungefaehr",
-   "lat": 48.188835,
-   "lon": 16.371256,
-   "begruendung": "Fassadenfoto aller drei Betterhomes-Inserate zeigt Hausnummer 27 (Gründerzeithaus, rechts Nachbar ohne Stuck); Entfernungen laut Inserat (Hbf 650 m, Drasche-Park 500 m, Belvedere 800 m, Naschmarkt 1,3 km, Oper 1,8 km) passen von allen Nr. 27 in 1040/1050/1100 nur zur Graf-Starhemberg-Gasse 27 (Abweichung je ca. 30-200 m; nächste: Schönburgstraße 27 deutlich schlechter); GEBAEUDEINFOOGD 1848-1918, Nr. 25 nach 1945. Straßenname nicht im Foto lesbar"
+   "adresse": "Johann-Strauß-Gasse 27/5 + 2",
+   "lat": 48.18790809,
+   "lon": 16.36811963,
+   "sicherheit": "genau",
+   "begruendung": "Kombination Top 5 + Top 2, gleiche wie derStandard ds-15312405 (789.000 €). Fassadenfoto aller Betterhomes-Inserate (cache.willhaben.at …944_-567136295.jpg) = Street View Johann-Strauß-Gasse 27 (Rundbogenportal mit '27', ovales Nummernschild, beiger Nachbar Nr. 29 Ecke Seisgasse); dieselbe Kombination privat auf derStandard ds-15312405 'Johann Strauss Gasse 27' um 789.000 € mit Einreichplänen (Hochparterre Top 5 WNF 77,85 m², Garten Top 5 37,67 m²; Erdgeschoß Top 2 NFL 75,13 m²). Graf-Starhemberg-Gasse 27 war falsch (dort Nachkriegsbau)."
   },
-  "datum": "2026-11-28"
+  "datum": "2026-11-28",
+  "gleich_wie": "ds-15312405"
  },
  "wh-1363362129": {
   "lage": {
@@ -35443,21 +35457,21 @@
  },
  "is-489415102969": {
   "lage": {
-   "adresse": "Schumanngasse 42",
-   "sicherheit": "ungefaehr",
-   "lat": 48.221462,
-   "lon": 16.337489,
-   "begruendung": "Inserat ohne Adresse (nur 18. Bezirk, \"Adresse auf Anfrage\"), Punkt bis 263 m versetzt; Baujahr 2013, Tiefgarage (Stellplatz 17), DG-Maisonette mit Dachterrasse, Fernwärme, HWB 28,6: am ehesten ein Nachkriegs-/Neubau mit TG im Kreis; Schumanngasse 42 ist das nächste Wohnhaus \"nach 1945\" in 1180 am Portalpunkt (41 m). Schwach belegt; Alternativen: Antonigasse 29, Schumanngasse 34/32, Dempschergasse 5"
+   "adresse": "Schumanngasse 16",
+   "lat": 48.220578,
+   "lon": 16.340643,
+   "sicherheit": "genau",
+   "begruendung": "Neubau Schumanngasse 16 = Martinstraße 34 (Agora-Referenz '1180 Wien, Schumanngasse 16 – Neubauprojekt mit 20 Wohneinheiten und 21 Garagenstellplätzen', passt zu TG-Platz 17; Fernwärme-Anlage Wien Energie an dieser Adresse). Ogulo-360°-Tour (RE/MAX-Objekt 2699/1899) ausgelesen: Terrassenpanorama zeigt den AKH-Bettenturm unter ca. 9,6° Höhenwinkel = ca. 390 m Abstand (Schumanngasse 42 usw. nur ca. 5,4°, ausgeschlossen), Terrasse nach OSO; Wohnzimmerfenster blickt auf die gelbe Sichtziegel-Fassade Martinstraße 27/29 mit der roten Lutherkirche (Martinstraße 25) links. Kein Dokument nennt die Adresse, aber eindeutiger Abgleich. Top offen (DG-Maisonette im Trakt Martinstraße)"
   },
   "datum": "2026-11-28"
  },
  "ds-15273117": {
   "lage": {
-   "adresse": "Schumanngasse 42",
-   "sicherheit": "ungefaehr",
-   "lat": 48.221462,
-   "lon": 16.337489,
-   "begruendung": "Inserat ohne Adresse (nur 18. Bezirk, \"Adresse auf Anfrage\"), Punkt bis 263 m versetzt; Baujahr 2013, Tiefgarage (Stellplatz 17), DG-Maisonette mit Dachterrasse, Fernwärme, HWB 28,6: am ehesten ein Nachkriegs-/Neubau mit TG im Kreis; Schumanngasse 42 ist das nächste Wohnhaus \"nach 1945\" in 1180 am Portalpunkt (41 m). Schwach belegt; Alternativen: Antonigasse 29, Schumanngasse 34/32, Dempschergasse 5"
+   "adresse": "Schumanngasse 16",
+   "lat": 48.220578,
+   "lon": 16.340643,
+   "sicherheit": "genau",
+   "begruendung": "Neubau Schumanngasse 16 = Martinstraße 34 (Agora-Referenz '1180 Wien, Schumanngasse 16 – Neubauprojekt mit 20 Wohneinheiten und 21 Garagenstellplätzen', passt zu TG-Platz 17; Fernwärme-Anlage Wien Energie an dieser Adresse). Ogulo-360°-Tour (RE/MAX-Objekt 2699/1899) ausgelesen: Terrassenpanorama zeigt den AKH-Bettenturm unter ca. 9,6° Höhenwinkel = ca. 390 m Abstand (Schumanngasse 42 usw. nur ca. 5,4°, ausgeschlossen), Terrasse nach OSO; Wohnzimmerfenster blickt auf die gelbe Sichtziegel-Fassade Martinstraße 27/29 mit der roten Lutherkirche (Martinstraße 25) links. Kein Dokument nennt die Adresse, aber eindeutiger Abgleich. Top offen (DG-Maisonette im Trakt Martinstraße)"
   },
   "datum": "2026-11-28"
  },
@@ -35480,6 +35494,54 @@
    "zimmer": 4,
    "vorrang": true
   },
+  "datum": "2026-11-28"
+ },
+ "wh-1334052316": {
+  "lage": {
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
+  },
+  "datum": "2026-11-28",
+  "gleich_wie": "wh-1584819564"
+ },
+ "wh-1135205030": {
+  "lage": {
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
+  },
+  "datum": "2026-11-28",
+  "gleich_wie": "wh-1584819564"
+ },
+ "wh-1509807902": {
+  "lage": {
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
+  },
+  "datum": "2026-11-28",
+  "gleich_wie": "wh-1584819564"
+ },
+ "wh-2042511404": {
+  "lage": {
+   "adresse": "Breitenfelder Gasse 3",
+   "lat": 48.21407648,
+   "lon": 16.34489369,
+   "sicherheit": "genau",
+   "begruendung": "Architektenplan JADRIC (PDF im Inserat, storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf), Schriftfeld: 'Breitenfelder Gasse 3 / Tür 11 / Mezzanin / Wohnnutzfläche ca. 104,07 m²' (war im Seitenausschnitt der PDF abgeschnitten); Straßenseite Breitenfelder Gasse, nächst Albertplatz; ADRESSENOGD-Punkt"
+  },
+  "datum": "2026-11-28",
+  "gleich_wie": "wh-1584819564"
+ },
+ "wh-1977771341": {
+  "gleich_wie": "is-509233592559",
   "datum": "2026-11-28"
  }
 }

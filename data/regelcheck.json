@@ -1,4 +1,35 @@
 {
  "datum": "2026-11-28",
- "ohne_haus": []
+ "ohne_haus": [
+  {
+   "id": "wh-797805606",
+   "titel": "++NEU++ 3-Zimmer-Neubauwohnung in Errichtung mit 8,98 m² Balkon und zwei Schlafz",
+   "adresse": "Leopold-Ernst-Gasse 10",
+   "erstmals": "2026-11-11",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1401618512 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-977066971",
+   "titel": "++NEU++ 3-Zimmer-Neubauwohnung mit 5 m² Loggia und Einbauküche",
+   "adresse": "Leopold-Ernst-Gasse 10",
+   "erstmals": "2026-11-11",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1401618512 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-848367706",
+   "titel": "++NEU++ 3-Zimmer-Anlegerwohnung mit 8,98 m² Balkon und Tischlerküche im 3. Stock",
+   "adresse": "Leopold-Ernst-Gasse 10",
+   "erstmals": "2026-11-11",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1401618512 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  }
+ ]
 }

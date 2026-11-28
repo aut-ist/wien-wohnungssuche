@@ -7222,18 +7222,18 @@
    "status": "gruen",
    "gruende": [],
    "offline": false,
-   "lat": 48.221462,
-   "lon": 16.337489,
-   "ungefaehr": true,
-   "radius": 263,
+   "lat": 48.220578,
+   "lon": 16.340643,
+   "ungefaehr": false,
+   "radius": null,
    "preis": 629500.0,
    "preis_inserat": null,
    "preis_hinweis": null,
    "flaeche": 93.0,
    "zimmer": 3,
    "plz": 1180,
-   "adresse": "Schumanngasse 42",
-   "lage": "18. Bezirk (aus Beschreibung: Schumanngasse 42)",
+   "adresse": "Schumanngasse 16",
+   "lage": "18. Bezirk (aus Beschreibung: Schumanngasse 16)",
    "heizung": {
     "ergebnis": "kein_gas",
     "von": "automatisch",
@@ -7285,11 +7285,11 @@
    ],
    "zustand": "Gepflegt",
    "guertel": {
-    "min": 7,
+    "min": 3,
     "ab": null,
-    "gehen": 7,
+    "gehen": 3,
     "ziel": "Michelbeuern-AKH",
-    "ungefaehr": true
+    "ungefaehr": false
    },
    "zuletzt": "2026-11-28"
   },
@@ -15406,8 +15406,11 @@
   "ids": [
    "is-071323430235",
    "is-111428672801",
+   "wh-1026015063",
+   "wh-1127134689",
    "wh-1191542837",
    "wh-1209376271",
+   "wh-1449490213",
    "wh-1652874346",
    "wh-1680347027",
    "wh-1770891658",
@@ -15436,6 +15439,11 @@
    [
     "2026-11-15",
     699000.0,
+    "willhaben"
+   ],
+   [
+    "2026-11-22",
+    698000.0,
     "willhaben"
    ],
    [
@@ -15525,6 +15533,11 @@
     [
      "2026-11-15",
      699000.0,
+     "willhaben"
+    ],
+    [
+     "2026-11-22",
+     698000.0,
      "willhaben"
     ],
     [
@@ -16337,9 +16350,9 @@
    "status": "gruen",
    "gruende": [],
    "offline": false,
-   "lat": 48.190514,
-   "lon": 16.364823,
-   "ungefaehr": true,
+   "lat": 48.1910656,
+   "lon": 16.36407612,
+   "ungefaehr": false,
    "radius": null,
    "preis": 787000.0,
    "preis_inserat": null,
@@ -16347,8 +16360,8 @@
    "flaeche": 124.0,
    "zimmer": 4,
    "plz": 1040,
-   "adresse": "Lambrechtgasse 10",
-   "lage": "Zone Wieden/Mariahilf (Saads Zeichnung: Ring bis Quartier Belvedere, Naschmarkt bis Mariahilfer Straße) (aus Beschreibung: Lambrechtgasse 10)",
+   "adresse": "Lambrechtgasse 16",
+   "lage": "Zone Wieden/Mariahilf (Saads Zeichnung: Ring bis Quartier Belvedere, Naschmarkt bis Mariahilfer Straße) (aus Beschreibung: Lambrechtgasse 16)",
    "heizung": {
     "ergebnis": "kein_gas",
     "text": "\"Zentralheizung, Ölheizung, Energieträger Öl\" laut Portalfeldern",

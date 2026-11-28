@@ -3965,7 +3965,7 @@
    "ds-15273117"
   ],
   "titel": "ZWEI EBENEN, EIN ZUHAUSE - Wohnen in Toplage mit Dachterrasse & TG-Platz",
-  "ergebnis": "unklar: als ungefähr Schumanngasse 42 eingetragen (nächstes Nachkriegs-Wohnhaus in 1180 am Punkt), aber schwach: Fotos zeigen nur Dachlandschaft + Hochhaus in der Ferne, TG-Stellplatz 17; Adresse laut RE/MAX nur auf Anfrage; Schwester-Inserate keine; Kandidaten mit TG weiter prüfen",
+  "ergebnis": "genau: Schumanngasse 16 (= Martinstraße 34), Neubau mit 20 Wohnungen/21 TG-Plätzen (Agora-Referenz); Ogulo-Tour: AKH-Turm 9,6° über Horizont (~390 m), Fensterblick auf Sichtziegelfassade Martinstraße 27/29 + Lutherkirche. Top offen. (Deep Research 28.11.)",
   "datum": "2026-11-28"
  },
  "wh-1725543422": {
@@ -8961,8 +8961,8 @@
    "is-503773980514"
   ],
   "titel": "wh-1662267813",
-  "ergebnis": "Lambrechtgasse 10 (ungefähr, früheres Inserat Loggia 3,25 m²)",
-  "datum": "2026-11-27"
+  "ergebnis": "genau: Lambrechtgasse 16 (= Mostgasse 13), nicht Nr. 10: Kratzer-Archivinserat derselben Wohnung (Kartenpunkt 18 m neben Nr. 16), gleiches Eckhaus wie EDEX-Inserat wh-899489261. Top offen. (Deep Research 28.11.)",
+  "datum": "2026-11-28"
  },
  "wh-947370262": {
   "ids": [
@@ -9205,7 +9205,7 @@
    "wh-849272944"
   ],
   "titel": "PREISREDUKTION! ABSOLUTE TOPLAGE MIT RUHIGER INNENHOF-TERRASSE",
-  "ergebnis": "ungefaehr: Graf-Starhemberg-Gasse 27 – Hausnummer 27 am Fassadenfoto (cache.willhaben.at …/944_-567136295.jpg), Entfernungsangaben passen nur zu dieser Nr. 27 (ADRESSENOGD alle Nr. 27 in 1040/1050/1100 verglichen); Websuche \"Graf-Starhemberg-Gasse 27\" ohne Treffer",
+  "ergebnis": "genau: Johann-Strauß-Gasse 27, Top 5 Hochparterre (nicht Graf-Starhemberg-Gasse 27): Fassade = Street View, derStandard ds-15312405 mit Einreichplänen. (Deep Research 28.11.)",
   "datum": "2026-11-28"
  },
  "wh-2121790420": {
@@ -9213,7 +9213,7 @@
    "wh-2121790420"
   ],
   "titel": "GESCHÄFTSLOKAL ODER BÜRO IM SOUTTERRAIN IN TOPLAGE",
-  "ergebnis": "ungefaehr: Graf-Starhemberg-Gasse 27 – Hausnummer 27 am Fassadenfoto (cache.willhaben.at …/944_-567136295.jpg), Entfernungsangaben passen nur zu dieser Nr. 27 (ADRESSENOGD alle Nr. 27 in 1040/1050/1100 verglichen); Websuche \"Graf-Starhemberg-Gasse 27\" ohne Treffer",
+  "ergebnis": "genau: Johann-Strauß-Gasse 27, Top 2 Souterrain = Geschäftslokal laut Einreichplan -> raus. (Deep Research 28.11.)",
   "datum": "2026-11-28"
  },
  "wh-2146523080": {
@@ -9221,7 +9221,7 @@
    "wh-2146523080"
   ],
   "titel": "PREISREDUKTION! GARTENWOHNUNG MIT GESCHÄFTSLOKAL - 2-STÖCKIG IN TOPLAGE",
-  "ergebnis": "ungefaehr: Graf-Starhemberg-Gasse 27 – Hausnummer 27 am Fassadenfoto (cache.willhaben.at …/944_-567136295.jpg), Entfernungsangaben passen nur zu dieser Nr. 27 (ADRESSENOGD alle Nr. 27 in 1040/1050/1100 verglichen); Websuche \"Graf-Starhemberg-Gasse 27\" ohne Treffer",
+  "ergebnis": "genau: Johann-Strauß-Gasse 27, Top 5 + Top 2 (= ds-15312405). (Deep Research 28.11.)",
   "datum": "2026-11-28"
  },
  "wh-1363362129": {
@@ -9257,6 +9257,14 @@
   ],
   "titel": "2-Stöckige Wohnung mit eigener geräumigen Terrasse im Zentrum von Wien! 3. Bezirk. U3",
   "ergebnis": "unklar: als ungefähr Steingasse 27 eingetragen (Punkt der offline willhaben-Kopie wh-1626950338 bei Steingasse 23-25, Umkreis unbekannt; nächstes Nachkriegs-Wohnhaus), dadurch raus (3. Bezirk außerhalb der Zone). Sonst: keine Schwester-Inserate mit Energieausweis, nur Innen-/Terrassenfotos, immo-company.at (PLZ 1030, 11 Objekte) ohne Treffer, derStandard-Detail 404, Websuche ohne Treffer",
+  "datum": "2026-11-28"
+ },
+ "wh-1189040032": {
+  "ids": [
+   "wh-1189040032"
+  ],
+  "titel": "",
+  "ergebnis": "genau: Breitenfelder Gasse 3, Tür 11, Mezzanin – Schriftfeld des JADRIC-Plans im Inserats-PDF storage.justimmo.at/file/5lrvuFNXKsgipVnuc3f7GY.pdf (war im PDF-Ausschnitt abgeschnitten). (Deep Research 28.11.)",
   "datum": "2026-11-28"
  }
 }
