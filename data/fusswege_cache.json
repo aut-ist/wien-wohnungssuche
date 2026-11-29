@@ -38982,5 +38982,207 @@
    700,
    875
   ]
+ },
+ "48.20085,16.39525": {
+  "Rasumofskygasse": [
+   537,
+   671
+  ],
+  "Rabengasse": [
+   620,
+   772
+  ],
+  "Löwengasse": [
+   556,
+   696
+  ],
+  "Rennweg": [
+   868,
+   1082
+  ],
+  "Barichgasse": [
+   258,
+   319
+  ],
+  "Rochusgasse": [
+   263,
+   330
+  ],
+  "Sechskrügelgasse": [
+   637,
+   796
+  ],
+  "Hintzerstraße": [
+   225,
+   279
+  ],
+  "Weyrgasse": [
+   525,
+   656
+  ],
+  "Wittelsbachstraße": [
+   664,
+   827
+  ],
+  "Ziehrerplatz": [
+   283,
+   351
+  ],
+  "Hainburger Straße": [
+   230,
+   288
+  ],
+  "Eslarngasse": [
+   399,
+   496
+  ],
+  "Klinik Landstraße": [
+   623,
+   777
+  ],
+  "Friedensgasse": [
+   681,
+   851
+  ],
+  "Geusaugasse": [
+   398,
+   497
+  ],
+  "Hetzgasse": [
+   828,
+   1034
+  ],
+  "Kardinal-Nagl-Platz": [
+   442,
+   553
+  ],
+  "Kleistgasse": [
+   836,
+   1043
+  ],
+  "Mitte-Landstraße": [
+   785,
+   982
+  ],
+  "Apostelgasse": [
+   284,
+   355
+  ],
+  "Lechnerstraße": [
+   766,
+   957
+  ],
+  "Lukschgasse": [
+   840,
+   1050
+  ],
+  "Ungargasse/Neulinggasse": [
+   528,
+   657
+  ]
+ },
+ "48.20695,16.39093": {
+  "Rasumofskygasse": [
+   223,
+   279
+  ],
+  "Radetzkyplatz": [
+   398,
+   498
+  ],
+  "Löwengasse": [
+   310,
+   388
+  ],
+  "Rochusgasse": [
+   516,
+   645
+  ],
+  "Sechskrügelgasse": [
+   583,
+   728
+  ],
+  "Hintzerstraße": [
+   716,
+   895
+  ],
+  "Weyrgasse": [
+   344,
+   430
+  ],
+  "Wittelsbachstraße": [
+   492,
+   615
+  ],
+  "Ziehrerplatz": [
+   915,
+   1144
+  ],
+  "Stubentor": [
+   786,
+   976
+  ],
+  "Stubentor U": [
+   723,
+   899
+  ],
+  "Franzensbrücke": [
+   724,
+   905
+  ],
+  "Geusaugasse": [
+   423,
+   530
+  ],
+  "Hetzgasse": [
+   280,
+   350
+  ],
+  "Hintere Zollamtsstraße": [
+   596,
+   745
+  ],
+  "Josef-Gall-Gasse": [
+   766,
+   959
+  ],
+  "Julius-Raab-Platz": [
+   694,
+   867
+  ],
+  "Kurzbauergasse": [
+   985,
+   1232
+  ],
+  "Mitte-Landstraße": [
+   422,
+   527
+  ],
+  "Marxergasse": [
+   283,
+   353
+  ],
+  "Ungargasse/Neulinggasse": [
+   854,
+   1067
+  ]
+ },
+ "48.25360,16.28949": {
+  "Salmannsdorf": [
+   400,
+   500
+  ],
+  "Promenadeweg": [
+   695,
+   868
+  ],
+  "Celtesgasse": [
+   612,
+   765
+  ],
+  "Keylwerthgasse": [
+   257,
+   336
+  ]
  }
 }

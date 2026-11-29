@@ -1,1 +1,63 @@
-[]
+[
+ {
+  "id": "wh-1977692100",
+  "ids": [
+   "wh-1977692100",
+   "is-820359656049",
+   "wh-1334052316",
+   "wh-1135205030",
+   "wh-1509807902",
+   "wh-1189040032",
+   "wh-1584819564"
+  ],
+  "titel": "NEUER TOPPREIS - ERSTBEZUG - HIGH END STANDARD - 4 ZIMMER (!) - 2 BÄDER - 2 WC - RENOVIERTES STILJUWEL",
+  "adresse": "Breitenfelder Gasse 3",
+  "flaeche": 104.0,
+  "zimmer": 4,
+  "im_nest": true,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1768642573-0e0fec8a11b745cfac0142bb3a48dcb1"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1977692100/"
+ },
+ {
+  "id": "wh-1770891658",
+  "ids": [
+   "wh-1770891658",
+   "wh-1026015063",
+   "wh-1680347027",
+   "wh-1127134689",
+   "wh-1449490213"
+  ],
+  "titel": "Helle 3-Zimmer-Wohnung im 4. Liftstock mit ca. 111m² Wohnfläche",
+  "adresse": "Johann-Strauß-Gasse 22/22",
+  "flaeche": 111.0,
+  "zimmer": 3,
+  "im_nest": true,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/8/177/089/1658_-2077683773.jpg",
+   "https://cache.willhaben.at/mmo/7/168/034/7027_-1590148394.jpg",
+   "https://cache.willhaben.at/mmo/3/102/601/5063_-789759550.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1770891658/"
+ },
+ {
+  "id": "is-687966635330",
+  "ids": [
+   "is-687966635330"
+  ],
+  "titel": "GOLDENER PHÖNIX | MODERNE 4 ZIMMERWOHNUNG MIT BALKON - ERSTBEZUG",
+  "adresse": null,
+  "flaeche": 85.59,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83jA-1795507226-470f9af8f2fb4876a343b530f36e1dc7",
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83jA-1795507226-a72af4df64de41dd8a9503131dc148e6"
+  ],
+  "ordner": "data/grundrisse_zeichnen/is-687966635330/"
+ }
+]

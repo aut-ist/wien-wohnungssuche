@@ -1,33 +1,24 @@
 {
- "datum": "2026-11-28",
+ "datum": "2026-11-29",
  "ohne_haus": [
   {
-   "id": "wh-797805606",
-   "titel": "++NEU++ 3-Zimmer-Neubauwohnung in Errichtung mit 8,98 m² Balkon und zwei Schlafz",
-   "adresse": "Leopold-Ernst-Gasse 10",
-   "erstmals": "2026-11-11",
+   "id": "wh-1977692100",
+   "titel": "NEUER TOPPREIS - ERSTBEZUG - HIGH END STANDARD - 4 ZIMMER (!) - 2 BÄDER - 2 WC -",
+   "adresse": "Breitenfelder Gasse 3",
+   "erstmals": "2026-10-25",
    "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1401618512 (Papierkorb) -> gleich_wie setzen"
+    "kein Grundriss"
    ],
-   "im_nest": false
+   "im_nest": true
   },
   {
-   "id": "wh-977066971",
-   "titel": "++NEU++ 3-Zimmer-Neubauwohnung mit 5 m² Loggia und Einbauküche",
-   "adresse": "Leopold-Ernst-Gasse 10",
-   "erstmals": "2026-11-11",
+   "id": "is-687966635330",
+   "titel": "GOLDENER PHÖNIX | MODERNE 4 ZIMMERWOHNUNG MIT BALKON - ERSTBEZUG",
+   "adresse": null,
+   "erstmals": "2026-11-29",
    "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1401618512 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-848367706",
-   "titel": "++NEU++ 3-Zimmer-Anlegerwohnung mit 8,98 m² Balkon und Tischlerküche im 3. Stock",
-   "adresse": "Leopold-Ernst-Gasse 10",
-   "erstmals": "2026-11-11",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1401618512 (Papierkorb) -> gleich_wie setzen"
+    "keine Hausnummer",
+    "kein Grundriss"
    ],
    "im_nest": false
   }
