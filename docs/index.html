@@ -1319,6 +1319,34 @@ function schliesseJetzt() {
   if (!state.vor) fusswegeZeigen(null);
 }
 
+/* ---------- Tote Fotos ---------- */
+// Makler tauschen Fotos aus, die alten Adressen liefern dann 404 und die Galerie zeigte ein schwarzes Bild (2026-11-29:
+// Marie DG-Komfort). run.py räumt das jeden Morgen auf; was untertags stirbt, nimmt die Seite selbst aus der Liste.
+let totNeu = null;
+document.addEventListener('error', e => {
+  const t = e.target;
+  if (t.tagName !== 'IMG' || !navigator.onLine) return;
+  if (t.dataset.orig && t.src !== t.dataset.orig) return;  // erst noch das Original ohne Verkleinerer probieren
+  const u = t.dataset.orig || t.getAttribute('src');
+  let weg = false;
+  for (const w of state.daten) {
+    const k = (w.bilder || []).indexOf(u);
+    if (k < 0) continue;
+    w.bilder.splice(k, 1); weg = true;
+    if (w.id === state.aktiv && k < state.bildIdx) state.bildIdx--;
+    if (vb.w === w && k < vb.i) vb.i--;
+  }
+  if (!weg) return;
+  clearTimeout(totNeu);
+  totNeu = setTimeout(() => {
+    if (state.aktiv && document.getElementById('detail').classList.contains('offen')) zeigeDetail(state.aktiv, false);
+    if (vb.el.classList.contains('offen') && vb.bilder?.length) {
+      vb.el.querySelector('.vb-thumbs').innerHTML = vb.bilder.map((b, k) => thumb(b, `data-i="${k}"`)).join('');
+      vollbildZeigen();
+    }
+  }, 150);
+}, true);
+
 /* ---------- Fotos im Vollbild ---------- */
 const vb = { el: document.getElementById('vollbild'), w: null, i: 0, vonDetail: false };
 function vollbildAuf(w, i, vonDetail) {

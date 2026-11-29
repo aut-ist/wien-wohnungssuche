@@ -18,6 +18,8 @@ import os
 import re
 import shutil
 import sys
+import urllib.error
+import urllib.request
 import threading
 import time
 import traceback
@@ -26,7 +28,7 @@ from wohnungen import geo, heizung, zustand
 from wohnungen.quellen import QUELLEN
 from wohnungen.config import CONFIG, DATA, DOCS, ROOT, load_json, save_json
 from wohnungen.geocode import geocode, strassenblick
-from wohnungen.http import get
+from wohnungen.http import UA, get
 
 LISTINGS = DATA / "listings.json"
 REVIEWS = DATA / "reviews.json"
@@ -117,6 +119,13 @@ def _scrape_quelle(m, listings, gesehen, fehler, lock):
                                 # die Suche liefert oft nur 1-4 Vorschaubilder; die Fotos der Detailseite nicht
                                 # damit überschreiben (bis 2026-11-06 hatten ImmoScout24, FindMyHome, s REAL und
                                 # Raiffeisen deshalb fast nur ein Bild)
+                                # willhaben liefert in der Suche alle Fotos (ALL_IMAGE_URLS). Ist eines davon neu, hat der
+                                # Makler Fotos getauscht und die alten Adressen sind tot (2026-11-29: Marie DG-Komfort,
+                                # 6 von 18 Fotos schwarz): Detailseite neu laden, sie liefert die volle Liste samt Grundriss
+                                if (k == "bilder" and m.PREFIX == "wh" and r.get("detail_am")
+                                        and any(u not in (r.get("bilder") or []) for u in v or [])):
+                                    r.pop("detail_am", None)
+                                    log(f"  {r['id']}: Fotos getauscht, Detailseite neu")
                                 if k == "bilder" and len(r.get("bilder") or []) > len(v or []):
                                     continue
                                 r[k] = v
@@ -218,6 +227,47 @@ def online_pruefen(listings, gesehen):
             log(f"Nest-Wohnung nicht mehr online: {i}")
 
 
+def tote_fotos(listings):
+    """Makler tauschen Fotos aus, die alten Adressen liefern dann 404 und die Karte zeigt ein schwarzes Bild
+    (2026-11-29: Marie DG-Komfort 6 von 18, Hildebrandgasse 15 16 von 17, Leopold-Ernst-Gasse 10 auf FindMyHome
+    alle). Detailseiten werden nur einmal geladen, deshalb jeden Tag alle Fotos der grünen Wohnungen von gestern
+    prüfen (rund 3000 kleine Abrufe bei den Bildservern, nicht bei den Portalseiten). Tote Fotos: Detailseite neu
+    laden; was danach noch tot ist, fliegt aus der Liste. Nur 404/410 zählt, ein Timeout nicht."""
+    from concurrent.futures import ThreadPoolExecutor
+    # nur die Fotos, die die Karte zeigt (je Wohnung ohne Doppelte); alle Fotos aller Inserate wären 20 000
+    karte = [w for w in load_json(MAP_DATA, {}).get("wohnungen") or [] if w.get("status") == "gruen"]
+    urls = {u for w in karte for u in w.get("bilder") or [] if u.startswith("http")}
+    ids = {i for w in karte for i in w["ids"]}
+    rs = [listings[i] for i in ids if i in listings]  # auch offline Inserate: ihre Fotos zeigt die Karte mit
+
+    def tot(u):
+        try:
+            req = urllib.request.Request(u, headers={"User-Agent": UA, "Range": "bytes=0-100"})
+            with urllib.request.urlopen(req, timeout=15):
+                return False
+        except urllib.error.HTTPError as e:
+            return e.code in (404, 410)
+        except Exception:
+            return False
+
+    with ThreadPoolExecutor(8) as ex:  # mehr Parallelität bringt willhaben-Bildserver zu 429
+        tote = {u for u, t in zip(urls, ex.map(tot, urls)) if t}
+    module = {m.PREFIX: m for m in QUELLEN.values()}
+    for r in sorted(rs, key=lambda r: r["id"]):
+        weg = [u for u in r.get("bilder") or [] if u in tote]
+        if not weg:
+            continue
+        neu = None
+        try:
+            d = r.get("aktiv") and module[r["id"].split("-")[0]].detail(r["id"])
+            neu = [u for u in (d or {}).get("bilder") or [] if u not in tote]
+        except Exception as e:
+            log(f"Fotos {r['id']}: Detailseite nicht geladen ({e})")
+        r["bilder"] = neu or [u for u in r["bilder"] if u not in tote]
+        log(f"Fotos {r['id']}: {len(weg)} tot, " + (f"neu geladen ({len(neu)})" if neu else f"{len(r['bilder'])} bleiben"))
+    log(f"Fotos geprüft: {len(urls)}, tot {len(tote)}")
+
+
 def scrape(nur=None):
     listings = load_json(LISTINGS, {})
     gesehen, fehler, lock = set(), [], threading.Lock()
@@ -248,6 +298,7 @@ def scrape(nur=None):
 
     neu_inseriert(listings, gesehen)
     online_pruefen(listings, gesehen)
+    tote_fotos(listings)
     # nicht mehr gesehene Inserate offline nehmen / alte löschen; Rausgeworfenes ein Jahr behalten, damit
     # neu_inseriert es wiedererkennt
     heute = dt.date.today()
