@@ -255,8 +255,8 @@
  "0c1008304cdcdcc4": "plan",
  "43589c3434344364": "plan",
  "4558b8383a385464": "plan",
- "00a49c98b8302000": "plan",
- "98899c98ba323686": "plan",
+ "00a49c98b8302000": "haesslich",
+ "98899c98ba323686": "haesslich",
  "bedcb89898a4e6f2": "kein",
  "48bcb4a4a6326a20": "plan",
  "e96262626af2f240": "plan",
@@ -314,5 +314,8 @@
  "92e0e4a882a0a5a4": "plan",
  "a26c2d389220a58c": "plan",
  "00209c98bb323680": "haesslich",
- "00259c98bb323690": "haesslich"
+ "00259c98bb323690": "plan",
+ "087a6264f4d4ccf4": "plan",
+ "d2d2cedacacadaf8": "plan",
+ "00059a9a8185c5c5": "kein"
 }

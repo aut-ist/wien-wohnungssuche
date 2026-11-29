@@ -1,26 +1,4 @@
 {
  "datum": "2026-11-29",
- "ohne_haus": [
-  {
-   "id": "wh-1977692100",
-   "titel": "NEUER TOPPREIS - ERSTBEZUG - HIGH END STANDARD - 4 ZIMMER (!) - 2 BÄDER - 2 WC -",
-   "adresse": "Breitenfelder Gasse 3",
-   "erstmals": "2026-10-25",
-   "probleme": [
-    "kein Grundriss"
-   ],
-   "im_nest": true
-  },
-  {
-   "id": "is-687966635330",
-   "titel": "GOLDENER PHÖNIX | MODERNE 4 ZIMMERWOHNUNG MIT BALKON - ERSTBEZUG",
-   "adresse": null,
-   "erstmals": "2026-11-29",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }
