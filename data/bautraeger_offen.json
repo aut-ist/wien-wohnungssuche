@@ -273,5 +273,27 @@
   "format": "nur-js",
   "fertigstellung": "Fertigstellung 2027 (laut Portalinseraten)",
   "notiz": "Wohnungsfinder im rohen HTML nur Formular, keine Einheiten. Vermutlich außerhalb der Hauptzone, niedrige Priorität."
+ },
+ {
+  "name": "Euphoria",
+  "bautraeger": "Ulreich Bauträger GmbH",
+  "plz": 1040,
+  "adresse": "Schönburgstraße 5",
+  "url_projekt": "https://www.ulreich.at/projekte/details/euphoria/",
+  "url_einheiten": "https://www.ulreich.at/wohnung-kaufen/",
+  "format": "html-karten",
+  "fertigstellung": null,
+  "notiz": "2026-11-30: Einheitenliste auf ulreich.at/wohnung-kaufen (Top, Geschoß, m², Zimmer, Freifläche, Status), freie Wohnungen aber nur 'auf Anfrage' ohne Preis (z. B. Stg.1 Top 09 78,91 m² 3 Zi, Stg.2 Top 08 149,40 m²). Erdwärmepumpe. Portale (ImmoScout) nennen Preise."
+ },
+ {
+  "name": "FUNKHAUS",
+  "bautraeger": "Rhomberg Bau GmbH",
+  "plz": 1040,
+  "adresse": "Argentinierstraße 30",
+  "url_projekt": null,
+  "url_einheiten": null,
+  "format": "keine",
+  "fertigstellung": "2028 laut Inseraten (SOLO 'verfügbar ab Dezember 2027')",
+  "notiz": "2026-11-30: Bezug nach 09/2027, damit ohnehin raus; 3 Zi ab ca. 1,55 Mio. Keine Liste gesucht."
  }
 ]

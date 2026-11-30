@@ -35557,5 +35557,51 @@
  "wh-2134667798": {
   "gleich_wie": "is-111428672801",
   "datum": "2026-11-29"
+ },
+ "wh-1260170150": {
+  "lage": {
+   "adresse": "Untere Augartenstraße 1-3",
+   "lat": 48.219957,
+   "lon": 16.371451,
+   "sicherheit": "ungefaehr",
+   "begruendung": "\"Das Haus steht in der Unteren Augartenstraße\", \"Hofgebäude aus dem Jahr 1960\", 5. Stock, \"Straßenbahnlinie 31 hält an der Oberen Donaustraße beim Haus\", Parken im hinteren Hof. Balkonfoto zeigt Nachkriegsblöcke mit 6 und 8 Geschoßen und Parkplatz davor, rechts ein niedriges Altbau-Haus mit Garten: passt zur Nachkriegsanlage Untere Augartenstraße 1-3 (Ecke Obere Donaustraße, laut Stadt Wien mehrere Bauten nach 1945 mit 6 und 8 Geschoßen) neben dem zweigeschoßigen Haus Nr. 5 (vor 1848). Weitere Kandidaten: Nr. 5 (Hoftrakt, 6 Geschoße), Nr. 7, Nr. 19."
+  },
+  "datum": "2026-11-30"
+ },
+ "wh-1367360923": {
+  "lage": {
+   "adresse": "Brückengasse 8",
+   "lat": 48.190498,
+   "lon": 16.34866,
+   "sicherheit": "genau",
+   "begruendung": "\"Tolle Lage in der Brückengasse\"; Fassadenfoto des Inserats zeigt das Hausnummernschild \"8\" neben dem neuen Eingang, rechts daneben Nachkriegsbau (Brückengasse 6)."
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"Entweder zum selber Sanieren oder Sanierung erfolgt seitens Verkäuferin nach Ihren Wünschen\": Wohnung unsaniert, Ausbau nach Wunsch"
+  },
+  "datum": "2026-11-30"
+ },
+ "wh-1691930256": {
+  "lage": {
+   "adresse": "Brückengasse 8",
+   "lat": 48.190498,
+   "lon": 16.34866,
+   "sicherheit": "genau",
+   "begruendung": "Gleiches Haus wie wh-1367360923 (ZEBEH, gleicher Text \"Tolle Lage in der Brückengasse\", gleicher 20,68-m²-Balkon); dort Hausnummernschild \"8\" auf dem Fassadenfoto."
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"Entweder zum selber Sanieren oder Sanierung erfolgt seitens Verkäuferin nach Ihren Wünschen\": Wohnung unsaniert, Ausbau nach Wunsch"
+  },
+  "datum": "2026-11-30"
+ },
+ "is-210287743537": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-11-30"
+ },
+ "wh-1026015063": {
+  "gleich_wie": "wh-1770891658",
+  "datum": "2026-11-30"
  }
 }
