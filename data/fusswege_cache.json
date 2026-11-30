@@ -39184,5 +39184,413 @@
    257,
    336
   ]
+ },
+ "48.22123,16.37329": {
+  "Roßauer Lände": [
+   607,
+   829
+  ],
+  "Rudolfsplatz": [
+   787,
+   981
+  ],
+  "Salztorbrücke": [
+   817,
+   1018
+  ],
+  "Schlickgasse": [
+   715,
+   894
+  ],
+  "Schottenring": [
+   441,
+   649
+  ],
+  "Tandelmarktgasse": [
+   548,
+   685
+  ],
+  "Malzgasse": [
+   387,
+   484
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   836,
+   1046
+  ],
+  "Taborstraße": [
+   549,
+   686
+  ],
+  "Börse": [
+   738,
+   919
+  ],
+  "Hollandstraße": [
+   814,
+   1012
+  ],
+  "Concordiaplatz": [
+   899,
+   1121
+  ],
+  "Friedensbrücke": [
+   928,
+   1160
+  ],
+  "Gaußplatz": [
+   616,
+   770
+  ],
+  "Glockengasse": [
+   735,
+   919
+  ],
+  "Heinestraße": [
+   828,
+   1035
+  ],
+  "Am Tabor": [
+   1016,
+   1259
+  ],
+  "Karl-Meißl-Straße": [
+   891,
+   1102
+  ],
+  "Karmeliterplatz": [
+   752,
+   940
+  ],
+  "Leopoldsgasse": [
+   237,
+   297
+  ],
+  "Obere Augartenstraße": [
+   124,
+   155
+  ],
+  "Obere Donaustraße": [
+   230,
+   287
+  ]
+ },
+ "48.19380,16.35161": {
+  "Pilgramgasse": [
+   179,
+   224
+  ],
+  "Bacherplatz": [
+   669,
+   836
+  ],
+  "Preßgasse": [
+   813,
+   1017
+  ],
+  "Reinprechtsdorfer Brücke": [
+   488,
+   610
+  ],
+  "Reinprechtsdorfer Straße/Arbeitergasse": [
+   725,
+   906
+  ],
+  "Siebensterngasse": [
+   758,
+   948
+  ],
+  "Siebenbrunnengasse": [
+   804,
+   1005
+  ],
+  "Sonnenuhrgasse": [
+   662,
+   827
+  ],
+  "Bezirksamt Margareten": [
+   478,
+   598
+  ],
+  "Ziegelofengasse": [
+   620,
+   775
+  ],
+  "Zieglergasse": [
+   480,
+   600
+  ],
+  "Kurt-Pint-Platz": [
+   417,
+   521
+  ],
+  "Köstlergasse": [
+   675,
+   845
+  ],
+  "Gfrornergasse": [
+   825,
+   1031
+  ],
+  "Esterházygasse": [
+   124,
+   156
+  ],
+  "Am Hundsturm": [
+   664,
+   827
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   724,
+   905
+  ],
+  "Hirschengasse": [
+   246,
+   308
+  ],
+  "Neubaugasse": [
+   473,
+   591
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   800,
+   1000
+  ],
+  "Haus des Meeres": [
+   385,
+   481
+  ],
+  "Kettenbrückengasse": [
+   570,
+   713
+  ],
+  "Kohlgasse": [
+   634,
+   792
+  ],
+  "Margaretengürtel": [
+   903,
+   1129
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   368,
+   460
+  ],
+  "Margaretenplatz": [
+   486,
+   608
+  ],
+  "Mauthausgasse": [
+   793,
+   988
+  ]
+ },
+ "48.19050,16.34888": {
+  "Pilgramgasse": [
+   537,
+   671
+  ],
+  "Bacherplatz": [
+   694,
+   867
+  ],
+  "Reinprechtsdorfer Brücke": [
+   290,
+   362
+  ],
+  "Reinprechtsdorfer Straße/Arbeitergasse": [
+   506,
+   632
+  ],
+  "Siebenbrunnengasse": [
+   828,
+   1035
+  ],
+  "Sonnenuhrgasse": [
+   333,
+   416
+  ],
+  "Bezirksamt Margareten": [
+   531,
+   663
+  ],
+  "Ziegelofengasse": [
+   936,
+   1170
+  ],
+  "Zieglergasse": [
+   781,
+   976
+  ],
+  "Kurt-Pint-Platz": [
+   107,
+   134
+  ],
+  "Steinhagegasse": [
+   803,
+   1001
+  ],
+  "Gfrornergasse": [
+   489,
+   611
+  ],
+  "Einsiedlerplatz": [
+   537,
+   668
+  ],
+  "Embelgasse": [
+   799,
+   996
+  ],
+  "Esterházygasse": [
+   462,
+   578
+  ],
+  "Fendigasse": [
+   788,
+   984
+  ],
+  "Gaudenzdorfer Gürtel": [
+   568,
+   709
+  ],
+  "Am Hundsturm": [
+   232,
+   287
+  ],
+  "Gumpendorfer Straße": [
+   740,
+   925
+  ],
+  "Hirschengasse": [
+   262,
+   328
+  ],
+  "Neubaugasse": [
+   802,
+   1002
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   725,
+   907
+  ],
+  "Haus des Meeres": [
+   716,
+   896
+  ],
+  "Kohlgasse": [
+   404,
+   502
+  ],
+  "Arbeitergasse/Gürtel": [
+   688,
+   857
+  ],
+  "Margaretengürtel": [
+   471,
+   589
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   676,
+   844
+  ],
+  "Margaretenplatz": [
+   752,
+   939
+  ],
+  "Mariahilfer Gürtel": [
+   856,
+   1070
+  ],
+  "Mauthausgasse": [
+   361,
+   448
+  ]
+ },
+ "48.23411,16.32161": {
+  "Peter-Jordan-Straße": [
+   529,
+   662
+  ],
+  "Scheibenbergstraße": [
+   657,
+   821
+  ],
+  "Schöberweg": [
+   912,
+   1140
+  ],
+  "Schöffelgasse": [
+   416,
+   520
+  ],
+  "Türkenschanzplatz": [
+   444,
+   555
+  ],
+  "Gersthof, Wallrißstraße": [
+   416,
+   520
+  ],
+  "Weinhauser Gasse": [
+   751,
+   939
+  ],
+  "Simonygasse": [
+   920,
+   1150
+  ],
+  "Borkowskigasse": [
+   820,
+   1026
+  ],
+  "Lazargasse": [
+   881,
+   1124
+  ],
+  "Czartoryskigasse": [
+   834,
+   1042
+  ],
+  "Döblinger Friedhof": [
+   836,
+   1045
+  ],
+  "Alsegger Straße": [
+   365,
+   456
+  ],
+  "Erndtgasse": [
+   316,
+   395
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   674,
+   843
+  ],
+  "Gersthof": [
+   536,
+   671
+  ],
+  "Gersthofer Friedhof": [
+   672,
+   840
+  ],
+  "Eckpergasse": [
+   399,
+   499
+  ],
+  "Gersthof, Herbeckstraße": [
+   345,
+   431
+  ],
+  "Krenngasse": [
+   496,
+   620
+  ],
+  "Alsegger Straße/Czartoryskigasse": [
+   609,
+   762
+  ]
  }
 }

@@ -1,1 +1,4749 @@
-[]
+[
+ {
+  "id": "wh-1260170150",
+  "ids": [
+   "wh-1260170150"
+  ],
+  "titel": "3-Zimmer-Wohnung nahe Augarten - 91 m² mit Balkon im 5. Liftstock",
+  "plz": 1020,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1020-leopoldstadt/3-zimmer-wohnung-nahe-augarten-91-m-mit-balkon-im-5-liftstock-1260170150/"
+  ],
+  "anbieter": "Seraphar GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 2. Bezirk bekannt",
+  "punkt": [
+   48.221229,
+   16.373295
+  ],
+  "versatz_m": 266,
+  "portalpunkt": [
+   48.22101,
+   16.373568
+  ],
+  "preis": 649000.0,
+  "flaeche": 90.68,
+  "zimmer": 3,
+  "stockwerk": "5",
+  "energie": {
+   "hwb": "91,6",
+   "hwb_class": "C",
+   "fgee": "4,69",
+   "fgee_class": "G"
+  },
+  "grundrisse": "data/grundrisse/wh-1260170150/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-30",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Untere Augartenstraße 28",
+    "m": 15,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221018,
+    "lon": 16.373368
+   },
+   {
+    "adresse": "Untere Augartenstraße 30",
+    "m": 17,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221166,
+    "lon": 16.373556
+   },
+   {
+    "adresse": "Untere Augartenstraße 26",
+    "m": 29,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220895,
+    "lon": 16.373213
+   },
+   {
+    "adresse": "Untere Augartenstraße 21",
+    "m": 39,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221271,
+    "lon": 16.37322
+   },
+   {
+    "adresse": "Untere Augartenstraße 32",
+    "m": 40,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221279,
+    "lon": 16.373919
+   },
+   {
+    "adresse": "Untere Augartenstraße 19",
+    "m": 46,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.2212,
+    "lon": 16.373018
+   },
+   {
+    "adresse": "Nestroygasse 5",
+    "m": 46,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220692,
+    "lon": 16.373961
+   },
+   {
+    "adresse": "Nestroygasse 7",
+    "m": 48,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220817,
+    "lon": 16.374145
+   },
+   {
+    "adresse": "Untere Augartenstraße 23",
+    "m": 49,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221438,
+    "lon": 16.373437
+   },
+   {
+    "adresse": "Nestroygasse 3",
+    "m": 53,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220549,
+    "lon": 16.373752
+   },
+   {
+    "adresse": "Untere Augartenstraße 15-17",
+    "m": 56,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221063,
+    "lon": 16.372821
+   },
+   {
+    "adresse": "Nestroygasse 9",
+    "m": 58,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220958,
+    "lon": 16.374348
+   },
+   {
+    "adresse": "Untere Augartenstraße 34",
+    "m": 61,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22149,
+    "lon": 16.373963
+   },
+   {
+    "adresse": "Untere Augartenstraße 22-24",
+    "m": 62,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220659,
+    "lon": 16.372915
+   },
+   {
+    "adresse": "Nestroygasse 6",
+    "m": 64,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220574,
+    "lon": 16.374137
+   },
+   {
+    "adresse": "Schreygasse 3",
+    "m": 65,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.220488,
+    "lon": 16.373186
+   },
+   {
+    "adresse": "Nestroygasse 8",
+    "m": 67,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220721,
+    "lon": 16.374353
+   },
+   {
+    "adresse": "Nestroygasse 1",
+    "m": 68,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220401,
+    "lon": 16.373538
+   },
+   {
+    "adresse": "Leopoldsgasse 2A",
+    "m": 69,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221398,
+    "lon": 16.374296
+   },
+   {
+    "adresse": "Nestroygasse 4",
+    "m": 70,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22043,
+    "lon": 16.373932
+   },
+   {
+    "adresse": "Untere Augartenstraße 25",
+    "m": 72,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221654,
+    "lon": 16.373508
+   },
+   {
+    "adresse": "Nestroygasse 10",
+    "m": 74,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220841,
+    "lon": 16.374528
+   },
+   {
+    "adresse": "Nestroygasse 11",
+    "m": 76,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.221226,
+    "lon": 16.374541
+   },
+   {
+    "adresse": "Leopoldsgasse 4",
+    "m": 77,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Sonstige",
+    "lat": 48.221239,
+    "lon": 16.374554
+   },
+   {
+    "adresse": "Schreygasse 2",
+    "m": 80,
+    "bezirk": 2,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Schrey´ sches Stiftungshaus.",
+    "lat": 48.220393,
+    "lon": 16.373009
+   },
+   {
+    "adresse": "Schreygasse 4",
+    "m": 90,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Wotruba-Atelier",
+    "lat": 48.220246,
+    "lon": 16.373176
+   },
+   {
+    "adresse": "Untere Augartenstraße 18",
+    "m": 91,
+    "bezirk": 2,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220459,
+    "lon": 16.372663
+   },
+   {
+    "adresse": "Förstergasse 7",
+    "m": 91,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22098,
+    "lon": 16.372345
+   },
+   {
+    "adresse": "Schreygasse 9",
+    "m": 91,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220194,
+    "lon": 16.373653
+   },
+   {
+    "adresse": "Leopoldsgasse 1A",
+    "m": 92,
+    "bezirk": 2,
+    "bauzeit": 1903,
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.221491,
+    "lon": 16.374579
+   },
+   {
+    "adresse": "Haasgasse 8",
+    "m": 93,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221497,
+    "lon": 16.372553
+   },
+   {
+    "adresse": "Haasgasse 10",
+    "m": 93,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221592,
+    "lon": 16.37267
+   },
+   {
+    "adresse": "Adambergergasse 3",
+    "m": 95,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220377,
+    "lon": 16.374418
+   },
+   {
+    "adresse": "Adambergergasse 5",
+    "m": 96,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220512,
+    "lon": 16.374625
+   },
+   {
+    "adresse": "Förstergasse 10",
+    "m": 96,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220741,
+    "lon": 16.372339
+   },
+   {
+    "adresse": "Haasgasse 4-6",
+    "m": 99,
+    "bezirk": 2,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221342,
+    "lon": 16.372336
+   },
+   {
+    "adresse": "Adambergergasse 1",
+    "m": 99,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220211,
+    "lon": 16.374159
+   },
+   {
+    "adresse": "Schreygasse 6",
+    "m": 101,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Wohn- und Sterbehaus Wilhelm Kienzls",
+    "lat": 48.220109,
+    "lon": 16.373416
+   },
+   {
+    "adresse": "Haasgasse 12",
+    "m": 101,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22181,
+    "lon": 16.372924
+   },
+   {
+    "adresse": "Leopoldsgasse 6-8",
+    "m": 101,
+    "bezirk": 2,
+    "bauzeit": 1871,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Theodor Neumayer",
+    "lat": 48.220965,
+    "lon": 16.374929
+   },
+   {
+    "adresse": "Untere Augartenstraße 36",
+    "m": 101,
+    "bezirk": 2,
+    "bauzeit": 1903,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Cajetan Miserowsky",
+    "lat": 48.221767,
+    "lon": 16.37431
+   },
+   {
+    "adresse": "Adambergergasse 7",
+    "m": 103,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220646,
+    "lon": 16.374838
+   },
+   {
+    "adresse": "Leopoldsgasse 3",
+    "m": 104,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.221258,
+    "lon": 16.374924
+   },
+   {
+    "adresse": "Förstergasse 5",
+    "m": 105,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221089,
+    "lon": 16.372154
+   },
+   {
+    "adresse": "Untere Augartenstraße 16",
+    "m": 105,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220362,
+    "lon": 16.372541
+   },
+   {
+    "adresse": "Haasgasse 14",
+    "m": 106,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221893,
+    "lon": 16.373045
+   },
+   {
+    "adresse": "Förstergasse 8",
+    "m": 107,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220852,
+    "lon": 16.372138
+   },
+   {
+    "adresse": "Adambergergasse 6",
+    "m": 113,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220295,
+    "lon": 16.374655
+   },
+   {
+    "adresse": "Adambergergasse 4",
+    "m": 115,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220156,
+    "lon": 16.374439
+   },
+   {
+    "adresse": "Schreygasse 8",
+    "m": 115,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219976,
+    "lon": 16.373639
+   },
+   {
+    "adresse": "Untere Augartenstraße 9",
+    "m": 115,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.220489,
+    "lon": 16.372232
+   },
+   {
+    "adresse": "Zwerggasse 5",
+    "m": 116,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Rembrandt-Hof.",
+    "lat": 48.221693,
+    "lon": 16.372388
+   },
+   {
+    "adresse": "Adambergergasse 8",
+    "m": 116,
+    "bezirk": 2,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Johann Pecival",
+    "lat": 48.220424,
+    "lon": 16.374857
+   },
+   {
+    "adresse": "Haasgasse 7",
+    "m": 117,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221898,
+    "lon": 16.372727
+   },
+   {
+    "adresse": "Krafftgasse 5",
+    "m": 120,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222088,
+    "lon": 16.373561
+   },
+   {
+    "adresse": "Leopoldsgasse 5",
+    "m": 120,
+    "bezirk": 2,
+    "bauzeit": 1872,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221084,
+    "lon": 16.375179
+   },
+   {
+    "adresse": "Adambergergasse 2",
+    "m": 121,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220005,
+    "lon": 16.374203
+   },
+   {
+    "adresse": "Adambergergasse 10",
+    "m": 121,
+    "bezirk": 2,
+    "bauzeit": 1881,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220532,
+    "lon": 16.375028
+   },
+   {
+    "adresse": "Untere Augartenstraße 38",
+    "m": 123,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221918,
+    "lon": 16.374507
+   },
+   {
+    "adresse": "Zwerggasse 4",
+    "m": 124,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221562,
+    "lon": 16.372123
+   },
+   {
+    "adresse": "Untere Augartenstraße 31",
+    "m": 125,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.222046,
+    "lon": 16.374201
+   },
+   {
+    "adresse": "Förstergasse 6",
+    "m": 126,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221002,
+    "lon": 16.371875
+   },
+   {
+    "adresse": "Adambergergasse 12",
+    "m": 127,
+    "bezirk": 2,
+    "bauzeit": 1886,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Adolf Ritter von Bergmüller",
+    "lat": 48.220637,
+    "lon": 16.375189
+   },
+   {
+    "adresse": "Schreygasse 10",
+    "m": 129,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219857,
+    "lon": 16.373778
+   },
+   {
+    "adresse": "Zwerggasse 3",
+    "m": 130,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Rembrandt-Hof.",
+    "lat": 48.221774,
+    "lon": 16.372238
+   },
+   {
+    "adresse": "Leopoldsgasse 7",
+    "m": 131,
+    "bezirk": 2,
+    "bauzeit": 1872,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220978,
+    "lon": 16.375333
+   },
+   {
+    "adresse": "Untere Augartenstraße 14",
+    "m": 134,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220128,
+    "lon": 16.372342
+   },
+   {
+    "adresse": "Förstergasse 3",
+    "m": 134,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221282,
+    "lon": 16.371808
+   },
+   {
+    "adresse": "Untere Augartenstraße 7",
+    "m": 136,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220406,
+    "lon": 16.371977
+   },
+   {
+    "adresse": "Krafftgasse 6",
+    "m": 137,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222169,
+    "lon": 16.372947
+   },
+   {
+    "adresse": "Zwerggasse 1",
+    "m": 141,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Rembrandt-Hof.",
+    "lat": 48.221838,
+    "lon": 16.372124
+   },
+   {
+    "adresse": "Untere Augartenstraße 40",
+    "m": 141,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222041,
+    "lon": 16.374663
+   },
+   {
+    "adresse": "Miesbachgasse 5",
+    "m": 142,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220106,
+    "lon": 16.374918
+   },
+   {
+    "adresse": "Förstergasse 4",
+    "m": 142,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221124,
+    "lon": 16.37166
+   },
+   {
+    "adresse": "Untere Augartenstraße 33",
+    "m": 142,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22217,
+    "lon": 16.374359
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 3",
+    "m": 143,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219894,
+    "lon": 16.372609
+   },
+   {
+    "adresse": "Miesbachgasse 3",
+    "m": 143,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219973,
+    "lon": 16.374705
+   },
+   {
+    "adresse": "Miesbachgasse 7",
+    "m": 144,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220232,
+    "lon": 16.375123
+   },
+   {
+    "adresse": "Leopoldsgasse 9",
+    "m": 146,
+    "bezirk": 2,
+    "bauzeit": 1872,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220847,
+    "lon": 16.375526
+   },
+   {
+    "adresse": "Rembrandtstraße 18",
+    "m": 147,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221618,
+    "lon": 16.371806
+   },
+   {
+    "adresse": "Miesbachgasse 1",
+    "m": 147,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219844,
+    "lon": 16.374496
+   },
+   {
+    "adresse": "Miesbachgasse 9",
+    "m": 148,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220341,
+    "lon": 16.375297
+   },
+   {
+    "adresse": "Schreygasse 12",
+    "m": 148,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219688,
+    "lon": 16.373803
+   },
+   {
+    "adresse": "Krafftgasse 4",
+    "m": 149,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222247,
+    "lon": 16.37281
+   },
+   {
+    "adresse": "Rembrandtstraße 22",
+    "m": 149,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222085,
+    "lon": 16.372371
+   },
+   {
+    "adresse": "Krafftgasse 3",
+    "m": 150,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222327,
+    "lon": 16.373136
+   },
+   {
+    "adresse": "Rembrandtstraße 16",
+    "m": 153,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221465,
+    "lon": 16.371617
+   },
+   {
+    "adresse": "Untere Augartenstraße 5",
+    "m": 154,
+    "bezirk": 2,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220203,
+    "lon": 16.371884
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 5",
+    "m": 154,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219733,
+    "lon": 16.372786
+   },
+   {
+    "adresse": "Miesbachgasse 11",
+    "m": 154,
+    "bezirk": 2,
+    "bauzeit": 1887,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220446,
+    "lon": 16.375465
+   },
+   {
+    "adresse": "Schreygasse 12A",
+    "m": 155,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219637,
+    "lon": 16.37394
+   },
+   {
+    "adresse": "Rembrandtstraße 24",
+    "m": 157,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222257,
+    "lon": 16.372589
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 2",
+    "m": 159,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219915,
+    "lon": 16.372194
+   },
+   {
+    "adresse": "Untere Augartenstraße 42",
+    "m": 160,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222172,
+    "lon": 16.374827
+   },
+   {
+    "adresse": "Leopoldsgasse 11",
+    "m": 160,
+    "bezirk": 2,
+    "bauzeit": 1872,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220737,
+    "lon": 16.375685
+   },
+   {
+    "adresse": "Untere Augartenstraße 35",
+    "m": 161,
+    "bezirk": 2,
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222308,
+    "lon": 16.374534
+   },
+   {
+    "adresse": "Malzgasse 3",
+    "m": 167,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220152,
+    "lon": 16.375421
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 7",
+    "m": 167,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219562,
+    "lon": 16.372975
+   },
+   {
+    "adresse": "Rembrandtstraße 23",
+    "m": 168,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222119,
+    "lon": 16.372033
+   },
+   {
+    "adresse": "Rembrandtstraße 14",
+    "m": 170,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221207,
+    "lon": 16.371301
+   },
+   {
+    "adresse": "Miesbachgasse 15",
+    "m": 170,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221406,
+    "lon": 16.375779
+   },
+   {
+    "adresse": "Malzgasse 2",
+    "m": 170,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219594,
+    "lon": 16.374423
+   },
+   {
+    "adresse": "Rembrandtstraße 19",
+    "m": 171,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221692,
+    "lon": 16.371504
+   },
+   {
+    "adresse": "Rembrandtstraße 25",
+    "m": 172,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222269,
+    "lon": 16.372216
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 4",
+    "m": 173,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219681,
+    "lon": 16.37236
+   },
+   {
+    "adresse": "Malzgasse 4",
+    "m": 173,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219655,
+    "lon": 16.37471
+   },
+   {
+    "adresse": "Obere Donaustraße 43",
+    "m": 175,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220729,
+    "lon": 16.371252
+   },
+   {
+    "adresse": "Malzgasse 1",
+    "m": 175,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219975,
+    "lon": 16.375347
+   },
+   {
+    "adresse": "Schreygasse 14",
+    "m": 177,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.21945,
+    "lon": 16.374037
+   },
+   {
+    "adresse": "Rembrandtstraße 26",
+    "m": 177,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222544,
+    "lon": 16.372939
+   },
+   {
+    "adresse": "Rembrandtstraße 17",
+    "m": 177,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221544,
+    "lon": 16.371324
+   },
+   {
+    "adresse": "Rembrandtstraße 30",
+    "m": 178,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222608,
+    "lon": 16.373652
+   },
+   {
+    "adresse": "Rembrandtstraße 27",
+    "m": 179,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222413,
+    "lon": 16.372387
+   },
+   {
+    "adresse": "Untere Augartenstraße 44",
+    "m": 179,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222302,
+    "lon": 16.374996
+   },
+   {
+    "adresse": "Untere Augartenstraße 8",
+    "m": 180,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219844,
+    "lon": 16.371885
+   },
+   {
+    "adresse": "Rembrandtstraße 12",
+    "m": 182,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221059,
+    "lon": 16.371119
+   },
+   {
+    "adresse": "Untere Augartenstraße 37",
+    "m": 182,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222456,
+    "lon": 16.374722
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 6",
+    "m": 183,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Sonstige",
+    "lat": 48.219476,
+    "lon": 16.372667
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 9",
+    "m": 184,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219379,
+    "lon": 16.373172
+   },
+   {
+    "adresse": "Rembrandtstraße 15",
+    "m": 185,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221391,
+    "lon": 16.371137
+   },
+   {
+    "adresse": "Rembrandtstraße 28",
+    "m": 191,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222698,
+    "lon": 16.373131
+   },
+   {
+    "adresse": "Malzgasse 5",
+    "m": 193,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220214,
+    "lon": 16.375883
+   },
+   {
+    "adresse": "Rembrandtstraße 13",
+    "m": 194,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221262,
+    "lon": 16.370978
+   },
+   {
+    "adresse": "Rembrandtstraße 29",
+    "m": 194,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222579,
+    "lon": 16.372442
+   },
+   {
+    "adresse": "Raimundgasse 2",
+    "m": 194,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219619,
+    "lon": 16.375142
+   },
+   {
+    "adresse": "Rembrandtstraße 10",
+    "m": 195,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220912,
+    "lon": 16.37094
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 8",
+    "m": 195,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Sonstige",
+    "lat": 48.219323,
+    "lon": 16.372837
+   },
+   {
+    "adresse": "Malzgasse 8-10",
+    "m": 196,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.219839,
+    "lon": 16.375539
+   },
+   {
+    "adresse": "Untere Augartenstraße 1-3",
+    "m": 196,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219957,
+    "lon": 16.371451
+   },
+   {
+    "adresse": "Schreygasse 16",
+    "m": 196,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219281,
+    "lon": 16.374097
+   },
+   {
+    "adresse": "Rembrandtstraße 31",
+    "m": 197,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222694,
+    "lon": 16.372734
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 11",
+    "m": 198,
+    "bezirk": 2,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219233,
+    "lon": 16.373474
+   },
+   {
+    "adresse": "Leopoldsgasse 13-15",
+    "m": 199,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Theodor-Herzl-Hof",
+    "lat": 48.220511,
+    "lon": 16.376147
+   },
+   {
+    "adresse": "Schreygasse 19",
+    "m": 200,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.21931,
+    "lon": 16.374446
+   },
+   {
+    "adresse": "Untere Augartenstraße 39",
+    "m": 201,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22261,
+    "lon": 16.374835
+   },
+   {
+    "adresse": "Obere Augartenstraße 36",
+    "m": 201,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.2222,
+    "lon": 16.375611
+   },
+   {
+    "adresse": "Obere Augartenstraße 34",
+    "m": 202,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.222348,
+    "lon": 16.375408
+   },
+   {
+    "adresse": "Untere Augartenstraße 6",
+    "m": 202,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.21969,
+    "lon": 16.371692
+   },
+   {
+    "adresse": "Obere Augartenstraße 38",
+    "m": 203,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.222084,
+    "lon": 16.375772
+   },
+   {
+    "adresse": "Obere Augartenstraße 32",
+    "m": 204,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222456,
+    "lon": 16.375261
+   },
+   {
+    "adresse": "Rembrandtstraße 11",
+    "m": 204,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221133,
+    "lon": 16.370818
+   },
+   {
+    "adresse": "Miesbachgasse 10",
+    "m": 204,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220698,
+    "lon": 16.376284
+   },
+   {
+    "adresse": "Obere Augartenstraße 40",
+    "m": 208,
+    "bezirk": 2,
+    "bauzeit": 1789,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Grassalkovich-Schlössel",
+    "lat": 48.221895,
+    "lon": 16.376044
+   },
+   {
+    "adresse": "Rembrandtstraße 33",
+    "m": 209,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222833,
+    "lon": 16.372902
+   },
+   {
+    "adresse": "Rembrandtstraße 32",
+    "m": 209,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222883,
+    "lon": 16.373788
+   },
+   {
+    "adresse": "Rembrandtstraße 8",
+    "m": 210,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220761,
+    "lon": 16.370755
+   },
+   {
+    "adresse": "Franz-Hochedlinger-Gasse 13",
+    "m": 213,
+    "bezirk": 2,
+    "geschosse": 1,
+    "nutzung": "Sonstige",
+    "lat": 48.219095,
+    "lon": 16.373579
+   },
+   {
+    "adresse": "Malzgasse 12",
+    "m": 213,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219931,
+    "lon": 16.375933
+   },
+   {
+    "adresse": "Raimundgasse 4",
+    "m": 213,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219435,
+    "lon": 16.375207
+   },
+   {
+    "adresse": "Obere Augartenstraße 42",
+    "m": 216,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221709,
+    "lon": 16.376284
+   }
+  ],
+  "kandidaten_radius_m": 266
+ },
+ {
+  "id": "wh-1367360923",
+  "ids": [
+   "wh-1367360923"
+  ],
+  "titel": "Ganze Etage mit Luftwärmepumpe | 25m² Balkone | Saniertes Jugendstilhaus",
+  "plz": 1060,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1060-mariahilf/ganze-etage-mit-luftwaermepumpe-25m-balkone-saniertes-jugendstilhaus-1367360923/"
+  ],
+  "anbieter": "ZEBEH GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 6. Bezirk bekannt",
+  "punkt": [
+   48.193797,
+   16.351606
+  ],
+  "versatz_m": 260,
+  "portalpunkt": [
+   48.191692,
+   16.346684
+  ],
+  "preis": 1145000.0,
+  "flaeche": 158.0,
+  "zimmer": 5,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": null,
+   "hwb_class": "D",
+   "fgee": null,
+   "fgee_class": "D"
+  },
+  "grundrisse": "data/grundrisse/wh-1367360923/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-30",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Stumpergasse 3",
+    "m": 14,
+    "bezirk": 6,
+    "bauzeit": 1826,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Josef Klee",
+    "lat": 48.191664,
+    "lon": 16.346872
+   },
+   {
+    "adresse": "Stumpergasse 5",
+    "m": 15,
+    "bezirk": 6,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ludwig Schön, Architekt",
+    "lat": 48.191824,
+    "lon": 16.346658
+   },
+   {
+    "adresse": "Stumpergasse 1A",
+    "m": 31,
+    "bezirk": 6,
+    "bauzeit": 1901,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Karl Stöger, Architekt",
+    "lat": 48.191513,
+    "lon": 16.347005
+   },
+   {
+    "adresse": "Stumpergasse 6",
+    "m": 33,
+    "bezirk": 6,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Alfred Marek",
+    "lat": 48.191938,
+    "lon": 16.346921
+   },
+   {
+    "adresse": "Stumpergasse 4",
+    "m": 35,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "lat": 48.191741,
+    "lon": 16.347144
+   },
+   {
+    "adresse": "Stumpergasse 7",
+    "m": 36,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191998,
+    "lon": 16.346509
+   },
+   {
+    "adresse": "Stumpergasse 8",
+    "m": 44,
+    "bezirk": 6,
+    "lat": 48.192084,
+    "lon": 16.346759
+   },
+   {
+    "adresse": "Stumpergasse 2A",
+    "m": 44,
+    "bezirk": 6,
+    "bauzeit": 1900,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Quidenus, Architekt und Stadtbaumeister, Wien 7",
+    "lat": 48.191627,
+    "lon": 16.34727
+   },
+   {
+    "adresse": "Stumpergasse 1",
+    "m": 49,
+    "bezirk": 6,
+    "bauzeit": 1901,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Friedrich Krombholz und J. Schalberger",
+    "lat": 48.19138,
+    "lon": 16.347153
+   },
+   {
+    "adresse": "Stumpergasse 2",
+    "m": 60,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191487,
+    "lon": 16.347425
+   },
+   {
+    "adresse": "Gumpendorfer Straße 102",
+    "m": 60,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191195,
+    "lon": 16.346982
+   },
+   {
+    "adresse": "Stumpergasse 10",
+    "m": 60,
+    "bezirk": 6,
+    "lat": 48.192229,
+    "lon": 16.346596
+   },
+   {
+    "adresse": "Stumpergasse 9",
+    "m": 60,
+    "bezirk": 6,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Karl Riess",
+    "lat": 48.192157,
+    "lon": 16.346287
+   },
+   {
+    "adresse": "Gumpendorfer Straße 104",
+    "m": 65,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Mollard-Schlössel, ehem.",
+    "lat": 48.19111,
+    "lon": 16.346732
+   },
+   {
+    "adresse": "Gumpendorfer Straße 96",
+    "m": 65,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Maximilian Katscher",
+    "name": "'Ägydihof'",
+    "lat": 48.19197,
+    "lon": 16.347448
+   },
+   {
+    "adresse": "Gumpendorfer Straße 106",
+    "m": 80,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "\"Gumpendorfer-Hof\"",
+    "lat": 48.191001,
+    "lon": 16.346414
+   },
+   {
+    "adresse": "Gumpendorfer Straße 94",
+    "m": 80,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Maximilian Katscher",
+    "name": "'Ägydihof'",
+    "lat": 48.192048,
+    "lon": 16.347618
+   },
+   {
+    "adresse": "Gumpendorfer Straße 109",
+    "m": 83,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191017,
+    "lon": 16.347154
+   },
+   {
+    "adresse": "Stumpergasse 12",
+    "m": 83,
+    "bezirk": 6,
+    "lat": 48.192412,
+    "lon": 16.346392
+   },
+   {
+    "adresse": "Stumpergasse 11",
+    "m": 86,
+    "bezirk": 6,
+    "bauzeit": 1892,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Friedmund Schindler",
+    "lat": 48.19231,
+    "lon": 16.345977
+   },
+   {
+    "adresse": "Gumpendorfer Straße 113",
+    "m": 92,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190866,
+    "lon": 16.346706
+   },
+   {
+    "adresse": "Gumpendorfer Straße 111",
+    "m": 95,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190878,
+    "lon": 16.347068
+   },
+   {
+    "adresse": "Stumpergasse 13",
+    "m": 98,
+    "bezirk": 6,
+    "name": "Krankenhaus der Barmherzigen Schwestern",
+    "lat": 48.192436,
+    "lon": 16.345972
+   },
+   {
+    "adresse": "Gumpendorfer Straße 108",
+    "m": 100,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "lat": 48.190899,
+    "lon": 16.346036
+   },
+   {
+    "adresse": "Brückengasse 11",
+    "m": 105,
+    "bezirk": 6,
+    "bauzeit": 1832,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190931,
+    "lon": 16.347514
+   },
+   {
+    "adresse": "Stumpergasse 14",
+    "m": 106,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192586,
+    "lon": 16.346197
+   },
+   {
+    "adresse": "Brückengasse 16",
+    "m": 107,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Leopold Bauer",
+    "lat": 48.191323,
+    "lon": 16.348011
+   },
+   {
+    "adresse": "Gumpendorfer Straße 103",
+    "m": 110,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191508,
+    "lon": 16.34814
+   },
+   {
+    "adresse": "Gumpendorfer Straße 92",
+    "m": 115,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Georg Demski",
+    "lat": 48.191975,
+    "lon": 16.348177
+   },
+   {
+    "adresse": "Gumpendorfer Straße 101",
+    "m": 121,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur schönen Schäferin",
+    "lat": 48.191615,
+    "lon": 16.34831
+   },
+   {
+    "adresse": "Liniengasse 13",
+    "m": 124,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192735,
+    "lon": 16.346094
+   },
+   {
+    "adresse": "Webgasse 3",
+    "m": 125,
+    "bezirk": 6,
+    "bauzeit": 1869,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192368,
+    "lon": 16.348037
+   },
+   {
+    "adresse": "Stumpergasse 15",
+    "m": 126,
+    "bezirk": 6,
+    "bauzeit": 1818,
+    "architekt": "Hainz Jakob",
+    "lat": 48.192633,
+    "lon": 16.345752
+   },
+   {
+    "adresse": "Webgasse 1",
+    "m": 126,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Georg Demski",
+    "lat": 48.1922,
+    "lon": 16.3482
+   },
+   {
+    "adresse": "Dominikanergasse 1",
+    "m": 127,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190559,
+    "lon": 16.346439
+   },
+   {
+    "adresse": "Millergasse 4",
+    "m": 128,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191098,
+    "lon": 16.345208
+   },
+   {
+    "adresse": "Webgasse 5",
+    "m": 129,
+    "bezirk": 6,
+    "bauzeit": 1861,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192545,
+    "lon": 16.347863
+   },
+   {
+    "adresse": "Gumpendorfer Straße 99",
+    "m": 130,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19176,
+    "lon": 16.348429
+   },
+   {
+    "adresse": "Millergasse 6-8",
+    "m": 130,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "lat": 48.191315,
+    "lon": 16.345024
+   },
+   {
+    "adresse": "Brückengasse 9",
+    "m": 132,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190699,
+    "lon": 16.347647
+   },
+   {
+    "adresse": "Brückengasse 14",
+    "m": 132,
+    "bezirk": 6,
+    "bauzeit": 1888,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Prihoda & Nemecek",
+    "lat": 48.19106,
+    "lon": 16.348196
+   },
+   {
+    "adresse": "Gumpendorfer Straße 119",
+    "m": 138,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190637,
+    "lon": 16.345709
+   },
+   {
+    "adresse": "Webgasse 7",
+    "m": 138,
+    "bezirk": 6,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192738,
+    "lon": 16.347676
+   },
+   {
+    "adresse": "Dominikanergasse 1A",
+    "m": 139,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190448,
+    "lon": 16.34649
+   },
+   {
+    "adresse": "Dominikanergasse 2",
+    "m": 140,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "name": "Kristinus-Sterbehaus",
+    "lat": 48.190502,
+    "lon": 16.346094
+   },
+   {
+    "adresse": "Stumpergasse 16",
+    "m": 141,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192845,
+    "lon": 16.34589
+   },
+   {
+    "adresse": "Grabnergasse 15",
+    "m": 143,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191857,
+    "lon": 16.348591
+   },
+   {
+    "adresse": "Liniengasse 15",
+    "m": 143,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192707,
+    "lon": 16.345504
+   },
+   {
+    "adresse": "Millergasse 3",
+    "m": 147,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191005,
+    "lon": 16.344997
+   },
+   {
+    "adresse": "Millergasse 10",
+    "m": 147,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191622,
+    "lon": 16.344706
+   },
+   {
+    "adresse": "Millergasse 1",
+    "m": 148,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19084,
+    "lon": 16.345146
+   },
+   {
+    "adresse": "Millergasse 5",
+    "m": 148,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191186,
+    "lon": 16.344838
+   },
+   {
+    "adresse": "Webgasse 2A",
+    "m": 150,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "name": "Österreichische Phonotek",
+    "lat": 48.192622,
+    "lon": 16.348148
+   },
+   {
+    "adresse": "Dominikanergasse 3",
+    "m": 151,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190361,
+    "lon": 16.346326
+   },
+   {
+    "adresse": "Liniengasse 17",
+    "m": 151,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "lat": 48.192503,
+    "lon": 16.345055
+   },
+   {
+    "adresse": "Webgasse 9",
+    "m": 152,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.192954,
+    "lon": 16.347473
+   },
+   {
+    "adresse": "Webgasse 4",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19276,
+    "lon": 16.348014
+   },
+   {
+    "adresse": "Millergasse 7",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191363,
+    "lon": 16.344669
+   },
+   {
+    "adresse": "Gumpendorfer Straße 121",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "lat": 48.190589,
+    "lon": 16.345422
+   },
+   {
+    "adresse": "Dominikanergasse 4",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190445,
+    "lon": 16.345791
+   },
+   {
+    "adresse": "Grabnergasse 16",
+    "m": 157,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Bauer",
+    "lat": 48.192069,
+    "lon": 16.348724
+   },
+   {
+    "adresse": "Millergasse 12",
+    "m": 159,
+    "bezirk": 6,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191783,
+    "lon": 16.34455
+   },
+   {
+    "adresse": "Gumpendorfer Straße 88B",
+    "m": 160,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Hermann Friedrich Lederer",
+    "lat": 48.192438,
+    "lon": 16.348535
+   },
+   {
+    "adresse": "Webgasse 6",
+    "m": 161,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192907,
+    "lon": 16.347871
+   },
+   {
+    "adresse": "Brückengasse 7",
+    "m": 161,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Sonstige",
+    "lat": 48.190461,
+    "lon": 16.347817
+   },
+   {
+    "adresse": "Dominikanergasse 5",
+    "m": 161,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190309,
+    "lon": 16.346031
+   },
+   {
+    "adresse": "Millergasse 9",
+    "m": 163,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191525,
+    "lon": 16.344507
+   },
+   {
+    "adresse": "Grabnergasse 14",
+    "m": 165,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Bauer",
+    "lat": 48.191959,
+    "lon": 16.348875
+   },
+   {
+    "adresse": "Liniengasse 18",
+    "m": 165,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Rohleder und Hugo Mandeltort",
+    "lat": 48.19286,
+    "lon": 16.34531
+   },
+   {
+    "adresse": "Webgasse 11",
+    "m": 167,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193138,
+    "lon": 16.347286
+   },
+   {
+    "adresse": "Liniengasse 11",
+    "m": 168,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193201,
+    "lon": 16.346546
+   },
+   {
+    "adresse": "Brückengasse 10-12",
+    "m": 169,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190742,
+    "lon": 16.348452
+   },
+   {
+    "adresse": "Liniengasse 16",
+    "m": 169,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193097,
+    "lon": 16.345829
+   },
+   {
+    "adresse": "Liniengasse 20",
+    "m": 169,
+    "bezirk": 6,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Rohleder und Hugo Mandeltort",
+    "lat": 48.192742,
+    "lon": 16.345042
+   },
+   {
+    "adresse": "Dominikanergasse 6",
+    "m": 170,
+    "bezirk": 6,
+    "lat": 48.190392,
+    "lon": 16.345478
+   },
+   {
+    "adresse": "Gumpendorfer Straße 88A",
+    "m": 171,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "R. Reichelt",
+    "lat": 48.192541,
+    "lon": 16.348611
+   },
+   {
+    "adresse": "Liniengasse 14",
+    "m": 172,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193194,
+    "lon": 16.346127
+   },
+   {
+    "adresse": "Gumpendorfer Straße 95",
+    "m": 173,
+    "bezirk": 6,
+    "bauzeit": 1803,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Adelpoldinger",
+    "name": "Marchetti-Haus",
+    "lat": 48.192333,
+    "lon": 16.348812
+   },
+   {
+    "adresse": "Gumpendorfer Straße 123",
+    "m": 174,
+    "bezirk": 6,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190541,
+    "lon": 16.345099
+   },
+   {
+    "adresse": "Millergasse 11",
+    "m": 174,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191697,
+    "lon": 16.344341
+   },
+   {
+    "adresse": "Dominikanergasse 7",
+    "m": 177,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190258,
+    "lon": 16.345666
+   },
+   {
+    "adresse": "Webgasse 8",
+    "m": 179,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193107,
+    "lon": 16.347841
+   },
+   {
+    "adresse": "Grabnergasse 12",
+    "m": 180,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Zimmermann Peregrin und Bauer",
+    "lat": 48.191789,
+    "lon": 16.349111
+   },
+   {
+    "adresse": "Gumpendorfer Straße 114",
+    "m": 180,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190729,
+    "lon": 16.34473
+   },
+   {
+    "adresse": "Brückengasse 8A",
+    "m": 181,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190644,
+    "lon": 16.348541
+   },
+   {
+    "adresse": "Gumpendorfer Straße 114A",
+    "m": 182,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191039,
+    "lon": 16.344432
+   },
+   {
+    "adresse": "Webgasse 13",
+    "m": 182,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193304,
+    "lon": 16.347124
+   },
+   {
+    "adresse": "Brückengasse 5",
+    "m": 182,
+    "bezirk": 6,
+    "bauzeit": 1844,
+    "geschosse": 3,
+    "nutzung": "Sonstige",
+    "lat": 48.19049,
+    "lon": 16.348345
+   },
+   {
+    "adresse": "Webgasse 10",
+    "m": 183,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193225,
+    "lon": 16.347561
+   },
+   {
+    "adresse": "Stumpergasse 20",
+    "m": 184,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193153,
+    "lon": 16.345517
+   },
+   {
+    "adresse": "Liniengasse 19-21",
+    "m": 184,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "lat": 48.192263,
+    "lon": 16.344355
+   },
+   {
+    "adresse": "Liniengasse 9",
+    "m": 187,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193366,
+    "lon": 16.34689
+   },
+   {
+    "adresse": "Garbergasse 4",
+    "m": 188,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192716,
+    "lon": 16.344662
+   },
+   {
+    "adresse": "Grabnergasse 11-13",
+    "m": 188,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191032,
+    "lon": 16.349018
+   },
+   {
+    "adresse": "Millergasse 13",
+    "m": 188,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191878,
+    "lon": 16.344168
+   },
+   {
+    "adresse": "Gumpendorfer Straße 88",
+    "m": 188,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Anton Krones",
+    "lat": 48.192697,
+    "lon": 16.348725
+   },
+   {
+    "adresse": "Dominikanergasse 9",
+    "m": 190,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190213,
+    "lon": 16.345404
+   },
+   {
+    "adresse": "Liniengasse 12",
+    "m": 191,
+    "bezirk": 6,
+    "bauzeit": 1821,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Jakob Heinz",
+    "lat": 48.193409,
+    "lon": 16.346538
+   },
+   {
+    "adresse": "Garbergasse 1",
+    "m": 192,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192588,
+    "lon": 16.344479
+   },
+   {
+    "adresse": "Grabnergasse 10",
+    "m": 194,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Zimmermann Peregrin und Wenzel Josef",
+    "lat": 48.191658,
+    "lon": 16.349292
+   },
+   {
+    "adresse": "Mollardgasse 46",
+    "m": 195,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189966,
+    "lon": 16.347137
+   },
+   {
+    "adresse": "Webgasse 12",
+    "m": 195,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193379,
+    "lon": 16.347411
+   },
+   {
+    "adresse": "Stumpergasse 23",
+    "m": 197,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193149,
+    "lon": 16.345174
+   },
+   {
+    "adresse": "Brückengasse 8",
+    "m": 198,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190498,
+    "lon": 16.34866
+   },
+   {
+    "adresse": "Stumpergasse 22",
+    "m": 198,
+    "bezirk": 6,
+    "bauzeit": 1907,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Heinrich Kestel",
+    "lat": 48.193256,
+    "lon": 16.3454
+   },
+   {
+    "adresse": "Mollardgasse 50",
+    "m": 199,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189951,
+    "lon": 16.346095
+   },
+   {
+    "adresse": "Mollardgasse 48A",
+    "m": 199,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18992,
+    "lon": 16.346284
+   },
+   {
+    "adresse": "Gumpendorfer Straße 116",
+    "m": 203,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19079,
+    "lon": 16.3443
+   },
+   {
+    "adresse": "Garbergasse 6",
+    "m": 203,
+    "bezirk": 6,
+    "bauzeit": 1840,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192828,
+    "lon": 16.344537
+   },
+   {
+    "adresse": "Morizgasse 8",
+    "m": 204,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190394,
+    "lon": 16.344753
+   },
+   {
+    "adresse": "Dominikanergasse 11",
+    "m": 205,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190166,
+    "lon": 16.345133
+   },
+   {
+    "adresse": "Millergasse 15",
+    "m": 205,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "lat": 48.19207,
+    "lon": 16.343985
+   },
+   {
+    "adresse": "Gumpendorfer Straße 86",
+    "m": 205,
+    "bezirk": 6,
+    "bauzeit": 1949,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ing. Ernst Dobrowsky",
+    "lat": 48.192846,
+    "lon": 16.348833
+   },
+   {
+    "adresse": "Haydngasse 3",
+    "m": 206,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193483,
+    "lon": 16.346012
+   },
+   {
+    "adresse": "Grabnergasse 8",
+    "m": 207,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Zimmermann Peregrin und Wenzel Josef",
+    "lat": 48.191539,
+    "lon": 16.349457
+   },
+   {
+    "adresse": "Webgasse 14",
+    "m": 208,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193516,
+    "lon": 16.347277
+   },
+   {
+    "adresse": "Mollardgasse 52",
+    "m": 209,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189951,
+    "lon": 16.345641
+   },
+   {
+    "adresse": "Garbergasse 3",
+    "m": 212,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192762,
+    "lon": 16.344329
+   },
+   {
+    "adresse": "Marchettigasse 9",
+    "m": 212,
+    "bezirk": 6,
+    "bauzeit": 1914,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Mück Arnold",
+    "lat": 48.192142,
+    "lon": 16.349456
+   },
+   {
+    "adresse": "Marchettigasse 18",
+    "m": 212,
+    "bezirk": 6,
+    "bauzeit": 1859,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Huber Anton",
+    "lat": 48.192443,
+    "lon": 16.349305
+   },
+   {
+    "adresse": "Mollardgasse 44",
+    "m": 212,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189861,
+    "lon": 16.34748
+   },
+   {
+    "adresse": "Mollardgasse 48",
+    "m": 212,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189788,
+    "lon": 16.346627
+   },
+   {
+    "adresse": "Stumpergasse 25",
+    "m": 212,
+    "bezirk": 6,
+    "bauzeit": 1861,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Anton Jeger",
+    "lat": 48.193255,
+    "lon": 16.345055
+   },
+   {
+    "adresse": "Gumpendorfer Straße 93",
+    "m": 213,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192714,
+    "lon": 16.349104
+   },
+   {
+    "adresse": "Stumpergasse 24",
+    "m": 213,
+    "bezirk": 6,
+    "bauzeit": 1887,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Gottfried Alber, Stadtbaumeister",
+    "lat": 48.193365,
+    "lon": 16.345278
+   },
+   {
+    "adresse": "Morizgasse 13",
+    "m": 214,
+    "bezirk": 6,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Johann Buchinger",
+    "lat": 48.190485,
+    "lon": 16.344444
+   },
+   {
+    "adresse": "Sonnenuhrgasse 2",
+    "m": 216,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190935,
+    "lon": 16.344009
+   },
+   {
+    "adresse": "Sonnenuhrgasse 4",
+    "m": 218,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191091,
+    "lon": 16.343881
+   },
+   {
+    "adresse": "Haydngasse 4",
+    "m": 219,
+    "bezirk": 6,
+    "bauzeit": "1781-1848",
+    "geschosse": 2,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.19363,
+    "lon": 16.346158
+   },
+   {
+    "adresse": "Garbergasse 8",
+    "m": 219,
+    "bezirk": 6,
+    "bauzeit": 1874,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192943,
+    "lon": 16.344409
+   },
+   {
+    "adresse": "Mollardgasse 42",
+    "m": 220,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189879,
+    "lon": 16.347874
+   },
+   {
+    "adresse": "Webgasse 17",
+    "m": 220,
+    "bezirk": 6,
+    "bauzeit": 1820,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193669,
+    "lon": 16.346779
+   },
+   {
+    "adresse": "Brückengasse 3",
+    "m": 221,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190109,
+    "lon": 16.348491
+   },
+   {
+    "adresse": "Millergasse 18",
+    "m": 222,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192476,
+    "lon": 16.343929
+   },
+   {
+    "adresse": "Brückengasse 6",
+    "m": 222,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190339,
+    "lon": 16.348886
+   },
+   {
+    "adresse": "Dominikanergasse 13",
+    "m": 222,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190112,
+    "lon": 16.344865
+   },
+   {
+    "adresse": "Mollardgasse 54",
+    "m": 223,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.189901,
+    "lon": 16.345352
+   },
+   {
+    "adresse": "Sonnenuhrgasse 6",
+    "m": 224,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191289,
+    "lon": 16.343733
+   },
+   {
+    "adresse": "Marchettigasse 16",
+    "m": 225,
+    "bezirk": 6,
+    "bauzeit": "Nach 1976",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19235,
+    "lon": 16.349555
+   },
+   {
+    "adresse": "Haydngasse 5",
+    "m": 225,
+    "bezirk": 6,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.193636,
+    "lon": 16.345873
+   },
+   {
+    "adresse": "Marchettigasse 7",
+    "m": 226,
+    "bezirk": 6,
+    "bauzeit": 1825,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191997,
+    "lon": 16.349699
+   },
+   {
+    "adresse": "Mollardgasse 30-32",
+    "m": 228,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190729,
+    "lon": 16.34939
+   },
+   {
+    "adresse": "Morizgasse 11",
+    "m": 228,
+    "bezirk": 6,
+    "bauzeit": "1860-1883",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190279,
+    "lon": 16.344451
+   },
+   {
+    "adresse": "Mollardgasse 40",
+    "m": 229,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189891,
+    "lon": 16.348177
+   },
+   {
+    "adresse": "Stumpergasse 27",
+    "m": 229,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Gottfried Berger",
+    "lat": 48.193375,
+    "lon": 16.344921
+   },
+   {
+    "adresse": "Lutherplatz 1",
+    "m": 229,
+    "bezirk": 6,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "architekt": "O. Thienemann",
+    "lat": 48.190574,
+    "lon": 16.344097
+   },
+   {
+    "adresse": "Stumpergasse 26",
+    "m": 229,
+    "bezirk": 6,
+    "bauzeit": 1896,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193475,
+    "lon": 16.345155
+   },
+   {
+    "adresse": "Liniengasse 8",
+    "m": 232,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.193749,
+    "lon": 16.347167
+   },
+   {
+    "adresse": "Sonnenuhrgasse 8",
+    "m": 232,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.1915,
+    "lon": 16.343565
+   },
+   {
+    "adresse": "Brückengasse 4",
+    "m": 233,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190202,
+    "lon": 16.348883
+   }
+  ],
+  "kandidaten_radius_m": 260
+ },
+ {
+  "id": "wh-1691930256",
+  "ids": [
+   "wh-1691930256"
+  ],
+  "titel": "Luftwärmepumpe | Riesenbalkon | Top-Jugenstilhaus",
+  "plz": 1060,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1060-mariahilf/luftwaermepumpe-riesenbalkon-top-jugenstilhaus-1691930256/"
+  ],
+  "anbieter": "ZEBEH GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 6. Bezirk bekannt",
+  "punkt": [
+   48.190498,
+   16.348878
+  ],
+  "versatz_m": 253,
+  "portalpunkt": [
+   48.190826,
+   16.346378
+  ],
+  "preis": 797950.0,
+  "flaeche": 105.0,
+  "zimmer": 3,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": null,
+   "hwb_class": "D",
+   "fgee": null,
+   "fgee_class": "D"
+  },
+  "grundrisse": "data/grundrisse/wh-1691930256/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-30",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Gumpendorfer Straße 106",
+    "m": 20,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "\"Gumpendorfer-Hof\"",
+    "lat": 48.191001,
+    "lon": 16.346414
+   },
+   {
+    "adresse": "Gumpendorfer Straße 113",
+    "m": 25,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190866,
+    "lon": 16.346706
+   },
+   {
+    "adresse": "Gumpendorfer Straße 108",
+    "m": 27,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "lat": 48.190899,
+    "lon": 16.346036
+   },
+   {
+    "adresse": "Dominikanergasse 1",
+    "m": 30,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190559,
+    "lon": 16.346439
+   },
+   {
+    "adresse": "Gumpendorfer Straße 104",
+    "m": 41,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Mollard-Schlössel, ehem.",
+    "lat": 48.19111,
+    "lon": 16.346732
+   },
+   {
+    "adresse": "Dominikanergasse 2",
+    "m": 42,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "name": "Kristinus-Sterbehaus",
+    "lat": 48.190502,
+    "lon": 16.346094
+   },
+   {
+    "adresse": "Dominikanergasse 1A",
+    "m": 43,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190448,
+    "lon": 16.34649
+   },
+   {
+    "adresse": "Gumpendorfer Straße 111",
+    "m": 52,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190878,
+    "lon": 16.347068
+   },
+   {
+    "adresse": "Dominikanergasse 3",
+    "m": 52,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190361,
+    "lon": 16.346326
+   },
+   {
+    "adresse": "Gumpendorfer Straße 119",
+    "m": 54,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190637,
+    "lon": 16.345709
+   },
+   {
+    "adresse": "Gumpendorfer Straße 109",
+    "m": 61,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191017,
+    "lon": 16.347154
+   },
+   {
+    "adresse": "Gumpendorfer Straße 102",
+    "m": 61,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191195,
+    "lon": 16.346982
+   },
+   {
+    "adresse": "Dominikanergasse 4",
+    "m": 61,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190445,
+    "lon": 16.345791
+   },
+   {
+    "adresse": "Dominikanergasse 5",
+    "m": 63,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190309,
+    "lon": 16.346031
+   },
+   {
+    "adresse": "Gumpendorfer Straße 121",
+    "m": 76,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "lat": 48.190589,
+    "lon": 16.345422
+   },
+   {
+    "adresse": "Dominikanergasse 7",
+    "m": 82,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190258,
+    "lon": 16.345666
+   },
+   {
+    "adresse": "Dominikanergasse 6",
+    "m": 82,
+    "bezirk": 6,
+    "lat": 48.190392,
+    "lon": 16.345478
+   },
+   {
+    "adresse": "Stumpergasse 1",
+    "m": 84,
+    "bezirk": 6,
+    "bauzeit": 1901,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Friedrich Krombholz und J. Schalberger",
+    "lat": 48.19138,
+    "lon": 16.347153
+   },
+   {
+    "adresse": "Brückengasse 11",
+    "m": 85,
+    "bezirk": 6,
+    "bauzeit": 1832,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190931,
+    "lon": 16.347514
+   },
+   {
+    "adresse": "Stumpergasse 1A",
+    "m": 90,
+    "bezirk": 6,
+    "bauzeit": 1901,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Karl Stöger, Architekt",
+    "lat": 48.191513,
+    "lon": 16.347005
+   },
+   {
+    "adresse": "Millergasse 1",
+    "m": 91,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19084,
+    "lon": 16.345146
+   },
+   {
+    "adresse": "Millergasse 4",
+    "m": 92,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191098,
+    "lon": 16.345208
+   },
+   {
+    "adresse": "Brückengasse 9",
+    "m": 95,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190699,
+    "lon": 16.347647
+   },
+   {
+    "adresse": "Dominikanergasse 9",
+    "m": 99,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190213,
+    "lon": 16.345404
+   },
+   {
+    "adresse": "Gumpendorfer Straße 123",
+    "m": 100,
+    "bezirk": 6,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190541,
+    "lon": 16.345099
+   },
+   {
+    "adresse": "Mollardgasse 50",
+    "m": 100,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189951,
+    "lon": 16.346095
+   },
+   {
+    "adresse": "Stumpergasse 3",
+    "m": 100,
+    "bezirk": 6,
+    "bauzeit": 1826,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Josef Klee",
+    "lat": 48.191664,
+    "lon": 16.346872
+   },
+   {
+    "adresse": "Mollardgasse 48A",
+    "m": 101,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18992,
+    "lon": 16.346284
+   },
+   {
+    "adresse": "Mollardgasse 46",
+    "m": 104,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189938,
+    "lon": 16.346814
+   },
+   {
+    "adresse": "Millergasse 3",
+    "m": 104,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191005,
+    "lon": 16.344997
+   },
+   {
+    "adresse": "Stumpergasse 2",
+    "m": 107,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191487,
+    "lon": 16.347425
+   },
+   {
+    "adresse": "Stumpergasse 2A",
+    "m": 111,
+    "bezirk": 6,
+    "bauzeit": 1900,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Quidenus, Architekt und Stadtbaumeister, Wien 7",
+    "lat": 48.191627,
+    "lon": 16.34727
+   },
+   {
+    "adresse": "Mollardgasse 52",
+    "m": 112,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189951,
+    "lon": 16.345641
+   },
+   {
+    "adresse": "Stumpergasse 7",
+    "m": 113,
+    "bezirk": 6,
+    "bauzeit": 1907,
+    "architekt": "Kestel Heinrich",
+    "lat": 48.191789,
+    "lon": 16.345899
+   },
+   {
+    "adresse": "Stumpergasse 5",
+    "m": 113,
+    "bezirk": 6,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ludwig Schön, Architekt",
+    "lat": 48.191824,
+    "lon": 16.346658
+   },
+   {
+    "adresse": "Brückengasse 7",
+    "m": 114,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Sonstige",
+    "lat": 48.190461,
+    "lon": 16.347817
+   },
+   {
+    "adresse": "Millergasse 6-8",
+    "m": 114,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "lat": 48.191315,
+    "lon": 16.345024
+   },
+   {
+    "adresse": "Stumpergasse 4",
+    "m": 117,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "lat": 48.191741,
+    "lon": 16.347144
+   },
+   {
+    "adresse": "Mollardgasse 48",
+    "m": 117,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189788,
+    "lon": 16.346627
+   },
+   {
+    "adresse": "Dominikanergasse 11",
+    "m": 118,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190166,
+    "lon": 16.345133
+   },
+   {
+    "adresse": "Millergasse 5",
+    "m": 121,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191186,
+    "lon": 16.344838
+   },
+   {
+    "adresse": "Gumpendorfer Straße 114",
+    "m": 123,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190729,
+    "lon": 16.34473
+   },
+   {
+    "adresse": "Mollardgasse 54",
+    "m": 128,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.189901,
+    "lon": 16.345352
+   },
+   {
+    "adresse": "Morizgasse 8",
+    "m": 130,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190394,
+    "lon": 16.344753
+   },
+   {
+    "adresse": "Stumpergasse 6",
+    "m": 130,
+    "bezirk": 6,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Alfred Marek",
+    "lat": 48.191938,
+    "lon": 16.346921
+   },
+   {
+    "adresse": "Brückengasse 16",
+    "m": 132,
+    "bezirk": 6,
+    "bauzeit": 1864,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191246,
+    "lon": 16.348044
+   },
+   {
+    "adresse": "Mollardgasse 44",
+    "m": 135,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189861,
+    "lon": 16.34748
+   },
+   {
+    "adresse": "Brückengasse 14",
+    "m": 137,
+    "bezirk": 6,
+    "bauzeit": 1888,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Prihoda & Nemecek",
+    "lat": 48.19106,
+    "lon": 16.348196
+   },
+   {
+    "adresse": "Dominikanergasse 13",
+    "m": 138,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190112,
+    "lon": 16.344865
+   },
+   {
+    "adresse": "Gumpendorfer Straße 114A",
+    "m": 139,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190738,
+    "lon": 16.344505
+   },
+   {
+    "adresse": "Millergasse 7",
+    "m": 140,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191363,
+    "lon": 16.344669
+   },
+   {
+    "adresse": "Gumpendorfer Straße 96",
+    "m": 140,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Maximilian Katscher",
+    "name": "\"Aegidi-Hof\"",
+    "lat": 48.191704,
+    "lon": 16.34772
+   },
+   {
+    "adresse": "Stumpergasse 8",
+    "m": 143,
+    "bezirk": 6,
+    "lat": 48.192084,
+    "lon": 16.346759
+   },
+   {
+    "adresse": "Mollardgasse 69",
+    "m": 143,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189544,
+    "lon": 16.346467
+   },
+   {
+    "adresse": "Morizgasse 13",
+    "m": 148,
+    "bezirk": 6,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Johann Buchinger",
+    "lat": 48.190485,
+    "lon": 16.344444
+   },
+   {
+    "adresse": "Stumpergasse 9",
+    "m": 148,
+    "bezirk": 6,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Karl Riess",
+    "lat": 48.192157,
+    "lon": 16.346287
+   },
+   {
+    "adresse": "Mollardgasse 71",
+    "m": 150,
+    "bezirk": 6,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.189487,
+    "lon": 16.346186
+   },
+   {
+    "adresse": "Gumpendorfer Straße 103",
+    "m": 151,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191508,
+    "lon": 16.34814
+   },
+   {
+    "adresse": "Brückengasse 5",
+    "m": 151,
+    "bezirk": 6,
+    "bauzeit": 1844,
+    "geschosse": 3,
+    "nutzung": "Sonstige",
+    "lat": 48.19049,
+    "lon": 16.348345
+   },
+   {
+    "adresse": "Millergasse 10",
+    "m": 152,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191622,
+    "lon": 16.344706
+   },
+   {
+    "adresse": "Mollardgasse 42",
+    "m": 153,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189879,
+    "lon": 16.347874
+   },
+   {
+    "adresse": "Mollardgasse 63",
+    "m": 153,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189656,
+    "lon": 16.347457
+   },
+   {
+    "adresse": "Morizgasse 4",
+    "m": 153,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189913,
+    "lon": 16.344846
+   },
+   {
+    "adresse": "Brückengasse 10-12",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190742,
+    "lon": 16.348452
+   },
+   {
+    "adresse": "Gumpendorfer Straße 116",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19079,
+    "lon": 16.3443
+   },
+   {
+    "adresse": "Fallgasse 1",
+    "m": 154,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189472,
+    "lon": 16.346828
+   },
+   {
+    "adresse": "Mollardgasse 56",
+    "m": 155,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189725,
+    "lon": 16.345107
+   },
+   {
+    "adresse": "Morizgasse 11",
+    "m": 155,
+    "bezirk": 6,
+    "bauzeit": "1860-1883",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190279,
+    "lon": 16.344451
+   },
+   {
+    "adresse": "Stumpergasse 10",
+    "m": 157,
+    "bezirk": 6,
+    "lat": 48.192229,
+    "lon": 16.346596
+   },
+   {
+    "adresse": "Mollardgasse 73",
+    "m": 157,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189451,
+    "lon": 16.345892
+   },
+   {
+    "adresse": "Gumpendorfer Straße 94",
+    "m": 158,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Maximilian Katscher",
+    "name": "\"Aegidi-Hof\"",
+    "lat": 48.191848,
+    "lon": 16.347851
+   },
+   {
+    "adresse": "Millergasse 9",
+    "m": 159,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191525,
+    "lon": 16.344507
+   },
+   {
+    "adresse": "Brückengasse 8A",
+    "m": 162,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190644,
+    "lon": 16.348541
+   },
+   {
+    "adresse": "Mollardgasse 75",
+    "m": 164,
+    "bezirk": 6,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189489,
+    "lon": 16.345458
+   },
+   {
+    "adresse": "Morizgasse 9",
+    "m": 165,
+    "bezirk": 6,
+    "bauzeit": 1886,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190076,
+    "lon": 16.344466
+   },
+   {
+    "adresse": "Mollardgasse 61",
+    "m": 167,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.189673,
+    "lon": 16.347827
+   },
+   {
+    "adresse": "Gumpendorfer Straße 101",
+    "m": 168,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur schönen Schäferin",
+    "lat": 48.191615,
+    "lon": 16.34831
+   },
+   {
+    "adresse": "Stumpergasse 11",
+    "m": 168,
+    "bezirk": 6,
+    "bauzeit": 1892,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Friedmund Schindler",
+    "lat": 48.19231,
+    "lon": 16.345977
+   },
+   {
+    "adresse": "Mollardgasse 40",
+    "m": 169,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189891,
+    "lon": 16.348177
+   },
+   {
+    "adresse": "Linke Wienzeile 158",
+    "m": 172,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189377,
+    "lon": 16.347195
+   },
+   {
+    "adresse": "Lutherplatz 1",
+    "m": 172,
+    "bezirk": 6,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "architekt": "O. Thienemann",
+    "lat": 48.190574,
+    "lon": 16.344097
+   },
+   {
+    "adresse": "Brückengasse 8",
+    "m": 173,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190498,
+    "lon": 16.34866
+   },
+   {
+    "adresse": "Millergasse 12",
+    "m": 173,
+    "bezirk": 6,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191783,
+    "lon": 16.34455
+   },
+   {
+    "adresse": "Linke Wienzeile 162",
+    "m": 174,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189264,
+    "lon": 16.346492
+   },
+   {
+    "adresse": "Mollardgasse 77",
+    "m": 174,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.1895,
+    "lon": 16.345127
+   },
+   {
+    "adresse": "Morizgasse 7",
+    "m": 175,
+    "bezirk": 6,
+    "bauzeit": 1885,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189899,
+    "lon": 16.344475
+   },
+   {
+    "adresse": "Sonnenuhrgasse 2",
+    "m": 176,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190935,
+    "lon": 16.344009
+   },
+   {
+    "adresse": "Linke Wienzeile 156",
+    "m": 176,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189423,
+    "lon": 16.347483
+   },
+   {
+    "adresse": "Brückengasse 3",
+    "m": 176,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190109,
+    "lon": 16.348491
+   },
+   {
+    "adresse": "Stumpergasse 12",
+    "m": 177,
+    "bezirk": 6,
+    "lat": 48.192412,
+    "lon": 16.346392
+   },
+   {
+    "adresse": "Grabnergasse 15",
+    "m": 179,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191435,
+    "lon": 16.348616
+   },
+   {
+    "adresse": "Millergasse 11",
+    "m": 180,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191697,
+    "lon": 16.344341
+   },
+   {
+    "adresse": "Stumpergasse 13",
+    "m": 182,
+    "bezirk": 6,
+    "name": "Krankenhaus der Barmherzigen Schwestern",
+    "lat": 48.192436,
+    "lon": 16.345972
+   },
+   {
+    "adresse": "Gumpendorfer Straße 99",
+    "m": 184,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19176,
+    "lon": 16.348429
+   },
+   {
+    "adresse": "Gumpendorfer Straße 92",
+    "m": 185,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Georg Demski",
+    "lat": 48.191975,
+    "lon": 16.348177
+   },
+   {
+    "adresse": "Linke Wienzeile 166",
+    "m": 187,
+    "bezirk": 6,
+    "lat": 48.189177,
+    "lon": 16.345913
+   },
+   {
+    "adresse": "Sonnenuhrgasse 4",
+    "m": 188,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191091,
+    "lon": 16.343881
+   },
+   {
+    "adresse": "Brückengasse 6",
+    "m": 194,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190339,
+    "lon": 16.348886
+   },
+   {
+    "adresse": "Stumpergasse 14",
+    "m": 196,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192586,
+    "lon": 16.346197
+   },
+   {
+    "adresse": "Grabnergasse 11-13",
+    "m": 197,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191032,
+    "lon": 16.349018
+   },
+   {
+    "adresse": "Linke Wienzeile 168",
+    "m": 197,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189128,
+    "lon": 16.345642
+   },
+   {
+    "adresse": "Brückengasse 4",
+    "m": 198,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190202,
+    "lon": 16.348883
+   },
+   {
+    "adresse": "Linke Wienzeile 152",
+    "m": 199,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189547,
+    "lon": 16.348253
+   },
+   {
+    "adresse": "Millergasse 13",
+    "m": 201,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191878,
+    "lon": 16.344168
+   },
+   {
+    "adresse": "Sonnenuhrgasse 6",
+    "m": 203,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191289,
+    "lon": 16.343733
+   },
+   {
+    "adresse": "Mollardgasse 62",
+    "m": 203,
+    "bezirk": 6,
+    "bauzeit": 1863,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189818,
+    "lon": 16.344093
+   },
+   {
+    "adresse": "Morizgasse 5",
+    "m": 204,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189483,
+    "lon": 16.344506
+   },
+   {
+    "adresse": "Webgasse 1",
+    "m": 204,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Georg Demski",
+    "lat": 48.1922,
+    "lon": 16.3482
+   },
+   {
+    "adresse": "Stumpergasse 15",
+    "m": 206,
+    "bezirk": 6,
+    "bauzeit": 1818,
+    "architekt": "Hainz Jakob",
+    "lat": 48.192633,
+    "lon": 16.345752
+   },
+   {
+    "adresse": "Morizgasse 2",
+    "m": 207,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189232,
+    "lon": 16.344933
+   },
+   {
+    "adresse": "Linke Wienzeile 170",
+    "m": 210,
+    "bezirk": 6,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 2,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.189076,
+    "lon": 16.345327
+   },
+   {
+    "adresse": "Liniengasse 17",
+    "m": 211,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "lat": 48.192503,
+    "lon": 16.345055
+   },
+   {
+    "adresse": "Webgasse 3",
+    "m": 211,
+    "bezirk": 6,
+    "bauzeit": 1869,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192368,
+    "lon": 16.348037
+   },
+   {
+    "adresse": "Liniengasse 13",
+    "m": 214,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192735,
+    "lon": 16.346094
+   },
+   {
+    "adresse": "Sonnenuhrgasse 1",
+    "m": 215,
+    "bezirk": 6,
+    "bauzeit": 1905,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Leopold Fuchs",
+    "lat": 48.191125,
+    "lon": 16.343512
+   },
+   {
+    "adresse": "Mollardgasse 83",
+    "m": 217,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189577,
+    "lon": 16.344136
+   },
+   {
+    "adresse": "Liniengasse 15",
+    "m": 219,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192707,
+    "lon": 16.345504
+   },
+   {
+    "adresse": "Morizgasse 3",
+    "m": 219,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189298,
+    "lon": 16.344517
+   },
+   {
+    "adresse": "Liniengasse 19-21",
+    "m": 219,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "lat": 48.192263,
+    "lon": 16.344355
+   },
+   {
+    "adresse": "Mollardgasse 38",
+    "m": 221,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190027,
+    "lon": 16.349098
+   },
+   {
+    "adresse": "Webgasse 5",
+    "m": 221,
+    "bezirk": 6,
+    "bauzeit": 1861,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192545,
+    "lon": 16.347863
+   },
+   {
+    "adresse": "Grabnergasse 16",
+    "m": 222,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Bauer",
+    "lat": 48.192069,
+    "lon": 16.348724
+   },
+   {
+    "adresse": "Mollardgasse 62A",
+    "m": 222,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189831,
+    "lon": 16.34379
+   },
+   {
+    "adresse": "Sonnenuhrgasse 8",
+    "m": 222,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.1915,
+    "lon": 16.343565
+   },
+   {
+    "adresse": "Grabnergasse 14",
+    "m": 224,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Bauer",
+    "lat": 48.191959,
+    "lon": 16.348875
+   },
+   {
+    "adresse": "Mollardgasse 30-32",
+    "m": 224,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190729,
+    "lon": 16.34939
+   },
+   {
+    "adresse": "Millergasse 15",
+    "m": 225,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "lat": 48.19207,
+    "lon": 16.343985
+   },
+   {
+    "adresse": "Stumpergasse 16",
+    "m": 228,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192845,
+    "lon": 16.34589
+   },
+   {
+    "adresse": "Mollardgasse 85",
+    "m": 228,
+    "bezirk": 6,
+    "bauzeit": 1908,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Otto Richter und Leopold Ramsauer",
+    "name": "Werkstättenhof",
+    "lat": 48.189596,
+    "lon": 16.343925
+   },
+   {
+    "adresse": "Grabnergasse 12",
+    "m": 229,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Zimmermann Peregrin und Bauer",
+    "lat": 48.191789,
+    "lon": 16.349111
+   },
+   {
+    "adresse": "Gumpendorfer Straße 131",
+    "m": 233,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19072,
+    "lon": 16.343247
+   },
+   {
+    "adresse": "Nevillebrücke 506",
+    "m": 233,
+    "bezirk": 5,
+    "bauzeit": "1848 -1918",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.189352,
+    "lon": 16.348607
+   },
+   {
+    "adresse": "Webgasse 7",
+    "m": 234,
+    "bezirk": 6,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192738,
+    "lon": 16.347676
+   },
+   {
+    "adresse": "Grabnergasse 10",
+    "m": 235,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Zimmermann Peregrin und Wenzel Josef",
+    "lat": 48.191658,
+    "lon": 16.349292
+   },
+   {
+    "adresse": "Liniengasse 20",
+    "m": 235,
+    "bezirk": 6,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Rohleder und Hugo Mandeltort",
+    "lat": 48.192742,
+    "lon": 16.345042
+   },
+   {
+    "adresse": "Sonnenuhrgasse 3-5",
+    "m": 236,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Schule",
+    "lat": 48.191388,
+    "lon": 16.343309
+   },
+   {
+    "adresse": "Mollardgasse 36",
+    "m": 236,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190088,
+    "lon": 16.349365
+   },
+   {
+    "adresse": "Morizgasse 1",
+    "m": 236,
+    "bezirk": 6,
+    "bauzeit": 1902,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Johann Evangelist Hattey",
+    "lat": 48.189108,
+    "lon": 16.344527
+   },
+   {
+    "adresse": "Gumpendorfer Straße 118A",
+    "m": 237,
+    "bezirk": 6,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ferdinand Seif",
+    "lat": 48.190917,
+    "lon": 16.343181
+   },
+   {
+    "adresse": "Webgasse 2A",
+    "m": 239,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "name": "Österreichische Phonotek",
+    "lat": 48.192622,
+    "lon": 16.348148
+   },
+   {
+    "adresse": "Mollardgasse 64",
+    "m": 239,
+    "bezirk": 6,
+    "bauzeit": 2011,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Architekten Pedrini-Aufschnaiter",
+    "lat": 48.189824,
+    "lon": 16.343528
+   },
+   {
+    "adresse": "Liniengasse 18",
+    "m": 240,
+    "bezirk": 6,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Franz Rohleder und Hugo Mandeltort",
+    "lat": 48.19286,
+    "lon": 16.34531
+   },
+   {
+    "adresse": "Gumpendorfer Straße 88B",
+    "m": 240,
+    "bezirk": 6,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Hermann Friedrich Lederer",
+    "lat": 48.192438,
+    "lon": 16.348535
+   },
+   {
+    "adresse": "Mollardgasse 53-55",
+    "m": 241,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189771,
+    "lon": 16.349208
+   },
+   {
+    "adresse": "Grabnergasse 8",
+    "m": 242,
+    "bezirk": 6,
+    "bauzeit": 1894,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Zimmermann Peregrin und Wenzel Josef",
+    "lat": 48.191539,
+    "lon": 16.349457
+   },
+   {
+    "adresse": "Garbergasse 1",
+    "m": 242,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192588,
+    "lon": 16.344479
+   },
+   {
+    "adresse": "Mollardgasse 34",
+    "m": 243,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190368,
+    "lon": 16.349574
+   },
+   {
+    "adresse": "Garbergasse 4",
+    "m": 246,
+    "bezirk": 6,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.192716,
+    "lon": 16.344662
+   },
+   {
+    "adresse": "Gumpendorfer Straße 95",
+    "m": 247,
+    "bezirk": 6,
+    "bauzeit": 1803,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Adelpoldinger",
+    "name": "Marchetti-Haus",
+    "lat": 48.192333,
+    "lon": 16.348812
+   },
+   {
+    "adresse": "Webgasse 4",
+    "m": 247,
+    "bezirk": 6,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19276,
+    "lon": 16.348014
+   }
+  ],
+  "kandidaten_radius_m": 253
+ },
+ {
+  "id": "is-210287743537",
+  "ids": [
+   "is-210287743537",
+   "wh-1961853595",
+   "ds-15315299",
+   "ds-15322658",
+   "ds-15326137",
+   "fm-5794018",
+   "ds-15313646",
+   "ds-15317220",
+   "is-709116490239",
+   "is-153840610385",
+   "is-635402501762",
+   "is-376508462565",
+   "is-586854976152",
+   "is-687497941128",
+   "is-575434412809",
+   "is-662381941473",
+   "is-775828842560",
+   "is-324756105293",
+   "wh-1648052407",
+   "wh-817725482",
+   "wh-2086733191",
+   "wh-1469290580",
+   "wh-1559901491",
+   "wh-1835936144",
+   "wh-852986211",
+   "wh-1670839552",
+   "wh-2046595416",
+   "wh-856307101",
+   "ds-15300025",
+   "ds-15301420",
+   "ds-15317964",
+   "fm-5771441",
+   "fm-5772613",
+   "fm-5774229",
+   "fm-5776915",
+   "fm-5778320",
+   "fm-5779113",
+   "fm-5782809",
+   "fm-5785297",
+   "fm-5788900",
+   "fm-5790757",
+   "fm-5792393"
+  ],
+  "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung mit hofseitigem Zimmer, Wohnküche und Kabinett",
+  "plz": 1080,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1080-josefstadt/-neu-gebrauchte-3-zimmer-altbauwohnung-mit-hofseitigem-zimmer-wohnkueche-und-kabinett-1961853595/",
+   "https://www.findmyhome.at/5794018",
+   "https://www.immobilienscout24.at/expose/6b0b182d20764620d20f37cc",
+   "https://immobilien.derstandard.at/detail/15315299",
+   "https://immobilien.derstandard.at/detail/15322658",
+   "https://immobilien.derstandard.at/detail/15326137",
+   "https://immobilien.derstandard.at/detail/15313646",
+   "https://immobilien.derstandard.at/detail/15317220"
+  ],
+  "anbieter": "Adonia Realitätenvermittlung GmbH",
+  "adresse_im_inserat": "Blindengasse",
+  "lage": "8. Bezirk",
+  "punkt": [
+   48.211838,
+   16.340706
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 495000.0,
+  "flaeche": 87.02,
+  "zimmer": 3,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": 76.3,
+   "hwb_class": "C",
+   "fgee": 1.45,
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/is-210287743537/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-10-31",
+  "portaladresse_pruefen": false,
+  "frueher": "unklar: Blindengasse (Adonia), Top 19 (3. Stock+Mezzanin) bzw. Top 12; Hausnummer nicht gefunden. Geprüft: Schwester-Inserate = nur die beiden Adonia-Wohnungen (gleicher EA HWB 76,3, keine Nummer); Grundrisse angesehen (Top 19/Top 12, Schriftfeld nur 'Blindengasse', Ausbau Dachgeschoss+Lift im Haus); Adonia-Website nicht auffindbar; Websuchen 'Blindengasse Top 19 Dachgeschossausbau Lift Adonia', 'Adonia Blindengasse Top 12' ohne Treffer (Adamant-Top-19 ist anderes Haus)."
+ }
+]

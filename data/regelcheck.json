@@ -1,4 +1,58 @@
 {
- "datum": "2026-11-29",
- "ohne_haus": []
+ "datum": "2026-11-30",
+ "ohne_haus": [
+  {
+   "id": "is-210287743537",
+   "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung mit hofseitigem Zimmer, Wohnküche und ",
+   "adresse": "Blindengasse",
+   "erstmals": "2026-10-31",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1026015063",
+   "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - 4. LIFTSTOCK - THERMISCH SANIERTE",
+   "adresse": "Johann-Strauß-Gasse 22",
+   "erstmals": "2026-11-22",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1260170150",
+   "titel": "3-Zimmer-Wohnung nahe Augarten - 91 m² mit Balkon im 5. Liftstock",
+   "adresse": null,
+   "erstmals": "2026-11-30",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1367360923",
+   "titel": "Ganze Etage mit Luftwärmepumpe | 25m² Balkone | Saniertes Jugendstilhaus",
+   "adresse": null,
+   "erstmals": "2026-11-30",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1691930256",
+   "titel": "Luftwärmepumpe | Riesenbalkon | Top-Jugenstilhaus",
+   "adresse": null,
+   "erstmals": "2026-11-30",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
