@@ -39592,5 +39592,237 @@
    609,
    762
   ]
+ },
+ "48.21996,16.37145": {
+  "Renngasse": [
+   846,
+   1056
+  ],
+  "Bauernfeldplatz": [
+   800,
+   1001
+  ],
+  "Roßauer Lände": [
+   508,
+   708
+  ],
+  "Rudolfsplatz": [
+   630,
+   784
+  ],
+  "Salzgries": [
+   801,
+   999
+  ],
+  "Salztorbrücke": [
+   660,
+   822
+  ],
+  "Schlickgasse": [
+   558,
+   697
+  ],
+  "Schottenring": [
+   283,
+   452
+  ],
+  "Schottentor": [
+   632,
+   787
+  ],
+  "Schwertgasse": [
+   875,
+   1091
+  ],
+  "Berggasse": [
+   713,
+   892
+  ],
+  "Tandelmarktgasse": [
+   617,
+   769
+  ],
+  "Malzgasse": [
+   517,
+   644
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   617,
+   769
+  ],
+  "Taborstraße": [
+   648,
+   810
+  ],
+  "Börse": [
+   580,
+   723
+  ],
+  "Hollandstraße": [
+   656,
+   816
+  ],
+  "Concordiaplatz": [
+   742,
+   925
+  ],
+  "Seegasse": [
+   923,
+   1154
+  ],
+  "Gaußplatz": [
+   701,
+   877
+  ],
+  "Glockengasse": [
+   835,
+   1044
+  ],
+  "Gredlerstraße": [
+   970,
+   1209
+  ],
+  "Heinestraße": [
+   927,
+   1159
+  ],
+  "Helferstorferstraße": [
+   776,
+   968
+  ],
+  "Karmeliterplatz": [
+   794,
+   991
+  ],
+  "Leopoldsgasse": [
+   372,
+   466
+  ],
+  "Marienbrücke": [
+   833,
+   1036
+  ],
+  "Obere Augartenstraße": [
+   281,
+   352
+  ],
+  "Obere Donaustraße": [
+   41,
+   51
+  ]
+ },
+ "48.22049,16.37223": {
+  "Renngasse": [
+   912,
+   1138
+  ],
+  "Bauernfeldplatz": [
+   866,
+   1083
+  ],
+  "Roßauer Lände": [
+   574,
+   791
+  ],
+  "Rudolfsplatz": [
+   696,
+   867
+  ],
+  "Salzgries": [
+   867,
+   1082
+  ],
+  "Salztorbrücke": [
+   726,
+   905
+  ],
+  "Schlickgasse": [
+   624,
+   780
+  ],
+  "Schottenring": [
+   349,
+   535
+  ],
+  "Schottentor": [
+   698,
+   870
+  ],
+  "Berggasse": [
+   779,
+   975
+  ],
+  "Tandelmarktgasse": [
+   575,
+   718
+  ],
+  "Malzgasse": [
+   451,
+   561
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   683,
+   852
+  ],
+  "Taborstraße": [
+   582,
+   728
+  ],
+  "Börse": [
+   646,
+   806
+  ],
+  "Hollandstraße": [
+   722,
+   898
+  ],
+  "Concordiaplatz": [
+   808,
+   1008
+  ],
+  "Seegasse": [
+   989,
+   1236
+  ],
+  "Gaußplatz": [
+   707,
+   884
+  ],
+  "Glockengasse": [
+   769,
+   961
+  ],
+  "Heinestraße": [
+   861,
+   1077
+  ],
+  "Helferstorferstraße": [
+   842,
+   1050
+  ],
+  "Karl-Meißl-Straße": [
+   983,
+   1216
+  ],
+  "Karmeliterplatz": [
+   768,
+   960
+  ],
+  "Leopoldsgasse": [
+   306,
+   383
+  ],
+  "Marienbrücke": [
+   899,
+   1119
+  ],
+  "Obere Augartenstraße": [
+   215,
+   269
+  ],
+  "Obere Donaustraße": [
+   138,
+   173
+  ]
  }
 }
