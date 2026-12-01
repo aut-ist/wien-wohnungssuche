@@ -41230,5 +41230,385 @@
    458,
    573
   ]
+ },
+ "48.19987,16.38457": {
+  "Plößlgasse": [
+   1010,
+   1262
+  ],
+  "Rennweg": [
+   444,
+   556
+  ],
+  "Barichgasse": [
+   743,
+   929
+  ],
+  "Rochusgasse": [
+   637,
+   796
+  ],
+  "Schwarzenbergplatz": [
+   884,
+   1104
+  ],
+  "Sechskrügelgasse": [
+   434,
+   543
+  ],
+  "Stadtpark": [
+   641,
+   801
+  ],
+  "Unteres Belvedere": [
+   499,
+   623
+  ],
+  "Hintzerstraße": [
+   673,
+   841
+  ],
+  "Weihburggasse": [
+   775,
+   968
+  ],
+  "Weyrgasse": [
+   639,
+   799
+  ],
+  "Ziehrerplatz": [
+   476,
+   594
+  ],
+  "Am Heumarkt": [
+   573,
+   716
+  ],
+  "Akademietheater": [
+   576,
+   719
+  ],
+  "Liebenberggasse": [
+   857,
+   1071
+  ],
+  "Schellinggasse": [
+   978,
+   1222
+  ],
+  "Stubentor": [
+   783,
+   980
+  ],
+  "Stubentor U": [
+   749,
+   937
+  ],
+  "Eslarngasse": [
+   855,
+   1069
+  ],
+  "Klinik Landstraße": [
+   626,
+   783
+  ],
+  "Geusaugasse": [
+   921,
+   1151
+  ],
+  "Am Modenapark": [
+   183,
+   228
+  ],
+  "Gußhausstraße": [
+   710,
+   888
+  ],
+  "Kleistgasse": [
+   798,
+   998
+  ],
+  "Mitte-Landstraße": [
+   579,
+   724
+  ],
+  "Lisztstraße": [
+   448,
+   560
+  ],
+  "Marxergasse": [
+   736,
+   920
+  ],
+  "Ungargasse/Neulinggasse": [
+   187,
+   234
+  ]
+ },
+ "48.18975,16.36671": {
+  "Kolschitzkygasse": [
+   517,
+   647
+  ],
+  "Bacherplatz": [
+   799,
+   999
+  ],
+  "Preßgasse": [
+   609,
+   762
+  ],
+  "Rainergasse": [
+   139,
+   174
+  ],
+  "Schleifmühlgasse": [
+   746,
+   932
+  ],
+  "Belvederegasse": [
+   376,
+   470
+  ],
+  "Siebenbrunnengasse": [
+   791,
+   988
+  ],
+  "Spengergasse": [
+   849,
+   1058
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   590,
+   738
+  ],
+  "Hauptbahnhof": [
+   728,
+   910
+  ],
+  "Hauptbahnhof Süd": [
+   882,
+   1103
+  ],
+  "Taubstummengasse": [
+   528,
+   657
+  ],
+  "Bezirksamt Margareten": [
+   966,
+   1207
+  ],
+  "Blechturmgasse": [
+   632,
+   790
+  ],
+  "Ziegelofengasse": [
+   525,
+   656
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   613,
+   766
+  ],
+  "Johann-Strauß-Gasse": [
+   127,
+   156
+  ],
+  "Kliebergasse": [
+   785,
+   979
+  ],
+  "Laurenzgasse": [
+   516,
+   642
+  ],
+  "Leibenfrostgasse": [
+   256,
+   319
+  ],
+  "Argentinierstraße": [
+   782,
+   978
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   819,
+   1024
+  ],
+  "Margaretenplatz": [
+   770,
+   963
+  ],
+  "Mayerhofgasse": [
+   277,
+   346
+  ],
+  "Paulanergasse": [
+   509,
+   637
+  ]
+ },
+ "48.21852,16.35728": {
+  "Rathaus": [
+   828,
+   1035
+  ],
+  "Bauernfeldplatz": [
+   503,
+   628
+  ],
+  "Roßauer Lände": [
+   996,
+   1245
+  ],
+  "Schlickgasse": [
+   548,
+   685
+  ],
+  "Schottentor": [
+   549,
+   686
+  ],
+  "Schwarzspanierstraße": [
+   178,
+   222
+  ],
+  "Berggasse": [
+   369,
+   461
+  ],
+  "Sensengasse": [
+   281,
+   352
+  ],
+  "Skodagasse": [
+   743,
+   928
+  ],
+  "Spitalgasse": [
+   426,
+   532
+  ],
+  "Währinger Straße-Volksoper": [
+   802,
+   1003
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   596,
+   744
+  ],
+  "Brünnlbadgasse": [
+   888,
+   1109
+  ],
+  "Börse": [
+   688,
+   860
+  ],
+  "Alserbachstraße": [
+   728,
+   910
+  ],
+  "Franz-Josefs-Bahnhof": [
+   898,
+   1120
+  ],
+  "Seegasse": [
+   736,
+   921
+  ],
+  "Helferstorferstraße": [
+   786,
+   982
+  ],
+  "Landesgerichtsstraße": [
+   472,
+   590
+  ],
+  "Lange Gasse": [
+   619,
+   774
+  ],
+  "Laudongasse": [
+   845,
+   1056
+  ],
+  "Lazarettgasse": [
+   517,
+   646
+  ]
+ },
+ "48.22456,16.33989": {
+  "Aumannplatz": [
+   466,
+   582
+  ],
+  "Sommarugagasse": [
+   633,
+   792
+  ],
+  "Sternwartestraße": [
+   933,
+   1164
+  ],
+  "Vinzenzgasse": [
+   454,
+   568
+  ],
+  "Weinhauser Gasse": [
+   861,
+   1076
+  ],
+  "Weitlofgasse": [
+   910,
+   1134
+  ],
+  "Blumengasse": [
+   762,
+   952
+  ],
+  "Währinger Straße-Volksoper": [
+   690,
+   863
+  ],
+  "Eduardgasse": [
+   227,
+   284
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   270,
+   338
+  ],
+  "Alser Straße": [
+   878,
+   1098
+  ],
+  "Elterleinplatz": [
+   927,
+   1158
+  ],
+  "Gymnasiumstraße": [
+   690,
+   860
+  ],
+  "Antonigasse": [
+   806,
+   1008
+  ],
+  "Kutschkergasse": [
+   426,
+   532
+  ],
+  "Martinstraße": [
+   296,
+   370
+  ],
+  "Michelbeuern-AKH": [
+   446,
+   558
+  ],
+  "Palffygasse": [
+   744,
+   930
+  ]
  }
 }
