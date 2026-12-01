@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30",
+ "stand": "2026-12-01",
  "projekte": [
   {
    "schluessel": "ehl-apostelhof-1030-wien",
@@ -95,7 +95,7 @@
      "top": "35",
      "stiege": "",
      "geschoss": "1. Etage",
-     "zimmer": "3",
+     "zimmer": "4",
      "flaeche": "101,22 m2",
      "eigennutzer": "€ 1.898,55",
      "href": "https://www.ehl.at/objekt/69252"
@@ -8385,19 +8385,6 @@
      "href": "https://www.ehl.at/objekt/87684",
      "loggia": "11,89 m²",
      "balkon": "4,57 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "4. Etage",
-     "zimmer": "4",
-     "flaeche": "82,88 m2",
-     "eigennutzer": "€ 716.000,-",
-     "href": "https://www.ehl.at/objekt/87685",
-     "garten": "7,66 m²",
-     "loggia": "11,32 m²",
-     "balkon": "3,01 m²",
-     "terrasse": "15,9 m²"
     },
     {
      "top": "",
