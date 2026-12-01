@@ -14540,7 +14540,11 @@
    "sicherheit": "genau",
    "begruendung": "Grundriss-PDF im willhaben-Inserat und auf unio.at/property/61: 'Gentzgasse_83_Top03_Einrichtung.pdf', Raumflächen ergeben genau 129,34 m², 2. Stock; willhaben-Punkt (Radius 0) liegt 30 m vom Haus"
   },
-  "datum": "2026-11-01"
+  "datum": "2026-12-01",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "\"befindet sich in Sanierung\", \"vor Fertigstellung\": Fertigstellung/Bezug erfragen (spätestens 9/2027)"
+  }
  },
  "is-707873514099": {
   "lage": {
@@ -18828,12 +18832,14 @@
    "sicherheit": "genau",
    "begruendung": "Inserat-Text aller 3 Portale: \"Am Währinger Gürtel 79\" (Wohnkader, Dachgeschoss, 2 spiegelverkehrte Penthäuser)"
   },
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "heizung": {
    "ergebnis": "gas",
    "begruendung": "Energieausweis Top 13 (storage.justimmo.at/file/E8MidYvjJbK2JBA4eZ32AL.pdf): Raumheizung primär Gaskessel. Wohnkaders 'Luftwärmepumpe' ist wohl das Klimagerät."
   },
   "eckdaten": {
+   "zimmer": 5,
+   "flaeche": 141.0,
    "baujahr": "Haus um 1900, Dachgeschoß 2021 ausgebaut",
    "vorrang": true
   },
@@ -29574,10 +29580,14 @@
    "baujahr": "Gruenderzeit (DG-Ausbau 2023)",
    "zustand": "wird gerade saniert, Uebergabe als Erstbezug"
   },
-  "datum": "2026-11-27",
+  "datum": "2026-12-01",
   "heizung": {
    "ergebnis": "unklar",
    "begruendung": "Einheitentext nennt keine Heizung; 'Wärmepumpe im Dachgeschoss' ist nur der Projekt-Standardtext, Top 6 liegt im 1. OG des sanierten Altbaus"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "\"gerade in Sanierung befindlicher Stilaltbau\": Fertigstellung/Bezug erfragen (spätestens 9/2027)"
   }
  },
  "bt-412445257491": {
@@ -35932,7 +35942,11 @@
    "sicherheit": "genau",
    "begruendung": "Grundriss-Schriftfeld (data/grundrisse/wh-846310763/wh-846310763_15.jpg): 'WOHNHAUS Schopenhauer Straße 56, 1180 Wien, Tür 15, 1. DG – 2. DG, Wohnfläche ca. 89,93 m²' = exakt die Inseratsfläche. Koordinaten aus ADRESSENOGD (Schopenhauerstraße 56, 1180). Haus liegt ~200 m vom versetzten Portalpunkt, "
   },
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Bieterverfahren: \"Beim Angegebenen Kaufpreis handelt es sich um einen ausgeschriebenen Mindestangebotspreis\""
+  }
  },
  "wh-1631750546": {
   "lage": {
@@ -35942,7 +35956,11 @@
    "sicherheit": "genau",
    "begruendung": "Grundriss-Schriftfeld (data/grundrisse/wh-846310763/wh-846310763_15.jpg): 'WOHNHAUS Schopenhauer Straße 56, 1180 Wien, Tür 15, 1. DG – 2. DG, Wohnfläche ca. 89,93 m²' = exakt die Inseratsfläche. Koordinaten aus ADRESSENOGD (Schopenhauerstraße 56, 1180). Haus liegt ~200 m vom versetzten Portalpunkt, "
   },
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Bieterverfahren (Schopenhauerstraße 56/15): \"ausgeschriebener Mindestangebotspreis\""
+  }
  },
  "wh-1230385823": {
   "lage": {
@@ -36036,6 +36054,21 @@
  },
  "wh-2039862835": {
   "gleich_wie": "wh-1291978829",
+  "datum": "2026-12-01"
+ },
+ "wh-1763603440": {
+  "gleich_wie": "is-111428672801",
+  "datum": "2026-12-01"
+ },
+ "fm-5796598": {
+  "gleich_wie": "wh-1946608220",
+  "datum": "2026-12-01"
+ },
+ "bt-537603148503": {
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Revitalisierung Semper47, kein Fertigstellungstermin genannt (auch nicht auf semper47.at): Bezug erfragen"
+  },
   "datum": "2026-12-01"
  }
 }
