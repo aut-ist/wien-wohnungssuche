@@ -34737,8 +34737,8 @@
    "lon": 16.394353,
    "begruendung": "WINEGG-Grundriss: 'Wassergasse 34, 1030 Wien, TOP 6, 1. OG, 98,66 m²'; Koordinaten ADRESSENOGD (Kontrolle 27.11.: Routine hatte lat/lon vergessen, Build verwarf die Adresse)"
   },
-  "datum": "2026-11-27",
-  "gleich_wie": "wh-2103263372"
+  "datum": "2026-12-01",
+  "gleich_wie": "ds-15282618"
  },
  "wh-2115943699": {
   "lage": {
@@ -35633,6 +35633,288 @@
    "ergebnis": "raus",
    "begruendung": "\"in Teilbereichen Modernisierungsbedarf\": Parkett aufarbeiten, Maler, Innentüren und Heizkörper erneuern, \"Modernisierung der Sanitärräume\", Elektro anpassen"
   },
+  "datum": "2026-12-01"
+ },
+ "wh-1097940423": {
+  "lage": {
+   "adresse": "Rosensteingasse 14/Top 24",
+   "lat": 48.216176,
+   "lon": 16.32571,
+   "sicherheit": "genau",
+   "begruendung": "Hyatt-Grundrisse (data/grundrisse/wh-1097940423/_14.jpg und _15.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 24', DG 1 + DG 2, 132,06 m², Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus kandidaten bzw. ADRESSENOGD (Hauptadresse, 1170)."
+  },
+  "datum": "2026-12-01"
+ },
+ "is-101934398798": {
+  "lage": {
+   "adresse": "Rosensteingasse 14/Top 24",
+   "lat": 48.216176,
+   "lon": 16.32571,
+   "sicherheit": "genau",
+   "begruendung": "Hyatt-Grundrisse (data/grundrisse/wh-1097940423/_14.jpg und _15.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 24', DG 1 + DG 2, 132,06 m², Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus kandidaten bzw. ADRESSENOGD (Hauptadresse, 1170)."
+  },
+  "datum": "2026-12-01"
+ },
+ "is-573838580201": {
+  "lage": {
+   "adresse": "Rosensteingasse 14/Top 24",
+   "lat": 48.216176,
+   "lon": 16.32571,
+   "sicherheit": "genau",
+   "begruendung": "Hyatt-Grundrisse (data/grundrisse/wh-1097940423/_14.jpg und _15.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 24', DG 1 + DG 2, 132,06 m², Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus kandidaten bzw. ADRESSENOGD (Hauptadresse, 1170)."
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1364586067": {
+  "gleich_wie": "wh-1097940423",
+  "datum": "2026-12-01"
+ },
+ "is-023394224055": {
+  "lage": {
+   "adresse": "Lederergasse 13/Top 6",
+   "lat": 48.211108,
+   "lon": 16.348569,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 30 E 9/26x (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/ad7c4abc6a0d827ac1258eb90042e41c!OpenDocument): 1080 Wien, Lederergasse 13, Top 6 im 2. OG, 106,99 m², Gründerzeithaus 1877/78, DG-Ausbau 1992-96 - deckt sich wörtlich mit dem Inserat (Wohnung Nr. 6, 2. OG,"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-084888422925": {
+  "lage": {
+   "adresse": "Lederergasse 13/Top 6",
+   "lat": 48.211108,
+   "lon": 16.348569,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 30 E 9/26x (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/ad7c4abc6a0d827ac1258eb90042e41c!OpenDocument): 1080 Wien, Lederergasse 13, Top 6 im 2. OG, 106,99 m², Gründerzeithaus 1877/78, DG-Ausbau 1992-96 - deckt sich wörtlich mit dem Inserat (Wohnung Nr. 6, 2. OG,"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-981308429989": {
+  "lage": {
+   "adresse": "Lederergasse 13/Top 9",
+   "lat": 48.211108,
+   "lon": 16.348569,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 30 E 9/26x (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/196751d6d691a91ac1258eb90042e65d!OpenDocument): 1080 Wien, Lederergasse 13, Top 9 im 3. OG, 102,96 m², Durchgangsküche, 2 Zimmer + 2 Kabinette - deckt sich wörtlich mit dem Inserat (Wohnung Nr. 9, 3. OG, 10"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-563494878971": {
+  "lage": {
+   "adresse": "Lederergasse 13/Top 9",
+   "lat": 48.211108,
+   "lon": 16.348569,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 30 E 9/26x (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/196751d6d691a91ac1258eb90042e65d!OpenDocument): 1080 Wien, Lederergasse 13, Top 9 im 3. OG, 102,96 m², Durchgangsküche, 2 Zimmer + 2 Kabinette - deckt sich wörtlich mit dem Inserat (Wohnung Nr. 9, 3. OG, 10"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-838173790473": {
+  "lage": {
+   "adresse": "Pramergasse 12/Top 11",
+   "lat": 48.222026,
+   "lon": 16.363184,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 22 E 57/25w (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/421577b6f4257cd7c1258e920032fceb!OpenDocument): 1090 Wien, Pramergasse 12 ident Müllnergasse 27 (Eckhaus, Bj. 1887), Top 11 im Mezzanin, 92,25 m², Vorraum, Küche, Bad, 2 Zimmer, Kabinett, WC; Küche/Bad/WC "
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-870625706927": {
+  "lage": {
+   "adresse": "Pramergasse 12/Top 11",
+   "lat": 48.222026,
+   "lon": 16.363184,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 22 E 57/25w (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/421577b6f4257cd7c1258e920032fceb!OpenDocument): 1090 Wien, Pramergasse 12 ident Müllnergasse 27 (Eckhaus, Bj. 1887), Top 11 im Mezzanin, 92,25 m², Vorraum, Küche, Bad, 2 Zimmer, Kabinett, WC; Küche/Bad/WC "
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-216345103673": {
+  "lage": {
+   "adresse": "Pramergasse 12/Top 11",
+   "lat": 48.222026,
+   "lon": 16.363184,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 22 E 57/25w (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/421577b6f4257cd7c1258e920032fceb!OpenDocument): 1090 Wien, Pramergasse 12 ident Müllnergasse 27 (Eckhaus, Bj. 1887), Top 11 im Mezzanin, 92,25 m², Vorraum, Küche, Bad, 2 Zimmer, Kabinett, WC; Küche/Bad/WC "
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-456242815947": {
+  "lage": {
+   "adresse": "Pramergasse 12/Top 11",
+   "lat": 48.222026,
+   "lon": 16.363184,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 22 E 57/25w (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/421577b6f4257cd7c1258e920032fceb!OpenDocument): 1090 Wien, Pramergasse 12 ident Müllnergasse 27 (Eckhaus, Bj. 1887), Top 11 im Mezzanin, 92,25 m², Vorraum, Küche, Bad, 2 Zimmer, Kabinett, WC; Küche/Bad/WC "
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-771490002277": {
+  "lage": {
+   "adresse": "Pramergasse 12/Top 11",
+   "lat": 48.222026,
+   "lon": 16.363184,
+   "sicherheit": "genau",
+   "begruendung": "Gerichtliches Edikt BG Josefstadt 22 E 57/25w (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/421577b6f4257cd7c1258e920032fceb!OpenDocument): 1090 Wien, Pramergasse 12 ident Müllnergasse 27 (Eckhaus, Bj. 1887), Top 11 im Mezzanin, 92,25 m², Vorraum, Küche, Bad, 2 Zimmer, Kabinett, WC; Küche/Bad/WC "
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung (Edikt BG Josefstadt, Preis = Schätzwert) und laut Edikt unbefristet vermietet"
+  },
+  "datum": "2026-12-01"
+ },
+ "ds-15282618": {
+  "lage": {
+   "adresse": "Wassergasse 34/6",
+   "lat": 48.20009812,
+   "lon": 16.39435305,
+   "sicherheit": "genau",
+   "begruendung": "WINEGG-Grundriss (data/grundrisse/ds-15282618/ds-15282618_58.jpg, auch grundrisse_zeichnen/01.jpg) nennt im Schriftfeld 'Wassergasse 34, 1030 Wien, TOP 6, 1. Obergeschoss, 3 Zimmer, 98,66 m²'. Der Omerovic-Bestandsplan (grundrisse_zeichnen/ds-15282618/00.jpg) zeigt dieselben Räume (27,71/26,44/14,72"
+  },
+  "datum": "2026-12-01"
+ },
+ "ds-15289995": {
+  "lage": {
+   "adresse": "Wassergasse 34/6",
+   "lat": 48.20009812,
+   "lon": 16.39435305,
+   "sicherheit": "genau",
+   "begruendung": "WINEGG-Grundriss (data/grundrisse/ds-15282618/ds-15282618_58.jpg, auch grundrisse_zeichnen/01.jpg) nennt im Schriftfeld 'Wassergasse 34, 1030 Wien, TOP 6, 1. Obergeschoss, 3 Zimmer, 98,66 m²'. Der Omerovic-Bestandsplan (grundrisse_zeichnen/ds-15282618/00.jpg) zeigt dieselben Räume (27,71/26,44/14,72"
+  },
+  "datum": "2026-12-01"
+ },
+ "ds-15288921": {
+  "lage": {
+   "adresse": "Wassergasse 34/6",
+   "lat": 48.20009812,
+   "lon": 16.39435305,
+   "sicherheit": "genau",
+   "begruendung": "WINEGG-Grundriss (data/grundrisse/ds-15282618/ds-15282618_58.jpg, auch grundrisse_zeichnen/01.jpg) nennt im Schriftfeld 'Wassergasse 34, 1030 Wien, TOP 6, 1. Obergeschoss, 3 Zimmer, 98,66 m²'. Der Omerovic-Bestandsplan (grundrisse_zeichnen/ds-15282618/00.jpg) zeigt dieselben Räume (27,71/26,44/14,72"
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1129106570": {
+  "lage": {
+   "adresse": "Rosensteingasse 14/22",
+   "lat": 48.21617617,
+   "lon": 16.32571003,
+   "sicherheit": "genau",
+   "begruendung": "HYATT-Grundrisse (data/grundrisse_zeichnen/wh-1129106570/00.jpg und 01.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 22', DG 1 + DG 2, 96,15 m² Wohnfläche, 24,85 m² Terrasse. Der Lageplan zeigt das Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus ADRESSENOGD (Hauptadresse; 'Hau"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-597145663935": {
+  "lage": {
+   "adresse": "Rosensteingasse 14/22",
+   "lat": 48.21617617,
+   "lon": 16.32571003,
+   "sicherheit": "genau",
+   "begruendung": "HYATT-Grundrisse (data/grundrisse_zeichnen/wh-1129106570/00.jpg und 01.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 22', DG 1 + DG 2, 96,15 m² Wohnfläche, 24,85 m² Terrasse. Der Lageplan zeigt das Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus ADRESSENOGD (Hauptadresse; 'Hau"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-864594720742": {
+  "lage": {
+   "adresse": "Rosensteingasse 14/22",
+   "lat": 48.21617617,
+   "lon": 16.32571003,
+   "sicherheit": "genau",
+   "begruendung": "HYATT-Grundrisse (data/grundrisse_zeichnen/wh-1129106570/00.jpg und 01.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 22', DG 1 + DG 2, 96,15 m² Wohnfläche, 24,85 m² Terrasse. Der Lageplan zeigt das Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus ADRESSENOGD (Hauptadresse; 'Hau"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-717242388163": {
+  "lage": {
+   "adresse": "Wiedner Gürtel 8/10",
+   "lat": 48.18815402,
+   "lon": 16.37972724,
+   "sicherheit": "genau",
+   "begruendung": "Portaladresse bestätigt: R2R nennt auf beiden Portalen 'Wiedner Gürtel 8' (willhaben-Punkt genau, kein Versatz), dazu 'Wohnungsnummer: 10', 2. OG mit Lift, Baujahr 1909, 'direkt gegenüber dem Erste Campus', Quartier Belvedere 2 Gehminuten. GEBAEUDEINFOOGD führt Wiedner Gürtel 8 als 'Gründerzeit-Dopp"
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1089154991": {
+  "lage": {
+   "adresse": "Wiedner Gürtel 8/10",
+   "lat": 48.18815402,
+   "lon": 16.37972724,
+   "sicherheit": "genau",
+   "begruendung": "Portaladresse bestätigt: R2R nennt auf beiden Portalen 'Wiedner Gürtel 8' (willhaben-Punkt genau, kein Versatz), dazu 'Wohnungsnummer: 10', 2. OG mit Lift, Baujahr 1909, 'direkt gegenüber dem Erste Campus', Quartier Belvedere 2 Gehminuten. GEBAEUDEINFOOGD führt Wiedner Gürtel 8 als 'Gründerzeit-Dopp"
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1858650371": {
+  "lage": {
+   "adresse": "Rechte Bahngasse 30-32",
+   "lat": 48.19986713,
+   "lon": 16.3845703,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Kein Dokument mit Adresse. Das ir.at-Exposé (https://www.ir.at/de/immobilien/expose/id/1600896, PDF, Objektnr. 4728) nennt nur 1030, Baujahr 1912, 2. OG mit Lift, 104 m², 949.000. Laut willhaben liegt das Haus im Umkreis von 255 m um 48.20035/16.385126. Das Fassadenfoto zeigt ein weißes, schlicht ge"
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-949979037": {
+  "lage": {
+   "adresse": "Schönburgstraße 4",
+   "lat": 48.18974589,
+   "lon": 16.36670548,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Im Inserat steht 'Region: Botschaft des Königreichs Belgien' als Lage-Landmarke. Die Botschaft liegt laut austria.diplomatie.belgium.be in der Schönburgstraße 10 (ADRESSENOGD: Schönburgstraße 8-10, 48.18951/16.36699), 236 m vom willhaben-Punkt (Umkreis 259 m). Der Text nennt die Linien 1, 62, Badner"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-762370894806": {
+  "lage": {
+   "adresse": "Schönburgstraße 4",
+   "lat": 48.18974589,
+   "lon": 16.36670548,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Im Inserat steht 'Region: Botschaft des Königreichs Belgien' als Lage-Landmarke. Die Botschaft liegt laut austria.diplomatie.belgium.be in der Schönburgstraße 10 (ADRESSENOGD: Schönburgstraße 8-10, 48.18951/16.36699), 236 m vom willhaben-Punkt (Umkreis 259 m). Der Text nennt die Linien 1, 62, Badner"
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1644510916": {
+  "gleich_wie": "ds-15282618",
+  "datum": "2026-12-01"
+ },
+ "wh-1212303172": {
+  "gleich_wie": "ds-15282618",
+  "datum": "2026-12-01"
+ },
+ "wh-1536769026": {
+  "gleich_wie": "wh-1129106570",
   "datum": "2026-12-01"
  }
 }

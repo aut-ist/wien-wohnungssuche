@@ -9306,5 +9306,91 @@
   "titel": "ZEBEH Brückengasse (Jugendstilhaus, Luftwärmepumpe)",
   "ergebnis": "genau: Brückengasse 8, 1060. Text 'Tolle Lage in der Brückengasse'; Fassadenfoto von wh-1367360923 zeigt Hausnummernschild '8' am neuen Eingang, rechts Nachkriegsbau Nr. 6. weekend.at-Inserat (ZEBEH) ohne Nummer. Unsaniert ('zum selber Sanieren') -> zustand raus.",
   "datum": "2026-11-30"
+ },
+ "wh-1097940423": {
+  "ids": [
+   "wh-1097940423",
+   "is-101934398798",
+   "is-573838580201"
+  ],
+  "titel": "Exklusiver 4-Zimmer-Dachgeschosserstbezug mit Balkon und Terrasse in Hernals",
+  "ergebnis": "Rosensteingasse 14/Top 24 (genau): Hyatt-Grundrisse (data/grundrisse/wh-1097940423/_14.jpg und _15.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 24', DG 1 + DG 2, 132,06 m², Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus kandidaten bzw. ADRESSENOGD (Hauptadress",
+  "datum": "2026-12-01"
+ },
+ "is-023394224055": {
+  "ids": [
+   "is-023394224055",
+   "is-084888422925"
+  ],
+  "titel": "Viel Platz für individuelle Wohnideen - Altbauwohnung mit vier Wohnräumen",
+  "ergebnis": "Lederergasse 13/Top 6 (genau): Gerichtliches Edikt BG Josefstadt 30 E 9/26x (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/ad7c4abc6a0d827ac1258eb90042e41c!OpenDocument): 1080 Wien, Lederergasse 13, Top 6 im 2. OG, 106,99 m², Gründerzeithaus 1877/78, DG-Ausbau 1992-96 - deckt si",
+  "datum": "2026-12-01"
+ },
+ "is-981308429989": {
+  "ids": [
+   "is-981308429989",
+   "is-563494878971"
+  ],
+  "titel": "Historischer Charme trifft großzügiges Wohngefühl - Wohnung mit über 100 m²",
+  "ergebnis": "Lederergasse 13/Top 9 (genau): Gerichtliches Edikt BG Josefstadt 30 E 9/26x (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/196751d6d691a91ac1258eb90042e65d!OpenDocument): 1080 Wien, Lederergasse 13, Top 9 im 3. OG, 102,96 m², Durchgangsküche, 2 Zimmer + 2 Kabinette - deckt sich ",
+  "datum": "2026-12-01"
+ },
+ "is-838173790473": {
+  "ids": [
+   "is-838173790473",
+   "is-870625706927",
+   "is-216345103673",
+   "is-456242815947",
+   "is-771490002277"
+  ],
+  "titel": "Wohnen im historischen Altbau – 92 m² mit vielseitiger Raumaufteilung",
+  "ergebnis": "Pramergasse 12/Top 11 (genau): Gerichtliches Edikt BG Josefstadt 22 E 57/25w (edikte.justiz.gv.at/edikte/ex/exedi3.nsf/alldoc/421577b6f4257cd7c1258e920032fceb!OpenDocument): 1090 Wien, Pramergasse 12 ident Müllnergasse 27 (Eckhaus, Bj. 1887), Top 11 im Mezzanin, 92,25 m², Vorraum,",
+  "datum": "2026-12-01"
+ },
+ "ds-15282618": {
+  "ids": [
+   "ds-15282618",
+   "ds-15289995",
+   "ds-15288921"
+  ],
+  "titel": "Altbaucharme trifft modernen Wohnkomfort - großzügige 99 m², 3,20 m Raumhöhe, elegante Flügeltüren & viel Platz für die Familie -inkl. LIFT!",
+  "ergebnis": "Wassergasse 34/6 (genau): WINEGG-Grundriss (data/grundrisse/ds-15282618/ds-15282618_58.jpg, auch grundrisse_zeichnen/01.jpg) nennt im Schriftfeld 'Wassergasse 34, 1030 Wien, TOP 6, 1. Obergeschoss, 3 Zimmer, 98,66 m²'. Der Omerovic-Bestandsplan (grundrisse_zeichnen/ds-15282618/00.jpg) zeigt dieselben Räume (27,71/26,44/14,72",
+  "datum": "2026-12-01"
+ },
+ "wh-1129106570": {
+  "ids": [
+   "wh-1129106570",
+   "is-597145663935",
+   "is-864594720742"
+  ],
+  "titel": "",
+  "ergebnis": "Rosensteingasse 14/22 (genau): HYATT-Grundrisse (data/grundrisse_zeichnen/wh-1129106570/00.jpg und 01.jpg) nennen im Schriftfeld 'Rosensteingasse 14, 1170 Wien, Top 22', DG 1 + DG 2, 96,15 m² Wohnfläche, 24,85 m² Terrasse. Der Lageplan zeigt das Eckhaus Rosensteingasse/Mayssengasse. Koordinaten aus ADRESSENOGD (Hauptadresse; 'Hau",
+  "datum": "2026-12-01"
+ },
+ "is-717242388163": {
+  "ids": [
+   "is-717242388163",
+   "wh-1089154991"
+  ],
+  "titel": "3 Zimmer mit Potenzial für 4 – Raum für Ihre Wohnideen nahe Belvedere und Erste Campus!",
+  "ergebnis": "Wiedner Gürtel 8/10 (genau): Portaladresse bestätigt: R2R nennt auf beiden Portalen 'Wiedner Gürtel 8' (willhaben-Punkt genau, kein Versatz), dazu 'Wohnungsnummer: 10', 2. OG mit Lift, Baujahr 1909, 'direkt gegenüber dem Erste Campus', Quartier Belvedere 2 Gehminuten. GEBAEUDEINFOOGD führt Wiedner Gürtel 8 als 'Gründerzeit-Dopp",
+  "datum": "2026-12-01"
+ },
+ "wh-1858650371": {
+  "ids": [
+   "wh-1858650371"
+  ],
+  "titel": "+++ Exklusive 4,5-Zimmer-Altbauwohnung im Botschaftsviertel I U3/U4 I 105m2 +++",
+  "ergebnis": "Rechte Bahngasse 30-32 (ungefaehr): Kein Dokument mit Adresse. Das ir.at-Exposé (https://www.ir.at/de/immobilien/expose/id/1600896, PDF, Objektnr. 4728) nennt nur 1030, Baujahr 1912, 2. OG mit Lift, 104 m², 949.000. Laut willhaben liegt das Haus im Umkreis von 255 m um 48.20035/16.385126. Das Fassadenfoto zeigt ein weißes, schlicht ge",
+  "datum": "2026-12-01"
+ },
+ "wh-949979037": {
+  "ids": [
+   "wh-949979037",
+   "is-762370894806"
+  ],
+  "titel": "Altbaucharme mit Kamin, Balkon und besonderem Wohngefühl!",
+  "ergebnis": "Schönburgstraße 4 (ungefaehr): Im Inserat steht 'Region: Botschaft des Königreichs Belgien' als Lage-Landmarke. Die Botschaft liegt laut austria.diplomatie.belgium.be in der Schönburgstraße 10 (ADRESSENOGD: Schönburgstraße 8-10, 48.18951/16.36699), 236 m vom willhaben-Punkt (Umkreis 259 m). Der Text nennt die Linien 1, 62, Badner",
+  "datum": "2026-12-01"
  }
 }
