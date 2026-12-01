@@ -33523,10 +33523,14 @@
    "lon": 16.349079,
    "begruendung": "Inseratsfotos gegen Orthofoto Stadt Wien (bmaporthofoto30cm) und Gebäudedaten: graues Dach mit Oberlichtern, Terrasse + Rasen im Süden = Grinzinger Straße 34; Foto vom Ostbalkon zeigt gelbe Villa mit rotem Walmdach = Nachbarhaus 36-38 (östlich), Gartenfoto zeigt links das Giebelhaus 32 (westlich); 38A Bretschneidergasse ca. 90 m, Maklerpunkt (bis 256 m versetzt) 65 m"
   },
-  "datum": "2026-11-24",
+  "datum": "2026-12-01",
   "guertel": {
    "ok": true,
    "begruendung": "Saad 2026-11-24: Ausnahme, Grinzinger Straße 34 (Haus im Haus) trotz 22 min zum Gürtel wieder auf die Karte"
+  },
+  "heizung": {
+   "ergebnis": "unklar",
+   "begruendung": "\"Etagenheizung\", \"Therme erneuert 2025\" (ImmoScout zusätzlich \"Ofenheizung\"); Energieträger nicht genannt, Therme spricht für Gas – erfragen"
   }
  },
  "wh-1786388094": {
@@ -35603,8 +35607,8 @@
   "datum": "2026-11-30"
  },
  "wh-1026015063": {
-  "gleich_wie": "wh-2134667798",
-  "datum": "2026-11-30"
+  "gleich_wie": "wh-1209376271",
+  "datum": "2026-12-01"
  },
  "fm-5795182": {
   "lage": {
@@ -35623,5 +35627,12 @@
    "vorrang": true
   },
   "datum": "2026-11-30"
+ },
+ "fm-5796532": {
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"in Teilbereichen Modernisierungsbedarf\": Parkett aufarbeiten, Maler, Innentüren und Heizkörper erneuern, \"Modernisierung der Sanitärräume\", Elektro anpassen"
+  },
+  "datum": "2026-12-01"
  }
 }
