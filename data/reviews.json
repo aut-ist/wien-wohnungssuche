@@ -35633,7 +35633,14 @@
    "ergebnis": "raus",
    "begruendung": "\"in Teilbereichen Modernisierungsbedarf\": Parkett aufarbeiten, Maler, Innentüren und Heizkörper erneuern, \"Modernisierung der Sanitärräume\", Elektro anpassen"
   },
-  "datum": "2026-12-01"
+  "datum": "2026-12-01",
+  "lage": {
+   "adresse": "Salierigasse 4",
+   "lat": 48.228782,
+   "lon": 16.326835,
+   "sicherheit": "ungefaehr",
+   "begruendung": "ImmoScout-Lagezeile: 'GERSTHOFER PLATZ / CZARTORYSKIGASSE'; Makler-Seite novel-real.at/de/objekt/17435342: Karte fuzzy Radius 252 m um 48.23074738,16.3268316. Text: kleine renovierte Wohnhausanlage mit Lift, Garagenebene + Hochparterre + 1. OG (ganze Etage, 130 m²), Baujahr 1968, nahe Gersthofer Pla"
+  }
  },
  "wh-1097940423": {
   "lage": {
@@ -35915,6 +35922,120 @@
  },
  "wh-1536769026": {
   "gleich_wie": "wh-1129106570",
+  "datum": "2026-12-01"
+ },
+ "wh-846310763": {
+  "lage": {
+   "adresse": "Schopenhauerstraße 56/15",
+   "lat": 48.224558,
+   "lon": 16.339887,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss-Schriftfeld (data/grundrisse/wh-846310763/wh-846310763_15.jpg): 'WOHNHAUS Schopenhauer Straße 56, 1180 Wien, Tür 15, 1. DG – 2. DG, Wohnfläche ca. 89,93 m²' = exakt die Inseratsfläche. Koordinaten aus ADRESSENOGD (Schopenhauerstraße 56, 1180). Haus liegt ~200 m vom versetzten Portalpunkt, "
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1631750546": {
+  "lage": {
+   "adresse": "Schopenhauerstraße 56/15",
+   "lat": 48.224558,
+   "lon": 16.339887,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss-Schriftfeld (data/grundrisse/wh-846310763/wh-846310763_15.jpg): 'WOHNHAUS Schopenhauer Straße 56, 1180 Wien, Tür 15, 1. DG – 2. DG, Wohnfläche ca. 89,93 m²' = exakt die Inseratsfläche. Koordinaten aus ADRESSENOGD (Schopenhauerstraße 56, 1180). Haus liegt ~200 m vom versetzten Portalpunkt, "
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1230385823": {
+  "lage": {
+   "adresse": "Heiligenstädter Straße 189-191",
+   "lat": 48.259223,
+   "lon": 16.367079,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: 'begehrte Lage der Heiligenstädter Straße', Bahnhof Nußdorf/Straßenbahn unmittelbar; Baujahr 2009, 4. Liftstock (DG mit Dachflächenfenstern), West-Balkon in ruhigen begrünten Innenhof. Im Radius (267 m um 48.261105,16.36699) liegen auf der Westseite (ungerade Nr., Hof nach Westen) nur 189-191,"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-180534566931": {
+  "lage": {
+   "adresse": "Heiligenstädter Straße 189-191",
+   "lat": 48.259223,
+   "lon": 16.367079,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: 'begehrte Lage der Heiligenstädter Straße', Bahnhof Nußdorf/Straßenbahn unmittelbar; Baujahr 2009, 4. Liftstock (DG mit Dachflächenfenstern), West-Balkon in ruhigen begrünten Innenhof. Im Radius (267 m um 48.261105,16.36699) liegen auf der Westseite (ungerade Nr., Hof nach Westen) nur 189-191,"
+  },
+  "datum": "2026-12-01"
+ },
+ "is-721490236945": {
+  "lage": {
+   "adresse": "Salierigasse 4",
+   "lat": 48.228782,
+   "lon": 16.326835,
+   "sicherheit": "ungefaehr",
+   "begruendung": "ImmoScout-Lagezeile: 'GERSTHOFER PLATZ / CZARTORYSKIGASSE'; Makler-Seite novel-real.at/de/objekt/17435342: Karte fuzzy Radius 252 m um 48.23074738,16.3268316. Text: kleine renovierte Wohnhausanlage mit Lift, Garagenebene + Hochparterre + 1. OG (ganze Etage, 130 m²), Baujahr 1968, nahe Gersthofer Pla"
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1967910409": {
+  "lage": {
+   "adresse": "Lackierergasse 8",
+   "lat": 48.218518,
+   "lon": 16.35728,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Lagetext: 'Die Wohnung in der Lackierergasse im 9. Bezirk', Einbahnstraße, Hotel Palais Chotek (Währinger Straße 28) ca. 1 Gehminute. Südbalkon in den Innenhof -> Südseite der Gasse (gerade Nr. 2-10, Hof nach Süden). Haus mit nur 7 Parteien, Lift, Garage im EG (Duplexparker, Foto), Sauna im Keller, "
+  },
+  "datum": "2026-12-01"
+ },
+ "fm-5796215": {
+  "lage": {
+   "adresse": "Lackierergasse 8",
+   "lat": 48.218518,
+   "lon": 16.35728,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Lagetext: 'Die Wohnung in der Lackierergasse im 9. Bezirk', Einbahnstraße, Hotel Palais Chotek (Währinger Straße 28) ca. 1 Gehminute. Südbalkon in den Innenhof -> Südseite der Gasse (gerade Nr. 2-10, Hof nach Süden). Haus mit nur 7 Parteien, Lift, Garage im EG (Duplexparker, Foto), Sauna im Keller, "
+  },
+  "datum": "2026-12-01"
+ },
+ "is-290349584480": {
+  "lage": {
+   "adresse": "Lackierergasse 8",
+   "lat": 48.218518,
+   "lon": 16.35728,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Lagetext: 'Die Wohnung in der Lackierergasse im 9. Bezirk', Einbahnstraße, Hotel Palais Chotek (Währinger Straße 28) ca. 1 Gehminute. Südbalkon in den Innenhof -> Südseite der Gasse (gerade Nr. 2-10, Hof nach Süden). Haus mit nur 7 Parteien, Lift, Garage im EG (Duplexparker, Foto), Sauna im Keller, "
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-1291978829": {
+  "lage": {
+   "adresse": "Alliiertenstraße 13/7",
+   "lat": 48.226943,
+   "lon": 16.387827,
+   "sicherheit": "genau",
+   "begruendung": "Inseratstext: '2. Liftstock eines generalsanierten, barrierefreien Altbaus in der Alliiertenstraße', Projektname 'ALLIÉ 13' = Alliiertenstraße 13; Grundriss (data/grundrisse/wh-1291978829/wh-1291978829_22.jpg) zeigt 'Tür 7', FOK +7,53 (2. Stock), Logo LEVION. Koordinaten aus kandidaten/ADRESSENOGD ("
+  },
+  "datum": "2026-12-01"
+ },
+ "is-745241734760": {
+  "lage": {
+   "adresse": "Alliiertenstraße 13/7",
+   "lat": 48.226943,
+   "lon": 16.387827,
+   "sicherheit": "genau",
+   "begruendung": "Inseratstext: '2. Liftstock eines generalsanierten, barrierefreien Altbaus in der Alliiertenstraße', Projektname 'ALLIÉ 13' = Alliiertenstraße 13; Grundriss (data/grundrisse/wh-1291978829/wh-1291978829_22.jpg) zeigt 'Tür 7', FOK +7,53 (2. Stock), Logo LEVION. Koordinaten aus kandidaten/ADRESSENOGD ("
+  },
+  "datum": "2026-12-01"
+ },
+ "is-302537375576": {
+  "lage": {
+   "adresse": "Alliiertenstraße 13/7",
+   "lat": 48.226943,
+   "lon": 16.387827,
+   "sicherheit": "genau",
+   "begruendung": "Inseratstext: '2. Liftstock eines generalsanierten, barrierefreien Altbaus in der Alliiertenstraße', Projektname 'ALLIÉ 13' = Alliiertenstraße 13; Grundriss (data/grundrisse/wh-1291978829/wh-1291978829_22.jpg) zeigt 'Tür 7', FOK +7,53 (2. Stock), Logo LEVION. Koordinaten aus kandidaten/ADRESSENOGD ("
+  },
+  "datum": "2026-12-01"
+ },
+ "wh-2039862835": {
+  "gleich_wie": "wh-1291978829",
   "datum": "2026-12-01"
  }
 }

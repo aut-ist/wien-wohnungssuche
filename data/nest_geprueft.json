@@ -9392,5 +9392,52 @@
   "titel": "Altbaucharme mit Kamin, Balkon und besonderem Wohngefühl!",
   "ergebnis": "Schönburgstraße 4 (ungefaehr): Im Inserat steht 'Region: Botschaft des Königreichs Belgien' als Lage-Landmarke. Die Botschaft liegt laut austria.diplomatie.belgium.be in der Schönburgstraße 10 (ADRESSENOGD: Schönburgstraße 8-10, 48.18951/16.36699), 236 m vom willhaben-Punkt (Umkreis 259 m). Der Text nennt die Linien 1, 62, Badner",
   "datum": "2026-12-01"
+ },
+ "wh-846310763": {
+  "ids": [
+   "wh-846310763",
+   "wh-1631750546"
+  ],
+  "titel": "Helle DG Wohnung mit privater Dachterrasse im Herzen von Währing (Nähe Kutschkermarkt)",
+  "ergebnis": "Schopenhauerstraße 56/15 (genau): Grundriss-Schriftfeld (data/grundrisse/wh-846310763/wh-846310763_15.jpg): 'WOHNHAUS Schopenhauer Straße 56, 1180 Wien, Tür 15, 1. DG – 2. DG, Wohnfläche ca. 89,93 m²' = exakt die Inseratsfläche. Koordinaten aus ADRESSENOGD (Schopenhauerstraße 56, 1180). Haus liegt ~200 m vom versetzten Portalpunkt, ",
+  "datum": "2026-12-01"
+ },
+ "wh-1230385823": {
+  "ids": [
+   "wh-1230385823",
+   "is-180534566931"
+  ],
+  "titel": "3-Zimmer-Wohnung zum Wohlfühlen mit West-Außenfläche inklusive Küche - Ruhe, Grünblick und perfekte Anbindung - Garage",
+  "ergebnis": "Heiligenstädter Straße 189-191 (ungefaehr): Text: 'begehrte Lage der Heiligenstädter Straße', Bahnhof Nußdorf/Straßenbahn unmittelbar; Baujahr 2009, 4. Liftstock (DG mit Dachflächenfenstern), West-Balkon in ruhigen begrünten Innenhof. Im Radius (267 m um 48.261105,16.36699) liegen auf der Westseite (ungerade Nr., Hof nach Westen) nur 189-191,",
+  "datum": "2026-12-01"
+ },
+ "fm-5796532": {
+  "ids": [
+   "fm-5796532",
+   "is-721490236945"
+  ],
+  "titel": "",
+  "ergebnis": "Salierigasse 4 (ungefaehr): ImmoScout-Lagezeile: 'GERSTHOFER PLATZ / CZARTORYSKIGASSE'; Makler-Seite novel-real.at/de/objekt/17435342: Karte fuzzy Radius 252 m um 48.23074738,16.3268316. Text: kleine renovierte Wohnhausanlage mit Lift, Garagenebene + Hochparterre + 1. OG (ganze Etage, 130 m²), Baujahr 1968, nahe Gersthofer Pla",
+  "datum": "2026-12-01"
+ },
+ "wh-1967910409": {
+  "ids": [
+   "wh-1967910409",
+   "fm-5796215",
+   "is-290349584480"
+  ],
+  "titel": "Klimatisierte 3-Zimmer-Eigentumswohnung mit Innenhof-Südbalkon, Sauna & EG-Garagen-Stellplatz im 9. Bezirk",
+  "ergebnis": "Lackierergasse 8 (ungefaehr): Lagetext: 'Die Wohnung in der Lackierergasse im 9. Bezirk', Einbahnstraße, Hotel Palais Chotek (Währinger Straße 28) ca. 1 Gehminute. Südbalkon in den Innenhof -> Südseite der Gasse (gerade Nr. 2-10, Hof nach Süden). Haus mit nur 7 Parteien, Lift, Garage im EG (Duplexparker, Foto), Sauna im Keller, ",
+  "datum": "2026-12-01"
+ },
+ "wh-1291978829": {
+  "ids": [
+   "wh-1291978829",
+   "is-745241734760",
+   "is-302537375576"
+  ],
+  "titel": "*** ALLIÉ 13 - Viennese Living / Exklusiver Erstbezug in Bestlage - stilvolles Wohnen im Herzen des 2. Bezirks ***",
+  "ergebnis": "Alliiertenstraße 13/7 (genau): Inseratstext: '2. Liftstock eines generalsanierten, barrierefreien Altbaus in der Alliiertenstraße', Projektname 'ALLIÉ 13' = Alliiertenstraße 13; Grundriss (data/grundrisse/wh-1291978829/wh-1291978829_22.jpg) zeigt 'Tür 7', FOK +7,53 (2. Stock), Logo LEVION. Koordinaten aus kandidaten/ADRESSENOGD (",
+  "datum": "2026-12-01"
  }
 }
