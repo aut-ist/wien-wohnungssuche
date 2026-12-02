@@ -3029,5 +3029,63 @@
  "friedrichstraße, 1010 wien": [
   48.200574,
   16.366533
+ ],
+ "werfelstraße, 1170 wien": [
+  48.234588,
+  16.297543
+ ],
+ "werfelstraße/1.03, 1170 wien": [
+  48.234588,
+  16.297543
+ ],
+ "werfelstraße/1.02, 1170 wien": [
+  48.234588,
+  16.297543
+ ],
+ "werfelstraße/1.08, 1170 wien": [
+  48.234588,
+  16.297543
+ ],
+ "paulinengasse, 1180 wien": [
+  48.228002,
+  16.331804
+ ],
+ "große pfarrgasse 7/6, 1020 wien": [
+  48.218745,
+  16.378367
+ ],
+ "/14a, 1030 wien": [
+  48.193738,
+  16.317303
+ ],
+ "/18a, 1030 wien": [
+  48.195162,
+  16.407518
+ ],
+ "/19, 1030 wien": [
+  48.182401,
+  16.388061
+ ],
+ "kardinal nagl platz, 1030 wien": [
+  48.197596,
+  16.399858
+ ],
+ "wiedner gürtel 30-32/16a, 1040 wien": null,
+ "wiedner gürtel 30-32, 1040 wien": [
+  48.187087,
+  16.375829
+ ],
+ "siebenbrunnengasse 44/2.2, 1050 wien": [
+  48.184696,
+  16.352664
+ ],
+ "siebenbrunnengasse 44/2.13, 1050 wien": null,
+ "ausstellungsstraße 37, 1020 wien": [
+  48.218304,
+  16.40303
+ ],
+ "pfarrgasse 7, 1020 wien": [
+  48.219977,
+  16.377304
  ]
 }

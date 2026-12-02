@@ -41610,5 +41610,901 @@
    744,
    930
   ]
+ },
+ "48.20521,16.38978": {
+  "Rasumofskygasse": [
+   306,
+   382
+  ],
+  "Radetzkyplatz": [
+   562,
+   702
+  ],
+  "Löwengasse": [
+   402,
+   502
+  ],
+  "Barichgasse": [
+   752,
+   940
+  ],
+  "Rochusgasse": [
+   296,
+   370
+  ],
+  "Sechskrügelgasse": [
+   363,
+   454
+  ],
+  "Stadtpark": [
+   854,
+   1068
+  ],
+  "Hintzerstraße": [
+   496,
+   620
+  ],
+  "Weihburggasse": [
+   930,
+   1158
+  ],
+  "Weyrgasse": [
+   124,
+   154
+  ],
+  "Wittelsbachstraße": [
+   583,
+   729
+  ],
+  "Ziehrerplatz": [
+   695,
+   870
+  ],
+  "Hainburger Straße": [
+   819,
+   1024
+  ],
+  "Stubenbastei": [
+   806,
+   1003
+  ],
+  "Stubentor": [
+   699,
+   869
+  ],
+  "Stubentor U": [
+   637,
+   792
+  ],
+  "Geusaugasse": [
+   470,
+   587
+  ],
+  "Am Modenapark": [
+   916,
+   1145
+  ],
+  "Hetzgasse": [
+   424,
+   529
+  ],
+  "Hintere Zollamtsstraße": [
+   714,
+   893
+  ],
+  "Josef-Gall-Gasse": [
+   858,
+   1073
+  ],
+  "Julius-Raab-Platz": [
+   810,
+   1013
+  ],
+  "Kurzbauergasse": [
+   1076,
+   1346
+  ],
+  "Mitte-Landstraße": [
+   326,
+   407
+  ],
+  "Apostelgasse": [
+   760,
+   950
+  ],
+  "Marxergasse": [
+   380,
+   475
+  ],
+  "Ungargasse/Neulinggasse": [
+   634,
+   792
+  ]
+ },
+ "48.19393,16.36150": {
+  "Pilgramgasse": [
+   563,
+   704
+  ],
+  "Bacherplatz": [
+   647,
+   809
+  ],
+  "Preßgasse": [
+   154,
+   192
+  ],
+  "Rainergasse": [
+   636,
+   794
+  ],
+  "Reinprechtsdorfer Brücke": [
+   803,
+   1004
+  ],
+  "Resselgasse": [
+   680,
+   849
+  ],
+  "Schleifmühlgasse": [
+   398,
+   498
+  ],
+  "Belvederegasse": [
+   860,
+   1074
+  ],
+  "Siebenbrunnengasse": [
+   782,
+   978
+  ],
+  "Taubstummengasse": [
+   696,
+   870
+  ],
+  "Bezirksamt Margareten": [
+   584,
+   731
+  ],
+  "Ziegelofengasse": [
+   113,
+   142
+  ],
+  "Bärenmühldurchgang": [
+   642,
+   803
+  ],
+  "Köstlergasse": [
+   577,
+   722
+  ],
+  "Esterházygasse": [
+   774,
+   967
+  ],
+  "Getreidemarkt": [
+   846,
+   1056
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   135,
+   168
+  ],
+  "Neubaugasse": [
+   889,
+   1111
+  ],
+  "Johann-Strauß-Gasse": [
+   414,
+   518
+  ],
+  "Haus des Meeres": [
+   662,
+   828
+  ],
+  "Kettenbrückengasse": [
+   383,
+   479
+  ],
+  "Leibenfrostgasse": [
+   429,
+   537
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   395,
+   494
+  ],
+  "Margaretenplatz": [
+   364,
+   455
+  ],
+  "Mayerhofgasse": [
+   487,
+   610
+  ],
+  "Paulanergasse": [
+   426,
+   533
+  ]
+ },
+ "48.24853,16.31767": {
+  "Neustift, Agnesgasse": [
+   802,
+   1002
+  ],
+  "Pötzleinsdorfer Friedhof": [
+   1260,
+   1575
+  ],
+  "Bellevuestraße": [
+   824,
+   1030
+  ],
+  "Sievering": [
+   1041,
+   1300
+  ],
+  "Strehlgasse": [
+   627,
+   784
+  ],
+  "Ährengrubenweg": [
+   890,
+   1112
+  ],
+  "Fröschelgasse": [
+   741,
+   926
+  ],
+  "Glanzing": [
+   660,
+   913
+  ],
+  "Kammerergasse": [
+   800,
+   1091
+  ],
+  "Karthäuserstraße": [
+   641,
+   801
+  ],
+  "Kleingartenverein Hackenberg": [
+   492,
+   615
+  ]
+ },
+ "48.21800,16.38542": {
+  "Praterstern": [
+   436,
+   545
+  ],
+  "Nestroyplatz U/Praterstr.": [
+   248,
+   310
+  ],
+  "Radetzkyplatz": [
+   933,
+   1163
+  ],
+  "Rueppgasse": [
+   318,
+   397
+  ],
+  "Schwedenplatz": [
+   931,
+   1203
+  ],
+  "Tandelmarktgasse": [
+   588,
+   736
+  ],
+  "Vivariumstraße": [
+   832,
+   1025
+  ],
+  "Malzgasse": [
+   576,
+   721
+  ],
+  "Johannes-von-Gott-Platz": [
+   349,
+   437
+  ],
+  "Joseph-Roth-Gasse": [
+   806,
+   992
+  ],
+  "Kleine Stadtgutgasse": [
+   318,
+   397
+  ],
+  "Volkertplatz": [
+   575,
+   719
+  ],
+  "Taborstraße": [
+   271,
+   338
+  ],
+  "Hollandstraße": [
+   803,
+   1003
+  ],
+  "Franzensbrücke": [
+   727,
+   909
+  ],
+  "Glockengasse": [
+   282,
+   352
+  ],
+  "Gredlerstraße": [
+   667,
+   833
+  ],
+  "Heinestraße": [
+   525,
+   656
+  ],
+  "Am Tabor": [
+   872,
+   1091
+  ],
+  "Hintere Zollamtsstraße": [
+   1013,
+   1265
+  ],
+  "Julius-Raab-Platz": [
+   816,
+   1020
+  ],
+  "Karmeliterplatz": [
+   469,
+   586
+  ],
+  "Leopoldsgasse": [
+   611,
+   764
+  ],
+  "Marienbrücke": [
+   806,
+   1008
+  ],
+  "Mühlfeldgasse": [
+   444,
+   548
+  ],
+  "Nestroyplatz": [
+   366,
+   457
+  ],
+  "Nordbahnstraße": [
+   612,
+   762
+  ],
+  "Obere Augartenstraße": [
+   738,
+   923
+  ]
+ },
+ "48.20128,16.39729": {
+  "Rasumofskygasse": [
+   499,
+   624
+  ],
+  "Rabengasse": [
+   638,
+   798
+  ],
+  "Löwengasse": [
+   519,
+   648
+  ],
+  "Barichgasse": [
+   416,
+   520
+  ],
+  "Rochusgasse": [
+   349,
+   437
+  ],
+  "Sechskrügelgasse": [
+   736,
+   920
+  ],
+  "Hintzerstraße": [
+   406,
+   507
+  ],
+  "Weyrgasse": [
+   602,
+   752
+  ],
+  "Wittelsbachstraße": [
+   671,
+   836
+  ],
+  "Ziehrerplatz": [
+   463,
+   579
+  ],
+  "Hainburger Straße": [
+   232,
+   290
+  ],
+  "Eslarngasse": [
+   457,
+   572
+  ],
+  "Klinik Landstraße": [
+   726,
+   908
+  ],
+  "Friedensgasse": [
+   562,
+   702
+  ],
+  "Geusaugasse": [
+   373,
+   466
+  ],
+  "Hetzgasse": [
+   790,
+   986
+  ],
+  "Josef-Gall-Gasse": [
+   901,
+   1124
+  ],
+  "Kardinal-Nagl-Platz": [
+   437,
+   544
+  ],
+  "Apostelgasse": [
+   106,
+   133
+  ],
+  "Lechnerstraße": [
+   621,
+   777
+  ],
+  "Lukschgasse": [
+   721,
+   901
+  ],
+  "Ungargasse/Neulinggasse": [
+   700,
+   875
+  ]
+ },
+ "48.19949,16.38742": {
+  "Rasumofskygasse": [
+   747,
+   935
+  ],
+  "Rennweg": [
+   368,
+   457
+  ],
+  "Barichgasse": [
+   564,
+   702
+  ],
+  "Rochusgasse": [
+   410,
+   513
+  ],
+  "Sechskrügelgasse": [
+   200,
+   250
+  ],
+  "Stadtpark": [
+   823,
+   1026
+  ],
+  "Unteres Belvedere": [
+   627,
+   781
+  ],
+  "Hintzerstraße": [
+   493,
+   614
+  ],
+  "Weihburggasse": [
+   957,
+   1194
+  ],
+  "Weyrgasse": [
+   515,
+   644
+  ],
+  "Ziehrerplatz": [
+   296,
+   367
+  ],
+  "Hainburger Straße": [
+   731,
+   912
+  ],
+  "Am Heumarkt": [
+   704,
+   878
+  ],
+  "Akademietheater": [
+   707,
+   880
+  ],
+  "Eslarngasse": [
+   676,
+   842
+  ],
+  "Klinik Landstraße": [
+   485,
+   603
+  ],
+  "Geusaugasse": [
+   675,
+   844
+  ],
+  "Am Modenapark": [
+   314,
+   390
+  ],
+  "Kleistgasse": [
+   721,
+   898
+  ],
+  "Mitte-Landstraße": [
+   659,
+   823
+  ],
+  "Apostelgasse": [
+   804,
+   1002
+  ],
+  "Lisztstraße": [
+   579,
+   721
+  ],
+  "Marxergasse": [
+   816,
+   1020
+  ],
+  "Ungargasse/Neulinggasse": [
+   57,
+   69
+  ]
+ },
+ "48.19380,16.41292": {
+  "Viehmarktgasse": [
+   992,
+   1240
+  ],
+  "Baumgasse": [
+   726,
+   905
+  ],
+  "Schlachthausgasse": [
+   460,
+   573
+  ],
+  "Stadionbrücke": [
+   433,
+   539
+  ],
+  "Barthgasse": [
+   539,
+   671
+  ],
+  "Hermine-Jursa-Gasse": [
+   559,
+   696
+  ],
+  "Maria-Jacobi-Gasse": [
+   809,
+   1009
+  ],
+  "Rustenschacherallee": [
+   815,
+   1016
+  ],
+  "Wasserwiese": [
+   578,
+   719
+  ],
+  "Wällischgasse": [
+   464,
+   580
+  ],
+  "Erdberg": [
+   271,
+   339
+  ],
+  "Kardinal-Nagl-Platz": [
+   910,
+   1138
+  ],
+  "Lechnerstraße": [
+   647,
+   807
+  ],
+  "Ludwig-Koeßler-Platz": [
+   327,
+   408
+  ],
+  "Modecenterstraße": [
+   648,
+   810
+  ]
+ },
+ "48.20367,16.39409": {
+  "Rasumofskygasse": [
+   199,
+   249
+  ],
+  "Radetzkyplatz": [
+   732,
+   915
+  ],
+  "Löwengasse": [
+   275,
+   344
+  ],
+  "Barichgasse": [
+   588,
+   736
+  ],
+  "Rochusgasse": [
+   188,
+   234
+  ],
+  "Sechskrügelgasse": [
+   524,
+   656
+  ],
+  "Hintzerstraße": [
+   332,
+   415
+  ],
+  "Weyrgasse": [
+   412,
+   516
+  ],
+  "Wittelsbachstraße": [
+   383,
+   476
+  ],
+  "Ziehrerplatz": [
+   534,
+   667
+  ],
+  "Hainburger Straße": [
+   579,
+   724
+  ],
+  "Eslarngasse": [
+   726,
+   908
+  ],
+  "Klinik Landstraße": [
+   880,
+   1100
+  ],
+  "Friedensgasse": [
+   714,
+   890
+  ],
+  "Geusaugasse": [
+   55,
+   68
+  ],
+  "Hetzgasse": [
+   490,
+   611
+  ],
+  "Josef-Gall-Gasse": [
+   658,
+   820
+  ],
+  "Kardinal-Nagl-Platz": [
+   786,
+   982
+  ],
+  "Kurzbauergasse": [
+   876,
+   1093
+  ],
+  "Mitte-Landstraße": [
+   673,
+   842
+  ],
+  "Apostelgasse": [
+   454,
+   568
+  ],
+  "Lukschgasse": [
+   875,
+   1093
+  ],
+  "Marxergasse": [
+   720,
+   900
+  ],
+  "Ungargasse/Neulinggasse": [
+   695,
+   869
+  ]
+ },
+ "48.20475,16.39698": {
+  "Rasumofskygasse": [
+   248,
+   309
+  ],
+  "Radetzkyplatz": [
+   719,
+   899
+  ],
+  "Löwengasse": [
+   169,
+   211
+  ],
+  "Barichgasse": [
+   694,
+   867
+  ],
+  "Rochusgasse": [
+   520,
+   650
+  ],
+  "Sechskrügelgasse": [
+   849,
+   1062
+  ],
+  "Hintzerstraße": [
+   677,
+   847
+  ],
+  "Weyrgasse": [
+   713,
+   891
+  ],
+  "Wittelsbachstraße": [
+   225,
+   278
+  ],
+  "Ziehrerplatz": [
+   722,
+   902
+  ],
+  "Hainburger Straße": [
+   638,
+   797
+  ],
+  "Eslarngasse": [
+   835,
+   1044
+  ],
+  "Friedensgasse": [
+   556,
+   692
+  ],
+  "Geusaugasse": [
+   308,
+   386
+  ],
+  "Prater, Hauptallee": [
+   879,
+   1096
+  ],
+  "Hetzgasse": [
+   472,
+   590
+  ],
+  "Josef-Gall-Gasse": [
+   500,
+   622
+  ],
+  "Kardinal-Nagl-Platz": [
+   799,
+   999
+  ],
+  "Kurzbauergasse": [
+   718,
+   895
+  ],
+  "Mitte-Landstraße": [
+   882,
+   1099
+  ],
+  "Apostelgasse": [
+   513,
+   641
+  ],
+  "Lukschgasse": [
+   688,
+   860
+  ],
+  "Marxergasse": [
+   758,
+   945
+  ]
+ },
+ "48.21542,16.33269": {
+  "Rosensteingasse": [
+   627,
+   784
+  ],
+  "Yppengasse": [
+   215,
+   269
+  ],
+  "Thaliastraße": [
+   878,
+   1099
+  ],
+  "Feßtgasse": [
+   826,
+   1033
+  ],
+  "Blindengasse": [
+   774,
+   968
+  ],
+  "Blumengasse": [
+   673,
+   841
+  ],
+  "Lerchenfelder Straße": [
+   889,
+   1112
+  ],
+  "Brunnengasse": [
+   677,
+   844
+  ],
+  "Brunnenmarkt": [
+   498,
+   623
+  ],
+  "Alser Straße": [
+   712,
+   890
+  ],
+  "Elterleinplatz": [
+   338,
+   422
+  ],
+  "Haberlgasse": [
+   425,
+   529
+  ],
+  "Hernalser Gürtel": [
+   519,
+   648
+  ],
+  "Johann-Nepomuk-Berger-Platz": [
+   541,
+   676
+  ],
+  "Josefstädter Straße": [
+   617,
+   771
+  ],
+  "Thaliastraße/Haberlgasse": [
+   612,
+   760
+  ],
+  "Mayssengasse": [
+   549,
+   686
+  ],
+  "Frauengasse": [
+   317,
+   396
+  ],
+  "Palffygasse": [
+   386,
+   480
+  ]
  }
 }

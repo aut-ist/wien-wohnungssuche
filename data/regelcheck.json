@@ -1,4 +1,113 @@
 {
- "datum": "2026-12-01",
- "ohne_haus": []
+ "datum": "2026-12-02",
+ "ohne_haus": [
+  {
+   "id": "is-490380833868",
+   "titel": "NATÜRLICH DRAUSSEN - VILLAGE IM DRITTEN",
+   "adresse": null,
+   "erstmals": "2026-11-05",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2031389162",
+   "titel": "LAGE, LAGE, LAGE: HOCHWERTIG SANIERTE 3-ZIMMER-EIGENTUMSWOHNUNG MIT BALKION",
+   "adresse": "Margaretenstraße 56/11",
+   "erstmals": "2026-11-15",
+   "probleme": [
+    "kein Grundriss",
+    "vermutlich weggeworfen: gleich wie wh-1872457053 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1269617385",
+   "titel": "PROVISIONSFREI - Lichtdurchflutete stilvolle Altbauwohnung mit großzügigem Rauma",
+   "adresse": "Ungargasse",
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2006020853",
+   "titel": "WIEN 3. BEZIRK - EIN ALTBAUJUWEL DER BESONDEREN ART! EXKLUSIVE 4,5-ZIMMER-WOHNUN",
+   "adresse": "Kundmanngasse",
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1744298495",
+   "titel": "Viel Platz zum Wohlfühlen - 3 Zimmer | 2 Bäder | 2 Terrassen | Klimaanlage | Ein",
+   "adresse": null,
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1794442360",
+   "titel": "Dachgeschoss-Maisonette nahe dem Augarten mit zwei Terrassen und Panoramablick",
+   "adresse": null,
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-875472242",
+   "titel": "VILLAGE IM DRITTEN | Traumhafte 4-Zimmer Wohnung mit zwei Balkonen und Parkblick",
+   "adresse": null,
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1242214760",
+   "titel": "Eleganz trifft Wohnkomfort - exklusive 4 Zimmer Wohnung mit hofseitigem Balkon ,",
+   "adresse": null,
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-986826328",
+   "titel": "VILLAGE IM DRITTEN | TRAUMHAFTE 4-ZIMMER WOHNUNG MIT ZWEI BALKONEN | ANLEGER",
+   "adresse": null,
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-291781989495",
+   "titel": "Exklusives 147 m2 PENTHOUSE mit 3 Terrassen (20m2 Dachterrasse), direktem Liftzu",
+   "adresse": null,
+   "erstmals": "2026-12-02",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
