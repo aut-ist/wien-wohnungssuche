@@ -42506,5 +42506,221 @@
    386,
    480
   ]
+ },
+ "48.19788,16.38711": {
+  "Plößlgasse": [
+   1200,
+   1501
+  ],
+  "Rabengasse": [
+   848,
+   1059
+  ],
+  "Rennweg": [
+   215,
+   269
+  ],
+  "Barichgasse": [
+   564,
+   705
+  ],
+  "Rochusgasse": [
+   541,
+   676
+  ],
+  "Schloss Belvedere": [
+   1038,
+   1299
+  ],
+  "Sechskrügelgasse": [
+   339,
+   424
+  ],
+  "Stadtpark": [
+   870,
+   1088
+  ],
+  "Unteres Belvedere": [
+   613,
+   767
+  ],
+  "Hintzerstraße": [
+   558,
+   697
+  ],
+  "Weyrgasse": [
+   654,
+   818
+  ],
+  "Ziehrerplatz": [
+   379,
+   473
+  ],
+  "Klimschgasse": [
+   895,
+   1118
+  ],
+  "Hainburger Straße": [
+   779,
+   974
+  ],
+  "Am Heumarkt": [
+   738,
+   923
+  ],
+  "Akademietheater": [
+   744,
+   930
+  ],
+  "Eslarngasse": [
+   617,
+   771
+  ],
+  "Klinik Landstraße": [
+   344,
+   430
+  ],
+  "Geusaugasse": [
+   825,
+   1032
+  ],
+  "Am Modenapark": [
+   352,
+   441
+  ],
+  "Gußhausstraße": [
+   942,
+   1179
+  ],
+  "Oberzellergasse": [
+   830,
+   1038
+  ],
+  "Kleistgasse": [
+   576,
+   720
+  ],
+  "Kölblgasse": [
+   594,
+   743
+  ],
+  "Mitte-Landstraße": [
+   798,
+   998
+  ],
+  "Apostelgasse": [
+   878,
+   1097
+  ],
+  "Lisztstraße": [
+   625,
+   781
+  ],
+  "Ungargasse/Neulinggasse": [
+   129,
+   161
+  ]
+ },
+ "48.20482,16.39506": {
+  "Rasumofskygasse": [
+   77,
+   96
+  ],
+  "Radetzkyplatz": [
+   610,
+   762
+  ],
+  "Löwengasse": [
+   155,
+   194
+  ],
+  "Barichgasse": [
+   699,
+   874
+  ],
+  "Rochusgasse": [
+   288,
+   360
+  ],
+  "Sechskrügelgasse": [
+   635,
+   795
+  ],
+  "Hintzerstraße": [
+   443,
+   553
+  ],
+  "Weyrgasse": [
+   523,
+   654
+  ],
+  "Wittelsbachstraße": [
+   269,
+   334
+  ],
+  "Ziehrerplatz": [
+   644,
+   806
+  ],
+  "Hainburger Straße": [
+   679,
+   848
+  ],
+  "Eslarngasse": [
+   837,
+   1046
+  ],
+  "Friedensgasse": [
+   600,
+   748
+  ],
+  "Geusaugasse": [
+   76,
+   96
+  ],
+  "Prater, Hauptallee": [
+   924,
+   1152
+  ],
+  "Hetzgasse": [
+   367,
+   459
+  ],
+  "Hintere Zollamtsstraße": [
+   870,
+   1087
+  ],
+  "Josef-Gall-Gasse": [
+   544,
+   678
+  ],
+  "Kardinal-Nagl-Platz": [
+   886,
+   1107
+  ],
+  "Kurzbauergasse": [
+   763,
+   951
+  ],
+  "Mitte-Landstraße": [
+   757,
+   946
+  ],
+  "Apostelgasse": [
+   554,
+   692
+  ],
+  "Lukschgasse": [
+   812,
+   1012
+  ],
+  "Marxergasse": [
+   612,
+   763
+  ],
+  "Ungargasse/Neulinggasse": [
+   806,
+   1007
+  ]
  }
 }
