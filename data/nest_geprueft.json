@@ -9439,5 +9439,81 @@
   "titel": "*** ALLIÉ 13 - Viennese Living / Exklusiver Erstbezug in Bestlage - stilvolles Wohnen im Herzen des 2. Bezirks ***",
   "ergebnis": "Alliiertenstraße 13/7 (genau): Inseratstext: '2. Liftstock eines generalsanierten, barrierefreien Altbaus in der Alliiertenstraße', Projektname 'ALLIÉ 13' = Alliiertenstraße 13; Grundriss (data/grundrisse/wh-1291978829/wh-1291978829_22.jpg) zeigt 'Tür 7', FOK +7,53 (2. Stock), Logo LEVION. Koordinaten aus kandidaten/ADRESSENOGD (",
   "datum": "2026-12-01"
+ },
+ "is-490380833868": {
+  "ids": [
+   "is-490380833868"
+  ],
+  "titel": "NATÜRLICH DRAUSSEN - VILLAGE IM DRITTEN",
+  "ergebnis": "genau: Hilde-Güden-Promenade 7, Top 59 (OG7, 84,25 m², Eigennutzer 789.000) laut Preisliste Baufeld 14A https://storage.justimmo.at/file/AN5yfHVFnXKubeRMX1uEz9.pdf; südlich Rennweg -> raus",
+  "datum": "2026-12-02"
+ },
+ "wh-875472242": {
+  "ids": [
+   "wh-875472242",
+   "wh-986826328"
+  ],
+  "titel": "VILLAGE IM DRITTEN | Traumhafte 4-Zimmer Wohnung",
+  "ergebnis": "genau: Hilde-Güden-Promenade 7, Top 32 (OG4, 84,25 m², Eigennutzer 727.000 / Anleger 654.300) laut Preisliste https://storage.justimmo.at/file/AN5yfHVFnXKubeRMX1uEz9.pdf; wh-986826328 = dieselbe Wohnung (Anlegerpreis), gleich_wie gesetzt",
+  "datum": "2026-12-02"
+ },
+ "wh-986826328": {
+  "ids": [
+   "wh-986826328"
+  ],
+  "titel": "VILLAGE IM DRITTEN | ... ANLEGER",
+  "ergebnis": "genau: gleich wie wh-875472242 (Hilde-Güden-Promenade 7/32)",
+  "datum": "2026-12-02"
+ },
+ "wh-2006020853": {
+  "ids": [
+   "wh-2006020853"
+  ],
+  "titel": "WIEN 3. BEZIRK - EIN ALTBAUJUWEL ... 4,5-ZIMMER",
+  "ergebnis": "genau: Kundmanngasse 10, Top 2 (EG mit Garten): Hausnummer 10 am Tor auf dem Fassadenfoto, Einreichplan beschriftet 'Kundmanngasse 1030 Wien', Keller Top 2",
+  "datum": "2026-12-02"
+ },
+ "wh-1242214760": {
+  "ids": [
+   "wh-1242214760",
+   "fm-5798382"
+  ],
+  "titel": "Eleganz trifft Wohnkomfort - 4 Zimmer, Nähe U3 Erdberg",
+  "ergebnis": "genau: Erdbergstraße 172 (Top unbekannt): Preisliste im Inserat = Projekt Erdbergstraße 172 (Mannlicher-Inserate 77,25/78,45/82,01 m²; 4M OBJ-17420885 57,42 m², https://4m-immo.at/immobilien/17418674); 150 m vom versetzten Punkt",
+  "datum": "2026-12-02"
+ },
+ "wh-1269617385": {
+  "ids": [
+   "wh-1269617385"
+  ],
+  "titel": "PROVISIONSFREI - Altbauwohnung beim Arenbergpark",
+  "ergebnis": "ungefaehr: Ungargasse 56 (Ecke Streichergasse 2), Top 13: Fassadenfoto Eckhaus mit Oberleitung, Hausnummer unscharf '56', Ecke links passt nur zu 56 (54/58 Ecke rechts); Seller Irene Schrack, keine Schwester-Inserate",
+  "datum": "2026-12-02"
+ },
+ "wh-1744298495": {
+  "ids": [
+   "wh-1744298495",
+   "is-766682269429"
+  ],
+  "titel": "Viel Platz zum Wohlfühlen - 3 Zimmer | 2 Bäder | 2 Terrassen",
+  "ergebnis": "ungefaehr: Krottenbachstraße 122 (Wohnhausanlage, Stiege unbekannt): Baujahr 2021, Tiefgarage (Platz 52), Bus 35A 1 min; einzige große Neubauanlage im 254-m-Kreis (nicht im Gebäuderegister), Rest Siedlungshäuser 1919-1945; keine Schwester-Inserate, w7.immo ohne Objektliste, Websuche ohne Treffer",
+  "datum": "2026-12-02"
+ },
+ "wh-1794442360": {
+  "ids": [
+   "wh-1794442360",
+   "is-660588347094"
+  ],
+  "titel": "Dachgeschoss-Maisonette nahe dem Augarten",
+  "ergebnis": "ungefaehr: Castellezgasse 12 (auch 8/10/14 möglich): Lagekarte im Inserat (Kreis Castellezgasse/Taborstraße), Fenster nach Westen, Dachterrassen-Blick über Augarten nach NW (Flakturm, Kahlenberg); Marlies-Muhr-Maisonette wh-1267583817 (Papierkorb) ist eine andere Wohnung (Bad oben, 110,67 m², HWB 127,5)",
+  "datum": "2026-12-02"
+ },
+ "is-291781989495": {
+  "ids": [
+   "is-291781989495"
+  ],
+  "titel": "Exklusives 147 m2 PENTHOUSE mit 3 Terrassen",
+  "ergebnis": "unklar: ImmoScout-Seite 401, gespeichert nur Titel + 1 Foto (Dachterrasse, Sonnenuntergang über Gründerzeitdächern, ohne Merkmale), kein Text, keine Grundrisse (Ordner fehlt), Punkt = Bezirksmitte, keine Schwester-Inserate (privat); Websuche '\"PENTHOUSE mit 3 Terrassen\" \"direktem Liftzugang\" 147 m2 1180' ohne Treffer. Morgen: Detailseite nach neuem Scrape, willhaben/derStandard-Kopie suchen",
+  "datum": "2026-12-02"
  }
 }

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1276" height="1797" viewBox="0 0 1276 1797" font-family="Helvetica, Arial, sans-serif">
+<rect width="1276" height="1797" fill="#ffffff"/>
+<polygon points="191.7,294.5 414.7,294.5 414.7,799.5 191.7,799.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="191.7,294.5 414.7,294.5 414.7,799.5 191.7,799.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="426.7,294.5 685.7,294.5 685.7,717.5 426.7,717.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="426.7,294.5 685.7,294.5 685.7,717.5 426.7,717.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="426.7,727.5 685.7,727.5 685.7,799.5 426.7,799.5" fill="#efefec" stroke="none"/>
+<polygon points="426.7,727.5 685.7,727.5 685.7,799.5 426.7,799.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="696.7,294.5 891.7,294.5 891.7,799.5 696.7,799.5" fill="#efefec" stroke="none"/>
+<polygon points="696.7,294.5 891.7,294.5 891.7,799.5 696.7,799.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="755.7,176.5 849.7,176.5 849.7,284.5 755.7,284.5" fill="#dcecf3" stroke="none"/>
+<polygon points="755.7,176.5 849.7,176.5 849.7,284.5 755.7,284.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="901.7,482.5 1084.7,482.5 1084.7,799.5 901.7,799.5" fill="#dcecf3" stroke="none"/>
+<polygon points="901.7,482.5 1084.7,482.5 1084.7,799.5 901.7,799.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="191.7,811.5 626.7,811.5 626.7,1034.5 426.7,1034.5 426.7,1387.5 191.7,1387.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="191.7,811.5 626.7,811.5 626.7,1034.5 426.7,1034.5 426.7,1387.5 191.7,1387.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="638.7,811.5 1084.7,811.5 1084.7,1387.5 438.7,1387.5 438.7,1046.5 638.7,1046.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="638.7,811.5 1084.7,811.5 1084.7,1387.5 438.7,1387.5 438.7,1046.5 638.7,1046.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<line x1="241.7" y1="294.5" x2="341.7" y2="294.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="241.7" y1="294.5" x2="341.7" y2="294.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="491.7" y1="294.5" x2="591.7" y2="294.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="491.7" y1="294.5" x2="591.7" y2="294.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="231.7" y1="1387.5" x2="331.7" y2="1387.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="231.7" y1="1387.5" x2="331.7" y2="1387.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="521.7" y1="1387.5" x2="621.7" y2="1387.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="521.7" y1="1387.5" x2="621.7" y2="1387.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="711.7" y1="1387.5" x2="811.7" y2="1387.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="711.7" y1="1387.5" x2="811.7" y2="1387.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="911.7" y1="1387.5" x2="1011.7" y2="1387.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="911.7" y1="1387.5" x2="1011.7" y2="1387.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="891.7" y1="354.5" x2="891.7" y2="434.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="891.7" y1="354.5" x2="971.7" y2="354.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 971.7 354.5 A 80.0 80.0 0 0 1 891.7 434.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="771.7" y1="284.5" x2="831.7" y2="284.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="771.7" y1="284.5" x2="771.7" y2="344.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 771.7 344.5 A 60.0 60.0 0 0 0 831.7 284.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="691.7" y1="444.5" x2="691.7" y2="524.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="691.7" y1="444.5" x2="611.7" y2="444.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 611.7 444.5 A 80.0 80.0 0 0 0 691.7 524.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="420.7" y1="494.5" x2="420.7" y2="574.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="420.7" y1="494.5" x2="340.7" y2="494.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 340.7 494.5 A 80.0 80.0 0 0 0 420.7 574.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="691.7" y1="729.5" x2="691.7" y2="794.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="451.7" y1="805.5" x2="531.7" y2="805.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="451.7" y1="805.5" x2="451.7" y2="885.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 451.7 885.5 A 80.0 80.0 0 0 0 531.7 805.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="896.7" y1="644.5" x2="896.7" y2="724.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="896.7" y1="644.5" x2="816.7" y2="644.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 816.7 644.5 A 80.0 80.0 0 0 0 896.7 724.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="751.7" y1="805.5" x2="851.7" y2="805.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="751.7" y1="805.5" x2="751.7" y2="905.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 751.7 905.5 A 100.0 100.0 0 0 0 851.7 805.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="303.2" y="541.3" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Zimmer</text>
+<text x="303.2" y="582.6" font-size="30.8" fill="#555" text-anchor="middle">13,28 m²</text>
+<text x="556.2" y="500.3" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Zimmer</text>
+<text x="556.2" y="541.6" font-size="30.8" fill="#555" text-anchor="middle">20,93 m²</text>
+<text x="556.2" y="757.8" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Flur</text>
+<text x="556.2" y="799.1" font-size="30.8" fill="#555" text-anchor="middle">1,57 m²</text>
+<text x="794.2" y="541.3" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Vorraum</text>
+<text x="794.2" y="582.6" font-size="30.8" fill="#555" text-anchor="middle">8,19 m²</text>
+<text x="802.7" y="226.4" font-size="27.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">WC</text>
+<text x="802.7" y="256.2" font-size="22.2" fill="#555" text-anchor="middle">1,17 m²</text>
+<text x="993.2" y="635.3" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Bad</text>
+<text x="993.2" y="676.6" font-size="30.8" fill="#555" text-anchor="middle">9,69 m²</text>
+<text x="311.7" y="1088.8" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Zimmer</text>
+<text x="311.7" y="1130.1" font-size="30.8" fill="#555" text-anchor="middle">20,37 m²</text>
+<text x="771.7" y="1148.8" font-size="37.5" font-weight="700" fill="#2b2b2b" text-anchor="middle">Essen/Wohnen mit Küche</text>
+<text x="771.7" y="1190.1" font-size="30.8" fill="#555" text-anchor="middle">34,41 m²</text>
+<text x="638.2" y="129.9" font-size="35.7" font-weight="700" fill="#5b6b82" letter-spacing="1" text-anchor="middle">▲ Hof / Garten</text>
+<text x="638.2" y="1462.6" font-size="35.7" font-weight="700" fill="#5b6b82" letter-spacing="1" text-anchor="middle">▼ Straße (Kundmanngasse)</text>
+<text x="191.7" y="1584.0" font-size="43.2" font-weight="700" fill="#2b2b2b">Grundriss Top 2 (Erdgeschoß)</text>
+<text x="191.7" y="1634.6" font-size="33.8" fill="#444">Wohnfläche ca. 109,61 m²</text>
+<text x="191.7" y="1681.6" font-size="26.3" fill="#888">Nach dem Einreichplan im Inserat neu gezeichnet (Räume und m² laut Plan und Inserat), Maße ungefähr</text>
+<rect x="191.7" y="1711.1" width="100.0" height="10" fill="#2f2f2f"/><rect x="291.7" y="1711.1" width="100.0" height="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/><text x="191.7" y="1752.9" font-size="24.4" fill="#666">0</text><text x="391.7" y="1752.9" font-size="24.4" fill="#666" text-anchor="end">2 m</text>
+</svg>

@@ -32173,7 +32173,12 @@
    "betrag": 345,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-02",
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "\"Gasbetriebene Fußbodenheizung\", \"Gas-Fußbodenheizung\""
+  },
+  "gleich_wie": "wh-1872457053"
  },
  "wh-1167074129": {
   "lage": {
@@ -36070,5 +36075,135 @@
    "begruendung": "Revitalisierung Semper47, kein Fertigstellungstermin genannt (auch nicht auf semper47.at): Bezug erfragen"
   },
   "datum": "2026-12-01"
+ },
+ "is-490380833868": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 7/59",
+   "lat": 48.188276,
+   "lon": 16.395636,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste Baufeld 14A (storage.justimmo.at/file/AN5yfHVFnXKubeRMX1uEz9.pdf, im Inserat angehängt): Seite 'Hilde-Güden-Promenade 7', OG7 Top 59, 84,25 m², Balkon 17,72 m², Keller 3,27 m², Eigennutzer 789.000 € = Inserat (7. Etage, 84,25 m², Keller 3,27 m²). Baufeld 14A liegt südlich vom Rennweg."
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-875472242": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 7/32",
+   "lat": 48.188276,
+   "lon": 16.395636,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste Baufeld 14A (storage.justimmo.at/file/AN5yfHVFnXKubeRMX1uEz9.pdf, im Inserat angehängt): Seite 'Hilde-Güden-Promenade 7', OG4 Top 32: 84,25 m², Balkon 17,7 m², Keller 3,08 m², Eigennutzer 727.000 €, Anleger 654.300 € zzgl. USt = beide EDEX-Inserate (4. Etage, 84,25 m², Keller 3,08 m²)."
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Neubau Village im Dritten, \"Fertigstellung: 2. Quartal 2027\" (EHL), \"voraussichtlich 2027\""
+  },
+  "preis": {
+   "eigennutzer": 727000,
+   "begruendung": "Preisliste Top 32: \"Eigennutzer 727.000,00 €\" (Anleger 654.300 € zzgl. 20 % USt)"
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-986826328": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 7/32",
+   "lat": 48.188276,
+   "lon": 16.395636,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste Baufeld 14A (storage.justimmo.at/file/AN5yfHVFnXKubeRMX1uEz9.pdf, im Inserat angehängt): Seite 'Hilde-Güden-Promenade 7', OG4 Top 32: 84,25 m², Balkon 17,7 m², Keller 3,08 m², Eigennutzer 727.000 €, Anleger 654.300 € zzgl. USt = beide EDEX-Inserate (4. Etage, 84,25 m², Keller 3,08 m²)."
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Neubau Village im Dritten, \"Fertigstellung: 2. Quartal 2027\" (EHL), \"voraussichtlich 2027\""
+  },
+  "gleich_wie": "wh-875472242",
+  "preis": {
+   "eigennutzer": 727000,
+   "begruendung": "Preisliste Top 32: \"Eigennutzer 727.000,00 €\"; Inserat zeigt den Anlegerpreis 654.300 € netto"
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-2006020853": {
+  "lage": {
+   "adresse": "Kundmanngasse 10/2",
+   "lat": 48.204815,
+   "lon": 16.39506,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto im Inserat (willhaben-Foto 32): Hausnummer \"10\" über dem Tor; Einreichplan im Inserat beschriftet \"KUNDMANNGASSE 1030 WIEN\", Wohnung Top 2 im EG straßenseitig mit Hof/Garten (willhaben: Erdgeschoßwohnung, Garten 100 m²)."
+  },
+  "eckdaten": {
+   "stockwerk": "Erdgeschoß (Top 2, Gartenmitbenützung; willhaben-Feld \"5\" falsch)"
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-1242214760": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.194113,
+   "lon": 16.409208,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste im Inserat (Foto 10, 36 Einheiten, gleiche m² wie Mannlicher-Inserate 'Erdbergstraße 172': 77,25 / 78,45 / 82,01 m², dazu 57,42 m² = 4M-Objekt OBJ-17420885 im selben Haus, 4m-immo.at); revitalisiertes Gründerzeithaus mit Neubau, Fertigstellung Herbst 2026, Luft-Wärmepumpe wie hier; Haus liegt 150 m vom versetzten 4M-Punkt (Radius 268 m). Top unbekannt."
+  },
+  "datum": "2026-12-02"
+ },
+ "fm-5798382": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.194113,
+   "lon": 16.409208,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste im Inserat (Foto 10, 36 Einheiten, gleiche m² wie Mannlicher-Inserate 'Erdbergstraße 172': 77,25 / 78,45 / 82,01 m², dazu 57,42 m² = 4M-Objekt OBJ-17420885 im selben Haus, 4m-immo.at); revitalisiertes Gründerzeithaus mit Neubau, Fertigstellung Herbst 2026, Luft-Wärmepumpe wie hier; Haus liegt 150 m vom versetzten 4M-Punkt (Radius 268 m). Top unbekannt."
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-1269617385": {
+  "lage": {
+   "adresse": "Ungargasse 56/13",
+   "lat": 48.19788,
+   "lon": 16.387106,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Fassadenfoto (willhaben-Foto 1): Gründerzeit-Eckhaus, 5 Geschoße, Straßenbahn-Oberleitung (O), Straßenschild an der linken Ecke, Hausnummer am Tor unscharf, liest sich \"56\"; Grundriss Top 13, 3. Stock, Fenster Ost-West. Ungargasse 56 = Ecke Streichergasse 2 (Ecke links vom Gegenüber gesehen passt; 54 und 58 hätten die Ecke rechts). Nähe Arenbergpark. Nicht belegt, darum ungefähr."
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-1744298495": {
+  "lage": {
+   "adresse": "Krottenbachstraße 122",
+   "lat": 48.245222,
+   "lon": 16.319311,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Baujahr 2021, Neubau mit Lift und Tiefgarage (Stellplatz-Nr. 52), Bus 35A 1 Gehminute. Im 254-m-Kreis um den versetzten willhaben-Punkt ist die einzige große neue Anlage Krottenbachstraße 122 (ca. 30 Stiegen, nicht im Gebäuderegister = Neubau), 13 m vom Punkt; übrige Häuser Kammerergasse/Krottenbachstraße 1919-1945 Siedlungshäuser, Glanzinggasse 65/67 und Raffelspergergasse 1 klein. Stiege unbekannt."
+  },
+  "datum": "2026-12-02"
+ },
+ "is-766682269429": {
+  "lage": {
+   "adresse": "Krottenbachstraße 122",
+   "lat": 48.245222,
+   "lon": 16.319311,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Baujahr 2021, Neubau mit Lift und Tiefgarage (Stellplatz-Nr. 52), Bus 35A 1 Gehminute. Im 254-m-Kreis um den versetzten willhaben-Punkt ist die einzige große neue Anlage Krottenbachstraße 122 (ca. 30 Stiegen, nicht im Gebäuderegister = Neubau), 13 m vom Punkt; übrige Häuser Kammerergasse/Krottenbachstraße 1919-1945 Siedlungshäuser, Glanzinggasse 65/67 und Raffelspergergasse 1 klein. Stiege unbekannt."
+  },
+  "datum": "2026-12-02"
+ },
+ "wh-1794442360": {
+  "lage": {
+   "adresse": "Castellezgasse 12",
+   "lat": 48.22042,
+   "lon": 16.380638,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Lagekarte im Inserat (Foto 14): Kreis um Castellezgasse/Taborstraße nördlich U2 Taborstraße; Grundriss: Fenster nach Westen, Dachgeschoßausbau 2007 auf Altbau; Foto 1 von der Dachterrasse: Blick über den Augarten nach NW zu Flakturm und Kahlenberg -> Ostseite der Castellezgasse gegenüber dem Augarten. Castellezgasse 12 (1883, 5 Geschoße); möglich auch 8, 10, 14 (4 und 6 Nachkriegsbauten)."
+  },
+  "datum": "2026-12-02"
+ },
+ "is-660588347094": {
+  "lage": {
+   "adresse": "Castellezgasse 12",
+   "lat": 48.22042,
+   "lon": 16.380638,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Lagekarte im Inserat (Foto 14): Kreis um Castellezgasse/Taborstraße nördlich U2 Taborstraße; Grundriss: Fenster nach Westen, Dachgeschoßausbau 2007 auf Altbau; Foto 1 von der Dachterrasse: Blick über den Augarten nach NW zu Flakturm und Kahlenberg -> Ostseite der Castellezgasse gegenüber dem Augarten. Castellezgasse 12 (1883, 5 Geschoße); möglich auch 8, 10, 14 (4 und 6 Nachkriegsbauten)."
+  },
+  "datum": "2026-12-02"
  }
 }

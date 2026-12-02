@@ -1,0 +1,29 @@
+{
+ "ids": ["wh-2006020853"],
+ "ersetzt": ["https://cache.willhaben.at/mmo/3/200/602/0853_-1279804073.jpg"],
+ "titel": "Grundriss Top 2 (Erdgeschoß)",
+ "raeume": [
+  {"name": "Zimmer", "m2": 13.28, "art": "zimmer", "punkte": [[0,0],[2.23,0],[2.23,5.05],[0,5.05]]},
+  {"name": "Zimmer", "m2": 20.93, "art": "zimmer", "punkte": [[2.35,0],[4.94,0],[4.94,4.23],[2.35,4.23]]},
+  {"name": "Flur", "m2": 1.57, "art": "flur", "punkte": [[2.35,4.33],[4.94,4.33],[4.94,5.05],[2.35,5.05]]},
+  {"name": "Vorraum", "m2": 8.19, "art": "flur", "punkte": [[5.05,0],[7.0,0],[7.0,5.05],[5.05,5.05]]},
+  {"name": "WC", "m2": 1.17, "art": "wc", "punkte": [[5.64,-1.18],[6.58,-1.18],[6.58,-0.1],[5.64,-0.1]]},
+  {"name": "Bad", "m2": 9.69, "art": "bad", "punkte": [[7.1,1.88],[8.93,1.88],[8.93,5.05],[7.1,5.05]]},
+  {"name": "Zimmer", "m2": 20.37, "art": "zimmer", "punkte": [[0,5.17],[4.35,5.17],[4.35,7.4],[2.35,7.4],[2.35,10.93],[0,10.93]], "beschriftung": [1.2,8.0]},
+  {"name": "Essen/Wohnen mit Küche", "m2": 34.41, "art": "wohnen", "punkte": [[4.47,5.17],[8.93,5.17],[8.93,10.93],[2.47,10.93],[2.47,7.52],[4.47,7.52]], "beschriftung": [5.8,8.6]}
+ ],
+ "fenster": [[[0.5,0],[1.5,0]],[[3.0,0],[4.0,0]],[[0.4,10.93],[1.4,10.93]],[[3.3,10.93],[4.3,10.93]],[[5.2,10.93],[6.2,10.93]],[[7.2,10.93],[8.2,10.93]]],
+ "tueren": [
+  {"von": [7.0,0.6], "bis": [7.0,1.4], "seite": -1},
+  {"von": [5.8,-0.1], "bis": [6.4,-0.1], "seite": 1},
+  {"von": [5.0,1.5], "bis": [5.0,2.3], "seite": 1},
+  {"von": [2.29,2.0], "bis": [2.29,2.8], "seite": 1},
+  {"von": [5.0,4.35], "bis": [5.0,5.0], "offen": true},
+  {"von": [2.6,5.11], "bis": [3.4,5.11], "seite": 1},
+  {"von": [7.05,3.5], "bis": [7.05,4.3], "seite": 1},
+  {"von": [5.6,5.11], "bis": [6.6,5.11], "seite": 1}
+ ],
+ "seiten": {"unten": "Straße (Kundmanngasse)", "oben": "Hof / Garten"},
+ "wohnflaeche": 109.61,
+ "hinweis": "Nach dem Einreichplan im Inserat neu gezeichnet (Räume und m² laut Plan und Inserat), Maße ungefähr"
+}
