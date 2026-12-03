@@ -307,13 +307,14 @@
   .graetzl-name::before { display: none; }
   .graetzl-klein .graetzl-name { display: none; }
   .graetzl-pop { margin-top: 0; border-top: 0; padding-top: 0; }
-  .gz-hinter { position: fixed; inset: 0; z-index: 2400; background: rgba(20,22,26,.35); }
-  .gz-blatt { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2500; max-height: 82dvh; overflow-y: auto; overscroll-behavior: contain;
-    background: var(--panel); border-radius: 16px 16px 0 0; box-shadow: 0 -8px 28px rgba(20,22,26,.2); padding: 16px 16px calc(20px + env(safe-area-inset-bottom)); }
-  .gz-hinter[hidden], .gz-blatt[hidden] { display: none; }
-  .gz-blatt .gz-zu { position: sticky; top: 0; float: right; margin: -4px -4px 0 8px; padding: 6px 12px; }
-  .gz-blatt .graetzl { font-size: 14px; }
-  .gz-blatt .graetzl .kopf { font-size: 16px; padding-right: 8px; }
+  .gz-seite { position: fixed; inset: 0; z-index: 2100; background: var(--panel); overflow-y: auto; overflow-x: hidden;
+    overscroll-behavior: contain; transform: translateY(102%); transition: transform .22s ease; }
+  .gz-seite.offen { transform: none; }
+  .gz-seite .gz-titel { font-weight: 700; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .gz-seite .gz-inhalt { padding: 14px 16px calc(30px + env(safe-area-inset-bottom)); }
+  .gz-seite .graetzl { font-size: 14.5px; line-height: 1.55; }
+  .gz-seite .graetzl .kopf { font-size: 17px; margin-bottom: 4px; }
+  .gz-seite .graetzl li { margin: 10px 0; }
   .graetzl-pop ul { margin-top: 6px; }
   .laerm-loch { fill: var(--panel); }
   .laerm-rad { stroke: var(--panel); }
@@ -1751,36 +1752,43 @@ function graetzlPopup(z) {
 }
 const GZ_STIL = { color: '#6a3d9a', weight: 2, opacity: .9, fillColor: '#6a3d9a', fillOpacity: .10 };
 let gzGewaehlt = null;
-// Am Handy (Saad 2026-12-03: Fenster in der kleinen Karte "kaum benutzbar") als Blatt von unten über den ganzen Bildschirm,
-// am Computer als Fenster an der angetippten Stelle
+// Am Handy (Saad 2026-12-03: Fenster in der kleinen Karte "kaum benutzbar", Blatt von unten "löse das anders") als eigene
+// Vollbild-Seite wie die Wohnungsansicht, mit "← Zurück" (auch die Zurück-Taste des Handys); am Computer als Fenster auf der Karte
 function graetzlZeigen(z, poly, latlng) {
   gzGewaehlt?.setStyle(GZ_STIL);
   gzGewaehlt = poly;
   poly.setStyle({ weight: 4, fillOpacity: .25 });
   if (matchMedia('(max-width: 800px)').matches) {
-    let bl = document.getElementById('gzBlatt');
-    if (!bl) {
-      document.body.insertAdjacentHTML('beforeend', '<div id="gzHinter" class="gz-hinter" hidden></div>' +
-        '<div id="gzBlatt" class="gz-blatt" role="dialog" aria-label="Grätzl" hidden><button class="btn gz-zu" aria-label="Schließen">✕</button><div class="gz-inhalt"></div></div>');
-      bl = document.getElementById('gzBlatt');
-      bl.querySelector('.gz-zu').addEventListener('click', graetzlBlattZu);
-      document.getElementById('gzHinter').addEventListener('click', graetzlBlattZu);
+    let sb = document.getElementById('gzSeite');
+    if (!sb) {
+      document.body.insertAdjacentHTML('beforeend', '<div id="gzSeite" class="gz-seite" role="dialog" aria-label="Grätzl">' +
+        '<div class="detail-kopf"><button class="btn gz-zurueck">← Zurück</button><span class="gz-titel"></span></div><div class="gz-inhalt"></div></div>');
+      sb = document.getElementById('gzSeite');
+      sb.querySelector('.gz-zurueck').addEventListener('click', graetzlSeiteZu);
     }
-    bl.querySelector('.gz-inhalt').innerHTML = graetzlPopup(z);
-    bl.scrollTop = 0;
-    bl.hidden = document.getElementById('gzHinter').hidden = false;
+    sb.querySelector('.gz-titel').textContent = 'Grätzl ' + z.kurz;
+    sb.querySelector('.gz-inhalt').innerHTML = graetzlPopup(z);
+    sb.scrollTop = 0;
+    requestAnimationFrame(() => sb.classList.add('offen'));
+    if (!history.state?.graetzl) history.pushState({ ...(history.state || {}), graetzl: true }, '');
   } else {
     L.popup({ maxWidth: 360, minWidth: 260, maxHeight: Math.max(200, map.getSize().y - 100), autoPanPaddingTopLeft: [10, 60] })
       .setLatLng(latlng).setContent(graetzlPopup(z)).openOn(map)
       .on('remove', () => { if (gzGewaehlt === poly) { poly.setStyle(GZ_STIL); gzGewaehlt = null; } });
   }
 }
-function graetzlBlattZu() {
-  const bl = document.getElementById('gzBlatt');
-  if (bl) bl.hidden = document.getElementById('gzHinter').hidden = true;
+function graetzlSeiteZu() {
+  if (history.state?.graetzl) history.back();  // popstate ruft graetzlSeiteZuJetzt()
+  else graetzlSeiteZuJetzt();
+}
+function graetzlSeiteZuJetzt() {
+  document.getElementById('gzSeite')?.classList.remove('offen');
   gzGewaehlt?.setStyle(GZ_STIL);
   gzGewaehlt = null;
 }
+window.addEventListener('popstate', e => {
+  if (document.getElementById('gzSeite')?.classList.contains('offen') && !e.state?.graetzl) graetzlSeiteZuJetzt();
+});
 function graetzlZeichnen() {
   graetzlEbene = L.layerGroup();
   const klein = () => map.getContainer().classList.toggle('graetzl-klein', map.getZoom() < 14);
@@ -1804,7 +1812,7 @@ graetzlSchalter.onAdd = () => {
     if (!GZ?.zonen) { fehler.hidden = false; return; }
     if (!graetzlEbene) graetzlZeichnen();
     const an = !map.hasLayer(graetzlEbene);
-    if (an) graetzlEbene.addTo(map); else { graetzlEbene.remove(); map.closePopup(); graetzlBlattZu(); }
+    if (an) graetzlEbene.addTo(map); else { graetzlEbene.remove(); map.closePopup(); if (document.getElementById('gzSeite')?.classList.contains('offen')) graetzlSeiteZu(); }
     knopf.setAttribute('aria-pressed', an);
   });
   return d;
