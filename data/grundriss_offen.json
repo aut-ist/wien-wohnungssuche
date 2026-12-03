@@ -1,1 +1,164 @@
-[]
+[
+ {
+  "id": "wh-1602627684",
+  "ids": [
+   "wh-1602627684",
+   "is-266704291195",
+   "wh-1074298548"
+  ],
+  "titel": "Erstbezug! Luxuriöse 4-Zimmer Traumwohnung mit Loggia und Poolzugang, Nähe Pötzleinsdorfer Schlosspark",
+  "adresse": null,
+  "flaeche": 124.8,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/4/160/262/7684_763783241.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-199244246.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1960247422.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-2139629201.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-384021445.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_1279699457.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1541217256.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1287429400.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_1552515615.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1188266186.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_559541151.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_82862843.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_658073746.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1030919020.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_154079740.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_1891954763.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-28735646.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_2000167703.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1312965398.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_462925432.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-818745035.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_2034430557.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_483692163.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-2141990560.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_1811160910.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_1695000030.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1121306191.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1127629834.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1682440064.jpg",
+   "https://cache.willhaben.at/mmo/4/160/262/7684_-1354122563.jpg",
+   "https://cache.willhaben.at/mmo/8/107/429/8548_-1494875420.jpg",
+   "https://cache.willhaben.at/mmo/8/107/429/8548_-354692523.jpg",
+   "https://cache.willhaben.at/mmo/8/107/429/8548_-648182225.jpg",
+   "https://cache.willhaben.at/mmo/8/107/429/8548_997204073.jpg",
+   "https://cache.willhaben.at/mmo/8/107/429/8548_983851635.jpg"
+  ]
+ },
+ {
+  "id": "wh-1222448213",
+  "ids": [
+   "wh-1222448213"
+  ],
+  "titel": "*** ZENTRALE LAGE MIT GRÜNBLICK *** LOGGIA *** ANLAGETAUGLICH ***",
+  "adresse": null,
+  "flaeche": 83.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/3/122/244/8213_76007949.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_522738278.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_-1528839703.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_-694743998.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_1936108002.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_-197460965.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_-169606364.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_900914697.jpg",
+   "https://cache.willhaben.at/mmo/3/122/244/8213_-436020405.jpg"
+  ]
+ },
+ {
+  "id": "wh-1462032035",
+  "ids": [
+   "wh-1462032035",
+   "is-712776612766"
+  ],
+  "titel": "Ruhige 3-Zimmer-Wohnung im Herzen des Karmeliterviertels - an der Grenze zum 1. Bezirk",
+  "adresse": null,
+  "flaeche": 77.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/5/146/203/2035_1421169793.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1462032035/"
+ },
+ {
+  "id": "wh-1061067844",
+  "ids": [
+   "wh-1061067844"
+  ],
+  "titel": "2 Altbauwohnungen mit Option zur Zusammenlegung - schöne Lage!",
+  "adresse": null,
+  "flaeche": 81.56,
+  "zimmer": null,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/4/106/106/7844_-427937590.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1061067844/"
+ },
+ {
+  "id": "wh-1960376709",
+  "ids": [
+   "wh-1960376709"
+  ],
+  "titel": "CHARMING VIENNA - stilvolle 3 Zimmer Wohnung mit Loggia mit besonderem Wohnflair im 3. Liftstock - voll möbliert",
+  "adresse": null,
+  "flaeche": 96.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-2055751572.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_1325818484.png",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_1767914481.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-1236574187.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-825588135.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_1114098422.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-1392552062.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-1682734590.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_1098723437.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_1490051808.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-235839155.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-1130629288.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-1893778721.webp",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_17139681.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-789369514.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_136670548.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_296484199.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-266183512.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_2351096.webp",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-425875810.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-438983143.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_1593212696.jpg",
+   "https://cache.willhaben.at/mmo/9/196/037/6709_-1461669195.jpg"
+  ]
+ },
+ {
+  "id": "wh-1830262569",
+  "ids": [
+   "wh-1830262569"
+  ],
+  "titel": "Provisionsfrei | Ruhige, helle 3-Zimmer-Wohnung im 6. Liftstock | Erstbezug | inkl. neuer Küche",
+  "adresse": null,
+  "flaeche": 88.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/9/183/026/2569_1966445968.jpg",
+   "https://cache.willhaben.at/mmo/9/183/026/2569_-1428486073.jpg",
+   "https://cache.willhaben.at/mmo/9/183/026/2569_992312496.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1830262569/"
+ }
+]
