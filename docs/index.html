@@ -307,6 +307,13 @@
   .graetzl-name::before { display: none; }
   .graetzl-klein .graetzl-name { display: none; }
   .graetzl-pop { margin-top: 0; border-top: 0; padding-top: 0; }
+  .gz-hinter { position: fixed; inset: 0; z-index: 2400; background: rgba(20,22,26,.35); }
+  .gz-blatt { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2500; max-height: 82dvh; overflow-y: auto; overscroll-behavior: contain;
+    background: var(--panel); border-radius: 16px 16px 0 0; box-shadow: 0 -8px 28px rgba(20,22,26,.2); padding: 16px 16px calc(20px + env(safe-area-inset-bottom)); }
+  .gz-hinter[hidden], .gz-blatt[hidden] { display: none; }
+  .gz-blatt .gz-zu { position: sticky; top: 0; float: right; margin: -4px -4px 0 8px; padding: 6px 12px; }
+  .gz-blatt .graetzl { font-size: 14px; }
+  .gz-blatt .graetzl .kopf { font-size: 16px; padding-right: 8px; }
   .graetzl-pop ul { margin-top: 6px; }
   .laerm-loch { fill: var(--panel); }
   .laerm-rad { stroke: var(--panel); }
@@ -1742,16 +1749,47 @@ function graetzlPopup(z) {
     <div class="meta">${esc(z.lage)} · ${z.zg.length} Zählsprengel, ${z.flaeche_ha} ha${a ? `, rund ${hunderter(a.ew)} Einwohner` : ''}</div>
     <ul>${li.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
 }
+const GZ_STIL = { color: '#6a3d9a', weight: 2, opacity: .9, fillColor: '#6a3d9a', fillOpacity: .10 };
+let gzGewaehlt = null;
+// Am Handy (Saad 2026-12-03: Fenster in der kleinen Karte "kaum benutzbar") als Blatt von unten über den ganzen Bildschirm,
+// am Computer als Fenster an der angetippten Stelle
+function graetzlZeigen(z, poly, latlng) {
+  gzGewaehlt?.setStyle(GZ_STIL);
+  gzGewaehlt = poly;
+  poly.setStyle({ weight: 4, fillOpacity: .25 });
+  if (matchMedia('(max-width: 800px)').matches) {
+    let bl = document.getElementById('gzBlatt');
+    if (!bl) {
+      document.body.insertAdjacentHTML('beforeend', '<div id="gzHinter" class="gz-hinter" hidden></div>' +
+        '<div id="gzBlatt" class="gz-blatt" role="dialog" aria-label="Grätzl" hidden><button class="btn gz-zu" aria-label="Schließen">✕</button><div class="gz-inhalt"></div></div>');
+      bl = document.getElementById('gzBlatt');
+      bl.querySelector('.gz-zu').addEventListener('click', graetzlBlattZu);
+      document.getElementById('gzHinter').addEventListener('click', graetzlBlattZu);
+    }
+    bl.querySelector('.gz-inhalt').innerHTML = graetzlPopup(z);
+    bl.scrollTop = 0;
+    bl.hidden = document.getElementById('gzHinter').hidden = false;
+  } else {
+    L.popup({ maxWidth: 360, minWidth: 260, maxHeight: Math.max(200, map.getSize().y - 100), autoPanPaddingTopLeft: [10, 60] })
+      .setLatLng(latlng).setContent(graetzlPopup(z)).openOn(map)
+      .on('remove', () => { if (gzGewaehlt === poly) { poly.setStyle(GZ_STIL); gzGewaehlt = null; } });
+  }
+}
+function graetzlBlattZu() {
+  const bl = document.getElementById('gzBlatt');
+  if (bl) bl.hidden = document.getElementById('gzHinter').hidden = true;
+  gzGewaehlt?.setStyle(GZ_STIL);
+  gzGewaehlt = null;
+}
 function graetzlZeichnen() {
   graetzlEbene = L.layerGroup();
   const klein = () => map.getContainer().classList.toggle('graetzl-klein', map.getZoom() < 14);
   map.on('zoomend', klein); klein();
   for (const z of GZ.zonen) {
     const ll = z.ringe.map(pl => pl.map(r => r.map(([x, y]) => [y, x])));
-    L.polygon(ll, { pane: 'graetzl', color: '#6a3d9a', weight: 2, opacity: .9, fillColor: '#6a3d9a', fillOpacity: .10 })
+    const poly = L.polygon(ll, { pane: 'graetzl', ...GZ_STIL })
       .bindTooltip(esc(z.kurz), { permanent: true, direction: 'center', className: 'graetzl-name', pane: 'graetzl' })
-      .bindPopup(() => graetzlPopup(z), { maxWidth: 340, minWidth: 220, autoPanPaddingTopLeft: [10, 60], autoPanPaddingBottomRight: [10, 10] })
-      .on('popupopen', e => { const h = map.getSize().y - 90; e.popup.options.maxHeight = Math.max(160, Math.min(h, 520)); e.popup.update(); })
+      .on('click', e => { L.DomEvent.stop(e); graetzlZeigen(z, poly, e.latlng); })
       .addTo(graetzlEbene);
   }
 }
@@ -1766,7 +1804,7 @@ graetzlSchalter.onAdd = () => {
     if (!GZ?.zonen) { fehler.hidden = false; return; }
     if (!graetzlEbene) graetzlZeichnen();
     const an = !map.hasLayer(graetzlEbene);
-    if (an) graetzlEbene.addTo(map); else { graetzlEbene.remove(); map.closePopup(); }
+    if (an) graetzlEbene.addTo(map); else { graetzlEbene.remove(); map.closePopup(); graetzlBlattZu(); }
     knopf.setAttribute('aria-pressed', an);
   });
   return d;
