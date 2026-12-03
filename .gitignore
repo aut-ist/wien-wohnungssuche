@@ -3,3 +3,4 @@ __pycache__/
 data/scrape.log
 data/*.log
 x_*
+data/graetzl_quellen/

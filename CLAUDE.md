@@ -350,3 +350,16 @@ und auf einer teilbaren Karte (GitHub Pages, `docs/`) zeigen.
 - Eier (2026-11-22, Saad): kein Unterschied mehr zwischen angeschaut/nicht angeschaut (Filter, Legende, blasse Eier, Tag „scho gschaut“
   weg; Firebase merkt „gesehen“ weiter); „Lage ungefähr“ ist eine kleine weiße Fragezeichen-Plakette oben rechts am Ei (auch Gold/Küken)
   statt gestricheltem Rand. Filter ohne Status, „nur neue“, „no ned gschaut“.
+- Grätzlprofile (Saad 2026-12-03): unter „Lage“ steht bei jeder Nest- und Brutkasten-Wohnung (auch in `?nest`/`?tante`) ein kurzer
+  Block mit „mehr“ zum Aufklappen: Einkommen (Zählsprengel, 2023, Neubauten fehlen), Alter (Raster 250 m ums Haus, 1.1.2026),
+  Herkunft (Zählbezirk), Bildung/Arbeit/Eigentum/Staatsangehörigkeiten (nur Bezirk), Wahl 2025 (Wahlsprengel), Häuser in 150 m,
+  Gemeindebauten in 300 m, Parks/Schulen/Markt, Straßenlärm, Preisvergleich und ein sachliches Fazit. Ebene und Stand stehen
+  immer dabei; keine Wertungen über Bevölkerungsgruppen. Knopf „🏘️ Grätzl“ auf der Karte (über dem Lärm-Knopf) zeigt die 13 Zonen,
+  Antippen öffnet alle Zonenwerte. Zonen = 1 bis 8 Zählsprengel, nur getrennt, wo sie sich deutlich unterscheiden (Saad);
+  Definition `ZONEN` in `tools/graetzl.py`. Das Tool (lokal, shapely + Netz, Quellen in `data/graetzl_quellen/`, nicht im Git)
+  schreibt `geo/graetzl.json`; neu laufen lassen bei neuen Zonen, neuen Bezirken oder neuen Daten (Einkommen, Raster, Wahl).
+  `run.py build` (`wohnungen/graetzl.py`, nur Standardbibliothek) hängt `w["graetzl"]` an: Zone per Punkt im Polygon, sonst
+  Zählsprengel-Profil; Lärm von laerminfo.at (max. 40 neue Abfragen je build, `data/laerm_cache.json`); Preise live aus
+  `data/listings.json`: Eigennutzerpreis/m², 40–250 m², nur Adresse/Straße, ohne eigene Wohnungen (auch Kopien bis 25 m, ±2,5 m²),
+  ein Wert pro Haus, Vergleich mit gleicher Art (Erstbezug / Altbau / Nachkriegsbau, `klasse()`) im Umkreis 400 m (bis 1 km, ab 6
+  Häusern). Grundbuch-Kaufpreise 2025 nur je Bezirk (`BEZIRKE` im Tool). Schreibt auch `docs/graetzl.json` für die Kartenebene.

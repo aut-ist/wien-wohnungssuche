@@ -99,6 +99,15 @@
   .guertel-oben.ungenau { font-weight: 500; color: #6b7079; background: var(--soft); border-color: var(--line); }
   .gmaps { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
   .oeffi-nah { margin-top: 10px; font-size: 13px; }
+  /* Grätzlprofil unter "Lage" (2026-12-03) */
+  .graetzl { margin-top: 12px; font-size: 13px; line-height: 1.5; border-top: 1px solid var(--line); padding-top: 10px; }
+  .graetzl .kopf { font-weight: 700; margin-bottom: 3px; }
+  .graetzl details { margin-top: 4px; }
+  .graetzl summary { cursor: pointer; color: #1a5fb4; font-weight: 600; min-height: 32px; display: flex; align-items: center; }
+  .graetzl ul { list-style: none; margin: 4px 0 0; padding: 0; }
+  .graetzl li { margin: 6px 0; }
+  .graetzl .meta { font-size: 12px; }
+  .graetzl .fazit { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
   .oeffi-nah .kopf { font-weight: 700; margin-bottom: 4px; }
   .oeffi-nah ul { list-style: none; margin: 0; padding: 0; }
   .oeffi-nah li { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; border-bottom: 1px solid var(--line); }
@@ -294,6 +303,11 @@
   @media (max-width: 800px) { .karte-groesse { display: inline-flex; } }
   .karte-bewegt *, .karte-bewegt *::before { animation-play-state: paused !important; }
   .laerm-schalter .btn { box-shadow: var(--shadow); white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+  .graetzl-name { background: rgba(255,255,255,.85); border: 0; box-shadow: none; color: #4a2a70; font-weight: 700; font-size: 11px; padding: 1px 5px; }
+  .graetzl-name::before { display: none; }
+  .graetzl-klein .graetzl-name { display: none; }
+  .graetzl-pop { margin-top: 0; border-top: 0; padding-top: 0; }
+  .graetzl-pop ul { margin-top: 6px; }
   .laerm-loch { fill: var(--panel); }
   .laerm-rad { stroke: var(--panel); }
   .btn[aria-pressed="true"] .laerm-loch { fill: var(--ink); }
@@ -806,6 +820,114 @@ function oeffisNahHtml(w) {
     l.map(e => `<li><span class="min">${e.ca ? '~' : ''}${e.min} min</span><span class="halt">${esc(e.n)}<br>${e.l.map(chip).join('')}</span></li>`).join('') +
     '</ul></div>';
 }
+// Grätzlprofil (Saad 2026-12-03): kurz unter "Lage", "mehr" klappt alles auf. Daten pro Wohnung aus run.py build (w.graetzl),
+// Wien-, Bezirks- und Zonenwerte aus graetzl.json (tools/graetzl.py). Ebene und Stand stehen bei jeder Zahl.
+let GZ = null;
+fetch('graetzl.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
+  GZ = d;
+  if (d && state.aktiv && document.getElementById('detail')?.classList.contains('offen')) zeigeDetail(state.aktiv, false);
+}).catch(() => {});
+const PARTEI = { SPOE: 'SPÖ', GRUENE: 'Grüne', NEOS: 'NEOS', OEVP: 'ÖVP', FPOE: 'FPÖ', KPOE: 'KPÖ' };
+const KLASSE = { erst: 'Erstbezug', alt: 'Altbau', nachkrieg: 'Nachkriegsbau' };
+const zahl = (n, st = 0) => n == null ? '–' : Number(n).toLocaleString('de-DE', { minimumFractionDigits: st, maximumFractionDigits: st });
+const hunderter = n => zahl(Math.round(n / 100) * 100);
+const dbTxt = s => !s ? null : s[1] ? `${s[0]}–${s[1]} dB` : `ab ${s[0]} dB`;
+function parteien(w, n = 9, st = 0) {
+  return Object.keys(PARTEI).filter(k => w[k] != null).sort((a, b) => w[b] - w[a]).slice(0, n).map(k => `${PARTEI[k]} ${zahl(w[k], st)}`);
+}
+function graetzlFazit(g, z, wien) {
+  const s = [];
+  const e = g.eink || z?.einkommen;
+  if (e) s.push(e.hh > wien.hh * 1.05 ? 'Einkommen über dem Wiener Mittel' : e.hh < wien.hh * 0.95 ? 'Einkommen unter dem Wiener Mittel' : 'Einkommen nahe am Wiener Mittel');
+  const h = g.haeuser || z?.haeuser;
+  if (h) s.push(h.vor1919 >= 70 ? 'überwiegend Altbau' : h.nach1945 >= 50 ? 'überwiegend Häuser nach 1945' : 'gemischte Häuser aus Gründerzeit und Nachkriegszeit');
+  const a = g.alter, wa = wien.alter, al = [];
+  if (a) {
+    if (a.a3044 - wa.a3044 >= 4) al.push('deutlich mehr 30- bis 44-Jährige');
+    if (a.u15 <= wa.u15 - 2) al.push('weniger Kinder'); else if (a.u15 >= wa.u15 + 2) al.push('mehr Kinder');
+    if (a.a75 >= wa.a75 + 2.5) al.push('mehr über 75-Jährige'); else if (a.a75 <= wa.a75 - 2.5) al.push('weniger über 75-Jährige');
+  }
+  let t = s.length ? s[0][0].toUpperCase() + s.join(', ').slice(1) : '';
+  if (al.length) t += (t ? '; ' : '') + al.join(', ') + ' als in Wien';
+  const wl = g.wahl, ww = wien.wahl;
+  if (wl && ww) {
+    const st = Object.keys(PARTEI).filter(k => wl[k] >= ww[k] * 1.5 && wl[k] >= 5).map(k => PARTEI[k]);
+    const sw = Object.keys(PARTEI).filter(k => wl[k] <= ww[k] * 0.6 && ww[k] >= 5).map(k => PARTEI[k]);
+    if (st.length || sw.length) t += '; ' + [st.length ? `${st.join(' und ')} stärker` : '', sw.length ? `${sw.join(' und ')} schwächer` : ''].filter(Boolean).join(', ') + ' als in Wien';
+  }
+  t += '.';
+  const p = g.preis || {};
+  if (p.alt_um && p.alt_bez) {
+    const d = Math.round(100 * (p.alt_um / p.alt_bez - 1));
+    t += Math.abs(d) <= 5 ? ' Altbau kostet ringsum so viel wie im Bezirk' : ` Altbau ringsum wird ${Math.abs(d)} % ${d > 0 ? 'teurer' : 'günstiger'} angeboten als im Bezirk`;
+    t += p.ab == null ? '.' : p.ab >= 15 ? `, die Wohnung liegt ${p.ab} % über gleichartigen Angeboten ringsum.` : p.ab <= -10 ? `, die Wohnung liegt ${-p.ab} % unter gleichartigen Angeboten ringsum.` : ', die Wohnung liegt im Rahmen gleichartiger Angebote ringsum.';
+  } else if (p.ab != null) {
+    t += p.ab >= 15 ? ` Die Wohnung liegt ${p.ab} % über gleichartigen Angeboten ringsum.` : p.ab <= -10 ? ` Die Wohnung liegt ${-p.ab} % unter gleichartigen Angeboten ringsum.` : ' Preis im Rahmen gleichartiger Angebote ringsum.';
+  }
+  return t;
+}
+function graetzlHtml(w) {
+  const g = w.graetzl;
+  if (!g) return '';
+  const wien = GZ?.wien, z = GZ?.zonen?.find(x => x.id === g.zone), bez = GZ?.bezirke?.[g.bez] || null;
+  const titel = z ? `Grätzl: ${esc(z.kurz)}` : `Grätzl: Zählsprengel ${esc(g.sprengel || '?')}`;
+  const p = g.preis || {}, a = g.alter, wl = g.wahl, h = g.haeuser, gb = g.gb, l = g.laerm;
+  const kurz = [];
+  if (g.eink) kurz.push(`Haushalte im Sprengel ${hunderter(g.eink.hh)} € netto${wien ? ` (Wien ${hunderter(wien.hh)}, P${g.eink.p})` : ` (P${g.eink.p})`}.`);
+  if (a && wien) {
+    const d30 = a.a3044 - wien.alter.a3044, d75 = a.a75 - wien.alter.a75;
+    const t = [Math.abs(d30) >= Math.abs(d75) ? `${zahl(a.a3044)} % 30- bis 44-Jährige (Wien ${zahl(wien.alter.a3044)} %)` : `${zahl(a.a75)} % über 75 (Wien ${zahl(wien.alter.a75)} %)`,
+      `${zahl(a.u15)} % Kinder (${zahl(wien.alter.u15)} %)`];
+    kurz.push(`${a.zone ? 'In der Zone' : 'Ums Haus'} ${t.join(', ')}.`);
+  }
+  if (wl) kurz.push(`Wahl 2025: ${parteien(wl, 4).join(', ')} %.`);
+  const hk = [];
+  if (h) hk.push(`${h.vor1919} % Altbau`);
+  if (gb) hk.push(gb.n ? `${gb.n} Gemeindebau${gb.n > 1 ? 'ten' : ''} in 300 m` : 'kein Gemeindebau in 300 m');
+  if (l) hk.push(l.tag ? `Straße ${dbTxt(l.tag)}` : 'Straße unter 55 dB');
+  if (hk.length) kurz.push(hk.join(', ') + '.');
+  if (p.qm && p.gl) kurz.push(`<b>${zahl(p.qm)} €/m², ${Math.abs(p.ab)} % ${p.ab >= 0 ? 'über' : 'unter'} ${KLASSE[p.k]} ringsum (${zahl(p.gl.median)}).</b>`);
+  else if (p.qm && p.median) kurz.push(`<b>${zahl(p.qm)} €/m², Angebote ringsum ${zahl(p.median)}.</b>`);
+
+  const lang = [];
+  const meta = t => ` <span class="meta">${t}</span>`;
+  if (g.eink) lang.push(`<b>Einkommen:</b> Haushalte im Sprengel ${hunderter(g.eink.hh)} € netto im Jahr (Mittelwert)${wien ? `, Wien ${hunderter(wien.hh)} €` : ''}, P${g.eink.p} (mehr als ${g.eink.p} % der Wiener Haushalte leben in Sprengeln mit niedrigerem Mittel).${z?.einkommen ? ` Ganze Zone ${hunderter(z.einkommen.hh)} €.` : ''}${meta('Zählsprengel ' + esc(g.sprengel) + ', 2023, Neubauten noch nicht drin')}`);
+  if (a) lang.push(`<b>Alter:</b> unter 15 J. ${zahl(a.u15, 1)} %${wien ? ` (Wien ${zahl(wien.alter.u15, 1)})` : ''}, 30–44 J. ${zahl(a.a3044, 1)} %${wien ? ` (${zahl(wien.alter.a3044, 1)})` : ''}, über 75 J. ${zahl(a.a75, 1)} %${wien ? ` (${zahl(wien.alter.a75, 1)})` : ''}.${meta(a.zone ? `ganze Zone, ${zahl(a.ew)} Einw., 1.1.2026` : `250-m-Zelle ums Haus, ${zahl(a.ew)} Einw., 1.1.2026`)}`);
+  if (g.herk) lang.push(`<b>Herkunft:</b> ${zahl(g.herk.geb_ausland, 1)} % im Ausland geboren${bez?.geb_ausland ? ` (${g.bez}. Bezirk ${zahl(bez.geb_ausland, 1)}` : ' ('}${wien ? `${bez?.geb_ausland ? ', ' : ''}Wien ${zahl(wien.geb_ausland, 1)})` : ')'}.${bez?.staaten ? ` Häufigste fremde Staatsangehörigkeiten im ${g.bez}.: ${bez.staaten.map(([n, v]) => `${esc(n)} ${zahl(v, 1)} %`).join(', ')}.` : ''}${meta(`Zählbezirk ${esc(g.herk.zbez.slice(0, 2) + '/' + g.herk.zbez.slice(2))}${bez?.staaten ? ' bzw. Bezirk' : ''}, 1.1.2026`)}`);
+  if (bez?.hochschule) lang.push(`<b>Bildung, Arbeit:</b> ${zahl(bez.hochschule, 1)} % der 25- bis 64-Jährigen mit Hochschule oder Akademie${wien ? ` (Wien ${zahl(wien.hochschule, 1)})` : ''}, Arbeitslosenquote ${zahl(bez.alq, 1)} %${wien ? ` (Wien ${zahl(wien.alq, 1)})` : ''}.${meta('nur Bezirk, 31.10.2024')}`);
+  if (wl) lang.push(`<b>Wahl 2025:</b> ${parteien(wl, 6, 1).join(' · ')} %, Beteiligung ${zahl(wl.bet, 1)} %.${wien?.wahl ? ` Wien: ${parteien(wien.wahl, 3, 1).join(' · ')}.` : ''}${meta('Gemeinderatswahl, Wahlsprengel ' + esc(wl.kurz))}`);
+  const hz = [];
+  if (h) hz.push(`${h.vor1919} % der Wohnhäuser in 150 m vor 1919, ${h.nach1945} % nach 1945.`);
+  if (gb) hz.push(gb.n ? `${gb.n} Gemeindebau${gb.n > 1 ? 'ten' : ''} mit ${zahl(gb.whg)} Wohnungen in 300 m${gb.naechster ? `, nächster ${esc(gb.naechster[1])} (${gb.naechster[0]} m${gb.naechster[2] ? `, ${gb.naechster[2]} Whg.` : ''}${gb.naechster[3] ? `, ${esc(gb.naechster[3])}` : ''})` : ''}.` : 'Kein Gemeindebau in 300 m.');
+  if (bez?.eigentum) hz.push(`Eigentumswohnungen im ${g.bez}.: ${zahl(bez.eigentum, 1)} %${wien ? ` (Wien ${zahl(wien.eigentum, 1)})` : ''}.`);
+  if (hz.length) lang.push(`<b>Häuser:</b> ${hz.join(' ')}${meta('Gebäudedaten Stadt Wien; Eigentum nur Bezirk')}`);
+  if (p.qm) {
+    const t = [`${zahl(p.qm)} €/m².`];
+    if (p.gl) t.push(`${KLASSE[p.k]} im Umkreis ${p.gl.r} m: Median ${zahl(p.gl.median)} € (${p.gl.h} Häuser), ${p.gl.rang >= 100 ? 'die Wohnung ist teurer als alle davon' : p.gl.rang <= 0 ? 'die Wohnung ist günstiger als alle davon' : `die Wohnung liegt über ${p.gl.rang} % davon`}.`);
+    else if (p.median) t.push(`Alle Angebote im Umkreis ${p.r} m: Median ${zahl(p.median)} € (${p.h} Häuser).`);
+    if (p.alt_um) t.push(`Altbau ringsum ${zahl(p.alt_um)} €${p.alt_bez ? `, im Bezirk ${zahl(p.alt_bez)} €` : ''}.`);
+    if (bez?.grundbuch) t.push(`Grundbuch ${g.bez}. Bezirk 2025: ${zahl(bez.grundbuch)} € (Kaufpreise).`);
+    lang.push(`<b>Preis:</b> ${t.join(' ')}${meta(`${esc(GZ?.stand?.preise || 'Angebote')}, ohne eigene Wohnungen, ein Wert pro Haus`)}`);
+  }
+  const u = g.umfeld;
+  if (u) {
+    const t = [];
+    if (u.parks?.length) t.push(u.parks.map(x => `${esc(x[1])} ${x[0]} m`).join(', '));
+    if (u.vs?.length) t.push(`${esc(u.vs[0][1])} ${u.vs[0][0]} m`);
+    if (u.ahs?.length) t.push(`${esc(u.ahs[0][1])} ${u.ahs[0][0]} m`);
+    if (u.markt?.length) t.push(`${esc(u.markt[0][1])} ${u.markt[0][0]} m`);
+    if (t.length) lang.push(`<b>Umfeld:</b> ${t.join(' · ')}.${meta('Luftlinie; öffentliche Volksschule und AHS')}`);
+  }
+  if (l) lang.push(`<b>Straßenlärm:</b> ${l.tag ? dbTxt(l.tag) : 'unter 55 dB'} ganztags, ${l.nacht ? dbTxt(l.nacht) : 'unter 50 dB'} nachts.${meta('Lärmkarte 2022, lautester Wert bis 40 m ums Haus')}`);
+  const kopfMeta = [esc(w.adresse || ''), z ? esc(z.lage) : `${g.bez}. Bezirk, keine Grätzl-Zone`, z ? `${z.zg.length} Zählsprengel, rund ${hunderter(z.alter?.ew || 0)} Einwohner` : ''].filter(Boolean).join(' · ');
+  return `<div class="graetzl"><div class="kopf">🏘️ ${titel}${g.ungefaehr ? ' <span class="meta">· Lage ungefähr</span>' : ''}</div>
+    <div>${kurz.join(' ')}</div>
+    <details><summary>mehr</summary>
+      <div class="meta">${kopfMeta}</div>
+      <ul>${lang.map(x => `<li>${x}</li>`).join('')}</ul>
+      ${wien ? `<div class="fazit">${esc(graetzlFazit(g, z, wien))}</div>` : ''}
+    </details></div>`;
+}
 function guertelLang(w) {
   const g = w.guertel;
   if (!g) return w.plz === 1180 || w.plz === 1190 ? '<div class="meta">Öffi-Zeit zum Gürtel: Lage zu ungenau für eine Schätzung</div>' : '';
@@ -1131,6 +1253,7 @@ async function zeigeDetail(id, neuLaden = true) {
       <div class="info ${w.ungefaehr ? 'grau' : 'gruen'}">${esc(w.adresse ? w.adresse + ' · ' : '')}${esc(w.lage || '')}</div>
       ${guertelLang(w)}
       ${oeffisNahHtml(w)}
+      ${graetzlHtml(w)}
       ${mapsLinks(w, true)}
       <h3>Heizung</h3>
       <div class="info ${h.ergebnis === 'kein_gas' ? 'gruen' : h.ergebnis === 'gas' ? 'raus' : 'grau'}"><b>${HEIZ_TXT[h.ergebnis] || '–'}</b>${h.von ? ` <span class="meta">(${esc(h.von)})</span>` : ''}<br>${esc(h.text || '')}</div>
@@ -1600,6 +1723,55 @@ function oeffisAnwenden() {
   if (an) oeffiEbene.addTo(map); else oeffiEbene.remove();
   document.querySelectorAll('.oeffi-leg').forEach(x => x.style.display = an ? '' : 'none');
 }
+// Grätzl-Zonen als Kartenebene (Saad 2026-12-03: Knopf neben dem Lärm, Zonen als Overlay, Antippen zeigt alle Infos).
+// Daten: graetzl.json (run.py build aus geo/graetzl.json); erst beim Einschalten gezeichnet.
+map.createPane('graetzl').style.zIndex = 345;  // über dem Lärm, unter Öffis und Eiern
+let graetzlEbene = null;
+function graetzlPopup(z) {
+  const wien = GZ.wien, bez = GZ.bezirke?.[z.bez] || {}, e = z.einkommen, a = z.alter, wl = z.wahl, h = z.haeuser, p = z.preis;
+  const meta = t => ` <span class="meta">${t}</span>`;
+  const li = [];
+  if (e) li.push(`<b>Einkommen:</b> Haushalte ${hunderter(e.hh)} € netto im Jahr (Mittelwert), Wien ${hunderter(wien.hh)} €, P${e.p}.${meta('Zählsprengel, 2023, Neubauten noch nicht drin')}`);
+  if (a) li.push(`<b>Alter:</b> unter 15 J. ${zahl(a.u15, 1)} % (Wien ${zahl(wien.alter.u15, 1)}), 30–44 J. ${zahl(a.a3044, 1)} % (${zahl(wien.alter.a3044, 1)}), über 75 J. ${zahl(a.a75, 1)} % (${zahl(wien.alter.a75, 1)}).${meta(`Raster 250 m, ${zahl(a.ew)} Einw., 1.1.2026`)}`);
+  if (z.geb_ausland != null) li.push(`<b>Herkunft:</b> ${zahl(z.geb_ausland, 1)} % im Ausland geboren (${bez.geb_ausland ? `${z.bez}. Bezirk ${zahl(bez.geb_ausland, 1)}, ` : ''}Wien ${zahl(wien.geb_ausland, 1)}).${bez.staaten ? ` Häufigste fremde Staatsangehörigkeiten im ${z.bez}.: ${bez.staaten.map(([n, v]) => `${esc(n)} ${zahl(v, 1)} %`).join(', ')}.` : ''}${meta('Zählbezirk bzw. Bezirk, 1.1.2026')}`);
+  if (bez.hochschule) li.push(`<b>Bildung, Arbeit:</b> ${zahl(bez.hochschule, 1)} % mit Hochschule oder Akademie (Wien ${zahl(wien.hochschule, 1)}), Arbeitslosenquote ${zahl(bez.alq, 1)} % (Wien ${zahl(wien.alq, 1)}).${meta('nur Bezirk, 31.10.2024')}`);
+  if (wl) li.push(`<b>Wahl 2025:</b> ${parteien(wl, 6, 1).join(' · ')} %, Beteiligung ${zahl(wl.bet, 1)} %. Wien: ${parteien(wien.wahl, 3, 1).join(' · ')}.${meta(`Gemeinderatswahl, ${z.wahlsprengel || ''} Wahlsprengel`)}`);
+  if (h) li.push(`<b>Häuser:</b> ${h.vor1919} % der ${zahl(h.n)} Wohnhäuser vor 1919, ${h.nach1945} % nach 1945. Gemeindebau: ${zahl(z.gemeindebau_whg)} Wohnungen${z.gemeindebau_anteil != null ? ` (etwa ${z.gemeindebau_anteil} % der Haushalte)` : ''}.${bez.eigentum ? ` Eigentumswohnungen im ${z.bez}.: ${zahl(bez.eigentum, 1)} % (Wien ${zahl(wien.eigentum, 1)}).` : ''}${meta('Gebäudedaten Stadt Wien; Eigentum nur Bezirk')}`);
+  if (p?.median) li.push(`<b>Angebotspreise:</b> Median ${zahl(p.median)} €/m² (${p.haeuser} Häuser)${['alt', 'erst', 'nachkrieg'].filter(k => p[k]).map(k => `, ${KLASSE[k]} ${zahl(p[k])}`).join('')}.${bez.grundbuch ? ` Grundbuch ${z.bez}. Bezirk 2025: ${zahl(bez.grundbuch)} € (Kaufpreise).` : ''}${meta(`${esc(GZ.stand?.preise || '')}, ohne eigene Wohnungen, ein Wert pro Haus`)}`);
+  return `<div class="graetzl graetzl-pop"><div class="kopf">🏘️ ${esc(z.name)}</div>
+    <div class="meta">${esc(z.lage)} · ${z.zg.length} Zählsprengel, ${z.flaeche_ha} ha${a ? `, rund ${hunderter(a.ew)} Einwohner` : ''}</div>
+    <ul>${li.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
+}
+function graetzlZeichnen() {
+  graetzlEbene = L.layerGroup();
+  const klein = () => map.getContainer().classList.toggle('graetzl-klein', map.getZoom() < 14);
+  map.on('zoomend', klein); klein();
+  for (const z of GZ.zonen) {
+    const ll = z.ringe.map(pl => pl.map(r => r.map(([x, y]) => [y, x])));
+    L.polygon(ll, { pane: 'graetzl', color: '#6a3d9a', weight: 2, opacity: .9, fillColor: '#6a3d9a', fillOpacity: .10 })
+      .bindTooltip(esc(z.kurz), { permanent: true, direction: 'center', className: 'graetzl-name', pane: 'graetzl' })
+      .bindPopup(() => graetzlPopup(z), { maxWidth: 340, minWidth: 220, autoPanPaddingTopLeft: [10, 60], autoPanPaddingBottomRight: [10, 10] })
+      .on('popupopen', e => { const h = map.getSize().y - 90; e.popup.options.maxHeight = Math.max(160, Math.min(h, 520)); e.popup.update(); })
+      .addTo(graetzlEbene);
+  }
+}
+const graetzlSchalter = L.control({ position: 'topleft' });
+graetzlSchalter.onAdd = () => {
+  const d = L.DomUtil.create('div', 'laerm-schalter graetzl-schalter');
+  d.innerHTML = '<button class="btn" aria-pressed="false" aria-label="Grätzl" title="Grätzl-Zonen mit Bevölkerung, Einkommen, Wahl, Häusern und Preisen">🏘️<span class="laerm-name">Grätzl</span></button>' +
+    '<div class="laerm-fehler" hidden>Grätzl-Daten fehlen</div>';
+  const knopf = d.querySelector('button'), fehler = d.querySelector('.laerm-fehler');
+  L.DomEvent.disableClickPropagation(d);
+  knopf.addEventListener('click', () => {
+    if (!GZ?.zonen) { fehler.hidden = false; return; }
+    if (!graetzlEbene) graetzlZeichnen();
+    const an = !map.hasLayer(graetzlEbene);
+    if (an) graetzlEbene.addTo(map); else { graetzlEbene.remove(); map.closePopup(); }
+    knopf.setAttribute('aria-pressed', an);
+  });
+  return d;
+};
+graetzlSchalter.addTo(map);
 const laermSchalter = L.control({ position: 'topleft' });
 laermSchalter.onAdd = () => {
   const stufen = [['#e2f2c0', '55'], ['#f3c582', '60'], ['#cc473e', '65'], ['#76085c', '70'], ['#430b4a', '75+']];

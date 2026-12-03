@@ -1600,6 +1600,13 @@ def build():
     # Zwischenspeicher data/fusswege_cache.json); ohne Antwort Schätzung wie bei der Gürtelzeit (Luftlinie, 25 % Umweg).
     # Je Haltestellenname zählt der nächste Steig (dorthin zeichnet die Karte den Fußweg). Daten: tools/haltestellen.py
     oeffis_zu_fuss(karte, prio=nest, korb=korb, max_anfragen=int(os.environ.get("FUSSWEGE_MAX", "80")))
+    # Grätzlprofil (Saad 2026-12-03): Bevölkerung, Einkommen, Wahl, Häuser, Umfeld, Lärm und Angebotspreise ringsum für Nest und
+    # Brutkasten (w["graetzl"], Block unter "Lage") und die Kartenebene "Grätzl" (docs/graetzl.json). Daten: tools/graetzl.py
+    try:
+        from wohnungen import graetzl as _graetzl
+        _graetzl.anhaengen(karte, nest, listings, ROOT, log, eigennutzer_preis)
+    except Exception as e:  # nie den build daran scheitern lassen
+        log(f"Grätzl: {e}")
     karte.sort(key=lambda x: (x["status"] != "gruen", x["erstmals"]), reverse=False)
     # Ausgeschlossene nur mit 5 Fotos (2026-11-17: ohne die 3-Zimmer-Preisgrenze wuchs listings.json auf 7,5 MB, Seitencheck-
     # Grenze 6 MB; 2/3 davon waren Fotolisten von "raus"-Wohnungen, die man nur über den Filter "raus" sieht). Nest bleibt ganz.
