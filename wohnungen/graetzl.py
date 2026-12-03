@@ -139,16 +139,16 @@ def preis_wohnung(w, k, pool, bez_alt):
     hs = _haeuser(um)
     res = {'qm': qm, 'k': k, 'r': rad, 'h': len(hs), 'median': round(st.median([h['qm'] for h in hs])) if hs else None}
     alt = [h['qm'] for h in hs if h['k'] == 'alt']
-    if len(alt) >= 4:
+    if len(alt) >= 8:
         res['alt_um'] = round(st.median(alt))
     if bez_alt:
         res['alt_bez'] = bez_alt
     if k != '?':
         for rg in (400, 600, 800, 1000):
             gl = [h['qm'] for h in _haeuser([x for x in pool if _m(lon, lat, x['lon'], x['lat']) <= rg]) if h['k'] == k]
-            if len(gl) >= 6:
+            if len(gl) >= 12:  # Saad 2026-12-03: nicht auf 6 Häuser stützen
                 break
-        if len(gl) >= 4:
+        if len(gl) >= 8:
             res['gl'] = {'r': rg, 'h': len(gl), 'median': round(st.median(gl))}
             if qm:
                 res['gl']['rang'] = round(100 * sum(1 for x in gl if x < qm) / len(gl))
@@ -323,10 +323,20 @@ def anhaengen(karte, nest, listings, root, log, eigennutzer_preis, max_laerm=40)
     d = g.d
     zonen = []
     for zid, z in d['zonen'].items():
-        xs = [x for x in pool if _nah(z['_bb'], x['lon'], x['lat'], 0) and _in(x['lon'], x['lat'], z['ringe'])]
+        xs = innen = [x for x in pool if _nah(z['_bb'], x['lon'], x['lat'], 0) and _in(x['lon'], x['lat'], z['ringe'])]
+        # Zu wenige Häuser in der Gegend (Saad 2026-12-03: "Quadratmeterpreise auf Grund von 6 Häusern, wtf"): Ring um die
+        # Gegend in 200-m-Schritten bis 1000 m erweitern, bis mindestens 15 Häuser drin sind; Umkreis wird angezeigt
+        um = 0
+        if len(_haeuser(innen)) < 15:
+            kand = [(x, _abstand_ringe(x['lon'], x['lat'], z['ringe'])) for x in pool if _nah(z['_bb'], x['lon'], x['lat'], 1000)]
+            for um in (200, 400, 600, 800, 1000):
+                xs = [x for x, m in kand if m <= um]
+                if len(_haeuser(xs)) >= 15:
+                    break
+        preis = {**_median_klasse(xs), 'um': um, 'innen': len(_haeuser(innen))} if xs else None
         bez = d['bezirke'].get(z['bez'], {})
         zonen.append({'id': zid, **{k: v for k, v in z.items() if not k.startswith('_')},
-                      'preis': _median_klasse(xs) if xs else None, 'bezirk': bez,
+                      'preis': preis, 'bezirk': bez,
                       # Grundlage des Zonen-Einkommens: je Zählsprengel Mittelwert und Haushalte (Saad: "auf was bezogen")
                       'sprengel_eink': [[c, d['sprengel'][c]['hh'], d['sprengel'][c]['haushalte']] for c in z['zg']
                                         if (d['sprengel'].get(c) or {}).get('hh')],
