@@ -541992,7 +541992,7 @@
   "typ": "Dachgeschoßwohnung",
   "erstmals": "2026-10-25",
   "zuletzt": "2026-12-03",
-  "aktiv": true,
+  "aktiv": false,
   "text": "## Ausstattung\n- Terrassenanzahl:1\n- Terrassenfläche: 7.4 m²\n- WG-geeignet\n- Boden: Fliesenboden\n- Boden: Parkettboden\n- Heizung: Fussbodenheizung\n- Heizungsart: Luftwärmepumpe\n\n## Lage\nU6: MICHELBEUERN / AKH /\n\n## Beschreibung\nERSTBEZUG: DACHGESCHOSSWOHNUNG MIT TERRASSE IM WIENER ALTBAU, 1180 WIEN\n- DG TOP 11 | 3 Zimmer | 78,54 m² Wohnfläche + 7,40 m² Terrasse | EUR 699.000,-\n- Schlüsselfertige Dachgeschosswohnung im sanierten Wiener Altbau nahe dem Kutschkermarkt / Michelbeuern AKH.\n- Die Terrasse bietet derzeit einen gewaltigen Fernblick über Wien bis zu Kahlenberg und Kobenzl sowie in Richtung UNO-City und Klosterneuburg.\n- Erstbezug, sofort beziehbar.\n- DG Top 11 ist die letzte verfügbare Wohnung des Dachgeschossausbaus.\nAUSSTATTUNG\n- Luftwärmepumpe (LG)\n- Fußbodenheizung und Fußbodenkühlung\n- DAIKIN Klimaanlage\n- Eichenparkett im Fischgrätmuster, vollflächig verklebt\n- Sanitärkeramik von Villeroy & Boch, Armaturen von Hansgrohe\n- Velux Dachfenster mit Außenrollos, per Fernbedienung steuerbar\n- Raffstores hofseitig\n- Blower-Door-Test bestanden\n- Terrasse mit Waschbetonplatten\nHAUS\n- Neuer Personenaufzug für 8 Personen, barrierefrei vom Keller bis ins Dachgeschoss\n- Keller saniert: neue Bodenplatte, Einlagerungsraum mit Metalltrennwänden\nLAGE\n- Kutschkermarkt, Nahversorgung, Cafés und Restaurants fußläufig\n- U6 Währinger Straße / U6 AKH in Gehweite\n- Innenstadt und Wienerwald in wenigen Minuten erreichbar\nFINANZIERUNG\n- Individuelle Finanzierung für Eigennutzer und Anleger über unsere Partner, Details beim Besichtigungstermin.\nPROVISION\n- 3 % des Kaufpreises zzgl. 20 % USt. (insgesamt 3,6 %), fällig mit Annahme des Kaufanbots ohne aufschiebende Bedingungen durch den Verkäufer.\n- Der Makler ist als Doppelmakler tätig.\nDISCLAIMER\n- Alle Angaben beruhen auf Informationen des Verkäufers bzw. der Hausverwaltung und erfolgen ohne Gewähr.\n- Sie stellen keine Zusicherung von Eigenschaften im Sinne des § 922 ABGB dar.\n- Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Haftung.\nWir weisen darauf hin, dass zwischen dem Vermittler und dem zu vermittelnden Dritten ein familiäres oder wirtschaftliches Naheverhältnis besteht.\nDer Vermittler ist als Doppelmakler tätig.\n\n## Preis - Detailinformation\n- Grunderwerbssteuer: 3.5% \n- Grundbucheintragung Kosten: 1.1% \n- Vertragserrichtungsgebuehr: 1,5 % des Kaufpreises zuzüglich 20% USt. und Barauslagen\n\n## Zusatzinformationen\n- Anzahl Etagen: 8\n- Wohnungsnummer: 11\n- Stockwerk: 1. DG\n- Anzahl Badezimmer: 1\n- Klimatisiert\n- Energiepass gültig bis: 2030-11-03\n- Energiepass HWB: 40 kWh/m²/Jahr\n- Verfügbar ab: 01.06.2026\n- Baujahr: 2025\n- Anzahl WC: 1\n\n## Flächen\n- Gesamtfläche: 86 m²",
   "heizung_felder": [
    "Heizung: Fußbodenheizung",
@@ -542030,7 +542030,8 @@
    "wh-1976681473",
    "wh-1067490371",
    "wh-1734424426"
-  ]
+  ],
+  "weg_am": "2026-12-03"
  },
  "wh-947370262": {
   "id": "wh-947370262",
@@ -543378,38 +543379,7 @@
   "lon": 16.325202,
   "lage_genauigkeit": "strasse",
   "bild": "https://media.findmyhome.at/md1/3/5793611/s1/Kz2sHeGjuhDZjxGvrML44E.jpg",
-  "bilder": [
-   "https://media.findmyhome.at/md1/3/5793611/s1/Kz2sHeGjuhDZjxGvrML44E.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/iF6idFwXqTC3hChScqhZx7.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/45Q5zCXedAVcqDmy2fcGhW.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/F4f8bwqRU4JaUmcHVthFzA.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/vfHJay9CYwY3SZpoXCNNm3.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/yo6vsfUVr7wyo5fCQXZHCA.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/p8dxkbw1ys7S8cCiNazq9L.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/94GFfsz2F9jroW9QhyZ958.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/hsatRn43mso5R65Mix9tr8.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/n8BjACZyBhkR4viH5WXh4S.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/E12ZehVcYMEmdve2mmEcAE.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/dzVaUxqSVBg6x23xjHBvcU.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/cmeVjY2hbCMWA2UYYdxNYR.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/yuEHT1s2zu2T5iwzP5fkr1.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/wQJ3jtgXeQH1ny2rqKQMmX.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/27FshFtvTVJwA6UuEtoof3.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/gAByHA5QgFuGg9VY1JxdzB.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/64TStQX4i5FftttYrMDCtU.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/innknCumf1Ef2ZKiHGrsLF.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/zNxahYaGAcfoEY44j2ySvJ.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/NP3MhvnmgaMtHfHuKUXyc6.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/WNpZC8SK1FeWQHfk9xzqW9.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/uhujq83JAidz3x439oCBCC.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/BJ4J4yNT82U3ZKEXFRkRbL.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/6geuUcDZNt9yivsNYh3xKU.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/MSWYAjfzWXsSAJPzHYDknM.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/GxBLzW12Eq7Hv9cM1GYDy9.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/w1j6deeveN7D3uGQayC1hU.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/V1FyWzFGaZ5Zyrfqw75Us3.jpg",
-   "https://media.findmyhome.at/md1/3/5793611/s1/av7mX9uUW4r8vC6mc79txW.jpg"
-  ],
+  "bilder": [],
   "veroeffentlicht": null,
   "anbieter": "TRISTAR Immobilien",
   "typ": "Eigentumswohnung",
@@ -543419,7 +543389,7 @@
   "projekt": false,
   "erstmals": "2026-11-08",
   "zuletzt": "2026-12-03",
-  "aktiv": true,
+  "aktiv": false,
   "text": "## Beschreibung\nERSTBEZUG: DACHGESCHOSSWOHNUNG MIT TERRASSE IM WIENER ALTBAU, 1180 WIEN\n- DG TOP 11 | 3 Zimmer | 78,54 m² Wohnfläche + 7,40 m² Terrasse | EUR 699.000,-\r\n- Schlüsselfertige Dachgeschosswohnung im sanierten Wiener Altbau nahe dem Kutschkermarkt / Michelbeuern AKH.\r\n- Die Terrasse bietet derzeit einen gewaltigen Fernblick über Wien bis zu Kahlenberg und Kobenzl sowie in Richtung UNO-City und Klosterneuburg.\r\n- Erstbezug, sofort beziehbar.\r\n- DG Top 11 ist die letzte verfügbare Wohnung des Dachgeschossausbaus.\r\nAUSSTATTUNG\n- Luftwärmepumpe (LG)\r\n- Fußbodenheizung und Fußbodenkühlung\r\n- DAIKIN Klimaanlage\r\n- Eichenparkett im Fischgrätmuster, vollflächig verklebt\r\n- Sanitärkeramik von Villeroy & Boch, Armaturen von Hansgrohe\r\n- Velux Dachfenster mit Außenrollos, per Fernbedienung steuerbar\r\n- Raffstores hofseitig\r\n- Blower-Door-Test bestanden\r\n- Terrasse mit Waschbetonplatten\r\nHAUS\n- Neuer Personenaufzug für 8 Personen, barrierefrei vom Keller bis ins Dachgeschoss\r\n- Keller saniert: neue Bodenplatte, Einlagerungsraum mit Metalltrennwänden\r\nLAGE\n- Kutschkermarkt, Nahversorgung, Cafés und Restaurants fußläufig\r\n- U6 Währinger Straße / U6 AKH in Gehweite\r\n- Innenstadt und Wienerwald in wenigen Minuten erreichbar\r\nFINANZIERUNG\n- Individuelle Finanzierung für Eigennutzer und Anleger über unsere Partner, Details beim Besichtigungstermin.\r\nPROVISION\n- 3 % des Kaufpreises zzgl. 20 % USt. (insgesamt 3,6 %), fällig mit Annahme des Kaufanbots ohne aufschiebende Bedingungen durch den Verkäufer.\r\n- Der Makler ist als Doppelmakler tätig.\r\nDISCLAIMER\n- Alle Angaben beruhen auf Informationen des Verkäufers bzw. der Hausverwaltung und erfolgen ohne Gewähr.\r\n- Sie stellen keine Zusicherung von Eigenschaften im Sinne des § 922 ABGB dar.\r\n- Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Haftung.\r\nWir weisen darauf hin, dass zwischen dem Vermittler und dem zu vermittelnden Dritten ein familiäres oder wirtschaftliches Naheverhältnis besteht.\nDer Vermittler ist als Doppelmakler tätig.\nObjekt ist fÃ¼r eine Wohngemeinschaft geeignet\nKlimaanlage: JA\nProvision: 3% des Kaufpreises zzgl. 20% USt.",
   "heizung_felder": [
    "Fußbodenheizung und Fußbodenkühlung"
@@ -543442,7 +543412,8 @@
   ],
   "vorgaenger": [
    "fm-5778406"
-  ]
+  ],
+  "weg_am": "2026-12-03"
  },
  "fm-5793316": {
   "id": "fm-5793316",
@@ -546716,7 +546687,7 @@
   "typ": "Dachgeschosswohnung",
   "erstmals": "2026-10-25",
   "zuletzt": "2026-12-03",
-  "aktiv": true,
+  "aktiv": false,
   "text": "## Beschreibung\nERSTBEZUG: DACHGESCHOSSWOHNUNG MIT TERRASSE IM WIENER ALTBAU, 1180 WIEN\n\n- DG TOP 11 | 3 Zimmer | 78,54 m² Wohnfläche + 7,40 m² Terrasse | EUR 699.000,-\n- Schlüsselfertige Dachgeschosswohnung im sanierten Wiener Altbau nahe dem Kutschkermarkt / Michelbeuern AKH.\n- Die Terrasse bietet derzeit einen gewaltigen Fernblick über Wien bis zu Kahlenberg und Kobenzl sowie in Richtung UNO-City und Klosterneuburg.\n- Erstbezug, sofort beziehbar.\n- DG Top 11 ist die letzte verfügbare Wohnung des Dachgeschossausbaus.\nAUSSTATTUNG\n\n- Luftwärmepumpe (LG)\n- Fußbodenheizung und Fußbodenkühlung\n- DAIKIN Klimaanlage\n- Eichenparkett im Fischgrätmuster, vollflächig verklebt\n- Sanitärkeramik von Villeroy & Boch, Armaturen von Hansgrohe\n- Velux Dachfenster mit Außenrollos, per Fernbedienung steuerbar\n- Raffstores hofseitig\n- Blower-Door-Test bestanden\n- Terrasse mit Waschbetonplatten\nHAUS\n\n- Neuer Personenaufzug für 8 Personen, barrierefrei vom Keller bis ins Dachgeschoss\n- Keller saniert: neue Bodenplatte, Einlagerungsraum mit Metalltrennwänden\nLAGE\n\n- Kutschkermarkt, Nahversorgung, Cafés und Restaurants fußläufig\n- U6 Währinger Straße / U6 AKH in Gehweite\n- Innenstadt und Wienerwald in wenigen Minuten erreichbar\nFINANZIERUNG\n\n- Individuelle Finanzierung für Eigennutzer und Anleger über unsere Partner, Details beim Besichtigungstermin.\nPROVISION\n\n- 3 % des Kaufpreises zzgl. 20 % USt. (insgesamt 3,6 %), fällig mit Annahme des Kaufanbots ohne aufschiebende Bedingungen durch den Verkäufer.\n- Der Makler ist als Doppelmakler tätig.\nDISCLAIMER\n\n- Alle Angaben beruhen auf Informationen des Verkäufers bzw. der Hausverwaltung und erfolgen ohne Gewähr.\n- Sie stellen keine Zusicherung von Eigenschaften im Sinne des § 922 ABGB dar.\n- Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Haftung.\nWir weisen darauf hin, dass zwischen dem Vermittler und dem zu vermittelnden Dritten ein familiäres oder wirtschaftliches Naheverhältnis besteht.\nDer Vermittler ist als Doppelmakler tätig.\n\n## Lage\nU6: MICHELBEUERN / AKH /\n\n## Merkmale\n- Verfügbar ab 01.06.2026\n- Dachgeschosswohnung\n- Baujahr 2025\n- Neubau\n- Erstbezug\n- Unterkellert\n- Parkett\n- Fliesen\n- 6. Etage\n- Insgesamt 8 Etagen\n- Wohnfläche 78,54 m²\n- Gesamtfläche 86 m²\n- 1 Terrasse  7,4 m²\n- 3 Zimmer\n- 1 Badezimmer\n- 1 Toilette\n- Abstellraum\n- WG-tauglich\n- Klimatisiert\n- Rolläden\n- Barrierefrei\n- Rollstuhlgerecht\n- Personenaufzug",
   "heizung_felder": [
    "Heizung: Fußbodenheizung",
@@ -546753,7 +546724,8 @@
    "is-443038564847",
    "is-196150955123",
    "is-605571985402"
-  ]
+  ],
+  "weg_am": "2026-12-03"
  },
  "is-013397689123": {
   "id": "is-013397689123",
@@ -601453,6 +601425,111 @@
   ],
   "veroeffentlicht": "2026-11-13",
   "anbieter": "Adonia Realitätenvermittlung GmbH",
+  "typ": null,
+  "erstmals": "2026-12-03",
+  "zuletzt": "2026-12-03",
+  "aktiv": false
+ },
+ "wh-1852106530": {
+  "id": "wh-1852106530",
+  "quelle": "willhaben",
+  "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1180-waehring/neu-erstbezug-3-zimmer-dachgeschosswohnung-terrasse-mit-wienblick-naehe-kutschkermarkt-1180-wien-1852106530/",
+  "projekt": false,
+  "titel": "NEU! ++ ERSTBEZUG ++ 3-ZIMMER-DACHGESCHOSSWOHNUNG ++ TERRASSE MIT WIENBLICK ++ NÄHE KUTSCHKERMARKT ++ 1180 WIEN",
+  "preis": 699000.0,
+  "flaeche": 78.54,
+  "zimmer": 3,
+  "plz": 1180,
+  "adresse": null,
+  "lat": 48.223976,
+  "lon": 16.338598,
+  "lage_genauigkeit": "bezirk",
+  "bild": "https://cache.willhaben.at/mmo/0/185/210/6530_-2038881901_hoved.jpg",
+  "bilder": [
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-2038881901.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_789660200.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-1147374623.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_650190939.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1623078152.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1093315054.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_2075885043.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_780187783.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-2088630236.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1407074414.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-2142348138.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1774493976.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-560540263.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_639273789.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1429269688.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_264231192.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1207283870.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-271018239.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_343845422.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1162961766.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-1799966625.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-251686252.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_887115589.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-1776809018.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-888763697.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-1106431694.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_1342516835.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-2136006277.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_2005884591.jpg",
+   "https://cache.willhaben.at/mmo/0/185/210/6530_-1830570616.jpg"
+  ],
+  "freiflaeche": [
+   "Terrasse"
+  ],
+  "veroeffentlicht": "2026-12-03T14:58:08Z",
+  "anbieter": "TRISTAR Immobilien",
+  "typ": "Dachgeschoßwohnung",
+  "erstmals": "2026-12-03",
+  "zuletzt": "2026-12-03",
+  "aktiv": true,
+  "text": "## Ausstattung\n- Terrassenanzahl:1\n- Terrassenfläche: 7.4 m²\n- WG-geeignet\n- Boden: Fliesenboden\n- Boden: Parkettboden\n- Heizung: Fussbodenheizung\n- Heizungsart: Luftwärmepumpe\n\n## Lage\nU6: MICHELBEUERN / AKH /\n\n## Beschreibung\nERSTBEZUG: DACHGESCHOSSWOHNUNG MIT TERRASSE IM WIENER ALTBAU, 1180 WIEN\n- DG TOP 11 | 3 Zimmer | 78,54 m² Wohnfläche + 7,40 m² Terrasse | EUR 699.000,-\n- Schlüsselfertige Dachgeschosswohnung im sanierten Wiener Altbau nahe dem Kutschkermarkt / Michelbeuern AKH.\n- Die Terrasse bietet derzeit einen gewaltigen Fernblick über Wien bis zu Kahlenberg und Kobenzl sowie in Richtung UNO-City und Klosterneuburg.\n- Erstbezug, sofort beziehbar.\n- DG Top 11 ist die letzte verfügbare Wohnung des Dachgeschossausbaus.\nAUSSTATTUNG\n- Luftwärmepumpe (LG)\n- Fußbodenheizung und Fußbodenkühlung\n- DAIKIN Klimaanlage\n- Eichenparkett im Fischgrätmuster, vollflächig verklebt\n- Sanitärkeramik von Villeroy & Boch, Armaturen von Hansgrohe\n- Velux Dachfenster mit Außenrollos, per Fernbedienung steuerbar\n- Raffstores hofseitig\n- Blower-Door-Test bestanden\n- Terrasse mit Waschbetonplatten\nHAUS\n- Neuer Personenaufzug für 8 Personen, barrierefrei vom Keller bis ins Dachgeschoss\n- Keller saniert: neue Bodenplatte, Einlagerungsraum mit Metalltrennwänden\nLAGE\n- Kutschkermarkt, Nahversorgung, Cafés und Restaurants fußläufig\n- U6 Währinger Straße / U6 AKH in Gehweite\n- Innenstadt und Wienerwald in wenigen Minuten erreichbar\nFINANZIERUNG\n- Individuelle Finanzierung für Eigennutzer und Anleger über unsere Partner, Details beim Besichtigungstermin.\nPROVISION\n- 3 % des Kaufpreises zzgl. 20 % USt. (insgesamt 3,6 %), fällig mit Annahme des Kaufanbots ohne aufschiebende Bedingungen durch den Verkäufer.\n- Der Makler ist als Doppelmakler tätig.\nDISCLAIMER\n- Alle Angaben beruhen auf Informationen des Verkäufers bzw. der Hausverwaltung und erfolgen ohne Gewähr.\n- Sie stellen keine Zusicherung von Eigenschaften im Sinne des § 922 ABGB dar.\n- Für Richtigkeit, Vollständigkeit und Aktualität übernehmen wir keine Haftung.\nWir weisen darauf hin, dass zwischen dem Vermittler und dem zu vermittelnden Dritten ein familiäres oder wirtschaftliches Naheverhältnis besteht.\nDer Vermittler ist als Doppelmakler tätig.\n\n## Preis - Detailinformation\n- Grunderwerbssteuer: 3.5% \n- Grundbucheintragung Kosten: 1.1% \n- Vertragserrichtungsgebuehr: 1,5 % des Kaufpreises zuzüglich 20% USt. und Barauslagen\n\n## Zusatzinformationen\n- Anzahl Etagen: 8\n- Wohnungsnummer: 11\n- Stockwerk: 1. DG\n- Anzahl Badezimmer: 1\n- Klimatisiert\n- Energiepass gültig bis: 2030-11-03\n- Energiepass HWB: 40 kWh/m²/Jahr\n- Verfügbar ab: 01.06.2026\n- Baujahr: 2025\n- Anzahl WC: 1\n\n## Flächen\n- Gesamtfläche: 86 m²",
+  "heizung_felder": [
+   "Heizung: Fußbodenheizung",
+   "Heizung: Fussbodenheizung",
+   "Heizungsart: Luftwärmepumpe",
+   "Luftwärmepumpe (LG)",
+   "Fußbodenheizung und Fußbodenkühlung"
+  ],
+  "energie": {
+   "hwb": "40",
+   "hwb_class": "B",
+   "fgee": "0,77",
+   "fgee_class": "A"
+  },
+  "baujahr": "2025",
+  "bauart": "Neubau",
+  "zustand": "Erstbezug",
+  "stockwerk": "6",
+  "lage_radius": 264,
+  "detail_am": "2026-12-03"
+ },
+ "is-613343361953": {
+  "id": "is-613343361953",
+  "quelle": "ImmoScout24",
+  "url": "https://www.immobilienscout24.at/expose/6b1175b68687cc70c3732a63",
+  "projekt": false,
+  "titel": "NEU! ++ ERSTBEZUG ++ 3-ZIMMER-DACHGESCHOSSWOHNUNG ++ TERRASSE MIT WIENBLICK ++ NÄHE KUTSCHKERMARKT ++ 1180 WIEN",
+  "preis": 699000.0,
+  "flaeche": 78.54,
+  "zimmer": 3,
+  "plz": 1180,
+  "adresse": null,
+  "lat": 48.22398,
+  "lon": 16.3386,
+  "lage_genauigkeit": "bezirk",
+  "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83lg-1791822886-7280bca1aeca42ea87ec6307708d5213",
+  "bilder": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83lg-1791822886-7280bca1aeca42ea87ec6307708d5213"
+  ],
+  "freiflaeche": [
+   "Terrasse"
+  ],
+  "veroeffentlicht": "2026-11-04",
+  "anbieter": "TRISTAR Immobilien",
   "typ": null,
   "erstmals": "2026-12-03",
   "zuletzt": "2026-12-03",
