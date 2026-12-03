@@ -36214,5 +36214,137 @@
  "wh-1710962554": {
   "gleich_wie": "is-333930530473",
   "datum": "2026-12-02"
+ },
+ "wh-1462032035": {
+  "lage": {
+   "adresse": "Floßgasse 5",
+   "lat": 48.217203,
+   "lon": 16.374671,
+   "sicherheit": "ungefaehr",
+   "begruendung": "\"in der Floßgasse\", 2. Liftstock, Bj. 1963, HWB 109/fGEE 1,95, Grundriss Top 6 (76,39 m²) mit schräger Feuermauer: passt zum Nachkriegsbau Floßgasse 5 (7 Geschoße, schräge Südgrenze, Hof im NW); andere Nachkriegsbauten der Gasse: Nr. 6, 11. Gleiche Wohnung wie wh-2051483595 (Adamant, gleiche Fotos/Text) und wh-889547417 (IMMO AGENCY), beide im Papierkorb"
+  },
+  "gleich_wie": "wh-2051483595",
+  "datum": "2026-12-03"
+ },
+ "is-712776612766": {
+  "lage": {
+   "adresse": "Floßgasse 5",
+   "lat": 48.217203,
+   "lon": 16.374671,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-1462032035 (gleiche Wohnung, Floßgasse Top 6)"
+  },
+  "gleich_wie": "wh-2051483595",
+  "datum": "2026-12-03"
+ },
+ "is-294809767582": {
+  "lage": {
+   "adresse": "Lustkandlgasse 45",
+   "lat": 48.229342,
+   "lon": 16.351669,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: \"Die Lustkandlgasse besticht...\", U6 Nußdorfer Straße, Neubau 1981, 3. Liftstock; gleiche Wohnung wie wh-1726762243 (Savoir Vivre, 88 m², HWB 116,8/fGEE 2,26, gleicher Text; im Papierkorb). Lustkandlgasse 45 einziger Nachkriegsbau im Nordteil, gleicher Energieausweis wie wh-1363362129 (Matterport \"ETW Lustkandlgasse\" = Nr. 45)"
+  },
+  "gleich_wie": "wh-1726762243",
+  "datum": "2026-12-03"
+ },
+ "ds-15323338": {
+  "lage": {
+   "adresse": "Lustkandlgasse 45",
+   "lat": 48.229342,
+   "lon": 16.351669,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie is-294809767582 (gleiche Wohnung)"
+  },
+  "gleich_wie": "wh-1726762243",
+  "datum": "2026-12-03"
+ },
+ "wh-1602627684": {
+  "lage": {
+   "adresse": "Dr.-Heinrich-Maier-Straße 60",
+   "lat": 48.245498,
+   "lon": 16.299214,
+   "sicherheit": "genau",
+   "begruendung": "RE/MAX-Exposé 3801_1241 (immomarktplatz.at/de/immobilien/expose/id/141637): \"Dr.-Heinrich-Maier-Straße 60\", Bj. 1975 (Harry Glück), 124,80 m² inkl. 9,43-m²-Loggia, 4 Zi, HWB 156/fGEE 2,24, Pool, Sauna, 2 Garagenplätze à 40.000 € – identisch; 3SI nennt Top 13/6"
+  },
+  "datum": "2026-12-03"
+ },
+ "is-266704291195": {
+  "lage": {
+   "adresse": "Dr.-Heinrich-Maier-Straße 60",
+   "lat": 48.245498,
+   "lon": 16.299214,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1602627684 (RE/MAX-Exposé 3801_1241)"
+  },
+  "datum": "2026-12-03"
+ },
+ "wh-1074298548": {
+  "lage": {
+   "adresse": "Dr.-Heinrich-Maier-Straße 60",
+   "lat": 48.245498,
+   "lon": 16.299214,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1602627684 (RE/MAX-Exposé 3801_1241)"
+  },
+  "datum": "2026-12-03"
+ },
+ "wh-1830262569": {
+  "lage": {
+   "adresse": "Mollardgasse 83",
+   "lat": 48.189577,
+   "lon": 16.344136,
+   "sicherheit": "genau",
+   "begruendung": "Inserat: \"siteblick.at/mollardgasse83\", \"zur wenig befahrenen Mollardgasse\", 6. Liftstock; GEBAEUDEINFOOGD Mollardgasse 83: Nachkriegsbau, 8 Geschoße"
+  },
+  "datum": "2026-12-03"
+ },
+ "wh-1061067844": {
+  "lage": {
+   "adresse": "Herminengasse 15",
+   "lat": 48.218539,
+   "lon": 16.374859,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Lage im Inserat: \"Herminengasse, Schiffamtsstraße, Nickelgasse\"; Altbau, 3. Stock ohne Lift, Top 10+12, Stiegenhaus mit runder Ausbuchtung in den Hof (Plan). Der Block Herminengasse/Schiffamtsgasse hat solche Stiegenhaus-Erker bei Herminengasse 13–19 (FMZK), Nr. 15 liegt gegenüber der Nickelgasse; Hausnummer nicht belegt (auch 13, 17, 19 möglich)"
+  },
+  "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 81.56
+  },
+  "datum": "2026-12-03"
+ },
+ "wh-1222448213": {
+  "lage": {
+   "adresse": "Nußwaldgasse 10-12",
+   "lat": 48.243944,
+   "lon": 16.351147,
+   "sicherheit": "ungefaehr",
+   "begruendung": "willhaben-Punkt um bis 266 m versetzt; Fotos: Wohnzimmer/Loggia zur \"verkehrsarmen Gasse\" mit Nachkriegsbau gegenüber, Küche/Schlafzimmer zum \"weitläufigen, begrünten Gemeinschaftsinnenhof\" mit Blick auf Sichtziegelbau (Zacherlfabrik, Nußwaldgasse 14-16). Passt zu den Nachkriegsbauten Nußwaldgasse 10-12 (4 Geschoße, grenzt an die Zacherlfabrik und den großen Hof bis zur Hofzeile); Alternativen Nußwaldgasse 8 und 4. Hausnummer nicht belegt"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "\"Die derzeitigen Eigentümer möchten die Wohnung ... noch rund zwölf Monate bewohnen. Eine Mietvereinbarung für diesen Zeitraum ist nach individueller Absprache möglich\" – Übergabe erst ca. Ende 2027 möglich, Einzug bis Q3 2027 klären"
+  },
+  "datum": "2026-12-03"
+ },
+ "wh-1960376709": {
+  "lage": {
+   "adresse": "Mohsgasse 23",
+   "lat": 48.189736,
+   "lon": 16.388254,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: Heinrich-Drimmel-Platz (18) 3–5 min, Fasangasse 5–7 min, Quartier Belvedere 7–10 min, Hbf 10–12 min zu Fuß; Fassadenfoto: Nachkriegs-Hochhaus (ca. 8–9 Geschoße) mit Loggien. Häuser mit 7+ Geschoßen nach 1945, die zu allen Gehzeiten passen: Mohsgasse 21/23/25, Hohlweggasse 28/29, Khunngasse 10, Kleistgasse 23 – Mohsgasse 23 in der Mitte. Liegt südlich des Rennwegs (außerhalb der Zone)"
+  },
+  "datum": "2026-12-03"
+ },
+ "wh-2122739778": {
+  "lage": {
+   "adresse": "Prinz-Eugen-Straße 52",
+   "lat": 48.191728,
+   "lon": 16.37907,
+   "sicherheit": "genau",
+   "begruendung": "Privatinserat nennt Prinz-Eugen-Straße 52; passt: Neubau (GEBAEUDEINFOOGD nach 1945, 8 Geschoße, Nachbarn 54/56 von 1863), Thewosan-saniert, 3. Liftstock, Ost-Ausrichtung mit Blick direkt aufs Belvedere, D-Wagen vor der Tür"
+  },
+  "datum": "2026-12-03"
  }
 }

@@ -4553,5 +4553,38 @@
   "ergebnis": "geschaetzt",
   "am": "2026-12-02",
   "plaene": []
+ },
+ "wh-1061067844": {
+  "ids": [
+   "wh-1061067844"
+  ],
+  "ergebnis": "neu_gezeichnet",
+  "am": "2026-12-03",
+  "plaene": [
+   "b5bdd9bdb193b4b7"
+  ]
+ },
+ "wh-1830262569": {
+  "ids": [
+   "wh-1830262569"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-03",
+  "plaene": [
+   "f073b153c941131b",
+   "076cee2c62f01e03",
+   "cc8c8e9616cecce8"
+  ]
+ },
+ "wh-1602627684": {
+  "ids": [
+   "wh-1602627684",
+   "is-266704291195",
+   "wh-1074298548"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-03",
+  "plaene": [],
+  "notiz": "Inserate ohne Plan; Vermarktungsplan (Grundrissprofi) aus dem RE/MAX-Exposé 3801_1241 (immomarktplatz.at/de/immobilien/expose/id/141637) als docs/grundrisse/wh-1602627684.jpg"
  }
 }

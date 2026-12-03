@@ -9515,5 +9515,73 @@
   "titel": "Exklusives 147 m2 PENTHOUSE mit 3 Terrassen",
   "ergebnis": "gleich wie wh-1197412524 (Privat-Penthouse 147 m², 1.150.000 €, 20 m² Dachterrasse, direkter Lift; am 2026-11-01 in den Papierkorb gelegt, Lage dort Schumanngasse-Gegend, ungefähr) -> gleich_wie gesetzt, bleibt weggeworfen; Wolke-7-Kopie wh-1710962554 gleich_wie is-333930530473 (Papierkorb 2026-11-04)",
   "datum": "2026-12-02"
+ },
+ "wh-1462032035": {
+  "ids": [
+   "wh-1462032035",
+   "is-712776612766"
+  ],
+  "titel": "Ruhige 3-Zimmer-Wohnung im Herzen des Karmeliterviertels",
+  "ergebnis": "ungefähr Floßgasse 5 (Top 6, 2. Stock): Text nennt Floßgasse, Bj. 1963; Grundriss mit schräger Feuermauer passt zum Nachkriegsbau Nr. 5 (FMZK), Alternativen Nr. 6/11. Gleiche Wohnung wie wh-2051483595 (Adamant, gleiche Fotos) und wh-889547417, beide im Papierkorb -> gleich_wie wh-2051483595",
+  "datum": "2026-12-03"
+ },
+ "wh-1061067844": {
+  "ids": [
+   "wh-1061067844"
+  ],
+  "titel": "2 Altbauwohnungen mit Option zur Zusammenlegung",
+  "ergebnis": "ungefähr Herminengasse 15: Inserat nennt Herminengasse/Schiffamtsstraße/Nickelgasse; Altbau 3. Stock ohne Lift, Top 10+12, Stiegenhaus mit Erker in den Hof (Plan) -> Block Herminengasse 13-19 (FMZK zeigt dort solche Erker), Nr. 15 gegenüber Nickelgasse. Geprüft: keine Schwester-Inserate (HWB 124,7 nur bei Boom Living im Praterviertel, anderes Haus), willhaben-Seite ohne Adresse/Dokumente, peterhack.at ohne Angebote, Websuche ohne Treffer",
+  "datum": "2026-12-03"
+ },
+ "is-294809767582": {
+  "ids": [
+   "is-294809767582",
+   "ds-15323338"
+  ],
+  "titel": "HOCHWERTIG WOHNEN IN 1090 WIEN - SCHICK MÖBLIERTE 3 ZIMMERWOHNUNG",
+  "ergebnis": "ungefähr Lustkandlgasse 45 (wie wh-1726762243, gleiche Wohnung, im Papierkorb -> gleich_wie; gleicher Energieausweis wie wh-1363362129 Matterport 'ETW Lustkandlgasse')",
+  "datum": "2026-12-03"
+ },
+ "wh-1602627684": {
+  "ids": [
+   "wh-1602627684",
+   "is-266704291195",
+   "wh-1074298548"
+  ],
+  "titel": "Erstbezug! Luxuriöse 4-Zimmer Traumwohnung mit Loggia und Poolzugang",
+  "ergebnis": "genau Dr.-Heinrich-Maier-Straße 60 (Harry-Glück-Anlage 1975): RE/MAX-Exposé 3801_1241 https://www.immomarktplatz.at/de/immobilien/expose/id/141637 nennt Adresse, 124,80 m², HWB 156/fGEE 2,24, Pool, Sauna, 2 Garagenplätze; 3SI: Top 13/6. Jetzt raus: 33 min zum Gürtel",
+  "datum": "2026-12-03"
+ },
+ "wh-1830262569": {
+  "ids": [
+   "wh-1830262569"
+  ],
+  "titel": "Provisionsfrei | Ruhige, helle 3-Zimmer-Wohnung im 6. Liftstock",
+  "ergebnis": "genau Mollardgasse 83 (Inserat: siteblick.at/mollardgasse83; Nachkriegsbau 8 Geschoße). Raus: 6. Bezirk außerhalb der Zone",
+  "datum": "2026-12-03"
+ },
+ "wh-1222448213": {
+  "ids": [
+   "wh-1222448213"
+  ],
+  "titel": "*** ZENTRALE LAGE MIT GRÜNBLICK *** LOGGIA ***",
+  "ergebnis": "ungefähr Nußwaldgasse 10-12: Fotos zeigen Nachkriegsbau gegenüber und vom Hof den Sichtziegelbau der Zacherlfabrik; großer begrünter Gemeinschaftshof; Alternativen Nußwaldgasse 8/4. weekend.at-Kopie (OBGC2026112108541618071412abb48) ohne Adresse. Raus: 3 Zimmer, 15 min zum Gürtel",
+  "datum": "2026-12-03"
+ },
+ "wh-1960376709": {
+  "ids": [
+   "wh-1960376709"
+  ],
+  "titel": "CHARMING VIENNA - stilvolle 3 Zimmer Wohnung mit Loggia",
+  "ergebnis": "ungefähr Mohsgasse 23: Gehzeiten (Heinrich-Drimmel-Platz 3-5, Fasangasse 5-7, Quartier Belvedere 7-10 min) + Fassadenfoto Nachkriegs-Hochhaus -> Fasanviertel südlich Rennweg (Mohsgasse 21-25, Hohlweggasse 28/29, Khunngasse 10). Makler Immobiliencheck Austria nennt keine Adresse (YouTube-Titel ohne Adresse). Raus: außerhalb der Zone",
+  "datum": "2026-12-03"
+ },
+ "wh-2122739778": {
+  "ids": [
+   "wh-2122739778"
+  ],
+  "titel": "PRIVAT zu verkaufen: Exklusiver Erstbezug in Bestlage! 96 m²",
+  "ergebnis": "genau Prinz-Eugen-Straße 52 (Privatinserat; Neubau 8 Geschoße laut GEBAEUDEINFOOGD, Belvedere-Blick, Thewosan)",
+  "datum": "2026-12-03"
  }
 }
