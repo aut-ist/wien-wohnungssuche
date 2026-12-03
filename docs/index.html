@@ -1862,14 +1862,27 @@ function graetzlPopup(z) {
     <ul class="gz-details">${gzWahlTxt(z.wahl, wien, `${z.wahlsprengel || ''} Wahlsprengel`)}${gzBezirkTxt(z.bez, wien)}</ul>
     <div class="meta">Einkommen: Zählsprengel 2023 (Neubauten noch nicht drin) · Alter: Raster 250 m, 1.1.2026 · Herkunft: Zählbezirk · Preise: ${esc(GZ.stand?.preise || '')}, ohne eigene Wohnungen</div></div>`;
 }
-const GZ_STIL = { color: '#6a3d9a', weight: 2, opacity: .9, fillColor: '#6a3d9a', fillOpacity: .10 };
+// Jede Zone eine eigene Farbe (Saad 2026-12-03: "mehr Farbunterschiede bei den Flächen"); Nachbarn bekommen nie dieselbe
+const GZ_FARBEN = ['#0072b2', '#e69f00', '#009e73', '#cc79a7', '#d55e00', '#56b4e9', '#6a3d9a', '#8c6d31', '#b8a400'];
+function gzFarben(zonen) {
+  const pkte = zonen.map(z => { const m = new Set(); z.ringe.flat(2).forEach(([x, y]) => m.add(`${x.toFixed(3)},${y.toFixed(3)}`)); return m; });
+  const nb = zonen.map((_, a) => zonen.map((_, b) => b).filter(b => b !== a && [...pkte[a]].some(k => pkte[b].has(k))));
+  const farbe = [], zahl = GZ_FARBEN.map(() => 0);
+  [...zonen.keys()].sort((a, b) => nb[b].length - nb[a].length).forEach(a => {
+    const frei = GZ_FARBEN.map((_, k) => k).filter(k => !nb[a].some(b => farbe[b] === k));
+    const k = (frei.length ? frei : GZ_FARBEN.map((_, k) => k)).sort((x, y) => zahl[x] - zahl[y] || x - y)[0];
+    farbe[a] = k; zahl[k]++;
+  });
+  return farbe.map(k => GZ_FARBEN[k]);
+}
+const GZ_STIL = f => ({ color: f, weight: 2, opacity: .95, fillColor: f, fillOpacity: .22 });
 let gzGewaehlt = null;
 // Am Handy (Saad 2026-12-03: Fenster in der kleinen Karte "kaum benutzbar", Blatt von unten "löse das anders") als eigene
 // Vollbild-Seite wie die Wohnungsansicht, mit "← Zurück" (auch die Zurück-Taste des Handys); am Computer als Fenster auf der Karte
 function graetzlZeigen(z, poly, latlng) {
-  gzGewaehlt?.setStyle(GZ_STIL);
+  gzGewaehlt?.setStyle(gzGewaehlt._gzStil);
   gzGewaehlt = poly;
-  poly.setStyle({ weight: 4, fillOpacity: .25 });
+  poly.setStyle({ weight: 4, fillOpacity: .42 });
   if (matchMedia('(max-width: 800px)').matches) {
     let sb = document.getElementById('gzSeite');
     if (!sb) {
@@ -1886,7 +1899,7 @@ function graetzlZeigen(z, poly, latlng) {
   } else {
     L.popup({ maxWidth: 360, minWidth: 260, maxHeight: Math.max(200, map.getSize().y - 100), autoPanPaddingTopLeft: [10, 60] })
       .setLatLng(latlng).setContent(graetzlPopup(z)).openOn(map)
-      .on('remove', () => { if (gzGewaehlt === poly) { poly.setStyle(GZ_STIL); gzGewaehlt = null; } });
+      .on('remove', () => { if (gzGewaehlt === poly) { poly.setStyle(poly._gzStil); gzGewaehlt = null; } });
   }
 }
 function graetzlSeiteZu() {
@@ -1895,7 +1908,7 @@ function graetzlSeiteZu() {
 }
 function graetzlSeiteZuJetzt() {
   document.getElementById('gzSeite')?.classList.remove('offen');
-  gzGewaehlt?.setStyle(GZ_STIL);
+  gzGewaehlt?.setStyle(gzGewaehlt._gzStil);
   gzGewaehlt = null;
 }
 window.addEventListener('popstate', e => {
@@ -1905,14 +1918,18 @@ function graetzlZeichnen() {
   graetzlEbene = L.layerGroup();
   const klein = () => map.getContainer().classList.toggle('graetzl-klein', map.getZoom() < 14);
   map.on('zoomend', klein); klein();
-  for (const z of GZ.zonen) {
+  const farben = gzFarben(GZ.zonen);
+  GZ.zonen.forEach((z, k) => {
     const ll = z.ringe.map(pl => pl.map(r => r.map(([x, y]) => [y, x])));
-    const poly = L.polygon(ll, { pane: 'graetzl', ...GZ_STIL })
+    const stil = GZ_STIL(farben[k]);
+    const poly = L.polygon(ll, { pane: 'graetzl', ...stil })
       .bindTooltip(esc(z.kurz), { permanent: true, direction: 'center', className: 'graetzl-name', pane: 'graetzl' })
       .on('click', e => { L.DomEvent.stop(e); graetzlZeigen(z, poly, e.latlng); })
       .addTo(graetzlEbene);
+    poly._gzStil = stil;
     GZ_POLY[z.id] = poly;
-  }
+    poly.on('tooltipopen', e => { e.tooltip.getElement().style.borderLeft = `4px solid ${farben[k]}`; });
+  });
 }
 const graetzlSchalter = L.control({ position: 'topleft' });
 graetzlSchalter.onAdd = () => {
