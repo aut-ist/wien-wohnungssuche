@@ -278,9 +278,13 @@ def main():
                        'bezirk': 'nur Bezirk: Bildung und Arbeit 31.10.2024, Eigentum GWZ 2024, Staatsangehörigkeit 1.1.2026 (STATatlas)',
                        'wahl': 'Gemeinderatswahl 2025, Wahlsprengel', 'grundbuch': 'Grundbuch-Kaufpreise 2025 je Bezirk (Statistik Austria)'},
            'wien': {'hh': wien_hh, 'geb_ausland': round(100 * gl_w[1] / sum(gl_w), 1), 'wahl': wahl_summe(wahl), **WIEN_BEZIRKSWERTE,
-                    'alter': {'u15': 14.3, 'a3044': 23.5, 'a75': 8.3}},
+                    'alter': {'u15': 14.3, 'a3044': 23.5, 'a75': 8.3},
+                    # Gebäude vor 1919 in % aller Gebäude (GWZ 2024, STATatlas); Gemeindebau-Wohnungen je Haushalt (unten berechnet)
+                    'altbau': 17.4},
            'bezirke': BEZIRKE}
 
+    # Gemeindebau-Wohnungen in % der Wiener Haushalte (Wohnungen aus GEMBAUTENFLOGD, Haushalte aus der Einkommensstatistik)
+    out['wien']['gemeindebau_anteil'] = round(100 * sum(f['properties'].get('WOHNUNGSANZAHL') or 0 for f in gb) / sum(w for _, w in hh_vert))
     # Herkunft je Zählbezirk und Bezirk
     bez_h = collections.defaultdict(lambda: [0, 0])
     out['zbez'] = {}
