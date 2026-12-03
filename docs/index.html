@@ -133,6 +133,7 @@
   .gz-spur s.an { box-shadow: 0 0 0 3px rgba(0,0,0,.15); }
   .gz-info { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; padding: 2px 0 4px; font-size: 12.5px; }
   .gz-info[hidden] { display: none; }
+  .gz-basis { grid-column: 1 / -1; font-size: 11px; line-height: 1.35; color: var(--muted); margin-top: -2px; }
   .gz-info > * { border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; background: var(--panel); color: var(--ink); font: inherit; line-height: 1.3; }
   .gz-info .gz-ziel { cursor: pointer; border-color: #6a3d9a; color: #6a3d9a; }
   .gz-info .gz-selbst { background: #6a3d9a; color: #fff; border-color: #6a3d9a; }
@@ -877,16 +878,27 @@ function parteien(w, n = 9, st = 0) {
 // den anderen Gegenden, wo wir suchen"): oben nur das Auffällige, darunter je Kennzahl ein Streifen mit allen 13 Gegenden
 // (grau), dieser Gegend (lila) und dem Wiener Mittel (Strich). Formulierung "höher/niedriger", keine Wertung über Bevölkerungsgruppen.
 // t1/t2: Abstand zu Wien, ab dem ein Wert auffällt (rel: in %, sonst in Prozentpunkten bzw. Einheiten)
+// Grundlage je Kennzahl, sichtbar unter dem Streifen (Saad 2026-12-03: "auf was bezogen, schreib das dazu")
+function gzEinkBasis(z) {
+  const sp = z.sprengel_eink || [];
+  if (!sp.length) return z.einkommen?.haushalte ? `netto, Mittelwert je Haushalt 2023, Zählsprengel ${esc(z.sprengel || '')} mit ${zahl(z.einkommen.haushalte)} Haushalten. Wien: alle Wiener Haushalte. Neubauten nach 2023 fehlen.` : 'netto, Mittelwert je Haushalt 2023, Zählsprengel. Neubauten nach 2023 fehlen.';
+  const hs = sp.map(x => x[1]), bez = c => +c.slice(0, 2);
+  const fremd = sp.filter(x => String(bez(x[0])) !== String(z.bez));
+  return `netto, Mittelwert je Haushalt 2023 aus ${sp.length} Zählsprengeln mit ${zahl(z.einkommen.haushalte)} Haushalten, nach Haushalten gewichtet; ` +
+    `die Sprengel liegen zwischen ${hunderter(Math.min(...hs))} und ${hunderter(Math.max(...hs))} €` +
+    (fremd.length ? `, davon im ${[...new Set(fremd.map(x => bez(x[0]) + '.'))].join('/')}: ${fremd.map(x => `${x[0]} mit ${hunderter(x[1])} € (${zahl(x[2])} Haushalte)`).join(', ')}` : '') +
+    `. Wien: Mittel aller Wiener Haushalte. Neubauten nach 2023 fehlen.<br>Je Sprengel: ${sp.map(x => `${x[0]}${String(bez(x[0])) !== String(z.bez) ? ` (${bez(x[0])}.)` : ''} ${hunderter(x[1])} € · ${zahl(x[2])} HH`).join(' | ')}`;
+}
 const GZ_KENN = [
-  { k: 'eink', l: 'Haushaltseinkommen', g: z => z.einkommen?.hh, w: W => W.hh, f: v => hunderter(v) + ' €', rel: true, t1: 8, t2: 18, e: 'netto, Mittelwert, Zählsprengel 2023' },
-  { k: 'u15', l: 'Kinder unter 15', g: z => z.alter?.u15, w: W => W.alter.u15, f: v => zahl(v, 1) + ' %', t1: 1.5, t2: 3, e: 'Raster 250 m, 1.1.2026' },
-  { k: 'a3044', l: '30- bis 44-Jährige', g: z => z.alter?.a3044, w: W => W.alter.a3044, f: v => zahl(v, 1) + ' %', t1: 2.5, t2: 5, e: 'Raster 250 m, 1.1.2026' },
-  { k: 'a75', l: 'über 75-Jährige', g: z => z.alter?.a75, w: W => W.alter.a75, f: v => zahl(v, 1) + ' %', t1: 1.5, t2: 3.5, e: 'Raster 250 m, 1.1.2026' },
-  { k: 'geb', l: 'im Ausland geboren', g: z => z.geb_ausland, w: W => W.geb_ausland, f: v => zahl(v, 1) + ' %', t1: 3, t2: 6, e: 'Zählbezirk, 1.1.2026' },
-  { k: 'alt', l: 'Häuser vor 1919', g: z => z.haeuser?.vor1919, w: W => W.altbau, f: v => Math.round(v) + ' %', t1: 1000, t2: 1000, e: 'Wohnhäuser; Wien: alle Gebäude (GWZ 2024)' },
-  { k: 'gb', l: 'Gemeindebau-Wohnungen', g: z => z.gemeindebau_anteil, w: W => W.gemeindebau_anteil, f: v => Math.round(v) + ' %', t1: 6, t2: 10, e: 'in % der Haushalte, Daten der Stadt Wien' },
-  { k: 'bet', l: 'Wahlbeteiligung', g: z => z.wahl?.bet, w: W => W.wahl?.bet, f: v => zahl(v, 1) + ' %', t1: 5, t2: 10, e: 'Gemeinderatswahl 2025' },
-  { k: 'preis', l: 'Angebotspreis', g: z => z.preis?.median, w: () => null, f: v => zahl(v) + ' €/m²', e: 'Median der Angebote, ein Wert pro Haus' },
+  { k: 'eink', l: 'Haushaltseinkommen', g: z => z.einkommen?.hh, w: W => W.hh, f: v => hunderter(v) + ' €', rel: true, t1: 8, t2: 18, e: 'netto, Mittelwert, Zählsprengel 2023', b: gzEinkBasis },
+  { k: 'u15', l: 'Kinder unter 15', g: z => z.alter?.u15, w: W => W.alter.u15, f: v => zahl(v, 1) + ' %', t1: 1.5, t2: 3, e: 'Raster 250 m, 1.1.2026', b: z => z.ersatz ? 'Rasterzelle 250 m ums Haus, 1.1.2026' : `Rasterzellen 250 m in der Gegend${z.alter?.ew ? `, rund ${hunderter(z.alter.ew)} Einwohner` : ''}, 1.1.2026` },
+  { k: 'a3044', l: '30- bis 44-Jährige', g: z => z.alter?.a3044, w: W => W.alter.a3044, f: v => zahl(v, 1) + ' %', t1: 2.5, t2: 5, e: 'Raster 250 m, 1.1.2026', b: z => z.ersatz ? 'Rasterzelle 250 m ums Haus, 1.1.2026' : `Rasterzellen 250 m in der Gegend${z.alter?.ew ? `, rund ${hunderter(z.alter.ew)} Einwohner` : ''}, 1.1.2026` },
+  { k: 'a75', l: 'über 75-Jährige', g: z => z.alter?.a75, w: W => W.alter.a75, f: v => zahl(v, 1) + ' %', t1: 1.5, t2: 3.5, e: 'Raster 250 m, 1.1.2026', b: z => z.ersatz ? 'Rasterzelle 250 m ums Haus, 1.1.2026' : `Rasterzellen 250 m in der Gegend${z.alter?.ew ? `, rund ${hunderter(z.alter.ew)} Einwohner` : ''}, 1.1.2026` },
+  { k: 'geb', l: 'im Ausland geboren', g: z => z.geb_ausland, w: W => W.geb_ausland, f: v => zahl(v, 1) + ' %', t1: 3, t2: 6, e: 'Zählbezirk, 1.1.2026', b: z => `Zählbezirk ${(z.zbez || []).join(' + ')} (gröber als die Gegend), Geburtsland, 1.1.2026` },
+  { k: 'alt', l: 'Häuser vor 1919', g: z => z.haeuser?.vor1919, w: W => W.altbau, f: v => Math.round(v) + ' %', t1: 1000, t2: 1000, e: 'Wohnhäuser; Wien: alle Gebäude (GWZ 2024)', b: z => `${z.haeuser?.n ? zahl(z.haeuser.n) + ' Wohnhäuser ' + (z.ersatz ? 'in 150 m' : 'in der Gegend') : 'Wohnhäuser'}; Wien-Wert zählt alle Gebäude (GWZ 2024)` },
+  { k: 'gb', l: 'Gemeindebau-Wohnungen', g: z => z.gemeindebau_anteil, w: W => W.gemeindebau_anteil, f: v => Math.round(v) + ' %', t1: 6, t2: 10, e: 'in % der Haushalte, Daten der Stadt Wien', b: z => z.gemeindebau_whg != null && z.einkommen?.haushalte ? `${zahl(z.gemeindebau_whg)} Gemeindebau-Wohnungen auf ${zahl(z.einkommen.haushalte)} Haushalte in der Gegend; Wien: alle Gemeindebau-Wohnungen auf alle Haushalte` : '' },
+  { k: 'bet', l: 'Wahlbeteiligung', g: z => z.wahl?.bet, w: W => W.wahl?.bet, f: v => zahl(v, 1) + ' %', t1: 5, t2: 10, e: 'Gemeinderatswahl 2025', b: z => z.ersatz ? 'Wahlsprengel ums Haus, Gemeinderatswahl 2025' : `${z.wahlsprengel || ''} Wahlsprengel in der Gegend, Gemeinderatswahl 2025` },
+  { k: 'preis', l: 'Angebotspreis', g: z => z.preis?.haeuser >= 5 || z.ersatz ? z.preis?.median : null, w: () => null, f: v => zahl(v) + ' €/m²', e: 'Median der Angebote, ein Wert pro Haus', b: z => `${z.preis?.haeuser && z.preis.haeuser < 10 && !z.ersatz ? '<b>Unsicher, nur wenige Häuser.</b> ' : ''}Median der Eigentums-Angebote${z.preis?.haeuser ? ` aus ${z.preis.haeuser} Häusern` : ''}, ein Wert pro Haus, ohne eure Wohnungen; ${esc(GZ?.stand?.preise || '')}; kein Wien-Wert` },
 ];
 // "Ums Haus": dieselbe Wohnung gegen alle euren Nest-/Brutkasten-Wohnungen
 const GZ_HAUS = [
@@ -909,7 +921,7 @@ function gzAuffaellig(z, wien) {
   const alle = gzZonen(), out = [];
   for (const K of GZ_KENN) {
     const v = K.g(z), W = K.w(wien);
-    if (v == null) continue;
+    if (v == null || (K.k === 'preis' && (z.preis?.haeuser || 0) < 10)) continue;
     const vs = alle.map(K.g).filter(x => x != null);
     const { r, n } = gzRang(v, vs);
     const rs = r === 0 || r === n - 1 ? 2 : r === 1 || r === n - 2 ? 1 : 0;
@@ -940,7 +952,7 @@ function gzStreifen(zeilen, legende, selbst = 'diese Gegend') {
     const daten = [...x.alle.map(a => ({ p: pos(a.v), n: a.n, t: x.f(a.v), v: a.v, z: a.z, w: a.w })),
       { p: pos(x.v), n: selbst, t: x.f(x.v), v: x.v, s: 1 }, ...(x.w != null ? [{ p: pos(x.w), n: 'Wien-Mittel', t: x.f(x.w), v: x.w, m: 1 }] : [])];
     return `<div class="gz-zeile"><div class="gz-l">${x.l}<small>${x.f(x.v)}${x.w != null ? ` · Wien ${x.f(x.w)}` : ''}${x.zusatz ? ` · ${x.zusatz}` : ''}</small></div>
-      <div class="gz-spur" role="button" tabindex="0" aria-label="${esc(x.l)}: Punkte anzeigen" title="${esc(x.e || '')}" data-pts="${esc(JSON.stringify(daten))}">${x.alle.map(a => `<i style="left:${pos(a.v)}%"></i>`).join('')}${x.w != null ? `<s style="left:${pos(x.w)}%"></s>` : ''}<b style="left:${pos(x.v)}%"></b></div><div class="gz-info" hidden></div></div>`;
+      <div class="gz-spur" role="button" tabindex="0" aria-label="${esc(x.l)}: Punkte anzeigen" title="${esc(x.e || '')}" data-pts="${esc(JSON.stringify(daten))}">${x.alle.map(a => `<i style="left:${pos(a.v)}%"></i>`).join('')}${x.w != null ? `<s style="left:${pos(x.w)}%"></s>` : ''}<b style="left:${pos(x.v)}%"></b></div><div class="gz-info" hidden></div>${x.basis ? `<div class="gz-basis">${x.basis}</div>` : ''}</div>`;
   }).join('') + '</div>';
 }
 function gzSpurTipp(spur, ev) {
@@ -984,7 +996,7 @@ function gzZonenStreifen(z, wien) {
   const alle = gzZonen().filter(x => x !== z);
   return gzStreifen(GZ_KENN.map(K => {
     const v = K.g(z), vs = gzZonen().map(K.g).filter(x => x != null), rk = v != null ? gzRang(v, vs) : null;
-    return { l: K.l, v, w: K.w(wien), alle: alle.map(o => ({ v: K.g(o), n: o.kurz, z: o.id })).filter(a => a.v != null), f: K.f, e: K.e, zusatz: rk ? `Platz ${rk.r + 1} von ${rk.n}` : '' };
+    return { l: K.l, v, w: K.w(wien), alle: alle.map(o => ({ v: K.g(o), n: o.kurz, z: o.id })).filter(a => a.v != null), f: K.f, e: K.e, basis: K.b ? K.b(z) : '', zusatz: rk ? `Platz ${rk.r + 1} von ${rk.n}` : '' };
   }), GZ_LEG_ZONE(gzZonen().length + (gzZonen().includes(z) ? 0 : 1)));
 }
 // alle eure Wohnungen mit Profil, je Haus einmal
@@ -1012,7 +1024,7 @@ function gzHausVergleich(w) {
 function gzGegend(g) {
   const z = gzZonen().find(x => x.id === g.zone);
   if (z) return z;
-  return { kurz: 'ums Haus', name: `Zählsprengel ${g.sprengel || '?'} (keine Grätzl-Zone)`, einkommen: g.eink, alter: g.alter,
+  return { kurz: 'ums Haus', name: `Zählsprengel ${g.sprengel || '?'} (keine Grätzl-Zone)`, sprengel: g.sprengel, einkommen: g.eink, alter: g.alter,
     geb_ausland: g.herk?.geb_ausland, haeuser: g.haeuser, wahl: g.wahl, preis: g.preis?.median ? { median: g.preis.median } : null, ersatz: true };
 }
 function gzBezirkTxt(bezNr, wien) {
@@ -1036,6 +1048,7 @@ function graetzlHtml(w) {
   const u = g.umfeld || {}, gb = g.gb;
   const details = [
     p.qm ? `<li><b>Preis:</b> ${zahl(p.qm)} €/m²${p.gl ? `; ${KLASSE[p.k]} im Umkreis ${p.gl.r} m: Median ${zahl(p.gl.median)} € (${p.gl.h} Häuser)` : ''}${p.alt_um ? `; Altbau ringsum ${zahl(p.alt_um)} €${p.alt_bez ? `, im Bezirk ${zahl(p.alt_bez)} €` : ''}` : ''}. <span class="meta">${esc(GZ.stand?.preise || '')}, ohne eigene Wohnungen</span></li>` : '',
+    g.eink && !z.ersatz ? `<li><b>Einkommen ums Haus:</b> Zählsprengel ${esc(g.sprengel)} ${hunderter(g.eink.hh)} €${g.eink.haushalte ? ` (${zahl(g.eink.haushalte)} Haushalte)` : ''}, die ganze Gegend ${hunderter(z.einkommen.hh)} €, Wien ${hunderter(wien.hh)} €. <span class="meta">netto, Mittelwert je Haushalt 2023</span></li>` : '',
     gzWahlTxt(g.wahl, wien, `Wahlsprengel ${esc(g.wahl?.kurz || '')}`),
     gb ? `<li><b>Gemeindebau:</b> ${gb.n ? `${gb.n} in 300 m mit ${zahl(gb.whg)} Wohnungen, nächster ${esc(gb.naechster[1])} (${gb.naechster[0]} m${gb.naechster[3] ? `, ${esc(gb.naechster[3])}` : ''})` : 'keiner in 300 m'}.</li>` : '',
     (u.parks?.length || u.vs?.length) ? `<li><b>Umfeld:</b> ${[...(u.parks || []).map(x => `${esc(x[1])} ${x[0]} m`), ...(u.vs || []).map(x => `${esc(x[1])} ${x[0]} m`), ...(u.ahs || []).map(x => `${esc(x[1])} ${x[0]} m`), ...(u.markt || []).map(x => `${esc(x[1])} ${x[0]} m`)].join(' · ')}. <span class="meta">Luftlinie</span></li>` : '',

@@ -225,7 +225,7 @@ class Graetzl:
         bez = str(int(zc[:2])) if zc else str((w.get('plz') or 0) // 10 % 100)
         out = {'zone': zid, 'sprengel': zc, 'bez': bez}
         if s.get('hh'):
-            out['eink'] = {'hh': s['hh'], 'p': s['p']}
+            out['eink'] = {'hh': s['hh'], 'p': s['p'], 'haushalte': s.get('haushalte')}
         # Alter: Zelle ums Haus, sonst Zone
         zelle = next((c for c in d['raster'] if _in_ring(x, y, c['ring'])), None)
         if zelle:
@@ -327,6 +327,9 @@ def anhaengen(karte, nest, listings, root, log, eigennutzer_preis, max_laerm=40)
         bez = d['bezirke'].get(z['bez'], {})
         zonen.append({'id': zid, **{k: v for k, v in z.items() if not k.startswith('_')},
                       'preis': _median_klasse(xs) if xs else None, 'bezirk': bez,
+                      # Grundlage des Zonen-Einkommens: je Zählsprengel Mittelwert und Haushalte (Saad: "auf was bezogen")
+                      'sprengel_eink': [[c, d['sprengel'][c]['hh'], d['sprengel'][c]['haushalte']] for c in z['zg']
+                                        if (d['sprengel'].get(c) or {}).get('hh')],
                       'wohnungen': [w['id'] for w in eigene_w if (w.get('graetzl') or {}).get('zone') == zid]})
     von = min((r['erstmals'] for r in listings.values()), default='0000-00-00')
     bis = max((r.get('zuletzt') or '' for r in listings.values()), default='0000-00-00')
