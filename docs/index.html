@@ -127,6 +127,16 @@
   .gz-spur b { top: 1px; z-index: 2; }
   .gz-spur s { top: 3px; z-index: 1; }
   .graetzl ul.gz-details { margin-top: 8px; }
+  .gz-spur { cursor: pointer; touch-action: manipulation; }
+  .gz-spur:focus-visible { outline: 2px solid #6a3d9a; outline-offset: 2px; }
+  .gz-spur i.an { background: #6a3d9a; opacity: 1; box-shadow: 0 0 0 3px rgba(106,61,154,.25); z-index: 3; }
+  .gz-spur s.an { box-shadow: 0 0 0 3px rgba(0,0,0,.15); }
+  .gz-info { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; padding: 2px 0 4px; font-size: 12.5px; }
+  .gz-info[hidden] { display: none; }
+  .gz-info > * { border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; background: var(--panel); color: var(--ink); font: inherit; line-height: 1.3; }
+  .gz-info .gz-ziel { cursor: pointer; border-color: #6a3d9a; color: #6a3d9a; }
+  .gz-info .gz-selbst { background: #6a3d9a; color: #fff; border-color: #6a3d9a; }
+  .gz-info .gz-wien { color: var(--muted); }
   .graetzl .fazit { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
   .oeffi-nah .kopf { font-weight: 700; margin-bottom: 4px; }
   .oeffi-nah ul { list-style: none; margin: 0; padding: 0; }
@@ -917,24 +927,64 @@ function gzAuffaellig(z, wien) {
   return out.sort((a, b) => b.s - a.s).map(x => x.t);
 }
 // Streifen: alle Werte als graue Punkte, dieser lila, Wien als Strich
-function gzStreifen(zeilen, legende) {
+// Punkte antippbar (Saad 2026-12-03: "graue Punkte, will ich draufklicken können"): ein Tipp auf den Streifen zeigt darunter
+// alle Punkte nahe der Stelle mit Name und Wert; Gegenden und Wohnungen lassen sich von dort öffnen
+function gzStreifen(zeilen, legende, selbst = 'diese Gegend') {
   const z = zeilen.filter(x => x.v != null && x.alle.length > 1);
   if (!z.length) return '';
   return `<div class="gz-streifen">${legende}` + z.map(x => {
-    const pts = [...x.alle, x.v, ...(x.w != null ? [x.w] : [])];
+    const pts = [...x.alle.map(a => a.v), x.v, ...(x.w != null ? [x.w] : [])];
     let lo = Math.min(...pts), hi = Math.max(...pts);
     const pad = (hi - lo) * .06 || 1; lo -= pad; hi += pad;
-    const pos = v => (100 * (v - lo) / (hi - lo)).toFixed(1);
+    const pos = v => +(100 * (v - lo) / (hi - lo)).toFixed(1);
+    const daten = [...x.alle.map(a => ({ p: pos(a.v), n: a.n, t: x.f(a.v), v: a.v, z: a.z, w: a.w })),
+      { p: pos(x.v), n: selbst, t: x.f(x.v), v: x.v, s: 1 }, ...(x.w != null ? [{ p: pos(x.w), n: 'Wien-Mittel', t: x.f(x.w), v: x.w, m: 1 }] : [])];
     return `<div class="gz-zeile"><div class="gz-l">${x.l}<small>${x.f(x.v)}${x.w != null ? ` · Wien ${x.f(x.w)}` : ''}${x.zusatz ? ` · ${x.zusatz}` : ''}</small></div>
-      <div class="gz-spur" title="${esc(x.e || '')}">${x.alle.map(v => `<i style="left:${pos(v)}%"></i>`).join('')}${x.w != null ? `<s style="left:${pos(x.w)}%"></s>` : ''}<b style="left:${pos(x.v)}%"></b></div></div>`;
+      <div class="gz-spur" role="button" tabindex="0" aria-label="${esc(x.l)}: Punkte anzeigen" title="${esc(x.e || '')}" data-pts="${esc(JSON.stringify(daten))}">${x.alle.map(a => `<i style="left:${pos(a.v)}%"></i>`).join('')}${x.w != null ? `<s style="left:${pos(x.w)}%"></s>` : ''}<b style="left:${pos(x.v)}%"></b></div><div class="gz-info" hidden></div></div>`;
   }).join('') + '</div>';
 }
-const GZ_LEG_ZONE = n => `<div class="gz-leg"><span><b></b>diese Gegend</span><span><i></i>eure anderen ${n - 1} Gegenden</span><span><s></s>Wien</span><span class="gz-pfeil">← niedriger · höher → · Platz 1 = höchster Wert</span></div>`;
+function gzSpurTipp(spur, ev) {
+  const info = spur.nextElementSibling, pts = JSON.parse(spur.dataset.pts);
+  const r = spur.getBoundingClientRect(), x = ev.clientX ? 100 * (ev.clientX - r.left) / r.width : null;
+  // nahe Punkte (8 px Umkreis, mindestens der nächste); Tastatur ohne Position: alle
+  const nah = x == null ? pts : (() => { const d = pts.map(q => Math.abs(q.p - x)), min = Math.min(...d), um = Math.max(min, 800 / r.width) + .01; return pts.filter((q, k) => d[k] <= um); })();
+  const schl = nah.map(q => q.p).join();
+  spur.querySelectorAll('.an').forEach(e => e.classList.remove('an'));
+  if (!info.hidden && info.dataset.schl === schl) { info.hidden = true; return; }
+  const ps = new Set(nah.map(q => q.p));
+  spur.querySelectorAll('i, b, s').forEach(e => { if (ps.has(parseFloat(e.style.left))) e.classList.add('an'); });
+  info.dataset.schl = schl;
+  info.innerHTML = nah.sort((a, b) => b.v - a.v).map(q => q.z ? `<button class="gz-ziel" data-z="${esc(q.z)}">${esc(q.n)} <b>${esc(q.t)}</b> ›</button>`
+    : q.w ? `<button class="gz-ziel" data-w="${esc(q.w)}">${esc(q.n)} <b>${esc(q.t)}</b> ›</button>`
+    : `<span class="${q.s ? 'gz-selbst' : 'gz-wien'}">${esc(q.n)} <b>${esc(q.t)}</b></span>`).join('');
+  info.hidden = false;
+}
+// Gegend aus einem Streifen öffnen: Ebene einschalten, Zone wie beim Antippen auf der Karte zeigen
+function gzZoneOeffnen(id) {
+  const z = gzZonen().find(x => x.id === id);
+  if (!z) return;
+  if (!graetzlEbene) graetzlZeichnen();
+  if (!map.hasLayer(graetzlEbene)) { graetzlEbene.addTo(map); document.querySelector('.graetzl-schalter button')?.setAttribute('aria-pressed', 'true'); }
+  const poly = GZ_POLY[id], mitte = poly.getBounds().getCenter();
+  if (!matchMedia('(max-width: 800px)').matches) map.panTo(mitte, { animate: false });
+  graetzlZeigen(z, poly, mitte);
+}
+// Erfassung in der Capture-Phase, weil Leaflet-Fenster Klicks nicht weiterreichen
+document.addEventListener('click', ev => {
+  const ziel = ev.target.closest?.('.gz-ziel');
+  if (ziel) { ev.stopPropagation(); ev.preventDefault(); if (ziel.dataset.z) gzZoneOeffnen(ziel.dataset.z); else oeffne(ziel.dataset.w); return; }
+  const spur = ev.target.closest?.('.gz-spur');
+  if (spur) { ev.stopPropagation(); gzSpurTipp(spur, ev); }
+}, true);
+document.addEventListener('keydown', ev => {
+  if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.classList?.contains('gz-spur')) { ev.preventDefault(); gzSpurTipp(ev.target, {}); }
+});
+const GZ_LEG_ZONE = n => `<div class="gz-leg"><span><b></b>diese Gegend</span><span><i></i>eure anderen ${n - 1} Gegenden</span><span><s></s>Wien</span><span class="gz-pfeil">← niedriger · höher → · Platz 1 = höchster Wert · Punkte antippen zeigt die Gegend</span></div>`;
 function gzZonenStreifen(z, wien) {
   const alle = gzZonen().filter(x => x !== z);
   return gzStreifen(GZ_KENN.map(K => {
     const v = K.g(z), vs = gzZonen().map(K.g).filter(x => x != null), rk = v != null ? gzRang(v, vs) : null;
-    return { l: K.l, v, w: K.w(wien), alle: alle.map(K.g).filter(x => x != null), f: K.f, e: K.e, zusatz: rk ? `Platz ${rk.r + 1} von ${rk.n}` : '' };
+    return { l: K.l, v, w: K.w(wien), alle: alle.map(o => ({ v: K.g(o), n: o.kurz, z: o.id })).filter(a => a.v != null), f: K.f, e: K.e, zusatz: rk ? `Platz ${rk.r + 1} von ${rk.n}` : '' };
   }), GZ_LEG_ZONE(gzZonen().length + (gzZonen().includes(z) ? 0 : 1)));
 }
 // alle eure Wohnungen mit Profil, je Haus einmal
@@ -943,19 +993,20 @@ function gzEigene() {
   for (const x of state.daten || []) if (x.graetzl && x.lat) m.set(`${x.lat.toFixed(4)},${x.lon.toFixed(4)}`, x);
   return [...m.values()];
 }
+const gzWohnName = x => `${x.adresse ? x.adresse.split(',')[0] : (BEZIRKE[x.plz] || '') + ' Bezirk'}${x.flaeche ? `, ${Math.round(x.flaeche)} m²` : ''}`;
 function gzHausVergleich(w) {
   const g = w.graetzl, eig = gzEigene().filter(x => x.id !== w.id), out = [], zeilen = [];
   for (const K of GZ_HAUS) {
-    const v = K.g(g), vs = eig.map(x => K.g(x.graetzl)).filter(x => x != null);
+    const v = K.g(g), pk = eig.map(x => ({ v: K.g(x.graetzl), n: gzWohnName(x), w: x.id })).filter(a => a.v != null), vs = pk.map(a => a.v);
     if (v == null || vs.length < 4) continue;
     const unter = vs.filter(x => x < v).length, ueber = vs.filter(x => x > v).length, n = vs.length + 1;
-    zeilen.push({ l: K.l, v, w: null, alle: vs, f: K.f, e: K.e, zusatz: '' });
+    zeilen.push({ l: K.l, v, w: null, alle: pk, f: K.f, e: K.e, zusatz: '' });
     if (ueber === 0 && unter > 0) out.push(`<b>${K.l} ${K.f(v)}</b>: ${K.hoch === 'lauter' ? 'lautester Wert' : K.hoch === 'weiter' ? 'weitester Weg' : K.hoch === 'teurer' ? 'teuerster Abstand' : 'höchster Wert'} eurer ${n} Wohnungen`);
     else if (unter === 0 && ueber > 0) out.push(`<b>${K.l} ${K.f(v)}</b>: ${K.tief === 'ruhiger' ? 'ruhigster Wert' : K.tief === 'näher' ? 'kürzester Weg' : K.tief === 'günstiger' ? 'günstigster Abstand' : 'niedrigster Wert'} eurer ${n} Wohnungen`);
     else if (unter / (n - 1) >= .85) out.push(`<b>${K.l} ${K.f(v)}</b>: ${K.hoch} als ${Math.round(100 * unter / (n - 1))} % eurer Wohnungen`);
     else if (ueber / (n - 1) >= .85) out.push(`<b>${K.l} ${K.f(v)}</b>: ${K.tief} als ${Math.round(100 * ueber / (n - 1))} % eurer Wohnungen`);
   }
-  return { auff: out, html: gzStreifen(zeilen, `<div class="gz-leg"><span><b></b>diese Wohnung</span><span><i></i>eure anderen ${eig.length} Häuser</span><span class="gz-pfeil">← weniger · mehr →</span></div>`) };
+  return { auff: out, html: gzStreifen(zeilen, `<div class="gz-leg"><span><b></b>diese Wohnung</span><span><i></i>eure anderen ${eig.length} Häuser</span><span class="gz-pfeil">← weniger · mehr → · Punkte antippen zeigt die Wohnung</span></div>`, 'diese Wohnung') };
 }
 // Gegend einer Wohnung: ihre Zone, sonst die Werte ums Haus (Sprengel, Rasterzelle, Wahlsprengel) als Ersatz
 function gzGegend(g) {
@@ -1800,6 +1851,7 @@ function oeffisAnwenden() {
 // Daten: graetzl.json (run.py build aus geo/graetzl.json); erst beim Einschalten gezeichnet.
 map.createPane('graetzl').style.zIndex = 345;  // über dem Lärm, unter Öffis und Eiern
 let graetzlEbene = null;
+const GZ_POLY = {};
 function graetzlPopup(z) {
   const wien = GZ.wien, auff = gzAuffaellig(z, wien);
   return `<div class="graetzl graetzl-pop"><div class="kopf">🏘️ ${esc(z.name)}</div>
@@ -1859,6 +1911,7 @@ function graetzlZeichnen() {
       .bindTooltip(esc(z.kurz), { permanent: true, direction: 'center', className: 'graetzl-name', pane: 'graetzl' })
       .on('click', e => { L.DomEvent.stop(e); graetzlZeigen(z, poly, e.latlng); })
       .addTo(graetzlEbene);
+    GZ_POLY[z.id] = poly;
   }
 }
 const graetzlSchalter = L.control({ position: 'topleft' });
