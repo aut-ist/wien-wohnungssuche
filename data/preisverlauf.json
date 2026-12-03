@@ -15777,8 +15777,8 @@
    "adresse": "Große Pfarrgasse 7/Top 6",
    "lage": "Zone Karmeliterviertel / Augarten-Süd (aus Beschreibung: Große Pfarrgasse 7/Top 6)",
    "heizung": {
-    "ergebnis": "unklar",
-    "text": "Einheitentext nennt keine Heizung; 'Wärmepumpe im Dachgeschoss' ist nur der Projekt-Standardtext, Top 6 liegt im 1. OG des sanierten Altbaus",
+    "ergebnis": "gas",
+    "text": "Gleiche Wohnung Top 6 auf willhaben (wh-1656324002): \"Heizung: Etagenheizung, Heizungsart: Gasheizung\", FindMyHome (fm-5798209): \"Befeuerung: Flüssiggas\"; Wärmepumpe nur im Dachgeschoss",
     "von": "Claude"
    },
    "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E3r8L-1792687751-546c3eec3abf4c6d9205c57ce7718518",

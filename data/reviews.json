@@ -29580,10 +29580,10 @@
    "baujahr": "Gruenderzeit (DG-Ausbau 2023)",
    "zustand": "wird gerade saniert, Uebergabe als Erstbezug"
   },
-  "datum": "2026-12-01",
+  "datum": "2026-12-03",
   "heizung": {
-   "ergebnis": "unklar",
-   "begruendung": "Einheitentext nennt keine Heizung; 'Wärmepumpe im Dachgeschoss' ist nur der Projekt-Standardtext, Top 6 liegt im 1. OG des sanierten Altbaus"
+   "ergebnis": "gas",
+   "begruendung": "Gleiche Wohnung Top 6 auf willhaben (wh-1656324002): \"Heizung: Etagenheizung, Heizungsart: Gasheizung\", FindMyHome (fm-5798209): \"Befeuerung: Flüssiggas\"; Wärmepumpe nur im Dachgeschoss"
   },
   "zustand": {
    "ergebnis": "hinweis",
@@ -36345,6 +36345,15 @@
    "sicherheit": "genau",
    "begruendung": "Privatinserat nennt Prinz-Eugen-Straße 52; passt: Neubau (GEBAEUDEINFOOGD nach 1945, 8 Geschoße, Nachbarn 54/56 von 1863), Thewosan-saniert, 3. Liftstock, Ost-Ausrichtung mit Blick direkt aufs Belvedere, D-Wagen vor der Tür"
   },
-  "datum": "2026-12-03"
+  "datum": "2026-12-03",
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "Dieselbe Wohnung bei Rudi Dräxler (wh-1514454661): \"Heizungsart: Gasheizung\", Heizkosten 84 € wie hier"
+  },
+  "eckdaten": {
+   "flaeche": 96,
+   "vorrang": true
+  },
+  "gleich_wie": "wh-1514454661"
  }
 }

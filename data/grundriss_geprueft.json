@@ -4586,5 +4586,15 @@
   "am": "2026-12-03",
   "plaene": [],
   "notiz": "Inserate ohne Plan; Vermarktungsplan (Grundrissprofi) aus dem RE/MAX-Exposé 3801_1241 (immomarktplatz.at/de/immobilien/expose/id/141637) als docs/grundrisse/wh-1602627684.jpg"
+ },
+ "wh-2122739778": {
+  "ids": [
+   "wh-2122739778"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-03",
+  "plaene": [
+   "3e72fef2a6b2a0d3"
+  ]
  }
 }
