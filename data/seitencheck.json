@@ -1,19 +1,19 @@
 {
- "datum": "2026-12-03",
- "zeit": "18:09",
+ "datum": "2026-12-04",
+ "zeit": "05:29",
  "ok": true,
  "probleme": [],
  "werte": {
-  "listings_mb": 4.81,
-  "eier": 43,
-  "karten": 11,
-  "bilder_geladen": 11,
-  "dom": 1287,
-  "heap_mb": 35,
-  "eier_gescrollt": 43,
-  "karten_gescrollt": 11,
-  "bilder_geladen_gescrollt": 11,
-  "dom_gescrollt": 1287,
-  "heap_mb_gescrollt": 35
+  "listings_mb": 4.83,
+  "eier": 52,
+  "karten": 21,
+  "bilder_geladen": 21,
+  "dom": 1719,
+  "heap_mb": 23,
+  "eier_gescrollt": 52,
+  "karten_gescrollt": 21,
+  "bilder_geladen_gescrollt": 21,
+  "dom_gescrollt": 1719,
+  "heap_mb_gescrollt": 23
  }
 }

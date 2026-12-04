@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03",
+ "stand": "2026-12-04",
  "projekte": [
   {
    "schluessel": "ehl-apostelhof-1030-wien",
@@ -2994,16 +2994,6 @@
      "href": "https://www.ehl.at/objekt/89189",
      "loggia": "3,38 m²",
      "balkon": "2,49 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "4. Etage",
-     "zimmer": "1.5",
-     "flaeche": "36,02 m2",
-     "eigennutzer": "€ 388.000,-",
-     "href": "https://www.ehl.at/objekt/89192",
-     "balkon": "7,9 m²"
     },
     {
      "top": "",
@@ -6698,16 +6688,6 @@
      "top": "",
      "stiege": "",
      "geschoss": "3. Etage",
-     "zimmer": "4",
-     "flaeche": "95,94 m2",
-     "eigennutzer": "€ 826.000,-",
-     "href": "https://www.ehl.at/objekt/87943",
-     "balkon": "29,38 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "3. Etage",
      "zimmer": "2",
      "flaeche": "49,64 m2",
      "eigennutzer": "€ 420.000,-",
@@ -6962,16 +6942,6 @@
      "stiege": "",
      "geschoss": "3. Etage",
      "zimmer": "4",
-     "flaeche": "82,55 m2",
-     "eigennutzer": "€ 657.000,-",
-     "href": "https://www.ehl.at/objekt/88166",
-     "balkon": "15,09 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "3. Etage",
-     "zimmer": "4",
      "flaeche": "102,89 m2",
      "eigennutzer": "€ 863.000,-",
      "href": "https://www.ehl.at/objekt/88171",
@@ -7137,17 +7107,6 @@
      "href": "https://www.ehl.at/objekt/88193",
      "loggia": "3,63 m²",
      "balkon": "4,87 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "6. Etage",
-     "zimmer": "2",
-     "flaeche": "46,72 m2",
-     "eigennutzer": "€ 419.000,-",
-     "href": "https://www.ehl.at/objekt/88194",
-     "loggia": "3,66 m²",
-     "balkon": "4,92 m²"
     },
     {
      "top": "",
@@ -7737,16 +7696,6 @@
      "top": "",
      "stiege": "",
      "geschoss": "1. Etage",
-     "zimmer": "3",
-     "flaeche": "70,67 m2",
-     "eigennutzer": "€ 559.000,-",
-     "href": "https://www.ehl.at/objekt/88272",
-     "balkon": "12,17 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "1. Etage",
      "zimmer": "4",
      "flaeche": "102,89 m2",
      "eigennutzer": "€ 815.000,-",
@@ -7880,18 +7829,6 @@
      "href": "https://www.ehl.at/objekt/87612",
      "loggia": "13,85 m²",
      "balkon": "4,85 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "EG",
-     "zimmer": "2",
-     "flaeche": "57,55 m2",
-     "eigennutzer": "€ 428.000,-",
-     "href": "https://www.ehl.at/objekt/87613",
-     "garten": "60,02 m²",
-     "loggia": "4,77 m²",
-     "terrasse": "4,9 m²"
     },
     {
      "top": "",
@@ -8068,17 +8005,6 @@
      "href": "https://www.ehl.at/objekt/87639",
      "loggia": "18,91 m²",
      "balkon": "7,82 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "3. Etage",
-     "zimmer": "4",
-     "flaeche": "96,19 m2",
-     "eigennutzer": "€ 799.000,-",
-     "href": "https://www.ehl.at/objekt/87641",
-     "loggia": "12,65 m²",
-     "balkon": "16,32 m²"
     },
     {
      "top": "",

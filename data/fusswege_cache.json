@@ -43908,5 +43908,823 @@
    413,
    514
   ]
+ },
+ "48.22265,16.36344": {
+  "Bauernfeldplatz": [
+   336,
+   419
+  ],
+  "Roßauer Lände": [
+   369,
+   461
+  ],
+  "Schlickgasse": [
+   419,
+   524
+  ],
+  "Schottenring": [
+   824,
+   1030
+  ],
+  "Schottentor": [
+   807,
+   1008
+  ],
+  "Schwarzspanierstraße": [
+   700,
+   876
+  ],
+  "Berggasse": [
+   504,
+   629
+  ],
+  "Sensengasse": [
+   844,
+   1056
+  ],
+  "Spitalgasse": [
+   789,
+   987
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   807,
+   1009
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   766,
+   957
+  ],
+  "Börse": [
+   771,
+   964
+  ],
+  "Canisiusgasse": [
+   1032,
+   1290
+  ],
+  "Alserbachstraße": [
+   719,
+   899
+  ],
+  "Althanstraße": [
+   746,
+   932
+  ],
+  "Franz-Josefs-Bahnhof": [
+   426,
+   533
+  ],
+  "Friedensbrücke": [
+   612,
+   766
+  ],
+  "Seegasse": [
+   189,
+   237
+  ],
+  "Gaußplatz": [
+   644,
+   805
+  ],
+  "Obere Augartenstraße": [
+   862,
+   1078
+  ],
+  "Obere Donaustraße": [
+   773,
+   967
+  ]
+ },
+ "48.19107,16.37976": {
+  "Kolschitzkygasse": [
+   654,
+   817
+  ],
+  "Plößlgasse": [
+   330,
+   413
+  ],
+  "Rainergasse": [
+   878,
+   1097
+  ],
+  "Rennweg": [
+   668,
+   835
+  ],
+  "Schloss Belvedere": [
+   64,
+   80
+  ],
+  "Belvederegasse": [
+   561,
+   702
+  ],
+  "Quartier Belvedere": [
+   362,
+   449
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   715,
+   894
+  ],
+  "Hauptbahnhof": [
+   711,
+   889
+  ],
+  "Hauptbahnhof Süd": [
+   854,
+   1067
+  ],
+  "Gertrude-Fröhlich-Sandner-Straße": [
+   640,
+   800
+  ],
+  "Taubstummengasse": [
+   872,
+   1090
+  ],
+  "Unteres Belvedere": [
+   694,
+   868
+  ],
+  "Am Heumarkt": [
+   817,
+   1022
+  ],
+  "Fasangasse": [
+   486,
+   607
+  ],
+  "Gußhausstraße": [
+   607,
+   759
+  ],
+  "Kleistgasse": [
+   907,
+   1135
+  ],
+  "Kölblgasse": [
+   724,
+   904
+  ],
+  "Argentinierstraße": [
+   437,
+   546
+  ],
+  "Arsenal": [
+   765,
+   957
+  ],
+  "Mommsengasse": [
+   354,
+   443
+  ],
+  "Hauptbahnhof Ost S": [
+   641,
+   801
+  ],
+  "Karl-Popper-Straße": [
+   433,
+   541
+  ]
+ },
+ "48.22518,16.36497": {
+  "Bauernfeldplatz": [
+   517,
+   646
+  ],
+  "Roßauer Lände": [
+   350,
+   438
+  ],
+  "Schlickgasse": [
+   671,
+   839
+  ],
+  "Berggasse": [
+   808,
+   1010
+  ],
+  "Sensengasse": [
+   1022,
+   1279
+  ],
+  "Wallensteinplatz": [
+   637,
+   796
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   438,
+   547
+  ],
+  "Brigittaplatz": [
+   922,
+   1153
+  ],
+  "Canisiusgasse": [
+   883,
+   1104
+  ],
+  "Alserbachstraße": [
+   616,
+   770
+  ],
+  "Althanstraße": [
+   567,
+   708
+  ],
+  "Franz-Josefs-Bahnhof": [
+   299,
+   374
+  ],
+  "Friedensbrücke": [
+   242,
+   304
+  ],
+  "Seegasse": [
+   334,
+   417
+  ],
+  "Gaußplatz": [
+   600,
+   750
+  ],
+  "Gerhardusgasse": [
+   746,
+   932
+  ],
+  "Karl-Meißl-Straße": [
+   799,
+   1000
+  ],
+  "Obere Augartenstraße": [
+   843,
+   1055
+  ],
+  "Obere Donaustraße": [
+   799,
+   1000
+  ],
+  "Augasse": [
+   732,
+   915
+  ]
+ },
+ "48.19537,16.35510": {
+  "Pilgramgasse": [
+   257,
+   321
+  ],
+  "Bacherplatz": [
+   703,
+   879
+  ],
+  "Preßgasse": [
+   475,
+   594
+  ],
+  "Reinprechtsdorfer Brücke": [
+   685,
+   856
+  ],
+  "Siebensterngasse": [
+   872,
+   1090
+  ],
+  "Schleifmühlgasse": [
+   779,
+   974
+  ],
+  "Kirchengasse": [
+   797,
+   996
+  ],
+  "Stiftgasse": [
+   890,
+   1113
+  ],
+  "Bezirksamt Margareten": [
+   511,
+   639
+  ],
+  "Ziegelofengasse": [
+   538,
+   672
+  ],
+  "Zieglergasse": [
+   832,
+   1040
+  ],
+  "Kurt-Pint-Platz": [
+   806,
+   1005
+  ],
+  "Köstlergasse": [
+   520,
+   650
+  ],
+  "Esterházygasse": [
+   350,
+   438
+  ],
+  "Getreidemarkt": [
+   829,
+   1036
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   465,
+   581
+  ],
+  "Hirschengasse": [
+   702,
+   878
+  ],
+  "Neubaugasse": [
+   527,
+   658
+  ],
+  "Haus des Meeres": [
+   291,
+   364
+  ],
+  "Kettenbrückengasse": [
+   229,
+   286
+  ],
+  "Kohlgasse": [
+   853,
+   1064
+  ],
+  "Leibenfrostgasse": [
+   759,
+   949
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   371,
+   464
+  ],
+  "Margaretenplatz": [
+   511,
+   639
+  ],
+  "Paulanergasse": [
+   883,
+   1104
+  ]
+ },
+ "48.19666,16.34865": {
+  "Pilgramgasse": [
+   517,
+   643
+  ],
+  "Reinprechtsdorfer Brücke": [
+   797,
+   997
+  ],
+  "Siebensterngasse": [
+   558,
+   698
+  ],
+  "Kirchengasse": [
+   698,
+   870
+  ],
+  "Sonnenuhrgasse": [
+   756,
+   944
+  ],
+  "Stiftgasse": [
+   850,
+   1060
+  ],
+  "Stollgasse": [
+   616,
+   770
+  ],
+  "Bezirksamt Margareten": [
+   794,
+   992
+  ],
+  "Westbahnhof": [
+   643,
+   804
+  ],
+  "Zieglergasse": [
+   164,
+   206
+  ],
+  "Burggasse/Zieglergasse": [
+   813,
+   1016
+  ],
+  "Westbahnstraße/Zieglergasse": [
+   602,
+   752
+  ],
+  "Westbahnhof/Gerstnerstraße": [
+   698,
+   873
+  ],
+  "Kurt-Pint-Platz": [
+   526,
+   657
+  ],
+  "Köstlergasse": [
+   806,
+   1008
+  ],
+  "Gfrornergasse": [
+   876,
+   1094
+  ],
+  "Esterházygasse": [
+   237,
+   296
+  ],
+  "Hirschengasse": [
+   361,
+   451
+  ],
+  "Neubaugasse": [
+   289,
+   361
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   485,
+   606
+  ],
+  "Kaiserstraße": [
+   846,
+   1058
+  ],
+  "Haus des Meeres": [
+   462,
+   578
+  ],
+  "Kettenbrückengasse": [
+   810,
+   1012
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   684,
+   854
+  ],
+  "Mariahilfer Gürtel": [
+   762,
+   952
+  ],
+  "Burggasse/Neubaugasse": [
+   784,
+   978
+  ]
+ },
+ "48.19638,16.34908": {
+  "Pilgramgasse": [
+   516,
+   645
+  ],
+  "Reinprechtsdorfer Brücke": [
+   846,
+   1057
+  ],
+  "Siebensterngasse": [
+   529,
+   661
+  ],
+  "Kirchengasse": [
+   665,
+   831
+  ],
+  "Sonnenuhrgasse": [
+   809,
+   1011
+  ],
+  "Stiftgasse": [
+   817,
+   1021
+  ],
+  "Stollgasse": [
+   741,
+   926
+  ],
+  "Bezirksamt Margareten": [
+   825,
+   1031
+  ],
+  "Westbahnhof": [
+   770,
+   963
+  ],
+  "Zieglergasse": [
+   292,
+   366
+  ],
+  "Westbahnstraße/Zieglergasse": [
+   704,
+   880
+  ],
+  "Westbahnhof/Gerstnerstraße": [
+   826,
+   1033
+  ],
+  "Kurt-Pint-Platz": [
+   580,
+   725
+  ],
+  "Köstlergasse": [
+   669,
+   836
+  ],
+  "Gfrornergasse": [
+   972,
+   1215
+  ],
+  "Esterházygasse": [
+   225,
+   280
+  ],
+  "Am Hundsturm": [
+   905,
+   1131
+  ],
+  "Hirschengasse": [
+   412,
+   515
+  ],
+  "Neubaugasse": [
+   244,
+   305
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   612,
+   765
+  ],
+  "Kaiserstraße": [
+   958,
+   1197
+  ],
+  "Haus des Meeres": [
+   312,
+   390
+  ],
+  "Kettenbrückengasse": [
+   714,
+   893
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   690,
+   862
+  ],
+  "Margaretenplatz": [
+   826,
+   1033
+  ],
+  "Mariahilfer Gürtel": [
+   946,
+   1182
+  ],
+  "Burggasse/Neubaugasse": [
+   754,
+   941
+  ]
+ },
+ "48.24295,16.35132": {
+  "Perntergasse": [
+   826,
+   1033
+  ],
+  "Pokornygasse": [
+   372,
+   465
+  ],
+  "Spittelau": [
+   969,
+   1212
+  ],
+  "Rampengasse": [
+   739,
+   924
+  ],
+  "Barawitzkagasse": [
+   412,
+   516
+  ],
+  "Saarplatz": [
+   381,
+   477
+  ],
+  "Sieveringer Straße": [
+   683,
+   853
+  ],
+  "Silbergasse": [
+   164,
+   205
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   565,
+   706
+  ],
+  "Chimanistraße": [
+   652,
+   815
+  ],
+  "Obkirchergasse": [
+   661,
+   824
+  ],
+  "Gatterburggasse": [
+   419,
+   524
+  ],
+  "Guneschgasse": [
+   782,
+   978
+  ],
+  "Gunoldstraße": [
+   757,
+   947
+  ],
+  "Hardtgasse": [
+   643,
+   804
+  ],
+  "Krottenbachstraße": [
+   688,
+   860
+  ],
+  "Oberdöbling": [
+   492,
+   615
+  ],
+  "Obersteinergasse": [
+   558,
+   698
+  ]
+ },
+ "48.20126,16.39677": {
+  "Rasumofskygasse": [
+   488,
+   610
+  ],
+  "Rabengasse": [
+   648,
+   810
+  ],
+  "Löwengasse": [
+   507,
+   634
+  ],
+  "Barichgasse": [
+   403,
+   503
+  ],
+  "Rochusgasse": [
+   318,
+   398
+  ],
+  "Sechskrügelgasse": [
+   712,
+   890
+  ],
+  "Hintzerstraße": [
+   374,
+   468
+  ],
+  "Weyrgasse": [
+   580,
+   725
+  ],
+  "Wittelsbachstraße": [
+   615,
+   766
+  ],
+  "Ziehrerplatz": [
+   432,
+   540
+  ],
+  "Hainburger Straße": [
+   241,
+   302
+  ],
+  "Eslarngasse": [
+   467,
+   584
+  ],
+  "Klinik Landstraße": [
+   736,
+   920
+  ],
+  "Friedensgasse": [
+   592,
+   740
+  ],
+  "Geusaugasse": [
+   361,
+   451
+  ],
+  "Hetzgasse": [
+   778,
+   972
+  ],
+  "Josef-Gall-Gasse": [
+   890,
+   1109
+  ],
+  "Kardinal-Nagl-Platz": [
+   448,
+   560
+  ],
+  "Apostelgasse": [
+   117,
+   146
+  ],
+  "Lechnerstraße": [
+   649,
+   811
+  ],
+  "Lukschgasse": [
+   751,
+   938
+  ],
+  "Ungargasse/Neulinggasse": [
+   668,
+   836
+  ]
+ },
+ "48.21717,16.32779": {
+  "Richthausenstraße": [
+   826,
+   1032
+  ],
+  "Rosensteingasse": [
+   206,
+   258
+  ],
+  "Schuhmeierplatz": [
+   1013,
+   1266
+  ],
+  "Yppengasse": [
+   638,
+   797
+  ],
+  "Feßtgasse": [
+   708,
+   885
+  ],
+  "Blumengasse": [
+   569,
+   709
+  ],
+  "Wilhelminenstraße": [
+   620,
+   775
+  ],
+  "Brunnenmarkt": [
+   896,
+   1120
+  ],
+  "Albrechtskreithgasse": [
+   685,
+   852
+  ],
+  "Elterleinplatz": [
+   299,
+   374
+  ],
+  "Haberlgasse": [
+   602,
+   752
+  ],
+  "Hernals, Wattgasse": [
+   644,
+   806
+  ],
+  "Johann-Nepomuk-Berger-Platz": [
+   466,
+   583
+  ],
+  "Familienplatz": [
+   808,
+   1010
+  ],
+  "Thaliastraße/Haberlgasse": [
+   762,
+   953
+  ],
+  "Mayssengasse": [
+   241,
+   301
+  ],
+  "Frauengasse": [
+   397,
+   497
+  ],
+  "Palffygasse": [
+   631,
+   789
+  ]
  }
 }

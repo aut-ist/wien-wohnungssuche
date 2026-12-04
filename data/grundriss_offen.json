@@ -1,1 +1,112 @@
-[]
+[
+ {
+  "id": "ds-15278961",
+  "ids": [
+   "ds-15278961",
+   "wh-1969482466",
+   "ds-15152566",
+   "is-163908680883"
+  ],
+  "titel": "Attraktive 3-Zimmer-Wohnung in hervorragender Lage mit Top-Infrastruktur",
+  "adresse": "Schloss Belvedere, Botanischer Garten, Schweizergarten, Straßenbahn, Wien Hauptbahnhof",
+  "flaeche": 96.37,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://ic.ds.at/VC1UDQ/plain/immoimporte/justimmo2/storage.justimmo.at/thumb/10a5ff092bc5e38b54b42e759a7e3ce9/fm_h1080_w1920/6VntcMPWADWuW25cfz3S4220251113.jpg",
+   "https://cache.willhaben.at/mmo/6/196/948/2466_353805613.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/ds-15278961/"
+ },
+ {
+  "id": "wh-1514855463",
+  "ids": [
+   "wh-1514855463"
+  ],
+  "titel": "PROVISIONSFREI Luxuriöse Wohnung in nobler Döblinger Lage",
+  "adresse": "Hofzeile 11",
+  "flaeche": 128.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/3/151/485/5463_-2110631792.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1514855463/"
+ },
+ {
+  "id": "wh-1628267027",
+  "ids": [
+   "wh-1628267027"
+  ],
+  "titel": "Sofortbezug beim Rochusmarkt (U3) | Stilvoller Altbau",
+  "adresse": "Erdbergstraße 48",
+  "flaeche": 114.65,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/7/162/826/7027_-1229311994.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1628267027/"
+ },
+ {
+  "id": "wh-898421638",
+  "ids": [
+   "wh-898421638",
+   "is-253044025354",
+   "ds-15282617",
+   "is-553877181832",
+   "fm-5759308",
+   "ds-15266490",
+   "fm-5748410",
+   "is-153166147842"
+  ],
+  "titel": "Mehr Raum für das, was zählt - Familienleben auf hohem Niveau",
+  "adresse": "Augarten, Donaukanal, Larmeliterviertel, Servitenviertel, Rossau, Liechtensteinpark,",
+  "flaeche": 107.81,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/8/898/421/638_39801221.jpg",
+   "https://ic.ds.at/7EhMTg/plain/immoimporte/justimmo2/storage.justimmo.at/thumb/2e2f77d0174eccb7fbedbf1e6ec60edb/Fc_Lbl_M3hCz1kjFLPSnQfrVDHwvi7.jpg_fm_h1080_w1920/5aCQMBex0Gy1LFUvaGBVEf20260111.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-898421638/"
+ },
+ {
+  "id": "ds-15033195",
+  "ids": [
+   "ds-15033195",
+   "fm-5533712"
+  ],
+  "titel": "Schöne 4-Zimmer Wohnung, Nähe Westbahnhof",
+  "adresse": null,
+  "flaeche": 123.72,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://ic.ds.at/2DUpeA/plain/immoimporte/justimmo2/storage.justimmo.at/thumb/a1b7db16dc69528d816e7539fef17403/fm_h1080_w1920/4EQg8BWhlK8eT0DSHEnZnO20250813.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/ds-15033195/"
+ },
+ {
+  "id": "ds-15033300",
+  "ids": [
+   "ds-15033300",
+   "fm-5533710"
+  ],
+  "titel": "Schöne 3-Zimmer Wohnung, Nähe Westbahnhof",
+  "adresse": null,
+  "flaeche": 89.78,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://ic.ds.at/4WS2VA/plain/immoimporte/justimmo2/storage.justimmo.at/thumb/c580532087caf7fbf860257fa129e96d/fm_h1080_w1920/5mmhUZTfzKVCysDY2PDGW420250813.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/ds-15033300/"
+ }
+]
