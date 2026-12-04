@@ -36311,7 +36311,11 @@
    "zimmer": 3,
    "flaeche": 81.56
   },
-  "datum": "2026-12-03"
+  "datum": "2026-12-04",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Zwei getrennte Wohnungen: \"Top 10: ca. 45 m² … Top 12: ca. 37 m²\", \"bieten die Möglichkeit, miteinander verbunden zu werden\" – Zusammenlegung (Durchbruch) nötig; 3. Stock \"derzeit ohne Lift\""
+  }
  },
  "wh-1222448213": {
   "lage": {
@@ -36572,7 +36576,11 @@
    "sicherheit": "genau",
    "begruendung": "Privatverkäufer nennt 'Hofzeile 11'; Grundriss (handschriftlich 'Hofzeile' an der Straßenseite, 'Top 9'); Adresse laut Adressdienst der Stadt Wien vorhanden (1190)"
   },
-  "datum": "2026-12-04"
+  "datum": "2026-12-04",
+  "heizung": {
+   "ergebnis": "kein_gas",
+   "begruendung": "\"Heizung: Elektroheizung\" (Strom)"
+  }
  },
  "wh-1628267027": {
   "lage": {
@@ -36582,6 +36590,22 @@
    "sicherheit": "genau",
    "begruendung": "Text: 'Die Liegenschaft befindet sich in der Erdbergstraße 48', 'Wohnungseigentum an Wohnung Top 43'; Bestandsplan zeigt Top 43 mit Straßenfront 'erdbergstraße'"
   },
+  "datum": "2026-12-04"
+ },
+ "wh-1093092514": {
+  "gleich_wie": "fm-5799050",
+  "datum": "2026-12-04"
+ },
+ "is-261017280739": {
+  "gleich_wie": "fm-5799050",
+  "datum": "2026-12-04"
+ },
+ "wh-1668275795": {
+  "gleich_wie": "fm-5799050",
+  "datum": "2026-12-04"
+ },
+ "wh-1722742148": {
+  "gleich_wie": "fm-5799050",
   "datum": "2026-12-04"
  }
 }
