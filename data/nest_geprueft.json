@@ -9583,5 +9583,66 @@
   "titel": "PRIVAT zu verkaufen: Exklusiver Erstbezug in Bestlage! 96 m²",
   "ergebnis": "genau Prinz-Eugen-Straße 52 (Privatinserat; Neubau 8 Geschoße laut GEBAEUDEINFOOGD, Belvedere-Blick, Thewosan); gleiche Wohnung wie wh-1514454661 (Dräxler, im Papierkorb; gleiche Preis/Fläche/HWB 42,7, identisches Foto) -> gleich_wie",
   "datum": "2026-12-03"
+ },
+ "wh-898421638": {
+  "ids": [
+   "wh-898421638",
+   "is-253044025354",
+   "ds-15282617",
+   "is-553877181832",
+   "fm-5759308",
+   "ds-15266490",
+   "fm-5748410",
+   "is-153166147842"
+  ],
+  "titel": "Mehr Raum für das, was zählt - Familienleben auf hohem Niveau",
+  "ergebnis": "genau: Obere Donaustraße 23, Top 72 (Stiege 1) bzw. Top 74 (Stiege 2), 5. OG; Text und 3SI-Grundriss-Schriftfeld. Neu-Inserate derselben zwei 107,81-m²-Wohnungen wie wh-826320798 (im Papierkorb) -> gleich_wie gesetzt",
+  "datum": "2026-12-04"
+ },
+ "ds-15033195": {
+  "ids": [
+   "ds-15033195",
+   "fm-5533712"
+  ],
+  "titel": "Schöne 4-Zimmer Wohnung, Nähe Westbahnhof",
+  "ergebnis": "genau: Mariahilfer Straße 127 (= Mariahilfer Gürtel 34 / Bürgerspitalgasse 29, Eckhaus Kmunke 1897), Top 34 DG; Grundriss zeigt spitze runde Ecke, Fotos Blick auf Europaplatz; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (bezirksmuseum.at/wp-content/uploads/2024/05/mariahilfer_strasse_127.pdf)",
+  "datum": "2026-12-04"
+ },
+ "ds-15033300": {
+  "ids": [
+   "ds-15033300",
+   "fm-5533710"
+  ],
+  "titel": "Schöne 3-Zimmer Wohnung, Nähe Westbahnhof",
+  "ergebnis": "genau: Mariahilfer Straße 127, Top 36 DG (gleiches Haus/Energieausweis wie Top 34, Grundriss-Übersicht gleicher Baukörper)",
+  "datum": "2026-12-04"
+ },
+ "ds-15278961": {
+  "ids": [
+   "ds-15278961",
+   "wh-1969482466",
+   "ds-15152566",
+   "is-163908680883",
+   "wh-1368595317"
+  ],
+  "titel": "Attraktive 3-Zimmer-Wohnung in hervorragender Lage mit Top-Infrastruktur",
+  "ergebnis": "genau: Mohsgasse 30 (1030), 2. Liftstock; Fassadenfoto lifestyle-properties.at Objekt 3012 zeigt Hausnummer 30 und Einfahrt Alpenland-Parkgarage (Garage Mohsgasse 30-32), 7-geschoßige Anlage nach 1945",
+  "datum": "2026-12-04"
+ },
+ "wh-1514855463": {
+  "ids": [
+   "wh-1514855463"
+  ],
+  "titel": "PROVISIONSFREI Luxuriöse Wohnung in nobler Döblinger Lage",
+  "ergebnis": "genau: Hofzeile 11, Top 9 (Privatinserat nennt Adresse, Grundriss 'Hofzeile', 'Top 9')",
+  "datum": "2026-12-04"
+ },
+ "wh-1628267027": {
+  "ids": [
+   "wh-1628267027"
+  ],
+  "titel": "Sofortbezug beim Rochusmarkt (U3) | Stilvoller Altbau",
+  "ergebnis": "genau: Erdbergstraße 48, Top 43 (Text und Bestandsplan)",
+  "datum": "2026-12-04"
  }
 }

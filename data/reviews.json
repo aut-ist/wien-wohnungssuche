@@ -34947,13 +34947,13 @@
  },
  "ds-15033297": {
   "lage": {
-   "adresse": "Mariahilfer Gürtel",
-   "sicherheit": "ungefaehr",
-   "begruendung": "Stilaltbau 1897 \"Nähe Westbahnhof\", Grundriss Top 12, 1. OG ohne Adresse; die vier ImmoScout-Inserate desselben Hauses (gleicher Energieausweis HWB 195,7) zeigen alle denselben Punkt 48,19313/16,33898 am Mariahilfer Gürtel",
-   "lat": 48.193129,
-   "lon": 16.338983
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Gleiches Haus (Lifestyle Properties, HWB 195,7/fGEE 2,18): Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
   },
-  "datum": "2026-11-27"
+  "datum": "2026-12-04"
  },
  "wh-1590735756": {
   "lage": {
@@ -36355,5 +36355,233 @@
    "vorrang": true
   },
   "gleich_wie": "wh-1514454661"
+ },
+ "wh-898421638": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.222966,
+   "lon": 16.370719,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Obere Donaustraße 23', 'Top 72 - Stiege 1', 5. OG, 107,81 m² (3SI, Leopold Quartier)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "is-253044025354": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.222966,
+   "lon": 16.370719,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Obere Donaustraße 23', 'Top 72 - Stiege 1', 5. OG, 107,81 m² (3SI, Leopold Quartier)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "ds-15282617": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.222966,
+   "lon": 16.370719,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Obere Donaustraße 23', 'Top 72 - Stiege 1', 5. OG, 107,81 m² (3SI, Leopold Quartier)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "fm-5759308": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.222966,
+   "lon": 16.370719,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Obere Donaustraße 23', 'Top 72 - Stiege 1', 5. OG, 107,81 m² (3SI, Leopold Quartier)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "is-153166147842": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.222966,
+   "lon": 16.370719,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Obere Donaustraße 23', 'Top 72 - Stiege 1', 5. OG, 107,81 m² (3SI, Leopold Quartier)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "is-553877181832": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.223198,
+   "lon": 16.370995,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Top 74 - Stiege 2', Obere Donaustraße 23, 5. OG, 107,81 m² (3SI)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "ds-15266490": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.223198,
+   "lon": 16.370995,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Top 74 - Stiege 2', Obere Donaustraße 23, 5. OG, 107,81 m² (3SI)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "fm-5748410": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "lat": 48.223198,
+   "lon": 16.370995,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Top 74 - Stiege 2', Obere Donaustraße 23, 5. OG, 107,81 m² (3SI)"
+  },
+  "gleich_wie": "wh-826320798",
+  "datum": "2026-12-04"
+ },
+ "ds-15033195": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Top 34: Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "fm-5533712": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Top 34: Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "ds-15033300": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Top 36: Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "fm-5533710": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Top 36: Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "fm-5722117": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Gleiches Haus (Lifestyle Properties, HWB 195,7/fGEE 2,18): Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "ds-15033196": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Gleiches Haus (Lifestyle Properties, HWB 195,7/fGEE 2,18): Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "fm-5554849": {
+  "lage": {
+   "adresse": "Mariahilfer Straße 127",
+   "lat": 48.195178,
+   "lon": 16.340397,
+   "sicherheit": "genau",
+   "begruendung": "Gleiches Haus (Lifestyle Properties, HWB 195,7/fGEE 2,18): Eckhaus Mariahilfer Straße 127 / Mariahilfer Gürtel 34 / Bürgerspitalgasse 29 (Kmunke, 1897): Grundriss zeigt die spitze, runde Ecke mit Nordpfeil, Fotos den Blick auf Europaplatz/Westbahnhof; ImmoScout nennt 'Mariahilfer Straße 127, Top 34 im Dachgeschoß' (123,72 m²)"
+  },
+  "datum": "2026-12-04"
+ },
+ "ds-15278961": {
+  "lage": {
+   "adresse": "Mohsgasse 30",
+   "lat": 48.189391,
+   "lon": 16.389909,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto auf lifestyle-properties.at (Objekt 3012): Hausnummernschild '30' am Eingang, daneben Einfahrt 'Alpenland Parkgarage' = Garage Mohsgasse 30-32; 7-geschoßige Wohnhausanlage nach 1945 mit großem Innenhof (Foto), Baujahr laut Inserat 1974, Nähe Schweizergarten/Botanischer Garten/Hauptbahnhof"
+  },
+  "datum": "2026-12-04"
+ },
+ "wh-1969482466": {
+  "lage": {
+   "adresse": "Mohsgasse 30",
+   "lat": 48.189391,
+   "lon": 16.389909,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto auf lifestyle-properties.at (Objekt 3012): Hausnummernschild '30' am Eingang, daneben Einfahrt 'Alpenland Parkgarage' = Garage Mohsgasse 30-32; 7-geschoßige Wohnhausanlage nach 1945 mit großem Innenhof (Foto), Baujahr laut Inserat 1974, Nähe Schweizergarten/Botanischer Garten/Hauptbahnhof"
+  },
+  "datum": "2026-12-04"
+ },
+ "ds-15152566": {
+  "lage": {
+   "adresse": "Mohsgasse 30",
+   "lat": 48.189391,
+   "lon": 16.389909,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto auf lifestyle-properties.at (Objekt 3012): Hausnummernschild '30' am Eingang, daneben Einfahrt 'Alpenland Parkgarage' = Garage Mohsgasse 30-32; 7-geschoßige Wohnhausanlage nach 1945 mit großem Innenhof (Foto), Baujahr laut Inserat 1974, Nähe Schweizergarten/Botanischer Garten/Hauptbahnhof"
+  },
+  "datum": "2026-12-04"
+ },
+ "is-163908680883": {
+  "lage": {
+   "adresse": "Mohsgasse 30",
+   "lat": 48.189391,
+   "lon": 16.389909,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto auf lifestyle-properties.at (Objekt 3012): Hausnummernschild '30' am Eingang, daneben Einfahrt 'Alpenland Parkgarage' = Garage Mohsgasse 30-32; 7-geschoßige Wohnhausanlage nach 1945 mit großem Innenhof (Foto), Baujahr laut Inserat 1974, Nähe Schweizergarten/Botanischer Garten/Hauptbahnhof"
+  },
+  "datum": "2026-12-04"
+ },
+ "wh-1368595317": {
+  "lage": {
+   "adresse": "Mohsgasse 30",
+   "lat": 48.189391,
+   "lon": 16.389909,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto auf lifestyle-properties.at (Objekt 3012): Hausnummernschild '30' am Eingang, daneben Einfahrt 'Alpenland Parkgarage' = Garage Mohsgasse 30-32; 7-geschoßige Wohnhausanlage nach 1945 mit großem Innenhof (Foto), Baujahr laut Inserat 1974, Nähe Schweizergarten/Botanischer Garten/Hauptbahnhof"
+  },
+  "datum": "2026-12-04"
+ },
+ "wh-1514855463": {
+  "lage": {
+   "adresse": "Hofzeile 11",
+   "lat": 48.242974,
+   "lon": 16.351479,
+   "sicherheit": "genau",
+   "begruendung": "Privatverkäufer nennt 'Hofzeile 11'; Grundriss (handschriftlich 'Hofzeile' an der Straßenseite, 'Top 9'); Adresse laut Adressdienst der Stadt Wien vorhanden (1190)"
+  },
+  "datum": "2026-12-04"
+ },
+ "wh-1628267027": {
+  "lage": {
+   "adresse": "Erdbergstraße 48",
+   "lat": 48.201316,
+   "lon": 16.396756,
+   "sicherheit": "genau",
+   "begruendung": "Text: 'Die Liegenschaft befindet sich in der Erdbergstraße 48', 'Wohnungseigentum an Wohnung Top 43'; Bestandsplan zeigt Top 43 mit Straßenfront 'erdbergstraße'"
+  },
+  "datum": "2026-12-04"
  }
 }
