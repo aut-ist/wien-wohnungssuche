@@ -36607,5 +36607,63 @@
  "wh-1722742148": {
   "gleich_wie": "fm-5799050",
   "datum": "2026-12-04"
+ },
+ "wh-1071633369": {
+  "lage": {
+   "adresse": "Laimgrubengasse 8-10",
+   "lat": 48.198456,
+   "lon": 16.36027,
+   "sicherheit": "ungefaehr",
+   "begruendung": "\"Neubau-Haus beim Alfred-Grünwald-Park ... bei der APA\", Baujahr ca. 1995, 4 Geschoße, Zimmer zum Park, Orientierung W/O (Etera-Seite). Einziges Nachkriegs-Wohnhaus direkt am Park ist Laimgrubengasse 8-10 (GEBAEUDEINFOOGD 'nach 1945', APA = Laimgrubengasse 10); Straßenfotos zeigen gegenüber Gründerzeithäuser (Laimgrubengasse 11/13). Hausnummer nicht belegt."
+  },
+  "datum": "2026-12-05",
+  "heizung": {
+   "ergebnis": "kein_gas",
+   "begruendung": "Etera-Objektseite (Objekt 3384/3312): \"Heizung: Zentralheizung mit Fernwärme\""
+  }
+ },
+ "wh-1798588212": {
+  "lage": {
+   "adresse": "Alser Straße 47",
+   "lat": 48.215144,
+   "lon": 16.346447,
+   "sicherheit": "genau",
+   "begruendung": "360°-Tour tour.ogulo.com/28wo: Standort 'Alser Straße 47, Wien'; Einreichplan im Inserat: 'Wiederaufbau VIII. Alserstr. 47', 3./4. Stock, Top 17 mit 157,37 m²; Text: Lage Alser Straße, 43/44 vor der Tür, 1891 erbaut, im Krieg teilzerstört."
+  },
+  "datum": "2026-12-05"
+ },
+ "is-308439178511": {
+  "lage": {
+   "adresse": "Alser Straße 47",
+   "lat": 48.215144,
+   "lon": 16.346447,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-1798588212 (KLASAN, 157,37 m²): 360°-Tour und Einreichplan nennen Alser Straße 47, Top 17."
+  },
+  "datum": "2026-12-05"
+ },
+ "fm-5736176": {
+  "gleich_wie": "wh-1798588212",
+  "datum": "2026-12-05"
+ },
+ "wh-811273341": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.18817,
+   "lon": 16.396272,
+   "sicherheit": "genau",
+   "begruendung": "EHL-Plan und Verfügbarkeitsliste: 'Top Nr. 27, Hilde-Güden-Promenade 9, Bauteil 02, OG4', 86,60 m², 730.000 € Eigennutzer. Koordinaten aus ADRESSENOGD; der Portalpunkt (Rochusmarkt) war falsch, das Haus liegt in den Aspanggründen südlich vom Rennweg."
+  },
+  "datum": "2026-12-05"
+ },
+ "wh-1181137884": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.18817,
+   "lon": 16.396272,
+   "sicherheit": "genau",
+   "begruendung": "EHL-Plan und Verfügbarkeitsliste: 'Top Nr. 22, Hilde-Güden-Promenade 9, Bauteil 02, OG3', 86,52 m², 719.000 € Eigennutzer. Koordinaten aus ADRESSENOGD; der Portalpunkt (Rochusmarkt) war falsch, das Haus liegt in den Aspanggründen südlich vom Rennweg."
+  },
+  "datum": "2026-12-05"
  }
 }

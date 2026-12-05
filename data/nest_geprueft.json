@@ -9644,5 +9644,38 @@
   "titel": "Sofortbezug beim Rochusmarkt (U3) | Stilvoller Altbau",
   "ergebnis": "genau: Erdbergstraße 48, Top 43 (Text und Bestandsplan)",
   "datum": "2026-12-04"
+ },
+ "wh-1798588212": {
+  "ids": [
+   "wh-1798588212",
+   "is-308439178511"
+  ],
+  "titel": "Weihnachtsaktion! Sparen Sie 30% der Maklerprovision",
+  "ergebnis": "genau: Alser Straße 47 (Top 17 laut Einreichplan 157,37 m²); Beleg: Ogulo-Tour https://tour.ogulo.com/28wo (location Alser Straße 47) + Plan 'Wiederaufbau VIII. Alserstr. 47'",
+  "datum": "2026-12-05"
+ },
+ "wh-811273341": {
+  "ids": [
+   "wh-811273341"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+  "ergebnis": "genau: Hilde-Güden-Promenade 9, Top 27 (OG4); Beleg: Preisliste https://storage.justimmo.at/file/y76Hyc2KKWxrMVb4DL9x1G.pdf + Plan im Inserat; liegt außerhalb der Zone (Aspanggründe)",
+  "datum": "2026-12-05"
+ },
+ "wh-1181137884": {
+  "ids": [
+   "wh-1181137884"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+  "ergebnis": "genau: Hilde-Güden-Promenade 9, Top 22 (OG3); Beleg: Preisliste https://storage.justimmo.at/file/y76Hyc2KKWxrMVb4DL9x1G.pdf + Plan im Inserat; liegt außerhalb der Zone (Aspanggründe)",
+  "datum": "2026-12-05"
+ },
+ "wh-1071633369": {
+  "ids": [
+   "wh-1071633369"
+  ],
+  "titel": "\"Terrassenwohnung in Hofruhelage in Gehweite zur Kärntner Straße!\"",
+  "ergebnis": "ungefaehr: Laimgrubengasse 8-10 (einziges Nachkriegs-Wohnhaus am Alfred-Grünwald-Park, 'bei der APA'; Baujahr ca. 1995 laut https://immobiliensuche.edireal.com/etera-immobilien.at Objekt 3384/3312); Schwester wh-1207511780/fm-5781112 = dieselbe Wohnung (gleiche Fotos), ohne Adresse",
+  "datum": "2026-12-05"
  }
 }
