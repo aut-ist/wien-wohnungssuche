@@ -36576,11 +36576,12 @@
    "sicherheit": "genau",
    "begruendung": "Privatverkäufer nennt 'Hofzeile 11'; Grundriss (handschriftlich 'Hofzeile' an der Straßenseite, 'Top 9'); Adresse laut Adressdienst der Stadt Wien vorhanden (1190)"
   },
-  "datum": "2026-12-04",
+  "datum": "2026-12-05",
   "heizung": {
    "ergebnis": "kein_gas",
    "begruendung": "\"Heizung: Elektroheizung\" (Strom)"
-  }
+  },
+  "gleich_wie": "wh-1224399479"
  },
  "wh-1628267027": {
   "lage": {
