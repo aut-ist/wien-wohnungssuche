@@ -44726,5 +44726,401 @@
    631,
    789
   ]
+ },
+ "48.24297,16.35148": {
+  "Perntergasse": [
+   817,
+   1022
+  ],
+  "Pokornygasse": [
+   362,
+   453
+  ],
+  "Spittelau": [
+   960,
+   1200
+  ],
+  "Rampengasse": [
+   729,
+   912
+  ],
+  "Barawitzkagasse": [
+   403,
+   504
+  ],
+  "Saarplatz": [
+   391,
+   488
+  ],
+  "Sieveringer Straße": [
+   692,
+   865
+  ],
+  "Silbergasse": [
+   173,
+   217
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   556,
+   695
+  ],
+  "Chimanistraße": [
+   661,
+   826
+  ],
+  "Obkirchergasse": [
+   670,
+   835
+  ],
+  "Gatterburggasse": [
+   429,
+   536
+  ],
+  "Geistingergasse": [
+   911,
+   1139
+  ],
+  "Guneschgasse": [
+   773,
+   966
+  ],
+  "Gunoldstraße": [
+   748,
+   935
+  ],
+  "Hardtgasse": [
+   653,
+   816
+  ],
+  "Krottenbachstraße": [
+   697,
+   871
+  ],
+  "Oberdöbling": [
+   501,
+   626
+  ],
+  "Obersteinergasse": [
+   567,
+   709
+  ]
+ },
+ "48.20132,16.39676": {
+  "Rasumofskygasse": [
+   483,
+   604
+  ],
+  "Rabengasse": [
+   652,
+   816
+  ],
+  "Löwengasse": [
+   503,
+   628
+  ],
+  "Barichgasse": [
+   398,
+   497
+  ],
+  "Rochusgasse": [
+   314,
+   392
+  ],
+  "Sechskrügelgasse": [
+   707,
+   884
+  ],
+  "Hintzerstraße": [
+   370,
+   462
+  ],
+  "Weyrgasse": [
+   575,
+   719
+  ],
+  "Wittelsbachstraße": [
+   610,
+   760
+  ],
+  "Ziehrerplatz": [
+   427,
+   534
+  ],
+  "Hainburger Straße": [
+   246,
+   308
+  ],
+  "Eslarngasse": [
+   472,
+   590
+  ],
+  "Klinik Landstraße": [
+   740,
+   926
+  ],
+  "Friedensgasse": [
+   596,
+   746
+  ],
+  "Geusaugasse": [
+   356,
+   445
+  ],
+  "Hetzgasse": [
+   774,
+   966
+  ],
+  "Josef-Gall-Gasse": [
+   885,
+   1104
+  ],
+  "Kardinal-Nagl-Platz": [
+   453,
+   566
+  ],
+  "Apostelgasse": [
+   121,
+   152
+  ],
+  "Lechnerstraße": [
+   654,
+   817
+  ],
+  "Lukschgasse": [
+   755,
+   944
+  ],
+  "Ungargasse/Neulinggasse": [
+   664,
+   830
+  ]
+ },
+ "48.21311,16.34546": {
+  "Piaristengasse": [
+   816,
+   1020
+  ],
+  "Rathaus": [
+   752,
+   940
+  ],
+  "Schottenfeldgasse": [
+   568,
+   710
+  ],
+  "Yppengasse": [
+   753,
+   942
+  ],
+  "Skodagasse": [
+   261,
+   327
+  ],
+  "Strozzigasse": [
+   720,
+   899
+  ],
+  "Thaliastraße": [
+   734,
+   917
+  ],
+  "Theater in der Josefstadt": [
+   575,
+   718
+  ],
+  "Blindengasse": [
+   438,
+   547
+  ],
+  "Neustiftgasse/Zieglergasse": [
+   748,
+   935
+  ],
+  "Lerchenfelder Straße": [
+   660,
+   825
+  ],
+  "Lederergasse": [
+   440,
+   550
+  ],
+  "Brunnengasse": [
+   897,
+   1121
+  ],
+  "Brunnenmarkt": [
+   710,
+   887
+  ],
+  "Brünnlbadgasse": [
+   213,
+   266
+  ],
+  "Albertgasse": [
+   252,
+   316
+  ],
+  "Alser Straße": [
+   495,
+   619
+  ],
+  "Florianigasse": [
+   48,
+   59
+  ],
+  "Hernalser Gürtel": [
+   408,
+   510
+  ],
+  "Josefstädter Straße": [
+   455,
+   568
+  ],
+  "Kaiserstraße/Neustiftgasse": [
+   886,
+   1107
+  ],
+  "Landesgerichtsstraße": [
+   670,
+   838
+  ],
+  "Lange Gasse": [
+   420,
+   525
+  ],
+  "Laudongasse": [
+   163,
+   203
+  ],
+  "Lazarettgasse": [
+   740,
+   924
+  ],
+  "Neustiftgasse/Neubaugasse": [
+   870,
+   1087
+  ],
+  "Palffygasse": [
+   813,
+   1016
+  ]
+ },
+ "48.19325,16.34845": {
+  "Pilgramgasse": [
+   477,
+   596
+  ],
+  "Bacherplatz": [
+   856,
+   1071
+  ],
+  "Reinprechtsdorfer Brücke": [
+   469,
+   587
+  ],
+  "Reinprechtsdorfer Straße/Arbeitergasse": [
+   704,
+   880
+  ],
+  "Sonnenuhrgasse": [
+   427,
+   534
+  ],
+  "Stollgasse": [
+   784,
+   979
+  ],
+  "Bezirksamt Margareten": [
+   666,
+   833
+  ],
+  "Westbahnhof": [
+   801,
+   1002
+  ],
+  "Ziegelofengasse": [
+   918,
+   1147
+  ],
+  "Zieglergasse": [
+   512,
+   640
+  ],
+  "Westbahnhof/Gerstnerstraße": [
+   846,
+   1057
+  ],
+  "Kurt-Pint-Platz": [
+   198,
+   247
+  ],
+  "Gfrornergasse": [
+   592,
+   740
+  ],
+  "Einsiedlerplatz": [
+   828,
+   1035
+  ],
+  "Esterházygasse": [
+   221,
+   276
+  ],
+  "Gaudenzdorfer Gürtel": [
+   792,
+   990
+  ],
+  "Am Hundsturm": [
+   523,
+   653
+  ],
+  "Gumpendorfer Straße": [
+   816,
+   1020
+  ],
+  "Hirschengasse": [
+   42,
+   53
+  ],
+  "Neubaugasse": [
+   560,
+   700
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   632,
+   790
+  ],
+  "Haus des Meeres": [
+   488,
+   610
+  ],
+  "Kettenbrückengasse": [
+   856,
+   1070
+  ],
+  "Kohlgasse": [
+   610,
+   763
+  ],
+  "Margaretengürtel": [
+   695,
+   869
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   666,
+   832
+  ],
+  "Margaretenplatz": [
+   784,
+   980
+  ],
+  "Mariahilfer Gürtel": [
+   798,
+   997
+  ],
+  "Mauthausgasse": [
+   652,
+   815
+  ]
  }
 }

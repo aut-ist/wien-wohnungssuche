@@ -1,1 +1,88 @@
-[]
+[
+ {
+  "id": "wh-1798588212",
+  "ids": [
+   "wh-1798588212",
+   "is-308439178511"
+  ],
+  "titel": "Weihnachtsaktion! Sparen Sie 30% der Maklerprovision",
+  "adresse": null,
+  "flaeche": 157.37,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/179/858/8212_-575950969.jpg",
+   "https://cache.willhaben.at/mmo/2/179/858/8212_80203837.jpg",
+   "https://cache.willhaben.at/mmo/2/179/858/8212_1438586763.jpg",
+   "https://cache.willhaben.at/mmo/2/179/858/8212_-1584545908.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1798588212/"
+ },
+ {
+  "id": "wh-811273341",
+  "ids": [
+   "wh-811273341"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+  "adresse": "Hilde-Güden-Promenade 9",
+  "flaeche": 86.6,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/1/811/273/341_1904772788.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-811273341/"
+ },
+ {
+  "id": "wh-1181137884",
+  "ids": [
+   "wh-1181137884"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+  "adresse": "Hilde-Güden-Promenade 9",
+  "flaeche": 86.52,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/4/118/113/7884_322686000.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1181137884/"
+ },
+ {
+  "id": "wh-1071633369",
+  "ids": [
+   "wh-1071633369"
+  ],
+  "titel": "\"Terrassenwohnung in Hofruhelage in Gehweite zur Kärntner Straße!\"",
+  "adresse": null,
+  "flaeche": 95.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1439955378.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1163997291.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1811275635.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_402235807.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-2084536889.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-490956512.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1288371625.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1085130739.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_1505979932.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1847303776.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_183589606.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_44888806.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_1536033070.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_660435436.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_1068737368.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-541392063.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1091616025.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_485472443.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_813931522.jpg",
+   "https://cache.willhaben.at/mmo/9/107/163/3369_-1056205711.jpg"
+  ]
+ }
+]
