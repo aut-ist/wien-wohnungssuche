@@ -1,47 +1,4 @@
 {
  "datum": "2026-12-05",
- "ohne_haus": [
-  {
-   "id": "wh-1798588212",
-   "titel": "Weihnachtsaktion! Sparen Sie 30% der Maklerprovision",
-   "adresse": null,
-   "erstmals": "2026-12-05",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1071633369",
-   "titel": "\"Terrassenwohnung in Hofruhelage in Gehweite zur Kärntner Straße!\"",
-   "adresse": null,
-   "erstmals": "2026-12-05",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-811273341",
-   "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
-   "adresse": "Hilde-Güden-Promenade 9",
-   "erstmals": "2026-12-05",
-   "probleme": [
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1181137884",
-   "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
-   "adresse": "Hilde-Güden-Promenade 9",
-   "erstmals": "2026-12-05",
-   "probleme": [
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }

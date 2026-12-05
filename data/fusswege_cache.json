@@ -45122,5 +45122,201 @@
    652,
    815
   ]
+ },
+ "48.21514,16.34645": {
+  "Rathaus": [
+   854,
+   1067
+  ],
+  "Schottenfeldgasse": [
+   797,
+   996
+  ],
+  "Yppengasse": [
+   639,
+   799
+  ],
+  "Skodagasse": [
+   158,
+   198
+  ],
+  "Theater in der Josefstadt": [
+   722,
+   903
+  ],
+  "Blindengasse": [
+   657,
+   821
+  ],
+  "Lerchenfelder Straße": [
+   866,
+   1082
+  ],
+  "Lederergasse": [
+   639,
+   799
+  ],
+  "Brunnenmarkt": [
+   894,
+   1117
+  ],
+  "Brünnlbadgasse": [
+   56,
+   69
+  ],
+  "Albertgasse": [
+   481,
+   602
+  ],
+  "Alser Straße": [
+   352,
+   441
+  ],
+  "Florianigasse": [
+   274,
+   343
+  ],
+  "Hernalser Gürtel": [
+   294,
+   368
+  ],
+  "Josefstädter Straße": [
+   639,
+   798
+  ],
+  "Landesgerichtsstraße": [
+   542,
+   678
+  ],
+  "Lange Gasse": [
+   292,
+   365
+  ],
+  "Laudongasse": [
+   314,
+   393
+  ],
+  "Lazarettgasse": [
+   547,
+   684
+  ],
+  "Michelbeuern-AKH": [
+   739,
+   918
+  ],
+  "Palffygasse": [
+   670,
+   838
+  ]
+ },
+ "48.19846,16.36027": {
+  "Pilgramgasse": [
+   774,
+   967
+  ],
+  "Preßgasse": [
+   230,
+   288
+  ],
+  "Siebensterngasse": [
+   980,
+   1225
+  ],
+  "Resselgasse": [
+   622,
+   778
+  ],
+  "St.-Ulrichs-Platz": [
+   777,
+   970
+  ],
+  "Schleifmühlgasse": [
+   461,
+   576
+  ],
+  "Kirchengasse": [
+   752,
+   940
+  ],
+  "Stiftgasse": [
+   640,
+   799
+  ],
+  "Volkstheater": [
+   710,
+   887
+  ],
+  "Ziegelofengasse": [
+   635,
+   794
+  ],
+  "Burgring": [
+   584,
+   731
+  ],
+  "Bärenmühldurchgang": [
+   449,
+   561
+  ],
+  "Köstlergasse": [
+   140,
+   175
+  ],
+  "Esterházygasse": [
+   654,
+   818
+  ],
+  "Getreidemarkt": [
+   324,
+   404
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   388,
+   485
+  ],
+  "Neubaugasse": [
+   594,
+   742
+  ],
+  "Karlsplatz": [
+   658,
+   822
+  ],
+  "Haus des Meeres": [
+   467,
+   584
+  ],
+  "Kettenbrückengasse": [
+   299,
+   374
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   750,
+   937
+  ],
+  "Margaretenplatz": [
+   861,
+   1076
+  ],
+  "Museumsquartier": [
+   518,
+   647
+  ],
+  "Mayerhofgasse": [
+   774,
+   968
+  ],
+  "Oper/Karlsplatz": [
+   727,
+   908
+  ],
+  "Oper": [
+   813,
+   1016
+  ],
+  "Paulanergasse": [
+   601,
+   751
+  ]
  }
 }
