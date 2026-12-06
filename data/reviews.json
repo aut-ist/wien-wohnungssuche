@@ -27732,16 +27732,16 @@
    "begruendung": "3SI-Text (ImmoScout24 https://www.immobilienscout24.at/expose/6ab633394b0779efd2e43b2d, willhaben 889658299): 'Stilaltbau in der Leibenfrostgasse 8 / Ecke Phorusgasse', 'Top 31 im 2. Dachgeschoß', willhaben-Feld Wohnungsnummer 31; derStandard 15263691 nennt 'Leibenfrostgasse 8/31'; Bauträger-Seite 3si.at '...leibenfrostgasse-3-zimmer-eigentumswohnung-22137' = 'Leibenfrostgasse 8 – Top 31'. ESTINA (willhaben 1986166114) nennt dasselbe Haus 'Leibenfrostgasse 8, Ecke Phorusgasse', gleiche 112,55 m², Terrasse 15,45 m², 998.000 €. Gegenprobe GEBAEUDEINFOOGD: Leibenfrostgasse 8 = Gründerzeit-Eckhaus"
   },
   "eckdaten": {
-   "stockwerk": "Dachgeschoß, Maisonette über 1./2. DG (IS24: 5. Etage von 7)",
-   "baujahr": "um 1900 (Gründerzeit-Eckhaus), DG-Ausbau neu",
-   "zustand": "Erstbezug nach Sanierung; laut ESTINA wird die Wohnung derzeit noch saniert, verfügbar ab Spätherbst 2026"
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
   },
   "gleich_wie": "wh-1752165343",
   "kosten": {
    "betrag": 399.44,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-06",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
@@ -27756,16 +27756,16 @@
    "begruendung": "3SI-Text (ImmoScout24 https://www.immobilienscout24.at/expose/6ab633394b0779efd2e43b2d, willhaben 889658299): 'Stilaltbau in der Leibenfrostgasse 8 / Ecke Phorusgasse', 'Top 31 im 2. Dachgeschoß', willhaben-Feld Wohnungsnummer 31; derStandard 15263691 nennt 'Leibenfrostgasse 8/31'; Bauträger-Seite 3si.at '...leibenfrostgasse-3-zimmer-eigentumswohnung-22137' = 'Leibenfrostgasse 8 – Top 31'. ESTINA (willhaben 1986166114) nennt dasselbe Haus 'Leibenfrostgasse 8, Ecke Phorusgasse', gleiche 112,55 m², Terrasse 15,45 m², 998.000 €. Gegenprobe GEBAEUDEINFOOGD: Leibenfrostgasse 8 = Gründerzeit-Eckhaus"
   },
   "eckdaten": {
-   "stockwerk": "Dachgeschoß, Maisonette über 1./2. DG (IS24: 5. Etage von 7)",
-   "baujahr": "um 1900 (Gründerzeit-Eckhaus), DG-Ausbau neu",
-   "zustand": "Erstbezug nach Sanierung; laut ESTINA wird die Wohnung derzeit noch saniert, verfügbar ab Spätherbst 2026"
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
   },
   "gleich_wie": "wh-1752165343",
   "kosten": {
    "betrag": 399.44,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-06",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
@@ -27780,16 +27780,16 @@
    "begruendung": "3SI-Text (ImmoScout24 https://www.immobilienscout24.at/expose/6ab633394b0779efd2e43b2d, willhaben 889658299): 'Stilaltbau in der Leibenfrostgasse 8 / Ecke Phorusgasse', 'Top 31 im 2. Dachgeschoß', willhaben-Feld Wohnungsnummer 31; derStandard 15263691 nennt 'Leibenfrostgasse 8/31'; Bauträger-Seite 3si.at '...leibenfrostgasse-3-zimmer-eigentumswohnung-22137' = 'Leibenfrostgasse 8 – Top 31'. ESTINA (willhaben 1986166114) nennt dasselbe Haus 'Leibenfrostgasse 8, Ecke Phorusgasse', gleiche 112,55 m², Terrasse 15,45 m², 998.000 €. Gegenprobe GEBAEUDEINFOOGD: Leibenfrostgasse 8 = Gründerzeit-Eckhaus"
   },
   "eckdaten": {
-   "stockwerk": "Dachgeschoß, Maisonette über 1./2. DG (IS24: 5. Etage von 7)",
-   "baujahr": "um 1900 (Gründerzeit-Eckhaus), DG-Ausbau neu",
-   "zustand": "Erstbezug nach Sanierung; laut ESTINA wird die Wohnung derzeit noch saniert, verfügbar ab Spätherbst 2026"
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
   },
   "gleich_wie": "wh-1752165343",
   "kosten": {
    "betrag": 399.44,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-06",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
@@ -27804,16 +27804,16 @@
    "begruendung": "3SI-Text (ImmoScout24 https://www.immobilienscout24.at/expose/6ab633394b0779efd2e43b2d, willhaben 889658299): 'Stilaltbau in der Leibenfrostgasse 8 / Ecke Phorusgasse', 'Top 31 im 2. Dachgeschoß', willhaben-Feld Wohnungsnummer 31; derStandard 15263691 nennt 'Leibenfrostgasse 8/31'; Bauträger-Seite 3si.at '...leibenfrostgasse-3-zimmer-eigentumswohnung-22137' = 'Leibenfrostgasse 8 – Top 31'. ESTINA (willhaben 1986166114) nennt dasselbe Haus 'Leibenfrostgasse 8, Ecke Phorusgasse', gleiche 112,55 m², Terrasse 15,45 m², 998.000 €. Gegenprobe GEBAEUDEINFOOGD: Leibenfrostgasse 8 = Gründerzeit-Eckhaus"
   },
   "eckdaten": {
-   "stockwerk": "Dachgeschoß, Maisonette über 1./2. DG (IS24: 5. Etage von 7)",
-   "baujahr": "um 1900 (Gründerzeit-Eckhaus), DG-Ausbau neu",
-   "zustand": "Erstbezug nach Sanierung; laut ESTINA wird die Wohnung derzeit noch saniert, verfügbar ab Spätherbst 2026"
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
   },
   "gleich_wie": "wh-1752165343",
   "kosten": {
    "betrag": 399.44,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-06",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
@@ -27828,16 +27828,16 @@
    "begruendung": "3SI-Text (ImmoScout24 https://www.immobilienscout24.at/expose/6ab633394b0779efd2e43b2d, willhaben 889658299): 'Stilaltbau in der Leibenfrostgasse 8 / Ecke Phorusgasse', 'Top 31 im 2. Dachgeschoß', willhaben-Feld Wohnungsnummer 31; derStandard 15263691 nennt 'Leibenfrostgasse 8/31'; Bauträger-Seite 3si.at '...leibenfrostgasse-3-zimmer-eigentumswohnung-22137' = 'Leibenfrostgasse 8 – Top 31'. ESTINA (willhaben 1986166114) nennt dasselbe Haus 'Leibenfrostgasse 8, Ecke Phorusgasse', gleiche 112,55 m², Terrasse 15,45 m², 998.000 €. Gegenprobe GEBAEUDEINFOOGD: Leibenfrostgasse 8 = Gründerzeit-Eckhaus"
   },
   "eckdaten": {
-   "stockwerk": "Dachgeschoß, Maisonette über 1./2. DG (IS24: 5. Etage von 7)",
-   "baujahr": "um 1900 (Gründerzeit-Eckhaus), DG-Ausbau neu",
-   "zustand": "Erstbezug nach Sanierung; laut ESTINA wird die Wohnung derzeit noch saniert, verfügbar ab Spätherbst 2026"
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
   },
   "gleich_wie": "wh-1752165343",
   "kosten": {
    "betrag": 399.44,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-06",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
@@ -27852,16 +27852,16 @@
    "begruendung": "3SI-Text (ImmoScout24 https://www.immobilienscout24.at/expose/6ab633394b0779efd2e43b2d, willhaben 889658299): 'Stilaltbau in der Leibenfrostgasse 8 / Ecke Phorusgasse', 'Top 31 im 2. Dachgeschoß', willhaben-Feld Wohnungsnummer 31; derStandard 15263691 nennt 'Leibenfrostgasse 8/31'; Bauträger-Seite 3si.at '...leibenfrostgasse-3-zimmer-eigentumswohnung-22137' = 'Leibenfrostgasse 8 – Top 31'. ESTINA (willhaben 1986166114) nennt dasselbe Haus 'Leibenfrostgasse 8, Ecke Phorusgasse', gleiche 112,55 m², Terrasse 15,45 m², 998.000 €. Gegenprobe GEBAEUDEINFOOGD: Leibenfrostgasse 8 = Gründerzeit-Eckhaus"
   },
   "eckdaten": {
-   "stockwerk": "Dachgeschoß, Maisonette über 1./2. DG (IS24: 5. Etage von 7)",
-   "baujahr": "um 1900 (Gründerzeit-Eckhaus), DG-Ausbau neu",
-   "zustand": "Erstbezug nach Sanierung; laut ESTINA wird die Wohnung derzeit noch saniert, verfügbar ab Spätherbst 2026"
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
   },
   "gleich_wie": "wh-1752165343",
   "kosten": {
    "betrag": 399.44,
    "begruendung": "Recherche: Betriebskosten + Rücklage laut Inserat"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-06",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
@@ -29027,28 +29027,48 @@
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-06",
+  "eckdaten": {
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
+  }
  },
  "is-900219799949": {
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-06",
+  "eckdaten": {
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
+  }
  },
  "ds-15306300": {
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-06",
+  "eckdaten": {
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
+  }
  },
  "fm-5785668": {
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "„teilsaniert“ betrifft andere Einheiten im Haus; Top 31 wird komplett saniert, verfügbar ab Spätherbst 2026 (3SI)"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-06",
+  "eckdaten": {
+   "zimmer": 3,
+   "vorrang": true,
+   "begruendung": "Top 31 laut Einheitenliste 3SI (\"Leibenfrostgasse 8 – Top 31, 3 Zimmer\"), ebenso 3SI-/ESTINA-Inserate und Plan (Wohnen/Küche, je ein Zimmer im 1. und 2. DG, offene Galerie); EHL nennt 4"
+  }
  },
  "wh-1902497415": {
   "eckdaten": {
@@ -35515,7 +35535,8 @@
    "zimmer": 4,
    "vorrang": true
   },
-  "datum": "2026-11-28"
+  "datum": "2026-12-06",
+  "gleich_wie": "wh-1634911852"
  },
  "wh-1334052316": {
   "lage": {
@@ -36695,7 +36716,19 @@
    "sicherheit": "ungefaehr",
    "begruendung": "Foto 'Ausblick' von der westseitigen Terrasse (5. Stock, Nachkriegsbau ca. 1971) blickt eine lange Einbahn nach Norden: gegenüber niedriger Gründerzeitbau (Tigergasse 9, G4), Prunkfassade (Nr. 11), dann der zweigeschoßige Flachbau Tigergasse 13-15; Nachbarn Nr. 10/14 Gründerzeit; ca. 480 m zur U6 Thaliastraße ('U-Bahn 0,5 km'). Tigergasse 6/8 schwächer (gegenüber Nachkriegsbau Nr. 5)."
   },
-  "datum": "2026-12-06"
+  "datum": "2026-12-06",
+  "heizung": {
+   "ergebnis": "kein_gas",
+   "begruendung": "\"Heizungsart: Elektroheizung\", \"Heizung mit Nachtstrom\""
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "\"Badezimmer, WC und Küche sind in gutem Zustand, könnten jedoch eine Modernisierung vertragen\""
+  },
+  "kosten": {
+   "betrag": 408,
+   "begruendung": "Vorschreibung 2026 \"Gesamt EUR 408,20\" (BK, Rücklage, USt)"
+  }
  },
  "is-409589777221": {
   "lage": {
@@ -36705,7 +36738,19 @@
    "sicherheit": "ungefaehr",
    "begruendung": "Foto 'Ausblick' von der westseitigen Terrasse (5. Stock, Nachkriegsbau ca. 1971) blickt eine lange Einbahn nach Norden: gegenüber niedriger Gründerzeitbau (Tigergasse 9, G4), Prunkfassade (Nr. 11), dann der zweigeschoßige Flachbau Tigergasse 13-15; Nachbarn Nr. 10/14 Gründerzeit; ca. 480 m zur U6 Thaliastraße ('U-Bahn 0,5 km'). Tigergasse 6/8 schwächer (gegenüber Nachkriegsbau Nr. 5)."
   },
-  "datum": "2026-12-06"
+  "datum": "2026-12-06",
+  "heizung": {
+   "ergebnis": "kein_gas",
+   "begruendung": "\"Heizungsart: Elektroheizung\", \"Heizung mit Nachtstrom\""
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "\"Badezimmer, WC und Küche sind in gutem Zustand, könnten jedoch eine Modernisierung vertragen\""
+  },
+  "kosten": {
+   "betrag": 408,
+   "begruendung": "Vorschreibung 2026 \"Gesamt EUR 408,20\" (BK, Rücklage, USt)"
+  }
  },
  "wh-1811372716": {
   "lage": {
