@@ -1,1 +1,154 @@
-[]
+[
+ {
+  "id": "wh-1821029112",
+  "ids": [
+   "wh-1821029112",
+   "is-409589777221"
+  ],
+  "titel": "Gepflegte 3-Zimmer-Wohnung mit Terrrasse - Mitten im 8.!",
+  "plz": 1080,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1080-josefstadt/gepflegte-3-zimmer-wohnung-mit-terrrasse-mitten-im-8-1821029112/",
+   "https://www.immobilienscout24.at/expose/6b13d227695bc0b36cade27c"
+  ],
+  "anbieter": "PlanetHome Immobilien Austria GmbH",
+  "adresse_im_inserat": null,
+  "lage": "8. Bezirk (genaue Adresse nicht angegeben)",
+  "punkt": [
+   48.215664,
+   16.345024
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 529000.0,
+  "flaeche": 88.13,
+  "zimmer": 3,
+  "stockwerk": "5",
+  "energie": {
+   "hwb": "94",
+   "hwb_class": null,
+   "fgee": "2,99",
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/wh-1821029112/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-06",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "wh-1777962134",
+  "ids": [
+   "wh-1777962134"
+  ],
+  "titel": "HELIO TOWER - Außergewöhnlich Wohnen im 27. Stock - Vier-Zimmer-Wohnung mit Freifläche, Lager u. Garagenplatz nahe U3",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/helio-tower-aussergewoehnlich-wohnen-im-27-stock-vier-zimmer-wohnung-mit-freiflaeche-lager-u-garagenplatz-nahe-u3-1777962134/"
+  ],
+  "anbieter": "REMAX Real Experts - Immobilien lifetime GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 3. Bezirk bekannt",
+  "punkt": [
+   48.183484,
+   16.415352
+  ],
+  "versatz_m": 259,
+  "portalpunkt": [
+   48.185863,
+   16.410782
+  ],
+  "preis": 828000.0,
+  "flaeche": 110.5,
+  "zimmer": 4,
+  "stockwerk": "27",
+  "energie": {
+   "hwb": "23,24",
+   "hwb_class": "A",
+   "fgee": "0,66",
+   "fgee_class": "A+"
+  },
+  "grundrisse": "data/grundrisse/wh-1777962134/",
+  "im_nest": false,
+  "dokumente": [
+   {
+    "name": "HIER GEHT ES ZUM 3D-WOHNUNGSRUNDGANG",
+    "url": "https://my.matterport.com/show/?m=Jkik8CURNgp"
+   }
+  ],
+  "erstmals": "2026-12-06",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Schneidergasse 15",
+    "m": 252,
+    "bezirk": 11,
+    "bauzeit": 1902,
+    "architekt": "Zimmermann Peregrin",
+    "lat": 48.183913,
+    "lon": 16.409045
+   }
+  ],
+  "kandidaten_radius_m": 259
+ },
+ {
+  "id": "is-917410090970",
+  "ids": [
+   "is-917410090970",
+   "wh-1811372716",
+   "ds-15317381",
+   "is-995603783900"
+  ],
+  "titel": "EINZIGE Wohnung auf der Donauseite im Marina Tower: 75 m² + 24 m² Freifläche im 27. Stock",
+  "plz": 1020,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1020-leopoldstadt/einzige-wohnung-auf-der-donauseite-im-marina-tower-75-m-24-m-freiflaeche-im-27-stock-1811372716/",
+   "https://www.immobilienscout24.at/expose/6af8b80a9bb877f18477c329",
+   "https://www.immobilienscout24.at/expose/6b14078643d7e5bc1a69c56a",
+   "https://immobilien.derstandard.at/detail/15317381"
+  ],
+  "anbieter": "Crown Consulting GmbH",
+  "adresse_im_inserat": "Donau",
+  "lage": "Lage unklar, nur 2. Bezirk bekannt",
+  "punkt": [
+   48.205948,
+   16.433584
+  ],
+  "versatz_m": 264,
+  "portalpunkt": [
+   48.207014,
+   16.4296
+  ],
+  "preis": 799000.0,
+  "flaeche": 75.62,
+  "zimmer": 3,
+  "stockwerk": "27",
+  "energie": {
+   "hwb": 19.5,
+   "hwb_class": "A",
+   "fgee": 0.77,
+   "fgee_class": "A"
+  },
+  "grundrisse": "data/grundrisse/is-917410090970/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-15",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Handelskai 344",
+    "m": 85,
+    "bezirk": 2,
+    "bauzeit": 1956,
+    "architekt": "Tröster Andreas",
+    "name": "Autoreparaturwerkstätte Baumkirchner & Colloredo",
+    "lat": 48.207752,
+    "lon": 16.429299
+   }
+  ],
+  "kandidaten_radius_m": 264
+ }
+]

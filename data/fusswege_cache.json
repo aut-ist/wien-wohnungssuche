@@ -45318,5 +45318,183 @@
    601,
    751
   ]
+ },
+ "48.20595,16.43358": {
+  "Praterbrücke": [
+   453,
+   566
+  ],
+  "Praterkai": [
+   848,
+   1059
+  ],
+  "Stadlauer Brücke": [
+   846,
+   1058
+  ],
+  "Marathonweg": [
+   632,
+   790
+  ],
+  "Schipanygasse": [
+   742,
+   928
+  ],
+  "Donaumarina": [
+   491,
+   614
+  ],
+  "Donaustadtbrücke": [
+   1178,
+   1473
+  ],
+  "Donaumarina, Chrastekgasse": [
+   542,
+   677
+  ]
+ },
+ "48.21566,16.34502": {
+  "Yppengasse": [
+   602,
+   752
+  ],
+  "Skodagasse": [
+   268,
+   335
+  ],
+  "Theater in der Josefstadt": [
+   830,
+   1038
+  ],
+  "Blindengasse": [
+   641,
+   801
+  ],
+  "Lerchenfelder Straße": [
+   850,
+   1063
+  ],
+  "Lederergasse": [
+   698,
+   872
+  ],
+  "Brunnenmarkt": [
+   878,
+   1097
+  ],
+  "Brünnlbadgasse": [
+   53,
+   66
+  ],
+  "Albertgasse": [
+   507,
+   634
+  ],
+  "Eduardgasse": [
+   926,
+   1156
+  ],
+  "Alser Straße": [
+   250,
+   312
+  ],
+  "Florianigasse": [
+   304,
+   380
+  ],
+  "Hernalser Gürtel": [
+   256,
+   321
+  ],
+  "Josefstädter Straße": [
+   623,
+   779
+  ],
+  "Landesgerichtsstraße": [
+   650,
+   813
+  ],
+  "Lange Gasse": [
+   391,
+   489
+  ],
+  "Laudongasse": [
+   409,
+   511
+  ],
+  "Lazarettgasse": [
+   587,
+   733
+  ],
+  "Michelbeuern-AKH": [
+   632,
+   789
+  ],
+  "Palffygasse": [
+   567,
+   710
+  ]
+ },
+ "48.18348,16.41535": {
+  "Rappachgasse": [
+   850,
+   1062
+  ],
+  "Simoningplatz": [
+   671,
+   839
+  ],
+  "Hermine-Jursa-Gasse": [
+   798,
+   996
+  ],
+  "Maria-Jacobi-Gasse": [
+   706,
+   878
+  ],
+  "Guglgasse": [
+   1033,
+   1292
+  ],
+  "Gasometer": [
+   355,
+   444
+  ],
+  "Döblerhofstraße": [
+   366,
+   458
+  ],
+  "Erdberg": [
+   1026,
+   1283
+  ],
+  "Zippererstraße": [
+   468,
+   601
+  ],
+  "Enkplatz": [
+   957,
+   1212
+  ],
+  "Kappgasse": [
+   826,
+   1032
+  ],
+  "Hauffgasse": [
+   742,
+   942
+  ],
+  "Litfaßstraße": [
+   771,
+   964
+  ],
+  "Modecenterstraße": [
+   723,
+   902
+  ],
+  "Molitorgasse": [
+   588,
+   735
+  ]
  }
 }

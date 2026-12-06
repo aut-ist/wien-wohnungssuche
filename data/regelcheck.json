@@ -1,4 +1,38 @@
 {
- "datum": "2026-12-05",
- "ohne_haus": []
+ "datum": "2026-12-06",
+ "ohne_haus": [
+  {
+   "id": "is-917410090970",
+   "titel": "EINZIGE Wohnung auf der Donauseite im Marina Tower: 75 m² + 24 m² Freifläche im ",
+   "adresse": "Donau",
+   "erstmals": "2026-11-15",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1821029112",
+   "titel": "Gepflegte 3-Zimmer-Wohnung mit Terrrasse - Mitten im 8.!",
+   "adresse": null,
+   "erstmals": "2026-12-06",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1777962134",
+   "titel": "HELIO TOWER - Außergewöhnlich Wohnen im 27. Stock - Vier-Zimmer-Wohnung mit Frei",
+   "adresse": null,
+   "erstmals": "2026-12-06",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
