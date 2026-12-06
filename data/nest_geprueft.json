@@ -9677,5 +9677,33 @@
   "titel": "\"Terrassenwohnung in Hofruhelage in Gehweite zur Kärntner Straße!\"",
   "ergebnis": "ungefaehr: Laimgrubengasse 8-10 (einziges Nachkriegs-Wohnhaus am Alfred-Grünwald-Park, 'bei der APA'; Baujahr ca. 1995 laut https://immobiliensuche.edireal.com/etera-immobilien.at Objekt 3384/3312); Schwester wh-1207511780/fm-5781112 = dieselbe Wohnung (gleiche Fotos), ohne Adresse",
   "datum": "2026-12-05"
+ },
+ "wh-1821029112": {
+  "ids": [
+   "wh-1821029112",
+   "is-409589777221"
+  ],
+  "titel": "Gepflegte 3-Zimmer-Wohnung mit Terrrasse - Mitten im 8.!",
+  "ergebnis": "ungefaehr: Tigergasse 12 (Nachkriegsbau, 5. Stock, Terrasse West). Beleg: willhaben-Foto 'Ausblick' (Blick nach Norden: gegenüber Tigergasse 9 niedrig, 11 Prunkfassade, 13-15 Flachbau G2), Nachbarn 10/14 Gründerzeit; Grundriss (grundriss.de, Nordpfeil) Terrasse West, Schlafzimmer Hof Ost. Keine Schwester-Inserate (PlanetHome, HWB 94/fGEE 2,99 nur diese Gruppe); Websuche Titel ohne Treffer. Alternativen Tigergasse 6/8.",
+  "datum": "2026-12-06"
+ },
+ "is-917410090970": {
+  "ids": [
+   "is-917410090970",
+   "wh-1811372716",
+   "ds-15317381",
+   "is-995603783900"
+  ],
+  "titel": "EINZIGE Wohnung auf der Donauseite im Marina Tower",
+  "ergebnis": "genau: Wehlistraße 291 (= Handelskai 346), Marina Tower laut Inserat; Adresse BUWOG/CTBUH (skyscrapercenter.com/building/marina-tower/25924), liegt außerhalb der Zonen",
+  "datum": "2026-12-06"
+ },
+ "wh-1777962134": {
+  "ids": [
+   "wh-1777962134"
+  ],
+  "titel": "HELIO TOWER - 27. Stock - Vier-Zimmer-Wohnung",
+  "ergebnis": "genau: Döblerhofstraße 10, 1030 (HELIO TOWER laut Inserat; helio.buwog.com Projektbeschreibung BEHF), liegt außerhalb der Zonen (Erdberg/St. Marx)",
+  "datum": "2026-12-06"
  }
 }

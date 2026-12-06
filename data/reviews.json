@@ -36666,5 +36666,75 @@
    "begruendung": "EHL-Plan und Verfügbarkeitsliste: 'Top Nr. 22, Hilde-Güden-Promenade 9, Bauteil 02, OG3', 86,52 m², 719.000 € Eigennutzer. Koordinaten aus ADRESSENOGD; der Portalpunkt (Rochusmarkt) war falsch, das Haus liegt in den Aspanggründen südlich vom Rennweg."
   },
   "datum": "2026-12-05"
+ },
+ "is-917410090970": {
+  "lage": {
+   "adresse": "Wehlistraße 291",
+   "lat": 48.206579,
+   "lon": 16.430284,
+   "sicherheit": "genau",
+   "begruendung": "\"im Marina Tower\", 27. Stock; Marina Tower = Wehlistraße 291 / Handelskai 346 (BUWOG, CTBUH), Koordinaten ADRESSENOGD"
+  },
+  "datum": "2026-12-06"
+ },
+ "wh-1777962134": {
+  "lage": {
+   "adresse": "Döblerhofstraße 10",
+   "lat": 48.185377,
+   "lon": 16.413307,
+   "sicherheit": "genau",
+   "begruendung": "\"HELIO TOWER\", 27. Stock; Helio Tower (BUWOG/BEHF, The Marks) = Döblerhofstraße 10, 1030 laut Projektbeschreibung; Koordinaten ADRESSENOGD"
+  },
+  "datum": "2026-12-06"
+ },
+ "wh-1821029112": {
+  "lage": {
+   "adresse": "Tigergasse 12",
+   "lat": 48.208143,
+   "lon": 16.345076,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Foto 'Ausblick' von der westseitigen Terrasse (5. Stock, Nachkriegsbau ca. 1971) blickt eine lange Einbahn nach Norden: gegenüber niedriger Gründerzeitbau (Tigergasse 9, G4), Prunkfassade (Nr. 11), dann der zweigeschoßige Flachbau Tigergasse 13-15; Nachbarn Nr. 10/14 Gründerzeit; ca. 480 m zur U6 Thaliastraße ('U-Bahn 0,5 km'). Tigergasse 6/8 schwächer (gegenüber Nachkriegsbau Nr. 5)."
+  },
+  "datum": "2026-12-06"
+ },
+ "is-409589777221": {
+  "lage": {
+   "adresse": "Tigergasse 12",
+   "lat": 48.208143,
+   "lon": 16.345076,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Foto 'Ausblick' von der westseitigen Terrasse (5. Stock, Nachkriegsbau ca. 1971) blickt eine lange Einbahn nach Norden: gegenüber niedriger Gründerzeitbau (Tigergasse 9, G4), Prunkfassade (Nr. 11), dann der zweigeschoßige Flachbau Tigergasse 13-15; Nachbarn Nr. 10/14 Gründerzeit; ca. 480 m zur U6 Thaliastraße ('U-Bahn 0,5 km'). Tigergasse 6/8 schwächer (gegenüber Nachkriegsbau Nr. 5)."
+  },
+  "datum": "2026-12-06"
+ },
+ "wh-1811372716": {
+  "lage": {
+   "adresse": "Wehlistraße 291",
+   "lat": 48.206579,
+   "lon": 16.430284,
+   "sicherheit": "genau",
+   "begruendung": "\"im Marina Tower\", 27. Stock; Marina Tower = Wehlistraße 291 / Handelskai 346 (BUWOG, CTBUH), Koordinaten ADRESSENOGD"
+  },
+  "datum": "2026-12-06"
+ },
+ "ds-15317381": {
+  "lage": {
+   "adresse": "Wehlistraße 291",
+   "lat": 48.206579,
+   "lon": 16.430284,
+   "sicherheit": "genau",
+   "begruendung": "\"im Marina Tower\", 27. Stock; Marina Tower = Wehlistraße 291 / Handelskai 346 (BUWOG, CTBUH), Koordinaten ADRESSENOGD"
+  },
+  "datum": "2026-12-06"
+ },
+ "is-995603783900": {
+  "lage": {
+   "adresse": "Wehlistraße 291",
+   "lat": 48.206579,
+   "lon": 16.430284,
+   "sicherheit": "genau",
+   "begruendung": "\"im Marina Tower\", 27. Stock; Marina Tower = Wehlistraße 291 / Handelskai 346 (BUWOG, CTBUH), Koordinaten ADRESSENOGD"
+  },
+  "datum": "2026-12-06"
  }
 }
