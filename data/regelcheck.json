@@ -1,16 +1,4 @@
 {
  "datum": "2026-12-07",
- "ohne_haus": [
-  {
-   "id": "wh-872187923",
-   "titel": "DACHTERRASSEN-WOHNUNG NAHE KARMELITERMARKT",
-   "adresse": null,
-   "erstmals": "2026-12-07",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }
