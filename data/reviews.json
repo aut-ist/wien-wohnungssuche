@@ -36821,5 +36821,25 @@
    "begruendung": "4 Zimmer laut Plan (wie wh-871803992)"
   },
   "datum": "2026-12-06"
+ },
+ "wh-872187923": {
+  "lage": {
+   "adresse": "Franz-Hochedlinger-Gasse 18",
+   "lat": 48.218558,
+   "lon": 16.373756,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Orthofoto Stadt Wien: auf dem Dach von Franz-Hochedlinger-Gasse 18 liegt das Holzdeck mit dem dunklen L-Sofa der Inseratsfotos, daneben die bepflanzte Zwischenterrasse; Blickwinkel Dachterrasse (Flakturm Augarten, Millennium Tower, Kahlenberg) passt zum Westrand des Umkreises (Kalandra-Exposé: Kreis Schiffamtsgasse/Leopoldsgasse). Kein Dokument mit Hausnummer."
+  },
+  "datum": "2026-12-07"
+ },
+ "is-774442846333": {
+  "lage": {
+   "adresse": "Franz-Hochedlinger-Gasse 18",
+   "lat": 48.218558,
+   "lon": 16.373756,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-872187923: Dachdeck mit Sofa auf dem Orthofoto von Franz-Hochedlinger-Gasse 18, Blickwinkel passt"
+  },
+  "datum": "2026-12-07"
  }
 }

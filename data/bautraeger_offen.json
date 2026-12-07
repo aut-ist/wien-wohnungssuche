@@ -295,5 +295,17 @@
   "format": "keine",
   "fertigstellung": "2028 laut Inseraten (SOLO 'verfügbar ab Dezember 2027')",
   "notiz": "2026-11-30: Bezug nach 09/2027, damit ohnehin raus; 3 Zi ab ca. 1,55 Mio. Keine Liste gesucht."
+ },
+ {
+  "name": "Quartier Wieden",
+  "bautraeger": null,
+  "plz": 1040,
+  "adresse": "Fleischmanngasse",
+  "url_projekt": "https://www.weekend.at/de/projekt/quartier-wieden/OBGC20260127125819443410d150044",
+  "url_einheiten": null,
+  "fertigstellung": null,
+  "heizung": "unklar (weekend.at: Gas und Luftwärmepumpe genannt)",
+  "format": "keine",
+  "notiz": "2026-12-07 gefunden: Neubau, 2-4 Zimmer, 46-112 m², 7 Etagen, ab 688.000 € (2 Zi 46 m²), 3 Zi 112 m² mit Terrasse 1.880.000 € (leadersnet.at); Vermarktung IMMOcontract, keine Einheitenliste, nicht auf den Portalen gefunden"
  }
 ]

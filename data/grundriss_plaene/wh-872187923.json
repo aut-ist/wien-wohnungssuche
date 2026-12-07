@@ -1,0 +1,399 @@
+{
+ "ids": [
+  "wh-872187923",
+  "is-774442846333"
+ ],
+ "ersetzt": [],
+ "schaetzung": true,
+ "titel": "Dachgeschoß mit Galerie und Dachterrasse (geschätzt)",
+ "raeume": [
+  {
+   "name": "Wohnen / offene Küche",
+   "art": "wohnen",
+   "punkte": [
+    [
+     0,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     7,
+     6.5
+    ],
+    [
+     0,
+     6.5
+    ]
+   ],
+   "m2": 45.5
+  },
+  {
+   "name": "Bad",
+   "art": "bad",
+   "punkte": [
+    [
+     7,
+     0
+    ],
+    [
+     9.5,
+     0
+    ],
+    [
+     9.5,
+     2.5
+    ],
+    [
+     7,
+     2.5
+    ]
+   ],
+   "m2": 6.3
+  },
+  {
+   "name": "WC",
+   "art": "wc",
+   "punkte": [
+    [
+     9.5,
+     0
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1.3
+    ],
+    [
+     9.5,
+     1.3
+    ]
+   ],
+   "m2": 2.0
+  },
+  {
+   "name": "Garderobe",
+   "art": "abstell",
+   "punkte": [
+    [
+     9.5,
+     1.3
+    ],
+    [
+     11,
+     1.3
+    ],
+    [
+     11,
+     3.3
+    ],
+    [
+     9.5,
+     3.3
+    ]
+   ],
+   "m2": 3.0
+  },
+  {
+   "name": "Vorzimmer",
+   "art": "flur",
+   "punkte": [
+    [
+     7,
+     2.5
+    ],
+    [
+     9.5,
+     2.5
+    ],
+    [
+     9.5,
+     6.5
+    ],
+    [
+     7,
+     6.5
+    ]
+   ],
+   "m2": 10.0
+  },
+  {
+   "name": "Stiege",
+   "art": "flur",
+   "punkte": [
+    [
+     9.5,
+     3.3
+    ],
+    [
+     11,
+     3.3
+    ],
+    [
+     11,
+     6.5
+    ],
+    [
+     9.5,
+     6.5
+    ]
+   ]
+  },
+  {
+   "name": "Terrasse (Hof)",
+   "art": "freiflaeche",
+   "punkte": [
+    [
+     0,
+     6.5
+    ],
+    [
+     4,
+     6.5
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     0,
+     9
+    ]
+   ],
+   "m2": 10
+  },
+  {
+   "name": "Schlafzimmer",
+   "art": "schlafen",
+   "punkte": [
+    [
+     13,
+     0
+    ],
+    [
+     17.5,
+     0
+    ],
+    [
+     17.5,
+     3.5
+    ],
+    [
+     13,
+     3.5
+    ]
+   ],
+   "m2": 15.8
+  },
+  {
+   "name": "Galerie",
+   "art": "zimmer",
+   "punkte": [
+    [
+     17.5,
+     0
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     21,
+     3.5
+    ],
+    [
+     17.5,
+     3.5
+    ]
+   ],
+   "m2": 12.3
+  },
+  {
+   "name": "Stiege",
+   "art": "flur",
+   "punkte": [
+    [
+     21,
+     0
+    ],
+    [
+     22.5,
+     0
+    ],
+    [
+     22.5,
+     3.2
+    ],
+    [
+     21,
+     3.2
+    ]
+   ]
+  },
+  {
+   "name": "Dachterrasse",
+   "art": "freiflaeche",
+   "punkte": [
+    [
+     13,
+     5.5
+    ],
+    [
+     18,
+     5.5
+    ],
+    [
+     18,
+     10.5
+    ],
+    [
+     13,
+     10.5
+    ]
+   ],
+   "m2": 25
+  }
+ ],
+ "fenster": [
+  [
+   [
+    1,
+    0
+   ],
+   [
+    3,
+    0
+   ]
+  ],
+  [
+   [
+    4,
+    0
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  [
+   [
+    14,
+    0
+   ],
+   [
+    16,
+    0
+   ]
+  ],
+  [
+   [
+    18.5,
+    0
+   ],
+   [
+    20,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    4.5
+   ]
+  ]
+ ],
+ "tueren": [
+  {
+   "von": [
+    4.5,
+    6.5
+   ],
+   "bis": [
+    5.5,
+    6.5
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    7,
+    3.5
+   ],
+   "bis": [
+    7,
+    4.5
+   ],
+   "offen": true
+  },
+  {
+   "von": [
+    7.6,
+    2.5
+   ],
+   "bis": [
+    8.4,
+    2.5
+   ],
+   "seite": -1
+  },
+  {
+   "von": [
+    9.5,
+    0.4
+   ],
+   "bis": [
+    9.5,
+    1.1
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    9.5,
+    1.8
+   ],
+   "bis": [
+    9.5,
+    2.6
+   ],
+   "offen": true
+  }
+ ],
+ "texte": [
+  {
+   "text": "Wohnebene (Dachgeschoß)",
+   "pos": [
+    0,
+    -0.6
+   ]
+  },
+  {
+   "text": "Zwischengeschoß / Galerie",
+   "pos": [
+    13,
+    -0.6
+   ]
+  },
+  {
+   "text": "Dachebene",
+   "pos": [
+    13,
+    4.9
+   ]
+  }
+ ],
+ "wohnflaeche": 96,
+ "seiten": {
+  "unten": "Innenhof"
+ },
+ "hinweis": "aus 12 Fotos und dem Text geschätzt, nicht verbindlich (Räume laut Inserat, Lage und Maße angenommen)"
+}
