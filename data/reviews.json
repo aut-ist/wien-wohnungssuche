@@ -36841,5 +36841,15 @@
    "begruendung": "wie wh-872187923: Dachdeck mit Sofa auf dem Orthofoto von Franz-Hochedlinger-Gasse 18, Blickwinkel passt"
   },
   "datum": "2026-12-07"
+ },
+ "is-879991438602": {
+  "lage": {
+   "adresse": "Dionysius-Andrassy-Straße 10",
+   "lat": 48.246478,
+   "lon": 16.351689,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie is-275425614522/wh-920081885 (FPF-Gartenwohnung): Haus von Saad per Street View/Luftbild bestätigt, Dionysius-Andrassy-Straße 10"
+  },
+  "datum": "2026-12-07"
  }
 }

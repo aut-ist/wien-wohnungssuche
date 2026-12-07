@@ -5157,8 +5157,8 @@
    "status": "gruen",
    "gruende": [],
    "offline": false,
-   "lat": 48.246874,
-   "lon": 16.351149,
+   "lat": 48.246478,
+   "lon": 16.351689,
    "ungefaehr": false,
    "radius": null,
    "preis": 998000.0,
@@ -5167,8 +5167,8 @@
    "flaeche": 121.0,
    "zimmer": 4,
    "plz": 1190,
-   "adresse": "Dionysius-Andrassy-Straße",
-   "lage": "19. Bezirk",
+   "adresse": "Dionysius-Andrassy-Straße 10",
+   "lage": "19. Bezirk (aus Beschreibung: Dionysius-Andrassy-Straße 10)",
    "heizung": {
     "ergebnis": "gas",
     "von": "automatisch",
@@ -5246,9 +5246,9 @@
    ],
    "zustand": "Vollständig renoviert",
    "guertel": {
-    "min": 17,
+    "min": 16,
     "ab": "Barawitzkagasse",
-    "gehen": 6,
+    "gehen": 5,
     "ziel": null,
     "ungefaehr": false
    },
