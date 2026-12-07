@@ -45634,5 +45634,271 @@
    408,
    511
   ]
+ },
+ "48.24687,16.35115": {
+  "Perntergasse": [
+   492,
+   614
+  ],
+  "Pokornygasse": [
+   704,
+   879
+  ],
+  "Barawitzkagasse": [
+   368,
+   460
+  ],
+  "Saarplatz": [
+   260,
+   325
+  ],
+  "Sieveringer Straße": [
+   725,
+   907
+  ],
+  "Silbergasse": [
+   428,
+   536
+  ],
+  "Bretschneidergasse": [
+   1029,
+   1287
+  ],
+  "Döblinger Bad": [
+   738,
+   922
+  ],
+  "Heiligenstadt/12.-Februar-Platz": [
+   1105,
+   1381
+  ],
+  "Obkirchergasse": [
+   749,
+   934
+  ],
+  "Gatterburggasse": [
+   734,
+   918
+  ],
+  "Geistingergasse": [
+   876,
+   1095
+  ],
+  "Gunoldstraße": [
+   726,
+   908
+  ],
+  "Hohe Warte": [
+   652,
+   815
+  ],
+  "Armbrustergasse": [
+   911,
+   1138
+  ],
+  "Neugebauerweg": [
+   796,
+   995
+  ],
+  "Oberdöbling": [
+   581,
+   727
+  ],
+  "Obersteinergasse": [
+   866,
+   1083
+  ],
+  "Paradisgasse": [
+   650,
+   812
+  ]
+ },
+ "48.21983,16.37709": {
+  "Nestroyplatz U/Praterstr.": [
+   703,
+   879
+  ],
+  "Roßauer Lände": [
+   824,
+   1100
+  ],
+  "Rudolfsplatz": [
+   909,
+   1137
+  ],
+  "Rueppgasse": [
+   716,
+   895
+  ],
+  "Salzgries": [
+   809,
+   1012
+  ],
+  "Salztorbrücke": [
+   705,
+   882
+  ],
+  "Schottenring": [
+   712,
+   989
+  ],
+  "Schwedenplatz": [
+   876,
+   1122
+  ],
+  "Tandelmarktgasse": [
+   276,
+   345
+  ],
+  "Malzgasse": [
+   207,
+   256
+  ],
+  "Johannes-von-Gott-Platz": [
+   668,
+   833
+  ],
+  "Kleine Stadtgutgasse": [
+   863,
+   1079
+  ],
+  "Volkertplatz": [
+   827,
+   1034
+  ],
+  "Taborstraße": [
+   219,
+   274
+  ],
+  "Hollandstraße": [
+   501,
+   626
+  ],
+  "Concordiaplatz": [
+   955,
+   1195
+  ],
+  "Gaußplatz": [
+   833,
+   1041
+  ],
+  "Glockengasse": [
+   406,
+   507
+  ],
+  "Gredlerstraße": [
+   699,
+   874
+  ],
+  "Heinestraße": [
+   498,
+   623
+  ],
+  "Am Tabor": [
+   863,
+   1079
+  ],
+  "Karmeliterplatz": [
+   480,
+   600
+  ],
+  "Leopoldsgasse": [
+   66,
+   83
+  ],
+  "Marienbrücke": [
+   701,
+   876
+  ],
+  "Nestroyplatz": [
+   842,
+   1050
+  ],
+  "Obere Augartenstraße": [
+   363,
+   454
+  ],
+  "Obere Donaustraße": [
+   501,
+   627
+  ]
+ },
+ "48.22958,16.38839": {
+  "Pensionsversicherungsanstalt": [
+   808,
+   1005
+  ],
+  "Rebhanngasse": [
+   173,
+   214
+  ],
+  "Traisengasse": [
+   494,
+   618
+  ],
+  "Wasnergasse": [
+   1084,
+   1344
+  ],
+  "Volkertplatz": [
+   687,
+   844
+  ],
+  "Leopold-Moses-Gasse": [
+   882,
+   1098
+  ],
+  "Krakauer Straße": [
+   669,
+   832
+  ],
+  "Bruno-Marek-Allee": [
+   401,
+   496
+  ],
+  "Haussteinstraße": [
+   804,
+   1001
+  ],
+  "Therese-Ammon-Park": [
+   560,
+   695
+  ],
+  "Brigittenauer Brücke": [
+   847,
+   1059
+  ],
+  "Heinestraße": [
+   787,
+   982
+  ],
+  "Am Tabor": [
+   566,
+   705
+  ],
+  "Holubstraße": [
+   757,
+   934
+  ],
+  "Innstraße": [
+   168,
+   210
+  ],
+  "Jakov-Lind-Straße": [
+   825,
+   1026
+  ],
+  "Lorenz-Böhler-Unfallkrankenhaus": [
+   751,
+   939
+  ],
+  "Nordbahnstraße": [
+   598,
+   734
+  ],
+  "Nordwestbahnstraße": [
+   800,
+   995
+  ]
  }
 }
