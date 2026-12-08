@@ -1,4 +1,82 @@
 {
- "datum": "2026-12-07",
- "ohne_haus": []
+ "datum": "2026-12-08",
+ "ohne_haus": [
+  {
+   "id": "wh-1246412229",
+   "titel": "Living on Top: Exklusive Dachgeschoss Wohnung mit Panoramablick über Wien.",
+   "adresse": null,
+   "erstmals": "2026-11-14",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1172499819",
+   "titel": "Gepflegte 3-Zimmer-Altbauwohnung mit Westbalkon in 1190 Wien - 88 m² Wohnkomfort",
+   "adresse": null,
+   "erstmals": "2026-11-26",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-824485123",
+   "titel": "Gepflegte 4-Zimmer-Altbauwohnung mit 118,92 m² und separater Küche nahe dem Auga",
+   "adresse": "Rembrandtstr.",
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1745470396",
+   "titel": "Bestlage nahe Belvedere! Luxuriöse 3-Zimmer-Erstbezug-Dachgeschoss-Wohnung mit z",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1455818681",
+   "titel": "GROSSZÜGIGE NEUBAUWOHNUNG IM FASANVIERTEL - MIT LIFT UND NÄHE BELVEDERE",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1182462613",
+   "titel": "Exklusives Wohnen in Dornbach - 102 m² Design, Eleganz und Balkon mit Grünblick",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-816571227959",
+   "titel": "Hochwertige, helle 4-Zimmer-Wohnung im 6. Stock mit Wintergarten und Garagenplat",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
