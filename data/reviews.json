@@ -36851,5 +36851,62 @@
    "begruendung": "gleiche Wohnung wie is-275425614522/wh-920081885 (FPF-Gartenwohnung): Haus von Saad per Street View/Luftbild bestätigt, Dionysius-Andrassy-Straße 10"
   },
   "datum": "2026-12-07"
+ },
+ "wh-824485123": {
+  "lage": {
+   "adresse": "Rembrandtstraße 13",
+   "lat": 48.221262,
+   "lon": 16.370978,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto im Inserat (Adonia, Foto 18) zeigt Hausnummer 13 über dem Haustor; Text: 'Rembrandtstraße', 2. OG, Altbau mit Lift; Grundriss Top 7, 118,92 m²"
+  },
+  "datum": "2026-12-08"
+ },
+ "fm-5803515": {
+  "lage": {
+   "adresse": "Rembrandtstraße 13",
+   "lat": 48.221262,
+   "lon": 16.370978,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto im Inserat (Adonia, Foto 18) zeigt Hausnummer 13 über dem Haustor; Text: 'Rembrandtstraße', 2. OG, Altbau mit Lift; Grundriss Top 7, 118,92 m²"
+  },
+  "datum": "2026-12-08"
+ },
+ "is-106085463583": {
+  "lage": {
+   "adresse": "Rembrandtstraße 13",
+   "lat": 48.221262,
+   "lon": 16.370978,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto im Inserat (Adonia, Foto 18) zeigt Hausnummer 13 über dem Haustor; Text: 'Rembrandtstraße', 2. OG, Altbau mit Lift; Grundriss Top 7, 118,92 m²"
+  },
+  "datum": "2026-12-08"
+ },
+ "wh-1172499819": {
+  "lage": {
+   "adresse": "Schätzgasse 3/12",
+   "lat": 48.259086,
+   "lon": 16.362828,
+   "sicherheit": "genau",
+   "begruendung": "Angehängte Dokumente (justimmo): Vorschreibung 'WEG Schätzgasse 3, 1190 Wien (Einheit: 12)' € 327,34 = Inserat 'Monatliche Kosten 328 EUR'; Grundbuchauszug EZ 701 KG Nußdorf, Schätzgasse 3; Inserat 'Stiege: 12'"
+  },
+  "datum": "2026-12-08"
+ },
+ "is-844510349994": {
+  "lage": {
+   "adresse": "Schätzgasse 3/12",
+   "lat": 48.259086,
+   "lon": 16.362828,
+   "sicherheit": "genau",
+   "begruendung": "Angehängte Dokumente (justimmo): Vorschreibung 'WEG Schätzgasse 3, 1190 Wien (Einheit: 12)' € 327,34 = Inserat 'Monatliche Kosten 328 EUR'; Grundbuchauszug EZ 701 KG Nußdorf, Schätzgasse 3; Inserat 'Stiege: 12'"
+  },
+  "datum": "2026-12-08"
+ },
+ "is-203960037644": {
+  "lage": {
+   "sicherheit": "unklar",
+   "begruendung": "Kein Ortshinweis in den Texten (nur '19. Bezirk', 'Bahnhof <500m'); Wohnung liegt im Papierkorb (wh-1819822940)"
+  },
+  "datum": "2026-12-08"
  }
 }
