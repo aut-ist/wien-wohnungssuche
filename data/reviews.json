@@ -8153,27 +8153,33 @@
  },
  "wh-2033445873": {
   "lage": {
-   "adresse": "Nickelgasse",
+   "adresse": "Nickelgasse 3",
+   "lat": 48.218107,
+   "lon": 16.375038,
    "sicherheit": "ungefaehr",
-   "begruendung": "Inseratstext: 'In der Nickelgasse im 2. Bezirk', EG mit 23 m2 Hofterrasse, Bj. 1872. Nickelgasse (Karmeliterviertel, ca. 48.2180,16.3752) hat laut OSM nur Nr. 1-7; Nr. 4 ist ein anderes Neubau-in-Altbau-Projekt (Prime Immobilien). Hausnummer nicht gefunden."
+   "begruendung": "Fassadenfoto (EG+3 OG+DG-Ausbau, Mittelhaus, Gedenktafel links vom Tor) und Plan (EG links vom Tor, 3 Fensterachsen zur Gasse, Hofgarten): Nr. 1 Nachkriegs-Eckhaus (= schlichter linker Nachbar), Nr. 2/6/7 Eckhäuser anderer Gassen, Nr. 4 anderes Haus (vollsaniert, HWB 36) -> Nr. 3 (Gründerzeit-Straßentrakter, 4 Geschoße; Steine der Erinnerung nennt Nickelgasse 3), Nr. 5 bleibt möglich"
   },
-  "datum": "2026-10-28"
+  "datum": "2026-12-08"
  },
  "is-808088521974": {
   "lage": {
-   "adresse": "Nickelgasse",
+   "adresse": "Nickelgasse 3",
+   "lat": 48.218107,
+   "lon": 16.375038,
    "sicherheit": "ungefaehr",
-   "begruendung": "Inseratstext: 'In der Nickelgasse im 2. Bezirk', EG mit 23 m2 Hofterrasse, Bj. 1872. Nickelgasse (Karmeliterviertel, ca. 48.2180,16.3752) hat laut OSM nur Nr. 1-7; Nr. 4 ist ein anderes Neubau-in-Altbau-Projekt (Prime Immobilien). Hausnummer nicht gefunden."
+   "begruendung": "Fassadenfoto (EG+3 OG+DG-Ausbau, Mittelhaus, Gedenktafel links vom Tor) und Plan (EG links vom Tor, 3 Fensterachsen zur Gasse, Hofgarten): Nr. 1 Nachkriegs-Eckhaus (= schlichter linker Nachbar), Nr. 2/6/7 Eckhäuser anderer Gassen, Nr. 4 anderes Haus (vollsaniert, HWB 36) -> Nr. 3 (Gründerzeit-Straßentrakter, 4 Geschoße; Steine der Erinnerung nennt Nickelgasse 3), Nr. 5 bleibt möglich"
   },
-  "datum": "2026-10-28"
+  "datum": "2026-12-08"
  },
  "ds-15254192": {
   "lage": {
-   "adresse": "Nickelgasse",
+   "adresse": "Nickelgasse 3",
+   "lat": 48.218107,
+   "lon": 16.375038,
    "sicherheit": "ungefaehr",
-   "begruendung": "Inseratstext: 'In der Nickelgasse im 2. Bezirk', EG mit 23 m2 Hofterrasse, Bj. 1872. Nickelgasse (Karmeliterviertel, ca. 48.2180,16.3752) hat laut OSM nur Nr. 1-7; Nr. 4 ist ein anderes Neubau-in-Altbau-Projekt (Prime Immobilien). Hausnummer nicht gefunden."
+   "begruendung": "Fassadenfoto (EG+3 OG+DG-Ausbau, Mittelhaus, Gedenktafel links vom Tor) und Plan (EG links vom Tor, 3 Fensterachsen zur Gasse, Hofgarten): Nr. 1 Nachkriegs-Eckhaus (= schlichter linker Nachbar), Nr. 2/6/7 Eckhäuser anderer Gassen, Nr. 4 anderes Haus (vollsaniert, HWB 36) -> Nr. 3 (Gründerzeit-Straßentrakter, 4 Geschoße; Steine der Erinnerung nennt Nickelgasse 3), Nr. 5 bleibt möglich"
   },
-  "datum": "2026-10-28"
+  "datum": "2026-12-08"
  },
  "wh-1828800502": {
   "lage": {
@@ -21359,8 +21365,8 @@
  "wh-1957985619": {
   "lage": {
    "adresse": "Schönburgstraße 5",
-   "lat": null,
-   "lon": null,
+   "lat": 48.188429,
+   "lon": 16.368543,
    "sicherheit": "genau",
    "begruendung": "Projekt Euphoria (Ulreich), Exposé-PDF Euphoria_Wohnungsplan_Stg1_Top04, Stiege 1 Top 4"
   },
@@ -21373,8 +21379,8 @@
  "is-043648088806": {
   "lage": {
    "adresse": "Schönburgstraße 5",
-   "lat": null,
-   "lon": null,
+   "lat": 48.188429,
+   "lon": 16.368543,
    "sicherheit": "genau",
    "begruendung": "gleiche Wohnung wie wh-1957985619, Euphoria Top 4"
   },
@@ -21387,8 +21393,8 @@
  "ds-15279316": {
   "lage": {
    "adresse": "Schönburgstraße 5",
-   "lat": null,
-   "lon": null,
+   "lat": 48.188429,
+   "lon": 16.368543,
    "sicherheit": "genau",
    "begruendung": "gleiche Wohnung wie wh-1957985619, Euphoria Top 4"
   },
@@ -37069,6 +37075,26 @@
    "lon": 16.387132,
    "sicherheit": "ungefaehr",
    "begruendung": "Haus mit \"familiengeführtem Apartmenthaus ohne Gastronomie\" in ruhiger Einbahn-30er-Zone nahe Belvedere/Rennweg: im Suchkreis (266 m um Portalpunkt Göschlgasse 3) liegt die familiengeführte Hotel-Pension Bosch, Keilgasse 13 (\"Jugendstilhaus aus dem 19. Jahrhundert\", 152 m vom Portalpunkt; OSM/Nominatim); GEBAEUDEINFOOGD Keilgasse 13: Gründerzeit-Doppeltrakter mit Verbindungstrakt (begrünter Innenhof), 5 Geschoße = 'Etagen im Haus 5' laut Makler. Hausnummer auf Fassadenfoto nicht lesbar, Baujahr 1892 nicht belegt"
+  },
+  "datum": "2026-12-08"
+ },
+ "wh-1680782931": {
+  "lage": {
+   "adresse": "Nickelgasse 3",
+   "lat": 48.218107,
+   "lon": 16.375038,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Fassadenfoto (EG+3 OG+DG-Ausbau, Mittelhaus, Gedenktafel links vom Tor) und Plan (EG links vom Tor, 3 Fensterachsen zur Gasse, Hofgarten): Nr. 1 Nachkriegs-Eckhaus (= schlichter linker Nachbar), Nr. 2/6/7 Eckhäuser anderer Gassen, Nr. 4 anderes Haus (vollsaniert, HWB 36) -> Nr. 3 (Gründerzeit-Straßentrakter, 4 Geschoße; Steine der Erinnerung nennt Nickelgasse 3), Nr. 5 bleibt möglich"
+  },
+  "datum": "2026-12-08"
+ },
+ "is-702132838233": {
+  "lage": {
+   "adresse": "Nickelgasse 3",
+   "lat": 48.218107,
+   "lon": 16.375038,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Fassadenfoto (EG+3 OG+DG-Ausbau, Mittelhaus, Gedenktafel links vom Tor) und Plan (EG links vom Tor, 3 Fensterachsen zur Gasse, Hofgarten): Nr. 1 Nachkriegs-Eckhaus (= schlichter linker Nachbar), Nr. 2/6/7 Eckhäuser anderer Gassen, Nr. 4 anderes Haus (vollsaniert, HWB 36) -> Nr. 3 (Gründerzeit-Straßentrakter, 4 Geschoße; Steine der Erinnerung nennt Nickelgasse 3), Nr. 5 bleibt möglich"
   },
   "datum": "2026-12-08"
  }

@@ -38,9 +38,9 @@
 <line x1="500.0" y1="1390.0" x2="500.0" y2="1467.0" stroke="#ffffff" stroke-width="16.0"/>
 <line x1="500.0" y1="1390.0" x2="577.0" y2="1390.0" stroke="#2f2f2f" stroke-width="3"/>
 <path d="M 577.0 1390.0 A 77.0 77.0 0 0 1 500.0 1467.0" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
-<line x1="770.0" y1="1240.0" x2="770.0" y2="1366.0" stroke="#ffffff" stroke-width="16.0"/>
-<line x1="770.0" y1="1240.0" x2="644.0" y2="1240.0" stroke="#2f2f2f" stroke-width="3"/>
-<path d="M 644.0 1240.0 A 126.0 126.0 0 0 0 770.0 1366.0" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="770.0" y1="1080.0" x2="770.0" y2="1206.0" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="770.0" y1="1080.0" x2="644.0" y2="1080.0" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 644.0 1080.0 A 126.0 126.0 0 0 0 770.0 1206.0" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
 <line x1="525.0" y1="1486.0" x2="650.0" y2="1486.0" stroke="#ffffff" stroke-width="16.0"/>
 <line x1="525.0" y1="1486.0" x2="525.0" y2="1611.0" stroke="#2f2f2f" stroke-width="3"/>
 <path d="M 525.0 1611.0 A 125.0 125.0 0 0 0 650.0 1486.0" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>

@@ -7,7 +7,8 @@
   "is-808088521974"
  ],
  "ersetzt": [
-  "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E3qyQ-1789657027-8a260de47821415483f518abd7a70fb7"
+  "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E3qyQ-1789657027-8a260de47821415483f518abd7a70fb7",
+  "https://cache.willhaben.at/adpdf/1/168/078/2931_-1540610348.pdf"
  ],
  "titel": "Grundriss (Erdgeschoß)",
  "raeume": [
@@ -174,6 +175,64 @@
      10.85
     ]
    ]
+  },
+  {
+   "name": "Terrasse",
+   "m2": 6.57,
+   "art": "freiflaeche",
+   "punkte": [
+    [
+     2.4,
+     -2.35
+    ],
+    [
+     5.2,
+     -2.35
+    ],
+    [
+     5.2,
+     0.0
+    ],
+    [
+     2.4,
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "Garten",
+   "m2": 23.5,
+   "art": "freiflaeche",
+   "punkte": [
+    [
+     0,
+     -6.0
+    ],
+    [
+     4.9,
+     -6.0
+    ],
+    [
+     4.9,
+     -2.35
+    ],
+    [
+     2.4,
+     -2.35
+    ],
+    [
+     2.4,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "beschriftung": [
+    1.4,
+    -3.5
+   ]
   }
  ],
  "fenster": [
@@ -184,16 +243,6 @@
    ],
    [
     1.9,
-    0.0
-   ]
-  ],
-  [
-   [
-    3.5,
-    0.0
-   ],
-   [
-    4.5,
     0.0
    ]
   ],
@@ -315,7 +364,22 @@
     4.4
    ],
    "offen": true
+  },
+  {
+   "von": [
+    3.5,
+    0.0
+   ],
+   "bis": [
+    4.4,
+    0.0
+   ],
+   "seite": -1
   }
  ],
- "hinweis": "Nach dem Bestandsplan neu gezeichnet; 25,15 m² inkl. Küche."
+ "hinweis": "Nach dem Bestandsplan neu gezeichnet; 25,15 m² inkl. Küche.",
+ "seiten": {
+  "oben": "Innenhof",
+  "unten": "Straße (Nickelgasse)"
+ }
 }
