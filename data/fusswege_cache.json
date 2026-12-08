@@ -46740,5 +46740,415 @@
    870,
    1087
   ]
+ },
+ "48.22126,16.37098": {
+  "Bauernfeldplatz": [
+   754,
+   942
+  ],
+  "Roßauer Lände": [
+   462,
+   650
+  ],
+  "Rudolfsplatz": [
+   775,
+   968
+  ],
+  "Salztorbrücke": [
+   805,
+   1006
+  ],
+  "Schlickgasse": [
+   511,
+   639
+  ],
+  "Schottenring": [
+   440,
+   651
+  ],
+  "Schottentor": [
+   772,
+   965
+  ],
+  "Berggasse": [
+   667,
+   834
+  ],
+  "Tandelmarktgasse": [
+   767,
+   959
+  ],
+  "Malzgasse": [
+   598,
+   740
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   822,
+   1028
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   756,
+   946
+  ],
+  "Taborstraße": [
+   830,
+   1027
+  ],
+  "Börse": [
+   721,
+   901
+  ],
+  "Hollandstraße": [
+   813,
+   1012
+  ],
+  "Concordiaplatz": [
+   887,
+   1108
+  ],
+  "Franz-Josefs-Bahnhof": [
+   1026,
+   1282
+  ],
+  "Friedensbrücke": [
+   914,
+   1143
+  ],
+  "Seegasse": [
+   876,
+   1095
+  ],
+  "Gaußplatz": [
+   602,
+   752
+  ],
+  "Heinestraße": [
+   1036,
+   1296
+  ],
+  "Karl-Meißl-Straße": [
+   899,
+   1125
+  ],
+  "Karmeliterplatz": [
+   952,
+   1187
+  ],
+  "Leopoldsgasse": [
+   446,
+   558
+  ],
+  "Obere Augartenstraße": [
+   333,
+   416
+  ],
+  "Obere Donaustraße": [
+   223,
+   278
+  ]
+ },
+ "48.24485,16.29773": {
+  "Pötzleinsdorfer Friedhof": [
+   595,
+   743
+  ],
+  "Salmannsdorf": [
+   1211,
+   1492
+  ],
+  "Schafberghöhe": [
+   1656,
+   2069
+  ],
+  "Celtesgasse": [
+   1412,
+   1765
+  ],
+  "Khevenhüllerstraße": [
+   730,
+   913
+  ],
+  "Neustift am Walde": [
+   1139,
+   1423
+  ],
+  "Neustifter Friedhof 1.Tor": [
+   596,
+   745
+  ],
+  "Neustifter Friedhof 2.Tor": [
+   404,
+   505
+  ],
+  "Neustifter Friedhof 3.Tor": [
+   234,
+   292
+  ]
+ },
+ "48.23389,16.35268": {
+  "Pokornygasse": [
+   666,
+   832
+  ],
+  "Spittelau": [
+   331,
+   412
+  ],
+  "Sternwartestraße": [
+   592,
+   740
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   479,
+   599
+  ],
+  "Blaasstraße": [
+   814,
+   1017
+  ],
+  "Weitlofgasse": [
+   621,
+   776
+  ],
+  "Währinger Park": [
+   477,
+   596
+  ],
+  "Währinger Straße-Volksoper": [
+   796,
+   994
+  ],
+  "Marsanogasse": [
+   400,
+   497
+  ],
+  "Canisiusgasse": [
+   542,
+   678
+  ],
+  "Cottagegasse": [
+   792,
+   990
+  ],
+  "Anastasius-Grün-Gasse": [
+   515,
+   644
+  ],
+  "Althanstraße": [
+   727,
+   908
+  ],
+  "Gatterburggasse": [
+   561,
+   702
+  ],
+  "Glatzgasse": [
+   12,
+   15
+  ],
+  "Guneschgasse": [
+   261,
+   326
+  ],
+  "Gymnasiumstraße": [
+   736,
+   919
+  ],
+  "Hardtgasse": [
+   377,
+   469
+  ],
+  "Liechtenwerder Platz": [
+   306,
+   381
+  ],
+  "Nußdorfer Straße": [
+   162,
+   202
+  ],
+  "Augasse": [
+   534,
+   665
+  ]
+ },
+ "48.22542,16.34222": {
+  "Aumannplatz": [
+   453,
+   566
+  ],
+  "Sommarugagasse": [
+   788,
+   985
+  ],
+  "Spitalgasse": [
+   765,
+   956
+  ],
+  "Sternwartestraße": [
+   776,
+   970
+  ],
+  "Vinzenzgasse": [
+   609,
+   761
+  ],
+  "Weinhauser Gasse": [
+   851,
+   1064
+  ],
+  "Weitlofgasse": [
+   753,
+   941
+  ],
+  "Blumengasse": [
+   916,
+   1146
+  ],
+  "Währinger Park": [
+   718,
+   890
+  ],
+  "Währinger Straße-Volksoper": [
+   561,
+   701
+  ],
+  "Marsanogasse": [
+   1082,
+   1348
+  ],
+  "Eduardgasse": [
+   371,
+   461
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   434,
+   542
+  ],
+  "Anastasius-Grün-Gasse": [
+   851,
+   1064
+  ],
+  "Gymnasiumstraße": [
+   495,
+   613
+  ],
+  "Kutschkergasse": [
+   264,
+   331
+  ],
+  "Martinstraße": [
+   138,
+   173
+  ],
+  "Michelbeuern-AKH": [
+   461,
+   574
+  ]
+ },
+ "48.19293,16.36798": {
+  "Kolschitzkygasse": [
+   591,
+   739
+  ],
+  "Plößlgasse": [
+   899,
+   1123
+  ],
+  "Preßgasse": [
+   437,
+   547
+  ],
+  "Rainergasse": [
+   491,
+   614
+  ],
+  "Resselgasse": [
+   638,
+   798
+  ],
+  "Schleifmühlgasse": [
+   473,
+   591
+  ],
+  "Schloss Belvedere": [
+   849,
+   1062
+  ],
+  "Schwarzenbergplatz": [
+   884,
+   1104
+  ],
+  "Belvederegasse": [
+   442,
+   553
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   676,
+   844
+  ],
+  "Hauptbahnhof": [
+   819,
+   1024
+  ],
+  "Taubstummengasse": [
+   251,
+   312
+  ],
+  "Ziegelofengasse": [
+   710,
+   887
+  ],
+  "Bärenmühldurchgang": [
+   687,
+   859
+  ],
+  "Gußhausstraße": [
+   771,
+   963
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   600,
+   750
+  ],
+  "Johann-Strauß-Gasse": [
+   295,
+   369
+  ],
+  "Karlsplatz": [
+   780,
+   976
+  ],
+  "Kettenbrückengasse": [
+   838,
+   1048
+  ],
+  "Laurenzgasse": [
+   802,
+   1004
+  ],
+  "Leibenfrostgasse": [
+   513,
+   641
+  ],
+  "Argentinierstraße": [
+   834,
+   1042
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   983,
+   1229
+  ],
+  "Margaretenplatz": [
+   940,
+   1175
+  ],
+  "Mayerhofgasse": [
+   158,
+   198
+  ],
+  "Paulanergasse": [
+   237,
+   296
+  ]
  }
 }
