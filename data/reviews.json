@@ -816,12 +816,12 @@
  "is-913919867359": {
   "lage": {
    "adresse": "Martinstraße 86/8",
-   "lat": 48.22319,
-   "lon": 16.341797,
+   "lat": 48.225419,
+   "lon": 16.342218,
    "sicherheit": "genau",
-   "begruendung": "Projekt M86 Martinstraße 86 (Titel/Text), Text: \"Top 8 im 3. Obergeschoss\""
+   "begruendung": "Projekt M86 Martinstraße 86 (Titel/Text), Text: \"Top 8 im 3. Obergeschoss\"; Koordinaten korrigiert nach OGDAddressService (vorher Punkt bei Martinstraße 59)"
   },
-  "datum": "2026-11-22",
+  "datum": "2026-12-08",
   "eckdaten": {
    "stockwerk": "3. OG, Top 8"
   }
@@ -829,12 +829,12 @@
  "wh-1959877344": {
   "lage": {
    "adresse": "Martinstraße 86/8",
-   "lat": 48.22319,
-   "lon": 16.341797,
+   "lat": 48.225419,
+   "lon": 16.342218,
    "sicherheit": "genau",
-   "begruendung": "Projekt M86 Martinstraße 86 (Titel/Text), Text: \"Top 8 im 3. Obergeschoss\""
+   "begruendung": "Projekt M86 Martinstraße 86 (Titel/Text), Text: \"Top 8 im 3. Obergeschoss\"; Koordinaten korrigiert nach OGDAddressService (vorher Punkt bei Martinstraße 59)"
   },
-  "datum": "2026-11-22",
+  "datum": "2026-12-08",
   "eckdaten": {
    "stockwerk": "3. OG, Top 8"
   }
@@ -20245,62 +20245,62 @@
  "wh-1864822363": {
   "lage": {
    "adresse": "Schlüsselgasse 6/6",
-   "lat": null,
-   "lon": null,
+   "lat": 48.192928,
+   "lon": 16.367978,
    "sicherheit": "genau",
-   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten"
+   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten; Koordinaten OGDAddressService"
   },
-  "datum": "2026-11-16"
+  "datum": "2026-12-08"
  },
  "wh-1106679882": {
   "lage": {
-   "adresse": "Schlüsselgasse 6",
-   "lat": null,
-   "lon": null,
+   "adresse": "Schlüsselgasse 6/6",
+   "lat": 48.192928,
+   "lon": 16.367978,
    "sicherheit": "genau",
-   "begruendung": "wie wh-1864822363"
+   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten; Koordinaten OGDAddressService"
   },
-  "datum": "2026-11-16"
+  "datum": "2026-12-08"
  },
  "is-909454878977": {
   "lage": {
-   "adresse": "Schlüsselgasse 6",
-   "lat": null,
-   "lon": null,
+   "adresse": "Schlüsselgasse 6/6",
+   "lat": 48.192928,
+   "lon": 16.367978,
    "sicherheit": "genau",
-   "begruendung": "wie wh-1864822363"
+   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten; Koordinaten OGDAddressService"
   },
-  "datum": "2026-11-16"
+  "datum": "2026-12-08"
  },
  "ds-15237523": {
   "lage": {
-   "adresse": "Schlüsselgasse 6",
-   "lat": null,
-   "lon": null,
+   "adresse": "Schlüsselgasse 6/6",
+   "lat": 48.192928,
+   "lon": 16.367978,
    "sicherheit": "genau",
-   "begruendung": "wie wh-1864822363"
+   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten; Koordinaten OGDAddressService"
   },
-  "datum": "2026-11-16"
+  "datum": "2026-12-08"
  },
  "is-195378031041": {
   "lage": {
-   "adresse": "Schlüsselgasse 6",
-   "lat": null,
-   "lon": null,
+   "adresse": "Schlüsselgasse 6/6",
+   "lat": 48.192928,
+   "lon": 16.367978,
    "sicherheit": "genau",
-   "begruendung": "wie wh-1864822363"
+   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten; Koordinaten OGDAddressService"
   },
-  "datum": "2026-11-16"
+  "datum": "2026-12-08"
  },
  "ds-14934425": {
   "lage": {
-   "adresse": "Schlüsselgasse 6",
-   "lat": null,
-   "lon": null,
+   "adresse": "Schlüsselgasse 6/6",
+   "lat": 48.192928,
+   "lon": 16.367978,
    "sicherheit": "genau",
-   "begruendung": "wie wh-1864822363"
+   "begruendung": "Top 6 laut Einreichplan (120,51 m², 2. Stock); Adresse Schlüsselgasse 6 in allen Inseraten; Koordinaten OGDAddressService"
   },
-  "datum": "2026-11-16"
+  "datum": "2026-12-08"
  },
  "wh-1028882628": {
   "lage": {
@@ -21364,7 +21364,11 @@
    "sicherheit": "genau",
    "begruendung": "Projekt Euphoria (Ulreich), Exposé-PDF Euphoria_Wohnungsplan_Stg1_Top04, Stiege 1 Top 4"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-08",
+  "eckdaten": {
+   "flaeche": 112.31,
+   "vorrang": true
+  }
  },
  "is-043648088806": {
   "lage": {
@@ -21374,7 +21378,11 @@
    "sicherheit": "genau",
    "begruendung": "gleiche Wohnung wie wh-1957985619, Euphoria Top 4"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-08",
+  "eckdaten": {
+   "flaeche": 112.31,
+   "vorrang": true
+  }
  },
  "ds-15279316": {
   "lage": {
@@ -21384,7 +21392,11 @@
    "sicherheit": "genau",
    "begruendung": "gleiche Wohnung wie wh-1957985619, Euphoria Top 4"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-08",
+  "eckdaten": {
+   "flaeche": 112.31,
+   "vorrang": true
+  }
  },
  "ds-15229012": {
   "lage": {
@@ -36860,7 +36872,11 @@
    "sicherheit": "genau",
    "begruendung": "Fassadenfoto im Inserat (Adonia, Foto 18) zeigt Hausnummer 13 über dem Haustor; Text: 'Rembrandtstraße', 2. OG, Altbau mit Lift; Grundriss Top 7, 118,92 m²"
   },
-  "datum": "2026-12-08"
+  "datum": "2026-12-08",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "willhaben-Feld \"Mietdauer: unbefristet\", der Text nennt keine Vermietung und \"Verfügbar ab: ab sofort\": Bestandsfreiheit beim Makler bestätigen lassen"
+  }
  },
  "fm-5803515": {
   "lage": {
@@ -36870,7 +36886,11 @@
    "sicherheit": "genau",
    "begruendung": "Fassadenfoto im Inserat (Adonia, Foto 18) zeigt Hausnummer 13 über dem Haustor; Text: 'Rembrandtstraße', 2. OG, Altbau mit Lift; Grundriss Top 7, 118,92 m²"
   },
-  "datum": "2026-12-08"
+  "datum": "2026-12-08",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "willhaben-Feld \"Mietdauer: unbefristet\", der Text nennt keine Vermietung und \"Verfügbar ab: ab sofort\": Bestandsfreiheit beim Makler bestätigen lassen"
+  }
  },
  "is-106085463583": {
   "lage": {
@@ -36880,7 +36900,11 @@
    "sicherheit": "genau",
    "begruendung": "Fassadenfoto im Inserat (Adonia, Foto 18) zeigt Hausnummer 13 über dem Haustor; Text: 'Rembrandtstraße', 2. OG, Altbau mit Lift; Grundriss Top 7, 118,92 m²"
   },
-  "datum": "2026-12-08"
+  "datum": "2026-12-08",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "willhaben-Feld \"Mietdauer: unbefristet\", der Text nennt keine Vermietung und \"Verfügbar ab: ab sofort\": Bestandsfreiheit beim Makler bestätigen lassen"
+  }
  },
  "wh-1172499819": {
   "lage": {
