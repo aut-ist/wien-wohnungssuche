@@ -9733,5 +9733,51 @@
   "titel": "Gepflegte 3-Zimmer-Altbauwohnung mit Westbalkon in 1190 Wien - 88 m² Wohnkomfort",
   "ergebnis": "Schätzgasse 3, Top 12 (genau): Vorschreibung 'WEG Schätzgasse 3 (Einheit: 12)' € 327,34 = Inseratskosten 328 €, Grundbuch EZ 701 KG Nußdorf (https://storage.justimmo.at/file/e9NDR8HSqaAxSuVoUrqowB.pdf, https://storage.justimmo.at/file/NX9HDPKxiEzgaXrTpNnYnU.pdf). Früheres Inserat derselben Wohnung: wh-1803208821 (MOO, offline, nicht im Papierkorb).",
   "datum": "2026-12-08"
+ },
+ "wh-1455818681": {
+  "ids": [
+   "wh-1455818681"
+  ],
+  "titel": "GROSSZÜGIGE NEUBAUWOHNUNG IM FASANVIERTEL - MIT LIFT UND NÄHE BELVEDERE",
+  "ergebnis": "genau: Mohsgasse 30 (Top unbekannt, 1. Stock). Schwester-Inserate mit gleichem Energieausweis HWB 67,8/fGEE 1,32: is-432085292827 (Landaa: 'Mohsgasse 30, 1030 Wien'), ds-15278961 (Mohsgasse 30 per Fassadenfoto, Review 2026-12-04). Kopie is-399289497506 (Adamant, Papierkorb) -> gleich_wie. Grundriss: sauberer Vermarktungsplan ohne Schriftfeld.",
+  "datum": "2026-12-08"
+ },
+ "wh-1745470396": {
+  "ids": [
+   "wh-1745470396"
+  ],
+  "titel": "Bestlage nahe Belvedere! Luxuriöse 3-Zimmer-Erstbezug-Dachgeschoss-Wohnung mit zwei Balkonen in historischem Gebäude",
+  "ergebnis": "ungefaehr: Keilgasse 13 (Hotel-Pension Bosch, familiengeführt, Jugendstilhaus 19. Jh.; https://www.hotelpensionbosch.com/). Geprüft: Schwester-Inserate wh-1080643676, is-607723198988, wh-1284070527, ds-15317301 (gleiche Wohnung, ohne Adresse) und 104/106/209-m²-DG-Wohnungen; Makler-Seite gottliebproperties.at Objekte 4199-4202 + Druck-PDFs (nur '1030 Wien (Rennweg / Belvedere)', Koordinaten = versetzter Portalpunkt, 'Etagen im Haus 5'); 37 willhaben-Fotos (Fassade 11 Achsen, Holzportal, Kopfsteinpflaster, Nr. unlesbar); Websuchen Kunsttischler/1892/Apartmenthaus; GEBAEUDEINFOOGD im Kreis 266 m; Overpass nicht erreichbar.",
+  "datum": "2026-12-08"
+ },
+ "wh-1182462613": {
+  "ids": [
+   "wh-1182462613",
+   "is-390721386071"
+  ],
+  "titel": "Exklusives Wohnen in Dornbach - 102 m² Design, Eleganz und Balkon mit Grünblick",
+  "ergebnis": "ungefaehr Dornbacher Straße 41 (Stiege offen): BJ 1971, 4 Geschoße, freistehende Blöcke mit Garagenreihe und Rasen laut Fotos = Orthofoto (mapsneu.wien.gv.at), 20 m zur Haltestelle Dornbacher Straße 43/44A. Keine Schwester-Inserate (HWB 26/fGEE 0,81 nur hier), kein Grundriss (nur 'Plan folgt in Kürze'), RE/MAX-Seite Cloudflare, Websuche ohne Treffer.",
+  "datum": "2026-12-08"
+ },
+ "is-816571227959": {
+  "ids": [
+   "is-816571227959"
+  ],
+  "titel": "Hochwertige, helle 4-Zimmer-Wohnung im 6. Stock mit Wintergarten und Garagenplatz in zentraler Lage des 19. Bezirks",
+  "ergebnis": "genau Döblinger Hauptstraße 7, Stiege 3, Top 51 (bzw. 61): Grundriss-Foto 'TOP 51 (61) STG 3 116,65 m2', Fensterblick auf China Restaurant Wang (Döblinger Hauptstraße 22) und Spittelau; gleich wie WISION wh-1959070102 (Papierkorb).",
+  "datum": "2026-12-08"
+ },
+ "wh-1246412229": {
+  "ids": [
+   "wh-1246412229",
+   "is-995852676318",
+   "fm-5803765",
+   "is-733898832636",
+   "wh-1202669075",
+   "fm-5784839"
+  ],
+  "titel": "Living on Top: Exklusive Dachgeschoss Wohnung mit Panoramablick über Wien.",
+  "ergebnis": "genau Doktor-Heinrich-Maier-Straße 71: dieselbe Wohnung inseriert Mautner Markhof (is-510086620639, Adresse im Inserat, gleiche Daten HWB 95/BJ 1990/990.000 €); gleich wie is-510086620639 (Papierkorb).",
+  "datum": "2026-12-08"
  }
 }

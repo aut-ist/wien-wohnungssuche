@@ -36908,5 +36908,144 @@
    "begruendung": "Kein Ortshinweis in den Texten (nur '19. Bezirk', 'Bahnhof <500m'); Wohnung liegt im Papierkorb (wh-1819822940)"
   },
   "datum": "2026-12-08"
+ },
+ "wh-1455818681": {
+  "lage": {
+   "adresse": "Mohsgasse 30",
+   "lat": 48.189391,
+   "lon": 16.389909,
+   "sicherheit": "genau",
+   "begruendung": "Gleicher Energieausweis (HWB 67,8 / fGEE 1,32, Neubau 1974/75, 1. Liftstock) wie Schwester-Inserate is-432085292827 (\"In der begehrten Mohsgasse 30, 1030 Wien\") und ds-15278961 (Mohsgasse 30 per Fassadenfoto bestätigt); GEBAEUDEINFOOGD Mohsgasse 30-32: nach 1945, 7 Geschoße"
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-399289497506"
+ },
+ "wh-1745470396": {
+  "lage": {
+   "adresse": "Keilgasse 13",
+   "lat": 48.192041,
+   "lon": 16.387132,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Haus mit \"familiengeführtem Apartmenthaus ohne Gastronomie\" in ruhiger Einbahn-30er-Zone nahe Belvedere/Rennweg: im Suchkreis (266 m um Portalpunkt Göschlgasse 3) liegt die familiengeführte Hotel-Pension Bosch, Keilgasse 13 (\"Jugendstilhaus aus dem 19. Jahrhundert\", 152 m vom Portalpunkt; OSM/Nominatim); GEBAEUDEINFOOGD Keilgasse 13: Gründerzeit-Doppeltrakter mit Verbindungstrakt (begrünter Innenhof), 5 Geschoße = 'Etagen im Haus 5' laut Makler. Hausnummer auf Fassadenfoto nicht lesbar, Baujahr 1892 nicht belegt"
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "wh-1080643676"
+ },
+ "wh-1182462613": {
+  "lage": {
+   "adresse": "Dornbacher Straße 41",
+   "lat": 48.228011,
+   "lon": 16.30109,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Inserat: Baujahr 1971, 2. Liftstock, thermisch saniert, Wohnbaudarlehen, Bus 44A/Straßenbahn 43 in 20-80 m. Fotos: freistehender 4-Geschoßer mit Mansarddach, Garagenreihe im EG, Rasen, Zufahrt; Orthofoto zeigt genau so drei freistehende Blöcke Dornbacher Straße 41 (Stiegen 1-3, nach 1945, 4 Geschoße), 20 m von der Haltestelle Dornbacher Straße (43/44A). Stiege offen; Dornbacher Straße 43/45 sind Straßenrandbebauung ohne Vorgarten."
+  },
+  "datum": "2026-12-08"
+ },
+ "is-390721386071": {
+  "lage": {
+   "adresse": "Dornbacher Straße 41",
+   "lat": 48.228011,
+   "lon": 16.30109,
+   "sicherheit": "ungefaehr",
+   "begruendung": "dieselbe Wohnung wie wh-1182462613 (RE/MAX Donau-City, 690.000 €, 103,2 m²): Fotos/Orthofoto passen zu Dornbacher Straße 41, 20 m von Haltestelle Dornbacher Straße (43/44A)."
+  },
+  "datum": "2026-12-08"
+ },
+ "is-816571227959": {
+  "lage": {
+   "adresse": "Döblinger Hauptstraße 7",
+   "lat": 48.233888,
+   "lon": 16.352678,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss (Foto im Inserat): \"TOP 51 (61), STG 3, 116,65 m2\"; Fensterblick nach Norden die Döblinger Hauptstraße hinauf mit \"China Restaurant Wang\" (Döblinger Hauptstraße 22) gegenüber, nach Süden auf Gürtel und Spittelau; ADRESSENOGD: Döblinger Hauptstraße 7/Stiege 3. Baujahr 1992, 6. Liftstock, Garage im Haus. Gleiche Wohnung wie WISION wh-1959070102 (HWB 61,5, fGEE 1,33, 116,65 m²)."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "wh-1959070102"
+ },
+ "wh-1246412229": {
+  "lage": {
+   "adresse": "Doktor-Heinrich-Maier-Straße 71",
+   "lat": 48.244854,
+   "lon": 16.297734,
+   "sicherheit": "genau",
+   "begruendung": "dieselbe Wohnung bietet Mautner Markhof an (is-510086620639: Doktor-Heinrich-Maier-Straße 71, \"Dachterrassenmaisonette ... Sauna, Whirlpool\", 148 m², 990.000 €, HWB 95, BJ 1990, 2. Stock, \"am Ende einer Sackstraße\" in Pötzleinsdorf); Portalpunkt identisch; ADRESSENOGD: Dr.-Heinrich-Maier-Straße 71 (Haus 1/2)."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-510086620639"
+ },
+ "is-995852676318": {
+  "lage": {
+   "adresse": "Doktor-Heinrich-Maier-Straße 71",
+   "lat": 48.244854,
+   "lon": 16.297734,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1246412229: Mautner-Markhof-Inserat derselben Wohnung (is-510086620639) nennt Doktor-Heinrich-Maier-Straße 71."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-510086620639"
+ },
+ "fm-5803765": {
+  "lage": {
+   "adresse": "Doktor-Heinrich-Maier-Straße 71",
+   "lat": 48.244854,
+   "lon": 16.297734,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1246412229: Mautner-Markhof-Inserat derselben Wohnung (is-510086620639) nennt Doktor-Heinrich-Maier-Straße 71."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-510086620639"
+ },
+ "is-733898832636": {
+  "lage": {
+   "adresse": "Doktor-Heinrich-Maier-Straße 71",
+   "lat": 48.244854,
+   "lon": 16.297734,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1246412229: Mautner-Markhof-Inserat derselben Wohnung (is-510086620639) nennt Doktor-Heinrich-Maier-Straße 71."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-510086620639"
+ },
+ "wh-1202669075": {
+  "lage": {
+   "adresse": "Doktor-Heinrich-Maier-Straße 71",
+   "lat": 48.244854,
+   "lon": 16.297734,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1246412229: Mautner-Markhof-Inserat derselben Wohnung (is-510086620639) nennt Doktor-Heinrich-Maier-Straße 71."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-510086620639"
+ },
+ "fm-5784839": {
+  "lage": {
+   "adresse": "Doktor-Heinrich-Maier-Straße 71",
+   "lat": 48.244854,
+   "lon": 16.297734,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1246412229: Mautner-Markhof-Inserat derselben Wohnung (is-510086620639) nennt Doktor-Heinrich-Maier-Straße 71."
+  },
+  "datum": "2026-12-08",
+  "gleich_wie": "is-510086620639"
+ },
+ "wh-1080643676": {
+  "lage": {
+   "adresse": "Keilgasse 13",
+   "lat": 48.192041,
+   "lon": 16.387132,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Haus mit \"familiengeführtem Apartmenthaus ohne Gastronomie\" in ruhiger Einbahn-30er-Zone nahe Belvedere/Rennweg: im Suchkreis (266 m um Portalpunkt Göschlgasse 3) liegt die familiengeführte Hotel-Pension Bosch, Keilgasse 13 (\"Jugendstilhaus aus dem 19. Jahrhundert\", 152 m vom Portalpunkt; OSM/Nominatim); GEBAEUDEINFOOGD Keilgasse 13: Gründerzeit-Doppeltrakter mit Verbindungstrakt (begrünter Innenhof), 5 Geschoße = 'Etagen im Haus 5' laut Makler. Hausnummer auf Fassadenfoto nicht lesbar, Baujahr 1892 nicht belegt"
+  },
+  "datum": "2026-12-08"
+ },
+ "is-607723198988": {
+  "lage": {
+   "adresse": "Keilgasse 13",
+   "lat": 48.192041,
+   "lon": 16.387132,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Haus mit \"familiengeführtem Apartmenthaus ohne Gastronomie\" in ruhiger Einbahn-30er-Zone nahe Belvedere/Rennweg: im Suchkreis (266 m um Portalpunkt Göschlgasse 3) liegt die familiengeführte Hotel-Pension Bosch, Keilgasse 13 (\"Jugendstilhaus aus dem 19. Jahrhundert\", 152 m vom Portalpunkt; OSM/Nominatim); GEBAEUDEINFOOGD Keilgasse 13: Gründerzeit-Doppeltrakter mit Verbindungstrakt (begrünter Innenhof), 5 Geschoße = 'Etagen im Haus 5' laut Makler. Hausnummer auf Fassadenfoto nicht lesbar, Baujahr 1892 nicht belegt"
+  },
+  "datum": "2026-12-08"
  }
 }
