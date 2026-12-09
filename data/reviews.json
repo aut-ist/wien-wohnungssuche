@@ -37097,5 +37097,139 @@
    "begruendung": "Fassadenfoto (Mittelhaus EG+3 OG, 7 Achsen, flacher DG-Ausbau mit Geländer) + Orthofoto 2024: nur Nr. 3 hat diesen Dachausbau und den grünen Hof dahinter; Nr. 5 unausgebautes Ziegeldach, Nr. 1 Nachkriegs-Eckhaus (schlichter linker Nachbar), Nr. 4 anderes Haus (HWB 36). Plan-PDF: EG links vom Tor, Hofgarten 23,5 m². Hausnummernschild auf dem Foto nicht lesbar"
   },
   "datum": "2026-12-08"
+ },
+ "wh-1190963142": {
+  "gleich_wie": "wh-928956706",
+  "datum": "2026-12-09"
+ },
+ "ds-15276157": {
+  "lage": {
+   "adresse": "Lorenz-Bayer-Platz 1",
+   "lat": 48.215103,
+   "lon": 16.326695,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Inserat nennt nur 'Loren-Bayer-Platz' (1170), Neubau 1993, Maisonette 4. Stock: Lorenz-Bayer-Platz 1 (nach 1945, 5 Geschoße) am wahrscheinlichsten, auch Nr. 9 möglich; gleiche Wohnung wie weggeworfenes Confido-Inserat (HWB 53,6, 128,71 m², 639.000 €)"
+  },
+  "gleich_wie": "is-866342019443",
+  "datum": "2026-12-09"
+ },
+ "is-955277245541": {
+  "gleich_wie": "is-866342019443",
+  "datum": "2026-12-09"
+ },
+ "fm-5755269": {
+  "gleich_wie": "is-866342019443",
+  "datum": "2026-12-09"
+ },
+ "wh-1586243541": {
+  "lage": {
+   "adresse": "Rainergasse 31",
+   "lat": 48.187451,
+   "lon": 16.365897,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss-Schriftfeld: 'Rainergasse 31 – Bestandsplan neu Top 9', TOP 9 82,11 m², Hochparterre; Baujahr 1912 laut Stadt passt"
+  },
+  "datum": "2026-12-09"
+ },
+ "is-805965176242": {
+  "lage": {
+   "adresse": "Rainergasse 31",
+   "lat": 48.187451,
+   "lon": 16.365897,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss-Schriftfeld: 'Rainergasse 31 – Bestandsplan neu Top 9', 82,11 m², Hochparterre"
+  },
+  "datum": "2026-12-09"
+ },
+ "ds-15286264": {
+  "lage": {
+   "adresse": "Liniengasse 47",
+   "lat": 48.191166,
+   "lon": 16.340108,
+   "sicherheit": "genau",
+   "begruendung": "Grundrissplan (Immoquelle): 'Adresse: Liniengasse 47, 1060 Wien', 102,37 m², Loggia 8,97 m²"
+  },
+  "eckdaten": {
+   "zimmer": 4,
+   "flaeche": 102.37
+  },
+  "datum": "2026-12-09"
+ },
+ "is-159762994293": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 11",
+   "lat": 48.188599,
+   "lon": 16.396744,
+   "sicherheit": "genau",
+   "begruendung": "Village im Dritten, Hilde-Güden-Promenade 11 (Top 40, 95,32 m², 5 Zi; Eigennutzerpreis 852.000 € in den anderen Inseraten); ImmoScout-Punkt lag falsch am Rochusmarkt"
+  },
+  "gleich_wie": "is-947816245144",
+  "datum": "2026-12-09"
+ },
+ "is-430496024879": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.18817,
+   "lon": 16.396272,
+   "sicherheit": "genau",
+   "begruendung": "Village im Dritten, Hilde-Güden-Promenade 9/29 (100,74 m², 4 Zi, 860.000 € Eigennutzer; hier Anlegerpreis); ImmoScout-Punkt lag falsch"
+  },
+  "gleich_wie": "wh-2018080260",
+  "datum": "2026-12-09"
+ },
+ "is-724179466144": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 11",
+   "lat": 48.188599,
+   "lon": 16.396744,
+   "sicherheit": "genau",
+   "begruendung": "Village im Dritten, Baufeld 14B Top 2.43 (99,06 m², 870.000 €, netto 783.000 € = dieser Anlegerpreis); ImmoScout-Punkt lag falsch"
+  },
+  "gleich_wie": "is-933428392164",
+  "datum": "2026-12-09"
+ },
+ "is-809476679960": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "Village im Dritten Baufeld 14A, Einheitenliste: 86,79 m², 4 Zi, 773.000 €; ImmoScout-Punkt lag falsch am Rochusmarkt"
+  },
+  "gleich_wie": "bt-318253007024",
+  "datum": "2026-12-09"
+ },
+ "wh-1816873831": {
+  "lage": {
+   "adresse": "Floßgasse 5",
+   "lat": 48.217203,
+   "lon": 16.374671,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Gleiche Wohnung wie wh-1462032035/wh-2051483595/wh-889547417 (Kosten 272,76/291,56 €, Rücklage 84,74, HWB 109,5/fGEE 1,95 bis 27.1.2033, 2. Liftstock, Makler Sadikov); IMMO-AGENCY-Inserat nennt Floßgasse, Bj. 1963, 7 Etagen; Grundriss mit schrägem fensterlosem Flügel zum Hof passt nur zu Floßgasse 5 (Top 6), nicht zu Nr. 6/11/2"
+  },
+  "gleich_wie": "wh-889547417",
+  "datum": "2026-12-09"
+ },
+ "is-913538052008": {
+  "lage": {
+   "adresse": "Floßgasse 5",
+   "lat": 48.217203,
+   "lon": 16.374671,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-1816873831 (Kotel), Floßgasse 5 Top 6 ungefähr"
+  },
+  "gleich_wie": "wh-889547417",
+  "datum": "2026-12-09"
+ },
+ "is-953767323337": {
+  "lage": {
+   "adresse": "Schreygasse 8",
+   "lat": 48.219976,
+   "lon": 16.373639,
+   "sicherheit": "genau",
+   "begruendung": "Projekt 'Der Goldene Fasan' = Schreygasse 8 laut goldener-fasan.at und Projektfolder (steiner-immobilien.at); Rendering zeigt Hausnummer 8; gleiche Wohnung wie wh-1377733214 (80,03 m², 3 Zi, EG-Hofwohnung), Preis jetzt 619.500 statt 649.000 €"
+  },
+  "gleich_wie": "wh-1377733214",
+  "datum": "2026-12-09"
  }
 }
