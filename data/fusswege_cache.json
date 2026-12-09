@@ -48088,5 +48088,209 @@
    360,
    430
   ]
+ },
+ "48.18745,16.36590": {
+  "Kolschitzkygasse": [
+   552,
+   690
+  ],
+  "Bacherplatz": [
+   757,
+   946
+  ],
+  "Preßgasse": [
+   883,
+   1104
+  ],
+  "Rainergasse": [
+   159,
+   199
+  ],
+  "Scalagasse": [
+   787,
+   984
+  ],
+  "Belvederegasse": [
+   424,
+   530
+  ],
+  "Siebenbrunnengasse": [
+   643,
+   804
+  ],
+  "Spengergasse": [
+   630,
+   788
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   622,
+   778
+  ],
+  "Hauptbahnhof": [
+   759,
+   949
+  ],
+  "Hauptbahnhof Süd": [
+   913,
+   1142
+  ],
+  "Taubstummengasse": [
+   782,
+   975
+  ],
+  "Bezirksamt Margareten": [
+   936,
+   1170
+  ],
+  "Blechturmgasse": [
+   354,
+   443
+  ],
+  "Ziegelofengasse": [
+   615,
+   769
+  ],
+  "Columbusplatz": [
+   1037,
+   1294
+  ],
+  "Fendigasse": [
+   728,
+   910
+  ],
+  "Johann-Strauß-Gasse": [
+   239,
+   299
+  ],
+  "Kliebergasse": [
+   550,
+   687
+  ],
+  "Laurenzgasse": [
+   266,
+   332
+  ],
+  "Leibenfrostgasse": [
+   398,
+   498
+  ],
+  "Argentinierstraße": [
+   816,
+   1020
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   816,
+   1021
+  ],
+  "Margaretenplatz": [
+   740,
+   926
+  ],
+  "Matzleinsdorfer Platz": [
+   851,
+   1062
+  ],
+  "Mayerhofgasse": [
+   550,
+   688
+  ],
+  "Paulanergasse": [
+   783,
+   979
+  ]
+ },
+ "48.22363,16.36612": {
+  "Bauernfeldplatz": [
+   499,
+   623
+  ],
+  "Roßauer Lände": [
+   190,
+   237
+  ],
+  "Schlickgasse": [
+   535,
+   669
+  ],
+  "Schottenring": [
+   711,
+   990
+  ],
+  "Schwarzspanierstraße": [
+   861,
+   1077
+  ],
+  "Berggasse": [
+   684,
+   856
+  ],
+  "Sensengasse": [
+   1008,
+   1260
+  ],
+  "Malzgasse": [
+   940,
+   1167
+  ],
+  "Wallensteinplatz": [
+   802,
+   1003
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   583,
+   729
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   882,
+   1103
+  ],
+  "Börse": [
+   865,
+   1082
+  ],
+  "Alserbachstraße": [
+   731,
+   914
+  ],
+  "Althanstraße": [
+   728,
+   910
+  ],
+  "Franz-Josefs-Bahnhof": [
+   414,
+   518
+  ],
+  "Friedensbrücke": [
+   394,
+   492
+  ],
+  "Seegasse": [
+   336,
+   420
+  ],
+  "Gaußplatz": [
+   456,
+   570
+  ],
+  "Gerhardusgasse": [
+   891,
+   1114
+  ],
+  "Karl-Meißl-Straße": [
+   783,
+   980
+  ],
+  "Leopoldsgasse": [
+   787,
+   985
+  ],
+  "Obere Augartenstraße": [
+   674,
+   843
+  ],
+  "Obere Donaustraße": [
+   639,
+   799
+  ]
  }
 }
