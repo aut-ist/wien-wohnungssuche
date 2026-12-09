@@ -821,9 +821,13 @@
    "sicherheit": "genau",
    "begruendung": "Projekt M86 Martinstraße 86 (Titel/Text), Text: \"Top 8 im 3. Obergeschoss\"; Koordinaten korrigiert nach OGDAddressService (vorher Punkt bei Martinstraße 59)"
   },
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "eckdaten": {
    "stockwerk": "3. OG, Top 8"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Neubau M86: 'April 2027 Fertigstellung' laut stadtwohnungen-wien.at (Inserat nennt nur 'Baubeginn: Herbst 2025')"
   }
  },
  "wh-1959877344": {
@@ -834,9 +838,13 @@
    "sicherheit": "genau",
    "begruendung": "Projekt M86 Martinstraße 86 (Titel/Text), Text: \"Top 8 im 3. Obergeschoss\"; Koordinaten korrigiert nach OGDAddressService (vorher Punkt bei Martinstraße 59)"
   },
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "eckdaten": {
    "stockwerk": "3. OG, Top 8"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Neubau M86: 'April 2027 Fertigstellung' laut stadtwohnungen-wien.at"
   }
  },
  "is-139220585181": {
@@ -37281,6 +37289,10 @@
    "sicherheit": "ungefaehr",
    "begruendung": "Grundriss: 6 Fenster Straßenfront ~14 m, eine Feuermauer ~10° schräg, Wohnung verjüngt sich nach hinten – passt nur auf Rögergasse 12 (OSM-Umriss, Gründerzeit 1891, 5 Geschoße); gespiegelt wäre Nr. 14 möglich, auch Nr. 18; kein Außenfoto"
   },
+  "datum": "2026-12-09"
+ },
+ "wh-1806371597": {
+  "gleich_wie": "wh-871803992",
   "datum": "2026-12-09"
  }
 }

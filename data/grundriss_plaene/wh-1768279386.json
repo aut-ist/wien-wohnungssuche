@@ -381,5 +381,9 @@
    "seite": -1
   }
  ],
- "wohnflaeche": 104.2
+ "wohnflaeche": 104.2,
+ "seiten": {
+  "links": "Straße (Rögergasse)",
+  "rechts": "Innenhof"
+ }
 }
