@@ -37231,5 +37231,56 @@
   },
   "gleich_wie": "wh-1377733214",
   "datum": "2026-12-09"
+ },
+ "is-929717968224": {
+  "lage": {
+   "adresse": "Lederergasse 13",
+   "lat": 48.211108,
+   "lon": 16.348569,
+   "sicherheit": "genau",
+   "begruendung": "Ediktsdatei BG Josefstadt 30 E 9/26x: Lederergasse 13 Top 9, 3. OG, 102,96 m², Schätzwert 320.100 €"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung 4.3.2027 (Edikt BG Josefstadt 30 E 9/26x); 'Unbefristetes Bestandverhältnis seit 01.11.1987'"
+  },
+  "gleich_wie": "is-512008785916",
+  "datum": "2026-12-09"
+ },
+ "is-328916723827": {
+  "lage": {
+   "adresse": "Lederergasse 13",
+   "lat": 48.211108,
+   "lon": 16.348569,
+   "sicherheit": "genau",
+   "begruendung": "Ediktsdatei BG Josefstadt 30 E 9/26x: Lederergasse 13 Top 9"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Zwangsversteigerung, unbefristet vermietet seit 1987 laut Edikt"
+  },
+  "gleich_wie": "is-512008785916",
+  "datum": "2026-12-09"
+ },
+ "is-272389897284": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.194113,
+   "lon": 16.409208,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste im willhaben-Inserat 'Erdbergstraße 172, 1030 Wien': Top 23, 3. OG, 4 Zi, 78,03 m², 533.000 € = 4M OBJ-17418674"
+  },
+  "gleich_wie": "wh-1242214760",
+  "datum": "2026-12-09"
+ },
+ "wh-1768279386": {
+  "lage": {
+   "adresse": "Rögergasse 12",
+   "lat": 48.223627,
+   "lon": 16.366115,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Grundriss: 6 Fenster Straßenfront ~14 m, eine Feuermauer ~10° schräg, Wohnung verjüngt sich nach hinten – passt nur auf Rögergasse 12 (OSM-Umriss, Gründerzeit 1891, 5 Geschoße); gespiegelt wäre Nr. 14 möglich, auch Nr. 18; kein Außenfoto"
+  },
+  "datum": "2026-12-09"
  }
 }
