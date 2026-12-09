@@ -1,1 +1,196 @@
-[]
+[
+ {
+  "id": "is-929717968224",
+  "ids": [
+   "is-929717968224",
+   "is-328916723827"
+  ],
+  "titel": "4-Zimmer-Wohnung im 3. Obergeschoss",
+  "adresse": "Lederergasse",
+  "flaeche": 102.96,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84fr-1770278263-880c1318c394486ebe0ff0b96b284445"
+  ],
+  "ordner": "data/grundrisse_zeichnen/is-929717968224/"
+ },
+ {
+  "id": "wh-1768279386",
+  "ids": [
+   "wh-1768279386"
+  ],
+  "titel": "Wohnung in Bestlage von privat",
+  "adresse": "Rögergasse",
+  "flaeche": 107.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/6/176/827/9386_-1555040559.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1768279386/"
+ },
+ {
+  "id": "is-159762994293",
+  "ids": [
+   "is-159762994293"
+  ],
+  "titel": "VILLAGE IM DRITTEN | VILLAGE IM DRITTEN | KLIMATISIERTE 5-ZIMMER WOHNUNG MIT 3 FREIFLÄCHEN | ANLEGER",
+  "adresse": "Hilde-Güden-Promenade 11",
+  "flaeche": 95.32,
+  "zimmer": 5,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84gh-1792097038-465c6b8d692a4cae8ad1a7b88d9d8982"
+  ]
+ },
+ {
+  "id": "is-430496024879",
+  "ids": [
+   "is-430496024879"
+  ],
+  "titel": "Zum Anlegerpreis: UNIKAT FÜR FREIGEISTER – VILLAGE IM DRITTEN",
+  "adresse": "Hilde-Güden-Promenade 9",
+  "flaeche": 100.74,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83tC-1796377940-8da8bc973f5b4d28bec2a54b8222b189"
+  ]
+ },
+ {
+  "id": "is-724179466144",
+  "ids": [
+   "is-724179466144"
+  ],
+  "titel": "Zum Anlegerpreis: UNIKAT FÜR FREIGEISTER – VILLAGE IM DRITTEN",
+  "adresse": "Hilde-Güden-Promenade 9",
+  "flaeche": 99.16,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83tC-1796377924-25f7402e91a8474e9855882b0247669e"
+  ]
+ },
+ {
+  "id": "ds-15276157",
+  "ids": [
+   "ds-15276157",
+   "is-955277245541",
+   "fm-5755269"
+  ],
+  "titel": "Grüner Rückzugsort - Großzügige Maisonette mit privater Terrasse",
+  "adresse": "Loren-Bayer-Platz",
+  "flaeche": 128.71,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://ic.ds.at/a2ax0A/plain/immoimporte/justimmo2/storage.justimmo.at/thumb/daeb972230034bccbed2fa22f98791b7/fm_h1080_w1920/M9CT4A47KP4AHBmcrV1PgS20260624.jpg",
+   "https://ic.ds.at/SEZamg/plain/immoimporte/justimmo2/storage.justimmo.at/thumb/c787574f827912112fae07ee29441608/fm_h1080_w1920/5FpTzg6QJGcZay1iaZBCVV20260624.jpg",
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E847Q-1782331292-1633e9a7f3dc4f9fb918ed7dc9957f0c",
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E847Q-1782331291-eb8c8e9d30ec44f98f2db447579fcbf4"
+  ],
+  "ordner": "data/grundrisse_zeichnen/ds-15276157/"
+ },
+ {
+  "id": "ds-15286264",
+  "ids": [
+   "ds-15286264"
+  ],
+  "titel": "Stadtgefühl trifft Rückzugsort - Großzügige 4-Zimmer-Wohnung mit Klimaanlage, sonniger Loggia, charmantem Grünblick und vielseitigem Raumkonzept im Herzen von Mariahilf",
+  "adresse": null,
+  "flaeche": 102.37,
+  "zimmer": null,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://ic.ds.at/sueL_A/plain/immoimporte/justimmo_backfill/storage.justimmo.at/thumb/b67ea454b07ad1d13fc5b7637d687fc4/fm_h1080_w1920/nutboUsCCB3DnVQh3d6hu620261019.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/ds-15286264/"
+ },
+ {
+  "id": "wh-1816873831",
+  "ids": [
+   "wh-1816873831",
+   "is-913538052008"
+  ],
+  "titel": "KARMELITERVIERTEL & ERSTBEZUG | Kernsanierte 3-Zimmer Wohnung im 2. Liftstock in Top Lage!",
+  "adresse": null,
+  "flaeche": 79.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/1/181/687/3831_1218484028.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1816873831/"
+ },
+ {
+  "id": "wh-1586243541",
+  "ids": [
+   "wh-1586243541",
+   "is-805965176242"
+  ],
+  "titel": "Stilvolle 3-Zimmerwohnung mit zeitloser Eleganz",
+  "adresse": null,
+  "flaeche": 82.11,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/1/158/624/3541_-1487196557.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1586243541/"
+ },
+ {
+  "id": "is-953767323337",
+  "ids": [
+   "is-953767323337"
+  ],
+  "titel": "GOLDENER FASAN | HISTORISCHER CHARME TRIFFT AUF MODERNEN WOHNKOMFORT",
+  "adresse": null,
+  "flaeche": 80.03,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83jA-1784784886-dbfec05cae734f45befb3ca27e721c2d"
+  ]
+ },
+ {
+  "id": "is-272389897284",
+  "ids": [
+   "is-272389897284"
+  ],
+  "titel": "Eleganz trifft Wohnkomfort – exklusive 4 Zimmer Wohnung mit hofseitigem Balkon , NÄHE U3 Erdberg",
+  "adresse": null,
+  "flaeche": 78.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83gd-1795509555-8cf7f9cbbe1f4b42b0f9910d4700b339"
+  ]
+ },
+ {
+  "id": "is-809476679960",
+  "ids": [
+   "is-809476679960"
+  ],
+  "titel": "NATÜRLICH DRAUSSEN - VILLAGE IM DRITTEN",
+  "adresse": null,
+  "flaeche": 86.79,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E83tC-1757958409-7c1298178ebe4340a01c203d66b24e95"
+  ]
+ }
+]
