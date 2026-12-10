@@ -1,1 +1,184 @@
-[]
+[
+ {
+  "id": "is-838280426089",
+  "ids": [
+   "is-838280426089",
+   "wh-1167732331"
+  ],
+  "titel": "Das grüne Tor zur Innenstadt - wohnen im Grünen mitten in der Stadt",
+  "adresse": "Obere Donaustraße 23",
+  "flaeche": 81.23,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/1/116/773/2331_-439394553.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/is-838280426089/"
+ },
+ {
+  "id": "wh-1846657222",
+  "ids": [
+   "wh-1846657222"
+  ],
+  "titel": "1060 // 4 Zi Altbau - bestandsfrei - ca. 103 m² in Mariahilf!",
+  "adresse": "Laimgrubengasse",
+  "flaeche": 103.07,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/184/665/7222_947469510.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1846657222/"
+ },
+ {
+  "id": "wh-2074100542",
+  "ids": [
+   "wh-2074100542"
+  ],
+  "titel": "++ Tolle Aufteilung & mit Balkon ++",
+  "adresse": null,
+  "flaeche": 77.41,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/207/410/0542_1051664965.jpg",
+   "https://cache.willhaben.at/mmo/2/207/410/0542_1892209477.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2074100542/"
+ },
+ {
+  "id": "wh-850068751",
+  "ids": [
+   "wh-850068751"
+  ],
+  "titel": "Dachgeschosswohnung mit Terrasse und Fernblick | 3 Zimmer | Döbling | provisionsfrei",
+  "adresse": "Döblinger Hauptstraße",
+  "flaeche": 100.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/1/850/068/751_116249911.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-59343487.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_73518598.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-773805182.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_1213735785.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_424407893.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-622194458.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_869724616.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1815253938.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_494119934.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_1157553142.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1020445389.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_1486544609.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1360995720.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_272053628.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_565071088.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_1281549937.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1287497398.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_185699312.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-2143681321.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1818239222.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1920928086.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_1489904962.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1610376947.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-401053149.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-495521340.jpg",
+   "https://cache.willhaben.at/mmo/1/850/068/751_-1020913833.jpg"
+  ]
+ },
+ {
+  "id": "wh-1491665132",
+  "ids": [
+   "wh-1491665132",
+   "is-284495818660"
+  ],
+  "titel": "ATTRAKTIVE 3-Zimmer Wohnung mit großzügiger Freifläche",
+  "adresse": null,
+  "flaeche": 75.84,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/2/149/166/5132_-1295580444.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_-1751130224.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_1897953552.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_2084409989.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_53202833.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_-1570148963.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_483795937.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_-1656573229.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_-1728712991.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_851242087.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_858410405.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_-354728904.jpg",
+   "https://cache.willhaben.at/mmo/2/149/166/5132_1439653960.jpg"
+  ]
+ },
+ {
+  "id": "wh-1358119211",
+  "ids": [
+   "wh-1358119211",
+   "fm-5807053"
+  ],
+  "titel": "Rarität - 130 m² Penthouse mit 56 m² Terrasse und Garage - Weitblick - zentrumsnahe - Adaptierungen empfohlen",
+  "adresse": null,
+  "flaeche": 130.63,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-1110497484.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-1459346865.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-1360016058.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_1078545078.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-338017750.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-1068316351.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_1400972364.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-1597779387.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_360093269.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_1544310350.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_73561788.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_1124365116.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_753889190.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-1691022027.jpg",
+   "https://cache.willhaben.at/mmo/1/135/811/9211_-799147776.png"
+  ]
+ },
+ {
+  "id": "wh-2103649649",
+  "ids": [
+   "wh-2103649649"
+  ],
+  "titel": "Helle 4-Zimmer-Wohnung im 4. Liftstock mit ca. 111m² Wohnfläche",
+  "adresse": null,
+  "flaeche": 111.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/9/210/364/9649_-2074314053.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2103649649/"
+ },
+ {
+  "id": "wh-1191716503",
+  "ids": [
+   "wh-1191716503",
+   "is-597495329401"
+  ],
+  "titel": "360° TOUR // GENERALSANIERTE ALTBAUWOHUNG ST. ANNA KINDERSPITAL",
+  "adresse": null,
+  "flaeche": 80.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/3/119/171/6503_1933191850.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1191716503/"
+ }
+]

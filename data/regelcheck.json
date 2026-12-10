@@ -1,4 +1,102 @@
 {
- "datum": "2026-12-09",
- "ohne_haus": []
+ "datum": "2026-12-10",
+ "ohne_haus": [
+  {
+   "id": "wh-1075528404",
+   "titel": "ERSTBEZUG - 4 ZIMMER - 2026 GENERALRENOVIERT - 4. LIFTSTOCK - THERMISCH SANIERTE",
+   "adresse": "Johann-Strauß-Gasse 22/22",
+   "erstmals": "2026-11-15",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1846657222",
+   "titel": "1060 // 4 Zi Altbau - bestandsfrei - ca. 103 m² in Mariahilf!",
+   "adresse": "Laimgrubengasse",
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2074100542",
+   "titel": "++ Tolle Aufteilung & mit Balkon ++",
+   "adresse": null,
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-850068751",
+   "titel": "Dachgeschosswohnung mit Terrasse und Fernblick | 3 Zimmer | Döbling | provisions",
+   "adresse": "Döblinger Hauptstraße",
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1491665132",
+   "titel": "ATTRAKTIVE 3-Zimmer Wohnung mit großzügiger Freifläche",
+   "adresse": null,
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1358119211",
+   "titel": "Rarität - 130 m² Penthouse mit 56 m² Terrasse und Garage - Weitblick - zentrumsn",
+   "adresse": null,
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2103649649",
+   "titel": "Helle 4-Zimmer-Wohnung im 4. Liftstock mit ca. 111m² Wohnfläche",
+   "adresse": null,
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1191716503",
+   "titel": "360° TOUR // GENERALSANIERTE ALTBAUWOHUNG ST. ANNA KINDERSPITAL",
+   "adresse": null,
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-838280426089",
+   "titel": "Das grüne Tor zur Innenstadt - wohnen im Grünen mitten in der Stadt",
+   "adresse": "Obere Donaustraße 23",
+   "erstmals": "2026-12-10",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
