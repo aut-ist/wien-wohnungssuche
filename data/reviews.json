@@ -37307,7 +37307,11 @@
    "lon": 16.343586,
    "begruendung": "Fassadenfoto im Inserat (KALANDRA) zeigt Hausnummernschild \"1 Hebragasse\"; Text: \"Die Hebragasse liegt ...\"; Grundriss Top 10"
   },
-  "datum": "2026-12-10"
+  "datum": "2026-12-10",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Feld \"Mietdauer: 5 Jahr(e)\" (auch kalandra.at \"Max. Mietdauer 5 Jahre\"), Text sonst \"beziehbar sofort\", generalsaniert: bestandsfrei bestätigen lassen"
+  }
  },
  "is-597495329401": {
   "lage": {
@@ -37317,7 +37321,11 @@
    "lon": 16.343586,
    "begruendung": "wie wh-1191716503: Hausnummernschild \"1 Hebragasse\" auf Fassadenfoto, Top 10"
   },
-  "datum": "2026-12-10"
+  "datum": "2026-12-10",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Feld \"Mietdauer: 5 Jahr(e)\", sonst \"beziehbar sofort\": bestandsfrei bestätigen lassen"
+  }
  },
  "wh-2074100542": {
   "lage": {
@@ -37332,10 +37340,10 @@
  "wh-850068751": {
   "lage": {
    "adresse": "Döblinger Hauptstraße 44",
-   "sicherheit": "ungefaehr",
+   "sicherheit": "genau",
    "lat": 48.23631,
    "lon": 16.353717,
-   "begruendung": "\"direkt an der Döblinger Hauptstraße / Ecke Guneschgasse\", DG mit Lift; Eckhäuser sind Nr. 44 (Südecke) und Nr. 46 (Nordecke), beide Gründerzeit, 4 Geschoße; Fotos entscheiden nicht"
+   "begruendung": "\"direkt an der Döblinger Hauptstraße / Ecke Guneschgasse\": die Guneschgasse zweigt nur nach Osten ab, Eckhäuser sind Nr. 44 und Nr. 46 (beide Ostseite, rote Zone Heiligenstadt); welche der beiden, ist offen"
   },
   "datum": "2026-12-10"
  },
