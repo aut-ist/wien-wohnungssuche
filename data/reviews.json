@@ -19650,13 +19650,13 @@
  },
  "wh-1770891658": {
   "gleich_wie": "wh-1680347027",
-  "datum": "2026-11-20",
+  "datum": "2026-12-10",
   "lage": {
-   "adresse": "Rainergasse",
-   "sicherheit": "ungefaehr",
-   "lat": 48.188763,
-   "lon": 16.364882,
-   "begruendung": "Bus 13A Rainergasse ca. 97 m, Johann-Strauß-Gasse ca. 250 m, Alois-Drasche-Park in der Nähe (4. Bezirk)"
+   "adresse": "Johann-Strauß-Gasse 22",
+   "sicherheit": "genau",
+   "lat": 48.187836,
+   "lon": 16.367827,
+   "begruendung": "gleiche Wohnung wie die H.S.-Inserate \"Johann-Strauß-Gasse 22/22\" (gleicher Energieausweis, 4. Liftstock, ca. 111 m²)"
   }
  },
  "wh-899489261": {
@@ -37386,7 +37386,14 @@
  },
  "fm-5807282": {
   "gleich_wie": "fm-5777604",
-  "datum": "2026-12-10"
+  "datum": "2026-12-10",
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "sicherheit": "genau",
+   "lat": 48.222533,
+   "lon": 16.369815,
+   "begruendung": "Inserat nennt \"Obere Donaustraße 23/4\" (Top 4, Stiege 1)"
+  }
  },
  "wh-1491665132": {
   "lage": {
