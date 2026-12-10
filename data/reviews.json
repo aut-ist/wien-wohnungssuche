@@ -37298,5 +37298,127 @@
  "wh-1937793605": {
   "gleich_wie": "wh-1806371597",
   "datum": "2026-12-09"
+ },
+ "wh-1191716503": {
+  "lage": {
+   "adresse": "Hebragasse 1",
+   "sicherheit": "genau",
+   "lat": 48.215409,
+   "lon": 16.343586,
+   "begruendung": "Fassadenfoto im Inserat (KALANDRA) zeigt Hausnummernschild \"1 Hebragasse\"; Text: \"Die Hebragasse liegt ...\"; Grundriss Top 10"
+  },
+  "datum": "2026-12-10"
+ },
+ "is-597495329401": {
+  "lage": {
+   "adresse": "Hebragasse 1",
+   "sicherheit": "genau",
+   "lat": 48.215409,
+   "lon": 16.343586,
+   "begruendung": "wie wh-1191716503: Hausnummernschild \"1 Hebragasse\" auf Fassadenfoto, Top 10"
+  },
+  "datum": "2026-12-10"
+ },
+ "wh-2074100542": {
+  "lage": {
+   "adresse": "Gersthofer Straße 11",
+   "sicherheit": "genau",
+   "lat": 48.226996,
+   "lon": 16.325838,
+   "begruendung": "AUSTREAL-Grundriss Top 7, 1. OG, Straßenseite \"Wielemansgasse\" (austreal.at Objekt DA5353); gleicher Energieausweis (HWB 202/fGEE 3,62) wie die früheren AUSTREAL-Inserate Top 7+8 Eckhaus Gersthofer Straße 11/Wielemansgasse 1"
+  },
+  "datum": "2026-12-10"
+ },
+ "wh-850068751": {
+  "lage": {
+   "adresse": "Döblinger Hauptstraße 44",
+   "sicherheit": "ungefaehr",
+   "lat": 48.23631,
+   "lon": 16.353717,
+   "begruendung": "\"direkt an der Döblinger Hauptstraße / Ecke Guneschgasse\", DG mit Lift; Eckhäuser sind Nr. 44 (Südecke) und Nr. 46 (Nordecke), beide Gründerzeit, 4 Geschoße; Fotos entscheiden nicht"
+  },
+  "datum": "2026-12-10"
+ },
+ "wh-2103649649": {
+  "lage": {
+   "adresse": "Johann-Strauß-Gasse 22",
+   "sicherheit": "genau",
+   "lat": 48.187836,
+   "lon": 16.367827,
+   "begruendung": "Dieselbe Wohnung wie wh-1770891658 (von Alten, gleicher Titel, 111 m², 4. Liftstock, HWB 83,41/fGEE 1,93); H.S.-Immomakler-Inserate mit gleichem Energieausweis nennen \"Johann-Strauß-Gasse 22/22\"; passt zu Bus 13A Rainergasse ca. 97 m, Tram 1 Johann-Strauß-Gasse ca. 250 m, Baujahr 1958"
+  },
+  "gleich_wie": "wh-1770891658",
+  "datum": "2026-12-10"
+ },
+ "wh-1075528404": {
+  "gleich_wie": "wh-1770891658",
+  "datum": "2026-12-10"
+ },
+ "is-838280426089": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "sicherheit": "genau",
+   "lat": 48.222533,
+   "lon": 16.369815,
+   "begruendung": "3SI-Text: \"Top 4 - Stiege 1 ... 3-Zimmer-Erdgeschosswohnung (ca. 81 m²)\", FindMyHome \"Obere Donaustraße 23/4\"; dieselbe Wohnung wie LeopoldQuartier Top 4 (UBM/EHL, 81,23 m², EG), deren Kopie fm-5777604 im Papierkorb liegt"
+  },
+  "gleich_wie": "fm-5777604",
+  "datum": "2026-12-10"
+ },
+ "wh-1167732331": {
+  "lage": {
+   "adresse": "Obere Donaustraße 23",
+   "sicherheit": "genau",
+   "lat": 48.222533,
+   "lon": 16.369815,
+   "begruendung": "wie is-838280426089: Top 4, Stiege 1, EG, 81,23 m²"
+  },
+  "gleich_wie": "fm-5777604",
+  "datum": "2026-12-10"
+ },
+ "fm-5807282": {
+  "gleich_wie": "fm-5777604",
+  "datum": "2026-12-10"
+ },
+ "wh-1491665132": {
+  "lage": {
+   "adresse": "Maria-Schell-Straße 2",
+   "sicherheit": "ungefaehr",
+   "lat": 48.187978,
+   "lon": 16.39815,
+   "begruendung": "\"Stadtquartier Eurogate\", Baujahr 2018, \"Trienna Shopping direkt vor der Haustür\" (Fred-Zinnemann-Platz 4), S St. Marx fußläufig; Portalpunkt 264 m versetzt; Nachbarblöcke Otto-Preminger-Straße/Billy-Wilder-Promenade möglich; jedenfalls südlich vom Rennweg"
+  },
+  "datum": "2026-12-10"
+ },
+ "is-284495818660": {
+  "lage": {
+   "adresse": "Maria-Schell-Straße 2",
+   "sicherheit": "ungefaehr",
+   "lat": 48.187978,
+   "lon": 16.39815,
+   "begruendung": "wie wh-1491665132: Eurogate, Trienna vor der Haustür, Baujahr 2018"
+  },
+  "datum": "2026-12-10"
+ },
+ "wh-1358119211": {
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"Adaptierungen empfohlen\"; \"Küche, Sanitärräume, Heizkörper, Elektrik etc. entsprechen aber nicht mehr dem gängigen Stil bzw. Standard\" (Bau 1972)"
+  },
+  "datum": "2026-12-10"
+ },
+ "fm-5807053": {
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"Küche, Sanitärräume, Heizkörper, Elektrik etc. entsprechen aber nicht mehr dem gängigen Stil bzw. Standard\""
+  },
+  "datum": "2026-12-10"
+ },
+ "wh-1846657222": {
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "Teil des Wohnungsverbands im 3. Stock (wh-1786552136, gleicher Makler/Energieausweis): \"Der Wohnungsverband ist sanierungsbedürftig\"; hier \"Freiheit, das Raumkonzept und die Ausstattung nach den eigenen Wohnvorstellungen weiterzuentwickeln\", 450.000 € für 103 m²"
+  },
+  "datum": "2026-12-10"
  }
 }

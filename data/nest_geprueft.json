@@ -9882,5 +9882,56 @@
   "titel": "Wohnung in Bestlage von privat",
   "ergebnis": "ungefaehr Rögergasse 12: schräge Feuermauer im Grundriss passt zum OSM-Umriss von Nr. 12 (Gründerzeit 1891, 5 Geschoße); Alternativen Nr. 14 (gespiegelt), Nr. 18; keine Außenfotos, keine Dokumente, keine Schwester-Inserate (wh-1834148089 ist andere Wohnung)",
   "datum": "2026-12-09"
+ },
+ "wh-1191716503": {
+  "ids": [
+   "wh-1191716503",
+   "is-597495329401"
+  ],
+  "titel": "360° TOUR // GENERALSANIERTE ALTBAUWOHUNG ST. ANNA KINDERSPITAL",
+  "ergebnis": "genau: Hebragasse 1, Top 10 (Hausnummernschild auf Fassadenfoto, Grundriss 'TOP 10'; kalandra.at/objekt/17360461)",
+  "datum": "2026-12-10"
+ },
+ "wh-2074100542": {
+  "ids": [
+   "wh-2074100542"
+  ],
+  "titel": "++ Tolle Aufteilung & mit Balkon ++",
+  "ergebnis": "genau: Gersthofer Straße 11 (Eckhaus Wielemansgasse 1), Top 7, 1. OG – AUSTREAL-Grundriss nennt Wielemansgasse, Energieausweis wie Top 7+8 (wh-977735216); austreal.at kauf.xhtml?id[obj0]=10513",
+  "datum": "2026-12-10"
+ },
+ "wh-850068751": {
+  "ids": [
+   "wh-850068751"
+  ],
+  "titel": "Dachgeschosswohnung mit Terrasse und Fernblick | 3 Zimmer | Döbling",
+  "ergebnis": "ungefaehr: Döblinger Hauptstraße 44 (Ecke Guneschgasse laut Text; Alternative Nr. 46 an der Nordecke, beide Ostseite = rote Zone Heiligenstadt). Privatverkauf, keine Schwester-Inserate, kein Grundriss, Websuche ohne Treffer",
+  "datum": "2026-12-10"
+ },
+ "wh-2103649649": {
+  "ids": [
+   "wh-2103649649"
+  ],
+  "titel": "Helle 4-Zimmer-Wohnung im 4. Liftstock mit ca. 111m² Wohnfläche",
+  "ergebnis": "genau: Johann-Strauß-Gasse 22 (Top 22 laut H.S.-Inseraten mit gleichem Energieausweis); gleich wie wh-1770891658 (Papierkorb)",
+  "datum": "2026-12-10"
+ },
+ "is-838280426089": {
+  "ids": [
+   "is-838280426089",
+   "wh-1167732331"
+  ],
+  "titel": "Das grüne Tor zur Innenstadt",
+  "ergebnis": "genau: Obere Donaustraße 23, Stiege 1, Top 4, EG (3SI-Text, FindMyHome '23/4'); gleich wie LeopoldQuartier Top 4 (fm-5777604 Papierkorb)",
+  "datum": "2026-12-10"
+ },
+ "wh-1491665132": {
+  "ids": [
+   "wh-1491665132",
+   "is-284495818660"
+  ],
+  "titel": "ATTRAKTIVE 3-Zimmer Wohnung mit großzügiger Freifläche",
+  "ergebnis": "ungefaehr: Maria-Schell-Straße 2 / Landstraßer Hauptstraße 152 (Eurogate, Bj. 2018, Trienna 'direkt vor der Haustür'); SIRA-Webseite nicht erreichbar, Websuche ohne Treffer, Grundriss ohne Adresse",
+  "datum": "2026-12-10"
  }
 }

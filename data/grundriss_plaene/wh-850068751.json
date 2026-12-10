@@ -1,0 +1,416 @@
+{
+ "ids": [
+  "wh-850068751"
+ ],
+ "ersetzt": [],
+ "schaetzung": true,
+ "titel": "Dachgeschoß, 3 Zimmer mit Terrasse (ca. 100 m², geschätzt)",
+ "raeume": [
+  {
+   "name": "Zimmer",
+   "art": "wohnen",
+   "punkte": [
+    [
+     0,
+     0
+    ],
+    [
+     5.0,
+     0
+    ],
+    [
+     5.0,
+     4.8
+    ],
+    [
+     0,
+     4.8
+    ]
+   ]
+  },
+  {
+   "name": "Küche",
+   "art": "kueche",
+   "punkte": [
+    [
+     5.0,
+     0
+    ],
+    [
+     7.8,
+     0
+    ],
+    [
+     7.8,
+     4.8
+    ],
+    [
+     5.0,
+     4.8
+    ]
+   ]
+  },
+  {
+   "name": "Zimmer",
+   "art": "zimmer",
+   "punkte": [
+    [
+     7.8,
+     0
+    ],
+    [
+     12.0,
+     0
+    ],
+    [
+     12.0,
+     4.6
+    ],
+    [
+     7.8,
+     4.6
+    ]
+   ]
+  },
+  {
+   "name": "Zimmer",
+   "art": "schlafen",
+   "punkte": [
+    [
+     0,
+     4.8
+    ],
+    [
+     3.8,
+     4.8
+    ],
+    [
+     3.8,
+     8.6
+    ],
+    [
+     0,
+     8.6
+    ]
+   ]
+  },
+  {
+   "name": "Gang",
+   "art": "flur",
+   "punkte": [
+    [
+     3.8,
+     4.8
+    ],
+    [
+     8.6,
+     4.8
+    ],
+    [
+     8.6,
+     6.0
+    ],
+    [
+     3.8,
+     6.0
+    ]
+   ]
+  },
+  {
+   "name": "Bad",
+   "art": "bad",
+   "punkte": [
+    [
+     3.8,
+     6.0
+    ],
+    [
+     6.2,
+     6.0
+    ],
+    [
+     6.2,
+     9.0
+    ],
+    [
+     3.8,
+     9.0
+    ]
+   ]
+  },
+  {
+   "name": "WC-VR",
+   "art": "flur",
+   "punkte": [
+    [
+     6.2,
+     6.0
+    ],
+    [
+     7.4,
+     6.0
+    ],
+    [
+     7.4,
+     7.2
+    ],
+    [
+     6.2,
+     7.2
+    ]
+   ]
+  },
+  {
+   "name": "WC",
+   "art": "wc",
+   "punkte": [
+    [
+     6.2,
+     7.2
+    ],
+    [
+     7.4,
+     7.2
+    ],
+    [
+     7.4,
+     8.6
+    ],
+    [
+     6.2,
+     8.6
+    ]
+   ]
+  },
+  {
+   "name": "AK",
+   "art": "abstell",
+   "punkte": [
+    [
+     7.4,
+     6.0
+    ],
+    [
+     8.6,
+     6.0
+    ],
+    [
+     8.6,
+     7.4
+    ],
+    [
+     7.4,
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "Vorraum",
+   "art": "flur",
+   "punkte": [
+    [
+     8.6,
+     4.6
+    ],
+    [
+     12.0,
+     4.6
+    ],
+    [
+     12.0,
+     8.0
+    ],
+    [
+     8.6,
+     8.0
+    ]
+   ]
+  },
+  {
+   "name": "Terrasse",
+   "art": "freiflaeche",
+   "m2": 12,
+   "punkte": [
+    [
+     0.5,
+     -3.0
+    ],
+    [
+     4.5,
+     -3.0
+    ],
+    [
+     4.5,
+     -0.05
+    ],
+    [
+     0.5,
+     -0.05
+    ]
+   ]
+  }
+ ],
+ "fenster": [
+  [
+   [
+    2.6,
+    0
+   ],
+   [
+    3.6,
+    0
+   ]
+  ],
+  [
+   [
+    9.2,
+    0
+   ],
+   [
+    10.6,
+    0
+   ]
+  ],
+  [
+   [
+    0,
+    6.0
+   ],
+   [
+    0,
+    7.4
+   ]
+  ]
+ ],
+ "tueren": [
+  {
+   "von": [
+    1.4,
+    -0.05
+   ],
+   "bis": [
+    2.5,
+    -0.05
+   ],
+   "seite": -1
+  },
+  {
+   "von": [
+    5.0,
+    1.6
+   ],
+   "bis": [
+    5.0,
+    2.8
+   ],
+   "seite": 1,
+   "offen": true
+  },
+  {
+   "von": [
+    5.6,
+    4.8
+   ],
+   "bis": [
+    6.6,
+    4.8
+   ],
+   "seite": 1,
+   "offen": true
+  },
+  {
+   "von": [
+    3.8,
+    5.0
+   ],
+   "bis": [
+    3.8,
+    5.8
+   ],
+   "seite": -1
+  },
+  {
+   "von": [
+    4.3,
+    6.0
+   ],
+   "bis": [
+    5.1,
+    6.0
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    6.4,
+    6.0
+   ],
+   "bis": [
+    7.2,
+    6.0
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    6.3,
+    7.2
+   ],
+   "bis": [
+    7.1,
+    7.2
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    7.6,
+    6.0
+   ],
+   "bis": [
+    8.4,
+    6.0
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    8.6,
+    4.9
+   ],
+   "bis": [
+    8.6,
+    5.9
+   ],
+   "seite": 1,
+   "offen": true
+  },
+  {
+   "von": [
+    9.0,
+    4.6
+   ],
+   "bis": [
+    9.8,
+    4.6
+   ],
+   "seite": -1
+  },
+  {
+   "von": [
+    10.0,
+    8.0
+   ],
+   "bis": [
+    11.0,
+    8.0
+   ],
+   "seite": -1
+  }
+ ],
+ "wohnflaeche": 100,
+ "seiten": {
+  "oben": "Innenhof (Terrasse)"
+ },
+ "hinweis": "aus 27 Fotos und dem Text geschätzt, nicht verbindlich. Räume laut Text (3 Zimmer, Küche, Bad, WC mit Vorraum, Abstellkammer, Terrasse ca. 12 m²); Küche mit Durchgang zum Terrassenzimmer laut Foto, Terrasse zum Hof (Blick auf Hofgarten). Dachschrägen, Dachflächenfenster in Vorraum und Küche; Anordnung und Größen geschätzt."
+}

@@ -49146,5 +49146,193 @@
    420,
    525
   ]
+ },
+ "48.23631,16.35372": {
+  "Pokornygasse": [
+   433,
+   541
+  ],
+  "Spittelau": [
+   174,
+   217
+  ],
+  "Rampengasse": [
+   706,
+   882
+  ],
+  "Barawitzkagasse": [
+   740,
+   926
+  ],
+  "Silbergasse": [
+   846,
+   1058
+  ],
+  "Sternwartestraße": [
+   816,
+   1020
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   241,
+   302
+  ],
+  "Blaasstraße": [
+   712,
+   890
+  ],
+  "Weitlofgasse": [
+   813,
+   1024
+  ],
+  "Wexstraße": [
+   838,
+   1047
+  ],
+  "Währinger Park": [
+   652,
+   815
+  ],
+  "Marsanogasse": [
+   624,
+   777
+  ],
+  "Chimanistraße": [
+   784,
+   980
+  ],
+  "Anastasius-Grün-Gasse": [
+   739,
+   924
+  ],
+  "Gatterburggasse": [
+   459,
+   574
+  ],
+  "Glatzgasse": [
+   249,
+   310
+  ],
+  "Guneschgasse": [
+   34,
+   43
+  ],
+  "Hardtgasse": [
+   311,
+   388
+  ],
+  "Gürtelbrücke": [
+   796,
+   994
+  ],
+  "Liechtenwerder Platz": [
+   510,
+   635
+  ],
+  "Nußdorfer Straße": [
+   372,
+   466
+  ],
+  "Obersteinergasse": [
+   873,
+   1092
+  ],
+  "Augasse": [
+   737,
+   919
+  ]
+ },
+ "48.21541,16.34359": {
+  "Schottenfeldgasse": [
+   744,
+   930
+  ],
+  "Yppengasse": [
+   470,
+   588
+  ],
+  "Skodagasse": [
+   344,
+   430
+  ],
+  "Thaliastraße": [
+   792,
+   990
+  ],
+  "Theater in der Josefstadt": [
+   869,
+   1086
+  ],
+  "Blindengasse": [
+   509,
+   636
+  ],
+  "Lerchenfelder Straße": [
+   718,
+   898
+  ],
+  "Lederergasse": [
+   742,
+   928
+  ],
+  "Brunnenmarkt": [
+   746,
+   932
+  ],
+  "Brünnlbadgasse": [
+   127,
+   159
+  ],
+  "Albertgasse": [
+   421,
+   526
+  ],
+  "Eduardgasse": [
+   896,
+   1118
+  ],
+  "Alser Straße": [
+   202,
+   253
+  ],
+  "Elterleinplatz": [
+   752,
+   941
+  ],
+  "Florianigasse": [
+   349,
+   436
+  ],
+  "Hernalser Gürtel": [
+   124,
+   156
+  ],
+  "Josefstädter Straße": [
+   491,
+   614
+  ],
+  "Landesgerichtsstraße": [
+   728,
+   910
+  ],
+  "Lange Gasse": [
+   477,
+   596
+  ],
+  "Laudongasse": [
+   453,
+   567
+  ],
+  "Lazarettgasse": [
+   660,
+   824
+  ],
+  "Michelbeuern-AKH": [
+   602,
+   752
+  ],
+  "Palffygasse": [
+   520,
+   650
+  ]
  }
 }
