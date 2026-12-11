@@ -1,1 +1,163 @@
-[]
+[
+ {
+  "id": "is-699045994565",
+  "ids": [
+   "is-699045994565"
+  ],
+  "titel": "Wiener Altbau trifft modernes Wohnen – großzügige 3,5-Zimmer-Wohnung mit Lift in der Josefstadt",
+  "adresse": null,
+  "flaeche": 87.6,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0015I00000QR0xY-1795457106-3bc9487bc9ca41c192b7442977e53982"
+  ]
+ },
+ {
+  "id": "is-849670012515",
+  "ids": [
+   "is-849670012515"
+  ],
+  "titel": "INVESTMENTCHANCE IN WÄHRINGER BESTLAGE – DIREKT BEIM KUTSCHKERMARKT | 5 ALTBAUWOHNUNGEN | 314 m² | NUR € 1.972/m²",
+  "adresse": null,
+  "flaeche": 313.88,
+  "zimmer": null,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.001P900000KxtEf-1793993712-a6d8afc4cc1f43ce960560591460522c"
+  ]
+ },
+ {
+  "id": "wh-1347897182",
+  "ids": [
+   "wh-1347897182",
+   "is-033543610033"
+  ],
+  "titel": "On top of the world",
+  "adresse": null,
+  "flaeche": 93.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/134/789/7182_1718078999.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1347897182/"
+ },
+ {
+  "id": "wh-2138277590",
+  "ids": [
+   "wh-2138277590",
+   "is-689996173159"
+  ],
+  "titel": "PROVISIONSFREI - MODERNISIERTER 4 ZIMMER-ALTBAU NAHE U3",
+  "adresse": null,
+  "flaeche": 76.89,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/0/213/827/7590_1578414460.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2138277590/"
+ },
+ {
+  "id": "wh-1678091806",
+  "ids": [
+   "wh-1678091806",
+   "fm-5807706"
+  ],
+  "titel": "NATÜRLICH DRAUSSEN - VILLAGE IM DRITTEN",
+  "adresse": null,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/6/167/809/1806_775948226.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1678091806/"
+ },
+ {
+  "id": "wh-1550352565",
+  "ids": [
+   "wh-1550352565"
+  ],
+  "titel": "COMING SOON! Familiensitz mit Über-Blick: Einzigartige 200 m² Dachmaisonette und Wien zu Ihren Füßen",
+  "adresse": null,
+  "flaeche": 202.15,
+  "zimmer": 5,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/5/155/035/2565_-175529254.jpg",
+   "https://cache.willhaben.at/mmo/5/155/035/2565_-314282344.jpg",
+   "https://cache.willhaben.at/mmo/5/155/035/2565_-1597234264.jpg",
+   "https://cache.willhaben.at/mmo/5/155/035/2565_-1532527802.jpg",
+   "https://cache.willhaben.at/mmo/5/155/035/2565_969737619.jpg",
+   "https://cache.willhaben.at/mmo/5/155/035/2565_-790515495.jpg",
+   "https://cache.willhaben.at/mmo/5/155/035/2565_-773747011.jpg"
+  ]
+ },
+ {
+  "id": "wh-904617454",
+  "ids": [
+   "wh-904617454",
+   "fm-5808028",
+   "is-843045252618"
+  ],
+  "titel": "Sonnige 3- Zimmerwohnung im 3. Liftstock Top - Lage 1040 Wien",
+  "adresse": null,
+  "flaeche": 93.8,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/4/904/617/454_1219484716.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_345824747.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_585121810.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_-1583919775.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_-1640782638.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_8115410.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_-879859395.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_793446910.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_-1880822208.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_1930450825.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_1149270938.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_-1166752603.jpg",
+   "https://cache.willhaben.at/mmo/4/904/617/454_1151084143.jpg"
+  ]
+ },
+ {
+  "id": "is-435196212508",
+  "ids": [
+   "is-435196212508"
+  ],
+  "titel": "++ WOHNEN IM GRÜNEN ++ 3 ZIMMER mit GARTEN in RUHIGER LAGE",
+  "adresse": null,
+  "flaeche": 86.85,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84Jq-66c475b54ea24173b9a13a462e360496"
+  ]
+ },
+ {
+  "id": "is-293442539830",
+  "ids": [
+   "is-293442539830"
+  ],
+  "titel": "++ WOHNTRAUM mit GARTEN ++ 4 ZIMMER &amp; SONNIGE TERRASSE",
+  "adresse": null,
+  "flaeche": 118.97,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84Jq-1a9fd7a5696345e7a5de1b5d353ee8bb"
+  ]
+ }
+]

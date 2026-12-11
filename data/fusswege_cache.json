@@ -49334,5 +49334,725 @@
    520,
    650
   ]
+ },
+ "48.24062,16.35436": {
+  "Pokornygasse": [
+   130,
+   162
+  ],
+  "Spittelau": [
+   568,
+   710
+  ],
+  "Rampengasse": [
+   489,
+   612
+  ],
+  "Barawitzkagasse": [
+   418,
+   523
+  ],
+  "Saarplatz": [
+   768,
+   959
+  ],
+  "Silbergasse": [
+   540,
+   675
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   164,
+   205
+  ],
+  "Chimanistraße": [
+   761,
+   951
+  ],
+  "Döblinger Steg": [
+   903,
+   1130
+  ],
+  "Gatterburggasse": [
+   490,
+   612
+  ],
+  "Geistingergasse": [
+   926,
+   1158
+  ],
+  "Glatzgasse": [
+   658,
+   822
+  ],
+  "Guneschgasse": [
+   380,
+   476
+  ],
+  "Gunoldstraße": [
+   763,
+   954
+  ],
+  "Hardtgasse": [
+   586,
+   733
+  ],
+  "Gürtelbrücke": [
+   952,
+   1189
+  ],
+  "Oberdöbling": [
+   868,
+   1085
+  ],
+  "Obersteinergasse": [
+   630,
+   787
+  ]
+ },
+ "48.21191,16.33663": {
+  "Schottenfeldgasse": [
+   672,
+   840
+  ],
+  "Yppengasse": [
+   352,
+   440
+  ],
+  "Thaliastraße": [
+   403,
+   504
+  ],
+  "Feßtgasse": [
+   810,
+   1010
+  ],
+  "Blindengasse": [
+   300,
+   375
+  ],
+  "Lerchenfelder Straße": [
+   411,
+   514
+  ],
+  "Brunnengasse": [
+   293,
+   366
+  ],
+  "Brunnenmarkt": [
+   109,
+   136
+  ],
+  "Brünnlbadgasse": [
+   761,
+   951
+  ],
+  "Burggasse-Stadthalle": [
+   839,
+   1049
+  ],
+  "Albertgasse": [
+   454,
+   568
+  ],
+  "Alser Straße": [
+   663,
+   828
+  ],
+  "Elterleinplatz": [
+   804,
+   1003
+  ],
+  "Florianigasse": [
+   589,
+   735
+  ],
+  "Haberlgasse": [
+   359,
+   448
+  ],
+  "Hernalser Gürtel": [
+   490,
+   613
+  ],
+  "Johann-Nepomuk-Berger-Platz": [
+   716,
+   895
+  ],
+  "Josefstädter Straße": [
+   142,
+   178
+  ],
+  "Kaiserstraße/Burggasse": [
+   785,
+   982
+  ],
+  "Kaiserstraße/Neustiftgasse": [
+   633,
+   791
+  ],
+  "Kirchstetterngasse": [
+   688,
+   854
+  ],
+  "Thaliastraße/Koppstraße": [
+   634,
+   792
+  ],
+  "Laudongasse": [
+   798,
+   998
+  ],
+  "Thaliastraße/Haberlgasse": [
+   590,
+   737
+  ],
+  "Moeringgasse": [
+   768,
+   952
+  ],
+  "Frauengasse": [
+   589,
+   737
+  ],
+  "Palffygasse": [
+   572,
+   713
+  ]
+ },
+ "48.23479,16.31257": {
+  "Pötzleinsdorf": [
+   1065,
+   1331
+  ],
+  "Schafbergbad": [
+   840,
+   1050
+  ],
+  "Scheibenbergstraße": [
+   764,
+   956
+  ],
+  "Schöberweg": [
+   576,
+   721
+  ],
+  "Twarochgasse": [
+   563,
+   704
+  ],
+  "Schafberg/Werfelstraße": [
+   722,
+   903
+  ],
+  "Erndtgasse": [
+   900,
+   1124
+  ],
+  "Gersthofer Friedhof": [
+   631,
+   789
+  ],
+  "Eckpergasse": [
+   285,
+   356
+  ],
+  "Gersthof, Herbeckstraße": [
+   411,
+   514
+  ],
+  "Kleingartenverein Alsrückenweg": [
+   675,
+   844
+  ],
+  "Krenngasse": [
+   832,
+   1039
+  ]
+ },
+ "48.19329,16.40772": {
+  "Rabengasse": [
+   856,
+   1067
+  ],
+  "Viehmarktgasse": [
+   556,
+   695
+  ],
+  "Baumgasse": [
+   290,
+   360
+  ],
+  "Schlachthausgasse": [
+   111,
+   138
+  ],
+  "Stadionbrücke": [
+   568,
+   708
+  ],
+  "Barthgasse": [
+   115,
+   144
+  ],
+  "Hermine-Jursa-Gasse": [
+   527,
+   659
+  ],
+  "Maria-Jacobi-Gasse": [
+   749,
+   936
+  ],
+  "Neu Marx": [
+   771,
+   965
+  ],
+  "St. Marx": [
+   780,
+   985
+  ],
+  "Wasserwiese": [
+   756,
+   942
+  ],
+  "Klimschgasse": [
+   1032,
+   1290
+  ],
+  "Wällischgasse": [
+   302,
+   378
+  ],
+  "Erdberg": [
+   530,
+   662
+  ],
+  "Kardinal-Nagl-Platz": [
+   615,
+   768
+  ],
+  "St. Marx S/Leberstr.": [
+   936,
+   1167
+  ],
+  "Lechnerstraße": [
+   546,
+   683
+  ],
+  "Ludwig-Koeßler-Platz": [
+   312,
+   391
+  ]
+ },
+ "48.19507,16.39576": {
+  "Rabengasse": [
+   134,
+   168
+  ],
+  "Rennweg": [
+   708,
+   885
+  ],
+  "Barichgasse": [
+   317,
+   397
+  ],
+  "Rochusgasse": [
+   760,
+   950
+  ],
+  "Viehmarktgasse": [
+   534,
+   668
+  ],
+  "Baumgasse": [
+   661,
+   826
+  ],
+  "Schlachthausgasse": [
+   868,
+   1084
+  ],
+  "Barthgasse": [
+   827,
+   1034
+  ],
+  "St. Marx": [
+   779,
+   974
+  ],
+  "Hintzerstraße": [
+   534,
+   668
+  ],
+  "Ziehrerplatz": [
+   588,
+   736
+  ],
+  "Klimschgasse": [
+   280,
+   350
+  ],
+  "Hainburger Straße": [
+   407,
+   509
+  ],
+  "Wällischgasse": [
+   886,
+   1108
+  ],
+  "Eslarngasse": [
+   204,
+   255
+  ],
+  "Klinik Landstraße": [
+   479,
+   599
+  ],
+  "Heinrich-Drimmel-Platz": [
+   759,
+   948
+  ],
+  "Oberzellergasse": [
+   335,
+   419
+  ],
+  "Kardinal-Nagl-Platz": [
+   434,
+   542
+  ],
+  "Kleistgasse": [
+   406,
+   507
+  ],
+  "Kölblgasse": [
+   957,
+   1197
+  ],
+  "Apostelgasse": [
+   572,
+   714
+  ],
+  "St. Marx S/Leberstr.": [
+   856,
+   1068
+  ],
+  "Lechnerstraße": [
+   678,
+   847
+  ],
+  "Ungargasse/Neulinggasse": [
+   815,
+   1020
+  ]
+ },
+ "48.18933,16.39824": {
+  "Rabengasse": [
+   643,
+   803
+  ],
+  "Viehmarktgasse": [
+   361,
+   451
+  ],
+  "Baumgasse": [
+   685,
+   857
+  ],
+  "Schlachthausgasse": [
+   862,
+   1077
+  ],
+  "Barthgasse": [
+   882,
+   1103
+  ],
+  "Maria-Jacobi-Gasse": [
+   867,
+   1082
+  ],
+  "Neu Marx": [
+   564,
+   704
+  ],
+  "St. Marx": [
+   123,
+   154
+  ],
+  "Wildgansplatz": [
+   414,
+   521
+  ],
+  "Klimschgasse": [
+   538,
+   670
+  ],
+  "Eslarngasse": [
+   910,
+   1137
+  ],
+  "Heinrich-Drimmel-Platz": [
+   619,
+   774
+  ],
+  "Grasbergergasse": [
+   416,
+   520
+  ],
+  "Oberzellergasse": [
+   449,
+   561
+  ],
+  "Hofmannsthalgasse": [
+   558,
+   698
+  ],
+  "Kleistgasse": [
+   719,
+   898
+  ],
+  "St. Marx S/Leberstr.": [
+   229,
+   284
+  ],
+  "Litfaßstraße": [
+   692,
+   865
+  ]
+ },
+ "48.18870,16.38458": {
+  "Alfred-Adler-Straße": [
+   746,
+   933
+  ],
+  "Kolschitzkygasse": [
+   738,
+   921
+  ],
+  "Plößlgasse": [
+   772,
+   965
+  ],
+  "Rennweg": [
+   561,
+   702
+  ],
+  "Schloss Belvedere": [
+   506,
+   633
+  ],
+  "Quartier Belvedere": [
+   268,
+   334
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   716,
+   895
+  ],
+  "Hauptbahnhof": [
+   686,
+   858
+  ],
+  "Hauptbahnhof Süd": [
+   796,
+   996
+  ],
+  "Gertrude-Fröhlich-Sandner-Straße": [
+   583,
+   729
+  ],
+  "Sonnwendgasse": [
+   864,
+   1080
+  ],
+  "Fasangasse": [
+   44,
+   55
+  ],
+  "Heinrich-Drimmel-Platz": [
+   461,
+   576
+  ],
+  "Oberzellergasse": [
+   929,
+   1179
+  ],
+  "Kleistgasse": [
+   781,
+   977
+  ],
+  "Kölblgasse": [
+   256,
+   320
+  ],
+  "Argentinierstraße": [
+   496,
+   619
+  ],
+  "Arsenal": [
+   597,
+   746
+  ],
+  "Mommsengasse": [
+   387,
+   484
+  ],
+  "Hauptbahnhof Ost S": [
+   511,
+   640
+  ],
+  "Karl-Popper-Straße": [
+   382,
+   477
+  ]
+ },
+ "48.19421,16.37110": {
+  "Kolschitzkygasse": [
+   944,
+   1180
+  ],
+  "Plößlgasse": [
+   484,
+   605
+  ],
+  "Preßgasse": [
+   826,
+   1032
+  ],
+  "Rainergasse": [
+   1023,
+   1279
+  ],
+  "Resselgasse": [
+   768,
+   960
+  ],
+  "Schleifmühlgasse": [
+   753,
+   936
+  ],
+  "Schloss Belvedere": [
+   718,
+   897
+  ],
+  "Schwarzenbergplatz": [
+   637,
+   796
+  ],
+  "Belvederegasse": [
+   764,
+   955
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   1035,
+   1294
+  ],
+  "Taubstummengasse": [
+   450,
+   563
+  ],
+  "Unteres Belvedere": [
+   914,
+   1143
+  ],
+  "Ziegelofengasse": [
+   1110,
+   1387
+  ],
+  "Am Heumarkt": [
+   685,
+   856
+  ],
+  "Akademietheater": [
+   780,
+   974
+  ],
+  "Bärenmühldurchgang": [
+   827,
+   1034
+  ],
+  "Gußhausstraße": [
+   446,
+   557
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   988,
+   1235
+  ],
+  "Johann-Strauß-Gasse": [
+   906,
+   1132
+  ],
+  "Karlsplatz": [
+   732,
+   914
+  ],
+  "Leibenfrostgasse": [
+   1123,
+   1403
+  ],
+  "Argentinierstraße": [
+   825,
+   1031
+  ],
+  "Lisztstraße": [
+   802,
+   1003
+  ],
+  "Mayerhofgasse": [
+   706,
+   882
+  ],
+  "Mommsengasse": [
+   914,
+   1143
+  ],
+  "Oper/Karlsplatz": [
+   885,
+   1113
+  ],
+  "Oper": [
+   880,
+   1107
+  ],
+  "Paulanergasse": [
+   588,
+   735
+  ]
+ },
+ "48.26036,16.31516": {
+  "Sievering": [
+   1416,
+   1761
+  ],
+  "Ährengrubenweg": [
+   1538,
+   1915
+  ],
+  "Cobenzl Parkplatz": [
+   778,
+   971
+  ]
+ },
+ "48.25987,16.32027": {
+  "Sievering": [
+   1385,
+   1725
+  ],
+  "Wagenwiese": [
+   1386,
+   1708
+  ],
+  "Cobenzl Parkplatz": [
+   914,
+   1144
+  ],
+  "Cobenzlgasse": [
+   1600,
+   1976
+  ],
+  "Fröschelgasse": [
+   1309,
+   1636
+  ]
  }
 }

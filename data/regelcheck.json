@@ -1,4 +1,134 @@
 {
- "datum": "2026-12-10",
- "ohne_haus": []
+ "datum": "2026-12-11",
+ "ohne_haus": [
+  {
+   "id": "wh-1439494891",
+   "titel": "Typisch Wiener Altbau-Charme mit moderner Ausstattung! 2 Bäder! Nächst Alser Str",
+   "adresse": "Breitenfelder Gasse 17",
+   "erstmals": "2026-10-25",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-806537669 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1411478261",
+   "titel": "Ein besonderes Zuhause in Bestlage | 104 m² Erstbezug, Top-Ausstattung & Balkon ",
+   "adresse": "Schelleingasse 23/12",
+   "erstmals": "2026-11-15",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1548620971",
+   "titel": "ERSTBEZUG - 4 ZIMMER - 2026 GENERALRENOVIERT - 4. LIFTSTOCK - THERMISCH SANIERTE",
+   "adresse": "Johann-Strauß-Gasse 22/22",
+   "erstmals": "2026-11-15",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1209376271 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-699045994565",
+   "titel": "Wiener Altbau trifft modernes Wohnen – großzügige 3,5-Zimmer-Wohnung mit Lift in",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-849670012515",
+   "titel": "INVESTMENTCHANCE IN WÄHRINGER BESTLAGE – DIREKT BEIM KUTSCHKERMARKT | 5 ALTBAUWO",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1347897182",
+   "titel": "On top of the world",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2138277590",
+   "titel": "PROVISIONSFREI - MODERNISIERTER 4 ZIMMER-ALTBAU NAHE U3",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1678091806",
+   "titel": "NATÜRLICH DRAUSSEN - VILLAGE IM DRITTEN",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1550352565",
+   "titel": "COMING SOON! Familiensitz mit Über-Blick: Einzigartige 200 m² Dachmaisonette und",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-904617454",
+   "titel": "Sonnige 3- Zimmerwohnung im 3. Liftstock Top - Lage 1040 Wien",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-435196212508",
+   "titel": "++ WOHNEN IM GRÜNEN ++ 3 ZIMMER mit GARTEN in RUHIGER LAGE",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-293442539830",
+   "titel": "++ WOHNTRAUM mit GARTEN ++ 4 ZIMMER &amp; SONNIGE TERRASSE",
+   "adresse": null,
+   "erstmals": "2026-12-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
