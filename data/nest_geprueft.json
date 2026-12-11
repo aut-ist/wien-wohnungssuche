@@ -9933,5 +9933,90 @@
   "titel": "ATTRAKTIVE 3-Zimmer Wohnung mit großzügiger Freifläche",
   "ergebnis": "ungefaehr: Maria-Schell-Straße 2 / Landstraßer Hauptstraße 152 (Eurogate, Bj. 2018, Trienna 'direkt vor der Haustür'); SIRA-Webseite nicht erreichbar, Websuche ohne Treffer, Grundriss ohne Adresse",
   "datum": "2026-12-10"
+ },
+ "is-699045994565": {
+  "ids": [
+   "is-699045994565"
+  ],
+  "titel": "Wiener Altbau trifft modernes Wohnen – 3,5-Zimmer in der Josefstadt (Kotel)",
+  "ergebnis": "ungefähr: Blindengasse 29 (ImmoScout nennt Blindengasse; Str. 25 m/U6 175 m -> Nordende); gleich wie weggeworfenes wh-1522460197",
+  "datum": "2026-12-11"
+ },
+ "is-849670012515": {
+  "ids": [
+   "is-849670012515"
+  ],
+  "titel": "Investmentchance Kutschkermarkt, 5 Altbauwohnungen",
+  "ergebnis": "ungefähr: Kutschkergasse 22 (direkt am Kutschkermarkt, Bj. 1904); unbefristet vermietet -> raus",
+  "datum": "2026-12-11"
+ },
+ "is-435196212508": {
+  "ids": [
+   "is-435196212508"
+  ],
+  "titel": "Wohnen im Grünen, 3 Zimmer mit Garten (Prima Service)",
+  "ergebnis": "genau: Raffelspergergasse 26, Haus 1 Top 3 (gleich wie is-055255514730)",
+  "datum": "2026-12-11"
+ },
+ "is-293442539830": {
+  "ids": [
+   "is-293442539830"
+  ],
+  "titel": "Wohntraum mit Garten, 4 Zimmer (Prima Service)",
+  "ergebnis": "genau: Raffelspergergasse 26, Haus 1 Top 2 (gleich wie weggeworfenes is-029535121467)",
+  "datum": "2026-12-11"
+ },
+ "is-787561688908": {
+  "ids": [
+   "is-787561688908"
+  ],
+  "titel": "Oberdöbling: 3-Zimmer + Terrasse, Schwedenofen (Wolke 7)",
+  "ergebnis": "ungefähr: Pyrkergasse 20 (Privatinserat wh-1925303415 nennt Pyrkergasse, Bj. 1954; Str. 37 250 m/38 300 m); gleich wie weggeworfenes wh-1925303415",
+  "datum": "2026-12-11"
+ },
+ "wh-1347897182": {
+  "ids": [
+   "wh-1347897182",
+   "is-033543610033"
+  ],
+  "titel": "On top of the world (Triiiple)",
+  "ergebnis": "ungefähr: Schnirchgasse 9 (TrIIIple Tower I; Tower II = Nr. 11), außerhalb der Zone",
+  "datum": "2026-12-11"
+ },
+ "wh-2138277590": {
+  "ids": [
+   "wh-2138277590",
+   "is-689996173159"
+  ],
+  "titel": "Modernisierter 4-Zimmer-Altbau nahe U3 (ICONIA)",
+  "ergebnis": "ungefähr: Apostelgasse 39 (Region-Feld nennt Apostelgasse, Gründerzeit, 1. Stock ohne Lift, Top 4 laut Grundriss); iconia.at zeigt Inserate nur per JS, Websuche ohne Treffer",
+  "datum": "2026-12-11"
+ },
+ "wh-1678091806": {
+  "ids": [
+   "wh-1678091806",
+   "fm-5807706"
+  ],
+  "titel": "Village im Dritten, Baufeld 14A (EHL)",
+  "ergebnis": "genau: Otto-Preminger-Straße 16, Top 33 (EHL-Preisliste storage.justimmo.at/file/GxkfTvfZGuGi9xZVXmbc8P.pdf), außerhalb der Zone",
+  "datum": "2026-12-11"
+ },
+ "wh-1550352565": {
+  "ids": [
+   "wh-1550352565"
+  ],
+  "titel": "Coming soon: 200 m² Dachmaisonette Belvedere (RE/MAX Solutions)",
+  "ergebnis": "ungefähr: Khunngasse 2 (willhaben-Kreis 260 m im Fasanviertel, Gründerzeit 5 Geschoße), außerhalb der Zone",
+  "datum": "2026-12-11"
+ },
+ "wh-904617454": {
+  "ids": [
+   "wh-904617454",
+   "fm-5808028",
+   "is-843045252618"
+  ],
+  "titel": "Sonnige 3-Zimmerwohnung im 3. Liftstock, 1040 (4M)",
+  "ergebnis": "genau: Rainergasse 7, Top 12 (Text: Ecke Graf-Starhemberg-Gasse/Rainergasse; gleicher Energieausweis HWB 94,8 wie Privatinserat wh-1355409394 \"Rainergasse 7/6\"; Fassadenfoto Nachkriegsbau)",
+  "datum": "2026-12-11"
  }
 }

@@ -37435,5 +37435,171 @@
    "begruendung": "Teil des Wohnungsverbands im 3. Stock (wh-1786552136, gleicher Makler/Energieausweis): \"Der Wohnungsverband ist sanierungsbedürftig\"; hier \"Freiheit, das Raumkonzept und die Ausstattung nach den eigenen Wohnvorstellungen weiterzuentwickeln\", 450.000 € für 103 m²"
   },
   "datum": "2026-12-10"
+ },
+ "is-699045994565": {
+  "lage": {
+   "adresse": "Blindengasse 29",
+   "lat": 48.210676,
+   "lon": 16.340215,
+   "sicherheit": "ungefaehr",
+   "begruendung": "ImmoScout-Inserat (Kotel): 'in der Blindengasse', Gründerzeithaus 1900 mit Lift, 2. OG, Einheitenliste Top 1–19; gleicher Text, Preis 499.000, 87,6 m², HWB 67,3/fGEE 1,43 wie weggeworfenes Adamant-Inserat wh-1522460197. Haus: Straßenbahn 25 m, U-Bahn 175 m -> Nordende Blindengasse bei Josefstädter Straße; Gründerzeit-5-Geschoßer Nr. 29 (Alternative Nr. 25)."
+  },
+  "gleich_wie": "wh-1522460197",
+  "datum": "2026-12-11"
+ },
+ "is-849670012515": {
+  "lage": {
+   "adresse": "Kutschkergasse 22",
+   "lat": 48.224215,
+   "lon": 16.344438,
+   "sicherheit": "ungefaehr",
+   "begruendung": "'Direkt am Kutschkermarkt', Gründerzeithaus 1904 mit Lift; Paket aus 5 Wohnungen. Haus nicht belegt, Kutschkergasse 22 (Marktmitte, 4 Geschoße) als wahrscheinlichste Lage."
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "'Wohnungspaket bestehend aus fünf eigenständigen, unbefristet vermieteten Altbauwohnungen'"
+  },
+  "datum": "2026-12-11"
+ },
+ "is-435196212508": {
+  "lage": {
+   "adresse": "Raffelspergergasse 26",
+   "lat": 48.24492,
+   "lon": 16.31592,
+   "sicherheit": "genau",
+   "begruendung": "'Haus 1 Top 3 im Erdgeschoss', 86,85 m², Garten 79 m² = Projekt Raffelspergergasse 26 (wie is-055255514730, Verkaufsplan 'HAUS 1 TOP 03' mit 'EINGANG Raffelspergergasse')."
+  },
+  "gleich_wie": "is-055255514730",
+  "datum": "2026-12-11"
+ },
+ "is-293442539830": {
+  "lage": {
+   "adresse": "Raffelspergergasse 26",
+   "lat": 48.24492,
+   "lon": 16.31592,
+   "sicherheit": "genau",
+   "begruendung": "Prima Service, 4 Zi, 118,97 m², Garten + Terrasse = Haus 1 Top 2, Raffelspergergasse 26 (wie is-029535121467, Grundriss 'Haus 1 Top 02')."
+  },
+  "gleich_wie": "is-029535121467",
+  "datum": "2026-12-11"
+ },
+ "is-787561688908": {
+  "lage": {
+   "adresse": "Pyrkergasse 20",
+   "lat": 48.241147,
+   "lon": 16.352747,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Gleiche Wohnung wie weggeworfenes Privatinserat wh-1925303415 'Pyrkergasse' (649.000, 92 m², 4. Stock ohne Lift, Bj. 1954, Schwedenofen, Terrasse 15 m², Keller 6,5 m²). Wolke 7: Str. 37 Pokornygasse ca. 250 m, 38 Gatterburggasse ca. 300 m -> Nachkriegsbau Pyrkergasse 20 (207/316 m); Alternative Nr. 22."
+  },
+  "gleich_wie": "wh-1925303415",
+  "datum": "2026-12-11"
+ },
+ "wh-1347897182": {
+  "lage": {
+   "adresse": "Schnirchgasse 9",
+   "lat": 48.194963,
+   "lon": 16.410875,
+   "sicherheit": "ungefaehr",
+   "begruendung": "'Die berühmten Triiiple Towers', 19. Liftstock. TrIIIple-Wohntürme = Schnirchgasse 9 (Tower I) bzw. 11 (Tower II) laut anderen Inseraten (weekend.at, ImmoScout); welcher Turm, unbekannt."
+  },
+  "datum": "2026-12-11"
+ },
+ "is-033543610033": {
+  "lage": {
+   "adresse": "Schnirchgasse 9",
+   "lat": 48.194963,
+   "lon": 16.410875,
+   "sicherheit": "ungefaehr",
+   "begruendung": "'Die berühmten Triiiple Towers', 19. Liftstock. TrIIIple-Wohntürme = Schnirchgasse 9 (Tower I) bzw. 11 (Tower II) laut anderen Inseraten (weekend.at, ImmoScout); welcher Turm, unbekannt."
+  },
+  "datum": "2026-12-11"
+ },
+ "wh-2138277590": {
+  "lage": {
+   "adresse": "Apostelgasse 39",
+   "lat": 48.197,
+   "lon": 16.396328,
+   "sicherheit": "ungefaehr",
+   "begruendung": "'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse', Gründerzeithaus (2003 generalsaniert), 1. Stock ohne Lift, Top 4 (Grundriss). Hausnummer nicht belegt; Apostelgasse 39 (Gründerzeit, 5 Geschoße, Südende Richtung Kardinal-Nagl-Platz), andere Gründerzeithäuser der Apostelgasse möglich."
+  },
+  "datum": "2026-12-11"
+ },
+ "is-689996173159": {
+  "lage": {
+   "adresse": "Apostelgasse 39",
+   "lat": 48.197,
+   "lon": 16.396328,
+   "sicherheit": "ungefaehr",
+   "begruendung": "'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse', Gründerzeithaus (2003 generalsaniert), 1. Stock ohne Lift, Top 4 (Grundriss). Hausnummer nicht belegt; Apostelgasse 39 (Gründerzeit, 5 Geschoße, Südende Richtung Kardinal-Nagl-Platz), andere Gründerzeithäuser der Apostelgasse möglich."
+  },
+  "datum": "2026-12-11"
+ },
+ "wh-1678091806": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "EHL-Preisliste (storage.justimmo.at/file/GxkfTvfZGuGi9xZVXmbc8P.pdf): 'Otto-Preminger-Straße 16, 1030 Wien', Top 33, 3. Etage, 4 Zi, 102,89 m², 863.000 €; Exposé: 'Fertigstellung 1. Quartal 2027', Preisliste 'Q2/2027'."
+  },
+  "datum": "2026-12-11"
+ },
+ "fm-5807706": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "EHL-Preisliste (storage.justimmo.at/file/GxkfTvfZGuGi9xZVXmbc8P.pdf): 'Otto-Preminger-Straße 16, 1030 Wien', Top 33, 3. Etage, 4 Zi, 102,89 m², 863.000 €; Exposé: 'Fertigstellung 1. Quartal 2027', Preisliste 'Q2/2027'."
+  },
+  "datum": "2026-12-11"
+ },
+ "wh-1550352565": {
+  "lage": {
+   "adresse": "Khunngasse 2",
+   "lat": 48.190228,
+   "lon": 16.387598,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Nur 'Belvedere, Rennweg, Schweizergarten'; willhaben-Punkt ±260 m mitten im Fasanviertel. Haus nicht belegt (Jahrhundertwendehaus, 5 Etagen, DG-Maisonette); Khunngasse 2 = nächstes Gründerzeithaus mit 5 Geschoßen am Kreismittelpunkt."
+  },
+  "datum": "2026-12-11"
+ },
+ "wh-904617454": {
+  "lage": {
+   "adresse": "Rainergasse 7",
+   "lat": 48.189546,
+   "lon": 16.370728,
+   "sicherheit": "genau",
+   "begruendung": "Text: '1040 Wien, Graf-Starhemberg-Gasse / Rainergasse', Top 12, 3. Liftstock, HWB 94,8. Privatinserat wh-1355409394 'Rainergasse 7/6' ('Ecke Rainergasse / Graf-Starhemberg-Gasse', Liftstock) hat denselben Energieausweis HWB 94,8 -> selbes Haus."
+  },
+  "datum": "2026-12-11"
+ },
+ "fm-5808028": {
+  "lage": {
+   "adresse": "Rainergasse 7",
+   "lat": 48.189546,
+   "lon": 16.370728,
+   "sicherheit": "genau",
+   "begruendung": "Text: '1040 Wien, Graf-Starhemberg-Gasse / Rainergasse', Top 12, 3. Liftstock, HWB 94,8. Privatinserat wh-1355409394 'Rainergasse 7/6' ('Ecke Rainergasse / Graf-Starhemberg-Gasse', Liftstock) hat denselben Energieausweis HWB 94,8 -> selbes Haus."
+  },
+  "datum": "2026-12-11"
+ },
+ "is-843045252618": {
+  "lage": {
+   "adresse": "Rainergasse 7",
+   "lat": 48.189546,
+   "lon": 16.370728,
+   "sicherheit": "genau",
+   "begruendung": "Text: '1040 Wien, Graf-Starhemberg-Gasse / Rainergasse', Top 12, 3. Liftstock, HWB 94,8. Privatinserat wh-1355409394 'Rainergasse 7/6' ('Ecke Rainergasse / Graf-Starhemberg-Gasse', Liftstock) hat denselben Energieausweis HWB 94,8 -> selbes Haus."
+  },
+  "datum": "2026-12-11"
+ },
+ "wh-1439494891": {
+  "gleich_wie": "wh-806537669",
+  "datum": "2026-12-11"
+ },
+ "wh-1548620971": {
+  "gleich_wie": "wh-1770891658",
+  "datum": "2026-12-11"
  }
 }
