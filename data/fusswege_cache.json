@@ -50054,5 +50054,401 @@
    1309,
    1636
   ]
+ },
+ "48.19700,16.39633": {
+  "Rabengasse": [
+   224,
+   280
+  ],
+  "Rennweg": [
+   706,
+   882
+  ],
+  "Barichgasse": [
+   164,
+   206
+  ],
+  "Rochusgasse": [
+   586,
+   733
+  ],
+  "Viehmarktgasse": [
+   650,
+   812
+  ],
+  "Baumgasse": [
+   653,
+   817
+  ],
+  "Schlachthausgasse": [
+   833,
+   1040
+  ],
+  "Sechskrügelgasse": [
+   858,
+   1073
+  ],
+  "Barthgasse": [
+   821,
+   1027
+  ],
+  "Hintzerstraße": [
+   381,
+   477
+  ],
+  "Ziehrerplatz": [
+   436,
+   545
+  ],
+  "Klimschgasse": [
+   450,
+   560
+  ],
+  "Hainburger Straße": [
+   183,
+   228
+  ],
+  "Wällischgasse": [
+   864,
+   1080
+  ],
+  "Eslarngasse": [
+   56,
+   70
+  ],
+  "Klinik Landstraße": [
+   346,
+   433
+  ],
+  "Friedensgasse": [
+   865,
+   1082
+  ],
+  "Geusaugasse": [
+   785,
+   981
+  ],
+  "Oberzellergasse": [
+   563,
+   698
+  ],
+  "Kardinal-Nagl-Platz": [
+   412,
+   515
+  ],
+  "Kleistgasse": [
+   513,
+   641
+  ],
+  "Apostelgasse": [
+   347,
+   434
+  ],
+  "Lechnerstraße": [
+   660,
+   825
+  ],
+  "Ungargasse/Neulinggasse": [
+   663,
+   829
+  ]
+ },
+ "48.18955,16.37073": {
+  "Kolschitzkygasse": [
+   233,
+   291
+  ],
+  "Plößlgasse": [
+   790,
+   987
+  ],
+  "Preßgasse": [
+   784,
+   980
+  ],
+  "Rainergasse": [
+   244,
+   305
+  ],
+  "Schloss Belvedere": [
+   578,
+   723
+  ],
+  "Belvederegasse": [
+   72,
+   90
+  ],
+  "Quartier Belvedere": [
+   732,
+   914
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   317,
+   396
+  ],
+  "Hauptbahnhof": [
+   471,
+   588
+  ],
+  "Hauptbahnhof Süd": [
+   632,
+   790
+  ],
+  "Gertrude-Fröhlich-Sandner-Straße": [
+   688,
+   860
+  ],
+  "Taubstummengasse": [
+   440,
+   548
+  ],
+  "Blechturmgasse": [
+   683,
+   854
+  ],
+  "Ziegelofengasse": [
+   822,
+   1028
+  ],
+  "Columbusplatz": [
+   766,
+   955
+  ],
+  "Johann-Strauß-Gasse": [
+   375,
+   469
+  ],
+  "Kliebergasse": [
+   896,
+   1120
+  ],
+  "Laurenzgasse": [
+   618,
+   772
+  ],
+  "Leibenfrostgasse": [
+   553,
+   691
+  ],
+  "Argentinierstraße": [
+   497,
+   622
+  ],
+  "Mayerhofgasse": [
+   414,
+   517
+  ],
+  "Mommsengasse": [
+   611,
+   764
+  ],
+  "Karl-Popper-Straße": [
+   716,
+   895
+  ],
+  "Paulanergasse": [
+   601,
+   751
+  ]
+ },
+ "48.24115,16.35275": {
+  "Perntergasse": [
+   878,
+   1097
+  ],
+  "Pokornygasse": [
+   193,
+   241
+  ],
+  "Spittelau": [
+   730,
+   913
+  ],
+  "Rampengasse": [
+   532,
+   666
+  ],
+  "Barawitzkagasse": [
+   458,
+   573
+  ],
+  "Saarplatz": [
+   652,
+   815
+  ],
+  "Silbergasse": [
+   403,
+   504
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   342,
+   428
+  ],
+  "Chimanistraße": [
+   650,
+   812
+  ],
+  "Gatterburggasse": [
+   354,
+   443
+  ],
+  "Glatzgasse": [
+   790,
+   987
+  ],
+  "Guneschgasse": [
+   547,
+   683
+  ],
+  "Gunoldstraße": [
+   804,
+   1004
+  ],
+  "Hardtgasse": [
+   526,
+   657
+  ],
+  "Krottenbachstraße": [
+   712,
+   890
+  ],
+  "Oberdöbling": [
+   731,
+   914
+  ],
+  "Obersteinergasse": [
+   493,
+   616
+  ]
+ },
+ "48.21068,16.34022": {
+  "Schottenfeldgasse": [
+   440,
+   550
+  ],
+  "Yppengasse": [
+   664,
+   828
+  ],
+  "Skodagasse": [
+   724,
+   905
+  ],
+  "Strozzigasse": [
+   805,
+   1006
+  ],
+  "Thaliastraße": [
+   252,
+   314
+  ],
+  "Theater in der Josefstadt": [
+   668,
+   835
+  ],
+  "Blindengasse": [
+   52,
+   65
+  ],
+  "Burggasse/Zieglergasse": [
+   847,
+   1059
+  ],
+  "Neustiftgasse/Zieglergasse": [
+   710,
+   888
+  ],
+  "Lerchenfelder Straße": [
+   178,
+   222
+  ],
+  "Lederergasse": [
+   517,
+   646
+  ],
+  "Brunnengasse": [
+   415,
+   519
+  ],
+  "Brunnenmarkt": [
+   298,
+   373
+  ],
+  "Brünnlbadgasse": [
+   629,
+   787
+  ],
+  "Burggasse-Stadthalle": [
+   660,
+   824
+  ],
+  "Albertgasse": [
+   210,
+   263
+  ],
+  "Alser Straße": [
+   603,
+   754
+  ],
+  "Florianigasse": [
+   415,
+   519
+  ],
+  "Haberlgasse": [
+   593,
+   742
+  ],
+  "Hernalser Gürtel": [
+   515,
+   644
+  ],
+  "Josefstädter Straße": [
+   101,
+   126
+  ],
+  "Kaiserstraße/Burggasse": [
+   569,
+   712
+  ],
+  "Kaiserstraße/Neustiftgasse": [
+   417,
+   521
+  ],
+  "Kirchstetterngasse": [
+   846,
+   1055
+  ],
+  "Thaliastraße/Koppstraße": [
+   477,
+   597
+  ],
+  "Lange Gasse": [
+   882,
+   1103
+  ],
+  "Laudongasse": [
+   625,
+   781
+  ],
+  "Thaliastraße/Haberlgasse": [
+   751,
+   938
+  ],
+  "Moeringgasse": [
+   830,
+   1038
+  ],
+  "Neustiftgasse/Neubaugasse": [
+   882,
+   1102
+  ],
+  "Frauengasse": [
+   921,
+   1152
+  ],
+  "Palffygasse": [
+   840,
+   1048
+  ]
  }
 }
