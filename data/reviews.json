@@ -37516,23 +37516,19 @@
  },
  "wh-2138277590": {
   "lage": {
-   "adresse": "Apostelgasse 39",
-   "lat": 48.197,
-   "lon": 16.396328,
-   "sicherheit": "ungefaehr",
-   "begruendung": "'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse', Gründerzeithaus (2003 generalsaniert), 1. Stock ohne Lift, Top 4 (Grundriss). Hausnummer nicht belegt; Apostelgasse 39 (Gründerzeit, 5 Geschoße, Südende Richtung Kardinal-Nagl-Platz), andere Gründerzeithäuser der Apostelgasse möglich."
+   "adresse": "Apostelgasse",
+   "sicherheit": "unklar",
+   "begruendung": "Nur 'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse' (Aufzählung, keine Adresse); Hausnummer unbelegt (Apostelgasse 39 nur geraten, liegt 27 m außerhalb der Zone; Schwesterobjekt: Hoftrakt mit Lift). Versetzter Punkt (263 m) schneidet die Zonengrenze -> grau mit Lage-Frage. Hausnummer bei ICONIA erfragen (Herr Gamlich)."
   },
-  "datum": "2026-12-11"
+  "datum": "2026-12-12"
  },
  "is-689996173159": {
   "lage": {
-   "adresse": "Apostelgasse 39",
-   "lat": 48.197,
-   "lon": 16.396328,
-   "sicherheit": "ungefaehr",
-   "begruendung": "'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse', Gründerzeithaus (2003 generalsaniert), 1. Stock ohne Lift, Top 4 (Grundriss). Hausnummer nicht belegt; Apostelgasse 39 (Gründerzeit, 5 Geschoße, Südende Richtung Kardinal-Nagl-Platz), andere Gründerzeithäuser der Apostelgasse möglich."
+   "adresse": "Apostelgasse",
+   "sicherheit": "unklar",
+   "begruendung": "Nur 'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse' (Aufzählung, keine Adresse); Hausnummer unbelegt (Apostelgasse 39 nur geraten, liegt 27 m außerhalb der Zone; Schwesterobjekt: Hoftrakt mit Lift). Versetzter Punkt (263 m) schneidet die Zonengrenze -> grau mit Lage-Frage. Hausnummer bei ICONIA erfragen (Herr Gamlich)."
   },
-  "datum": "2026-12-11"
+  "datum": "2026-12-12"
  },
  "wh-1678091806": {
   "lage": {
@@ -37866,11 +37862,11 @@
  },
  "is-304764946755": {
   "lage": {
-   "adresse": "Hilde-Güden-Promenade 9",
-   "lat": 48.1881857,
-   "lon": 16.3962812,
+   "adresse": "Otto-Preminger-Straße 18",
+   "lat": 48.188599,
+   "lon": 16.396744,
    "sicherheit": "genau",
-   "begruendung": "Inserat: Hilde-Güden-Promenade 9 / Otto-Preminger-Straße 18 (Aspanggründe, St. Marx); Koordinaten OpenStreetMap. Der bisherige Punkt lag falsch an der Landstraßer Hauptstraße."
+   "begruendung": "Inseratstext: \"Otto-Preminger-Straße 18 | 1030 Wien\" (Village im Dritten, Baufeld 14B, Aspanggründe); Koordinaten ADRESSENOGD."
   },
   "zustand": {
    "ergebnis": "hinweis",
@@ -37884,11 +37880,11 @@
  },
  "wh-1436427729": {
   "lage": {
-   "adresse": "Hilde-Güden-Promenade 9",
-   "lat": 48.1881857,
-   "lon": 16.3962812,
+   "adresse": "Otto-Preminger-Straße 18",
+   "lat": 48.188599,
+   "lon": 16.396744,
    "sicherheit": "genau",
-   "begruendung": "Inserat: Hilde-Güden-Promenade 9 / Otto-Preminger-Straße 18 (Aspanggründe, St. Marx); Koordinaten OpenStreetMap. Der bisherige Punkt lag falsch an der Landstraßer Hauptstraße."
+   "begruendung": "Inseratstext: \"Otto-Preminger-Straße 18 | 1030 Wien\" (Village im Dritten, Baufeld 14B, Aspanggründe); Koordinaten ADRESSENOGD."
   },
   "zustand": {
    "ergebnis": "hinweis",
@@ -37902,11 +37898,11 @@
  },
  "wh-1796258252": {
   "lage": {
-   "adresse": "Hilde-Güden-Promenade 9",
-   "lat": 48.1881857,
-   "lon": 16.3962812,
+   "adresse": "Otto-Preminger-Straße 18",
+   "lat": 48.188599,
+   "lon": 16.396744,
    "sicherheit": "genau",
-   "begruendung": "Inserat: \"Otto-Preminger-Straße 18 | 1030 Wien\", Hilde-Güden-Promenade 9 (Aspanggründe, St. Marx); Koordinaten OpenStreetMap."
+   "begruendung": "Inseratstext: \"Otto-Preminger-Straße 18 | 1030 Wien\" (Village im Dritten, Baufeld 14B, Aspanggründe); Koordinaten ADRESSENOGD."
   },
   "zustand": {
    "ergebnis": "hinweis",

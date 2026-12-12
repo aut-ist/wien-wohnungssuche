@@ -7,7 +7,7 @@
  "ersetzt": [
   "https://cache.willhaben.at/mmo/3/119/171/6503_1933191850.jpg"
  ],
- "titel": "Top 10 (Bestandsplan „TOP 10 ALT“, 81,22 m²)",
+ "titel": "Top 10 (Plan „TOP 10 ALT“, 81,22 m²)",
  "raeume": [
   {
    "name": "Zimmer 01",
@@ -62,8 +62,16 @@
      2.38
     ],
     [
-     7.47,
+     12.38,
      2.38
+    ],
+    [
+     12.38,
+     4.39
+    ],
+    [
+     7.47,
+     4.39
     ],
     [
      7.47,
@@ -76,28 +84,6 @@
    ]
   },
   {
-   "name": "Raum",
-   "art": "zimmer",
-   "punkte": [
-    [
-     7.47,
-     2.38
-    ],
-    [
-     12.38,
-     2.38
-    ],
-    [
-     12.38,
-     4.39
-    ],
-    [
-     7.47,
-     4.39
-    ]
-   ]
-  },
-  {
    "name": "Küche",
    "art": "kueche",
    "punkte": [
@@ -106,11 +92,11 @@
      4.55
     ],
     [
-     10.93,
+     12.38,
      4.55
     ],
     [
-     10.93,
+     12.38,
      6.5
     ],
     [
@@ -142,7 +128,7 @@
    ]
   },
   {
-   "name": "Raum",
+   "name": "Zimmer 03 (Kabinett, über die Küche)",
    "art": "zimmer",
    "punkte": [
     [
@@ -305,33 +291,11 @@
   },
   {
    "von": [
-    7.79,
-    4.39
-   ],
-   "bis": [
-    8.55,
-    4.39
-   ],
-   "seite": 1
-  },
-  {
-   "von": [
     6.5,
     6.6
    ],
    "bis": [
     7.25,
-    6.6
-   ],
-   "seite": 1
-  },
-  {
-   "von": [
-    9.09,
-    6.6
-   ],
-   "bis": [
-    9.96,
     6.6
    ],
    "seite": 1
@@ -360,20 +324,62 @@
   },
   {
    "von": [
-    7.47,
-    3.14
+    11.3,
+    2.38
    ],
    "bis": [
-    7.47,
-    3.9
+    12.2,
+    2.38
+   ],
+   "seite": -1
+  },
+  {
+   "von": [
+    11.3,
+    4.47
+   ],
+   "bis": [
+    12.2,
+    4.47
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    11.3,
+    6.57
+   ],
+   "bis": [
+    12.2,
+    6.57
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    2.75,
+    4.47
+   ],
+   "bis": [
+    4.0,
+    4.47
    ],
    "seite": 1
   }
  ],
  "wohnflaeche": 81.22,
- "hinweis": "Bestandsplan „TOP 10 ALT“ (Kalandra) neu gezeichnet; die Kreuze im Original sind Messdiagonalen. Fotos zeigen dieselbe Aufteilung (2 Straßenzimmer mit Flügeltür, Küche mit Fenster, Duschbad, WC); Raumflächen im Original unleserlich. Kalandra: 3 Zimmer, ca. 80 m².",
+ "hinweis": "Plan „TOP 10 ALT“ (Kalandra, Stand vor der Sanierung) neu gezeichnet; Kreuze im Original sind Messdiagonalen. Fotos: gleiche Raumfolge, Bad heute mit Dusche statt Wanne. Kabinett nur durch die Küche. Raumflächen im Original unleserlich.",
  "seiten": {
-  "links": "Straße (Hebragasse)",
+  "links": "Straße",
   "rechts": "Hof"
- }
+ },
+ "texte": [
+  {
+   "text": "Eingang",
+   "pos": [
+    11.75,
+    1.9
+   ]
+  }
+ ]
 }
