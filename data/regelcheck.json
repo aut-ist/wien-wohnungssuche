@@ -1,4 +1,100 @@
 {
- "datum": "2026-12-11",
- "ohne_haus": []
+ "datum": "2026-12-12",
+ "ohne_haus": [
+  {
+   "id": "fm-5798236",
+   "titel": "Exklusiver Wohnkomfort in Döbling: Die perfekte Symbiose aus ...",
+   "adresse": "Heiligenstädter Straße/5",
+   "erstmals": "2026-10-25",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-1641436991 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1639522417",
+   "titel": "Traumhafte Dachgeschoßwohnung in 1020 Wien - mit herrlichem Rundumblick",
+   "adresse": null,
+   "erstmals": "2026-11-01",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-173351570244",
+   "titel": "SICHERE INVESTITION: UNBEFRISTET VERMIETETE WOHNUNG ALS LANGFRISTIGE WERTANLAGE",
+   "adresse": null,
+   "erstmals": "2026-11-11",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1560011709",
+   "titel": "\"Neubau Maisonette-Dachgeschoßohnung mit sonniger Terrasse\"",
+   "adresse": "Rüdigergasse 5/DG-Maisonette (Duplex)",
+   "erstmals": "2026-11-15",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2133304095",
+   "titel": "Generalsanierte, helle Gartenwohnung (~104 m²) - WOHNATELIERs SIEVERING",
+   "adresse": null,
+   "erstmals": "2026-11-24",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-304764946755",
+   "titel": "VILLAGE IM DRITTEN | Anlegerwohnung mit 3 Zimmern und 3 Freiflächen",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-11-27",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1512308721",
+   "titel": "Gersthof-Garten-Geothermie (F1)",
+   "adresse": null,
+   "erstmals": "2026-12-12",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1815759985",
+   "titel": "Stilvolle 4-Zimmer-Wohnung mit hochwertiger Ausstattung und Balkon!",
+   "adresse": null,
+   "erstmals": "2026-12-12",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1796258252",
+   "titel": "VILLAGE IM DRITTEN | BAUFELD 14B | UNIKAT FÜR FREIGEISTER | ANLEGER",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-12-12",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
