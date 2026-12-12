@@ -1,0 +1,348 @@
+{
+ "ids": [
+  "wh-1560011709",
+  "wh-1598181954",
+  "ds-15314722",
+  "fm-5782386",
+  "is-834747763918",
+  "is-377125443175"
+ ],
+ "ersetzt": [],
+ "schaetzung": true,
+ "titel": "Dachgeschoß-Maisonette über 2 Ebenen (ca. 118 m²)",
+ "raeume": [
+  {
+   "name": "Schlafzimmer",
+   "art": "schlafen",
+   "punkte": [
+    [
+     0,
+     0
+    ],
+    [
+     3.8,
+     0
+    ],
+    [
+     3.8,
+     3.4
+    ],
+    [
+     0,
+     3.4
+    ]
+   ]
+  },
+  {
+   "name": "Schlafzimmer",
+   "art": "schlafen",
+   "punkte": [
+    [
+     0,
+     3.4
+    ],
+    [
+     3.8,
+     3.4
+    ],
+    [
+     3.8,
+     6.6
+    ],
+    [
+     0,
+     6.6
+    ]
+   ]
+  },
+  {
+   "name": "Eingangshalle mit Treppe",
+   "art": "flur",
+   "punkte": [
+    [
+     3.8,
+     0
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     4.6
+    ],
+    [
+     10,
+     4.6
+    ],
+    [
+     10,
+     6.6
+    ],
+    [
+     3.8,
+     6.6
+    ]
+   ]
+  },
+  {
+   "name": "Bad (Wanne, Dusche)",
+   "art": "bad",
+   "punkte": [
+    [
+     6,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     3.2
+    ],
+    [
+     6,
+     3.2
+    ]
+   ]
+  },
+  {
+   "name": "WC",
+   "art": "wc",
+   "punkte": [
+    [
+     6,
+     3.2
+    ],
+    [
+     7.3,
+     3.2
+    ],
+    [
+     7.3,
+     4.6
+    ],
+    [
+     6,
+     4.6
+    ]
+   ]
+  },
+  {
+   "name": "Abstellraum (WM)",
+   "art": "abstell",
+   "punkte": [
+    [
+     7.3,
+     3.2
+    ],
+    [
+     10,
+     3.2
+    ],
+    [
+     10,
+     4.6
+    ],
+    [
+     7.3,
+     4.6
+    ]
+   ]
+  },
+  {
+   "name": "Wohnen / Essen / Küche",
+   "art": "wohnen",
+   "punkte": [
+    [
+     12,
+     0
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     6.6
+    ],
+    [
+     12,
+     6.6
+    ]
+   ]
+  },
+  {
+   "name": "Terrasse ca. 11 m²",
+   "art": "freiflaeche",
+   "punkte": [
+    [
+     22,
+     0
+    ],
+    [
+     24.6,
+     0
+    ],
+    [
+     24.6,
+     4.3
+    ],
+    [
+     22,
+     4.3
+    ]
+   ]
+  }
+ ],
+ "tueren": [
+  {
+   "von": [
+    3.8,
+    1.2
+   ],
+   "bis": [
+    3.8,
+    2.1
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    3.8,
+    4.6
+   ],
+   "bis": [
+    3.8,
+    5.5
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    6,
+    3.6
+   ],
+   "bis": [
+    6,
+    4.4
+   ],
+   "seite": -1
+  },
+  {
+   "von": [
+    7.8,
+    4.6
+   ],
+   "bis": [
+    8.6,
+    4.6
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    6.6,
+    4.6
+   ],
+   "bis": [
+    7.2,
+    4.6
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    10,
+    5.2
+   ],
+   "bis": [
+    10,
+    6.2
+   ],
+   "seite": 1
+  },
+  {
+   "von": [
+    22,
+    1.5
+   ],
+   "bis": [
+    22,
+    2.5
+   ],
+   "seite": 1
+  }
+ ],
+ "fenster": [
+  [
+   [
+    0.8,
+    0
+   ],
+   [
+    2.6,
+    0
+   ]
+  ],
+  [
+   [
+    0.8,
+    6.6
+   ],
+   [
+    2.6,
+    6.6
+   ]
+  ],
+  [
+   [
+    13,
+    0
+   ],
+   [
+    15,
+    0
+   ]
+  ],
+  [
+   [
+    16.5,
+    0
+   ],
+   [
+    18.5,
+    0
+   ]
+  ],
+  [
+   [
+    13,
+    6.6
+   ],
+   [
+    15,
+    6.6
+   ]
+  ]
+ ],
+ "texte": [
+  {
+   "text": "Untere Ebene (Eingang, Lift)",
+   "pos": [
+    5,
+    -0.5
+   ]
+  },
+  {
+   "text": "Obere Ebene (Dach)",
+   "pos": [
+    17,
+    -0.5
+   ]
+  }
+ ],
+ "wohnflaeche": 118,
+ "hinweis": "aus 21 Fotos und dem Text geschätzt, nicht verbindlich: Eingangshalle, 2 Schlafzimmer, großes Bad, separates WC, Abstellraum; oben offener Wohn-/Essbereich mit Küche unter Dachschrägen und Terrasse"
+}

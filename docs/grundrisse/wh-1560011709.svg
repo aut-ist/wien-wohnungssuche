@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2835" height="1391" viewBox="0 0 2835 1391" font-family="Helvetica, Arial, sans-serif">
+<rect width="2835" height="1391" fill="#ffffff"/>
+<rect x="0" y="0" width="2835" height="112" fill="#c0392b"/><text x="1417.6" y="52.6" font-size="50.0" font-weight="800" fill="#ffffff" text-anchor="middle">SCHÄTZUNG</text><text x="1417.6" y="91.8" font-size="28.0" fill="#ffffff" text-anchor="middle">kein Original-Grundriss · von Claude aus Fotos und Beschreibung geschätzt</text>
+<polygon points="187.6,299.6 567.6,299.6 567.6,639.6 187.6,639.6" fill="#e9eef5" stroke="none"/>
+<polygon points="187.6,299.6 567.6,299.6 567.6,639.6 187.6,639.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="187.6,639.6 567.6,639.6 567.6,959.6 187.6,959.6" fill="#e9eef5" stroke="none"/>
+<polygon points="187.6,639.6 567.6,639.6 567.6,959.6 187.6,959.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="567.6,299.6 787.6,299.6 787.6,759.6 1187.6,759.6 1187.6,959.6 567.6,959.6" fill="#efefec" stroke="none"/>
+<polygon points="567.6,299.6 787.6,299.6 787.6,759.6 1187.6,759.6 1187.6,959.6 567.6,959.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="787.6,299.6 1187.6,299.6 1187.6,619.6 787.6,619.6" fill="#dcecf3" stroke="none"/>
+<polygon points="787.6,299.6 1187.6,299.6 1187.6,619.6 787.6,619.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="787.6,619.6 917.6,619.6 917.6,759.6 787.6,759.6" fill="#dcecf3" stroke="none"/>
+<polygon points="787.6,619.6 917.6,619.6 917.6,759.6 787.6,759.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="917.6,619.6 1187.6,619.6 1187.6,759.6 917.6,759.6" fill="#e6e6e2" stroke="none"/>
+<polygon points="917.6,619.6 1187.6,619.6 1187.6,759.6 917.6,759.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="1387.6,299.6 2387.6,299.6 2387.6,959.6 1387.6,959.6" fill="#f4e9d6" stroke="none"/>
+<polygon points="1387.6,299.6 2387.6,299.6 2387.6,959.6 1387.6,959.6" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="2387.6,299.6 2647.6,299.6 2647.6,729.6 2387.6,729.6" fill="#e3f0da" stroke="none"/>
+<polygon points="2387.6,299.6 2647.6,299.6 2647.6,729.6 2387.6,729.6" fill="none" stroke="#7a8f6e" stroke-width="6.0" stroke-linejoin="miter" stroke-dasharray="18 10"/>
+<line x1="267.6" y1="299.6" x2="447.6" y2="299.6" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="267.6" y1="299.6" x2="447.6" y2="299.6" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="267.6" y1="959.6" x2="447.6" y2="959.6" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="267.6" y1="959.6" x2="447.6" y2="959.6" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="1487.6" y1="299.6" x2="1687.6" y2="299.6" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="1487.6" y1="299.6" x2="1687.6" y2="299.6" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="1837.6" y1="299.6" x2="2037.6" y2="299.6" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="1837.6" y1="299.6" x2="2037.6" y2="299.6" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="1487.6" y1="959.6" x2="1687.6" y2="959.6" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="1487.6" y1="959.6" x2="1687.6" y2="959.6" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="567.6" y1="419.6" x2="567.6" y2="509.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="567.6" y1="419.6" x2="477.6" y2="419.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 477.6 419.6 A 90.0 90.0 0 0 0 567.6 509.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="567.6" y1="759.6" x2="567.6" y2="849.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="567.6" y1="759.6" x2="477.6" y2="759.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 477.6 759.6 A 90.0 90.0 0 0 0 567.6 849.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="787.6" y1="659.6" x2="787.6" y2="739.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="787.6" y1="659.6" x2="867.6" y2="659.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 867.6 659.6 A 80.0 80.0 0 0 1 787.6 739.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="967.6" y1="759.6" x2="1047.6" y2="759.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="967.6" y1="759.6" x2="967.6" y2="839.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 967.6 839.6 A 80.0 80.0 0 0 0 1047.6 759.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="847.6" y1="759.6" x2="907.6" y2="759.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="847.6" y1="759.6" x2="847.6" y2="819.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 847.6 819.6 A 60.0 60.0 0 0 0 907.6 759.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="1187.6" y1="819.6" x2="1187.6" y2="919.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="1187.6" y1="819.6" x2="1087.6" y2="819.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 1087.6 819.6 A 100.0 100.0 0 0 0 1187.6 919.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="2387.6" y1="449.6" x2="2387.6" y2="549.6" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="2387.6" y1="449.6" x2="2287.6" y2="449.6" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 2287.6 449.6 A 100.0 100.0 0 0 0 2387.6 549.6" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="377.6" y="463.6" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Schlafzimmer</text>
+<text x="377.6" y="793.6" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Schlafzimmer</text>
+<text x="787.7" y="705.3" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Eingangshalle mit Treppe</text>
+<text x="987.6" y="453.6" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Bad (Wanne, Dusche)</text>
+<text x="852.6" y="685.3" font-size="28.8" font-weight="700" fill="#2b2b2b" text-anchor="middle">WC</text>
+<text x="1052.6" y="683.6" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Abstellraum (WM)</text>
+<text x="1887.6" y="623.6" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Wohnen / Essen / Küche</text>
+<text x="2517.6" y="508.6" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Terrasse ca. 11 m²</text>
+<text x="687.6" y="249.6" font-size="42.0" font-weight="700" fill="#666" text-anchor="start">Untere Ebene (Eingang, Lift)</text>
+<text x="1887.6" y="249.6" font-size="42.0" font-weight="700" fill="#666" text-anchor="start">Obere Ebene (Dach)</text>
+<text x="187.6" y="1167.2" font-size="46.0" font-weight="700" fill="#2b2b2b">Dachgeschoß-Maisonette über 2 Ebenen (ca. 118 m²)</text>
+<text x="187.6" y="1221.2" font-size="36.0" fill="#444">Wohnfläche ca. 118,00 m²</text>
+<text x="187.6" y="1271.2" font-size="28.0" fill="#888">aus 21 Fotos und dem Text geschätzt, nicht verbindlich: Eingangshalle, 2 Schlafzimmer, großes Bad, separates WC, Abstellraum; oben offener Wohn-/Essbereich mit Küche unter Dachschrägen und Terrasse</text>
+<rect x="187.6" y="1303.2" width="100.0" height="10" fill="#2f2f2f"/><rect x="287.6" y="1303.2" width="100.0" height="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/><text x="187.6" y="1347.2" font-size="26.0" fill="#666">0</text><text x="387.6" y="1347.2" font-size="26.0" fill="#666" text-anchor="end">2 m</text>
+</svg>
