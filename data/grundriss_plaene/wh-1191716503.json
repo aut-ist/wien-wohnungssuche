@@ -7,7 +7,7 @@
  "ersetzt": [
   "https://cache.willhaben.at/mmo/3/119/171/6503_1933191850.jpg"
  ],
- "titel": "Top 10 – Zustand VOR der Sanierung (Plan „TOP 10 ALT“, 81,22 m²)",
+ "titel": "Top 10 (Bestandsplan „TOP 10 ALT“, 81,22 m²)",
  "raeume": [
   {
    "name": "Zimmer 01",
@@ -371,5 +371,9 @@
   }
  ],
  "wohnflaeche": 81.22,
- "hinweis": "Plan „TOP 10 ALT“ (Kalandra) vor der Generalsanierung neu gezeichnet; Raumflächen im Original unleserlich, heutige Aufteilung laut Text anders"
+ "hinweis": "Bestandsplan „TOP 10 ALT“ (Kalandra) neu gezeichnet; die Kreuze im Original sind Messdiagonalen. Fotos zeigen dieselbe Aufteilung (2 Straßenzimmer mit Flügeltür, Küche mit Fenster, Duschbad, WC); Raumflächen im Original unleserlich. Kalandra: 3 Zimmer, ca. 80 m².",
+ "seiten": {
+  "links": "Straße (Hebragasse)",
+  "rechts": "Hof"
+ }
 }
