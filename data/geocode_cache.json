@@ -3326,5 +3326,26 @@
  "lassallestraße 28, 1020 wien": [
   48.222426,
   16.399638
+ ],
+ "juchgasse, 1030 wien": [
+  48.196626,
+  16.391122
+ ],
+ "hilde-güden-promenade 9/32, 1030 wien": [
+  48.188482,
+  16.394945
+ ],
+ "währing 330m, 1170 wien": [
+  48.23411,
+  16.321608
+ ],
+ "klostergasse 450m, 1170 wien": [
+  48.225048,
+  16.33329
+ ],
+ "supermarkt 160m, 1170 wien": null,
+ "heuberg, 1170 wien": [
+  48.226053,
+  16.283133
  ]
 }

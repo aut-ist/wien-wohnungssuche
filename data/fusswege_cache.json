@@ -51584,5 +51584,231 @@
    604,
    754
   ]
+ },
+ "48.22230,16.32690": {
+  "Richthausenstraße": [
+   368,
+   460
+  ],
+  "Rosensteingasse": [
+   376,
+   470
+  ],
+  "Sommarugagasse": [
+   752,
+   939
+  ],
+  "Vinzenzgasse": [
+   864,
+   1080
+  ],
+  "Blumengasse": [
+   543,
+   679
+  ],
+  "Wilhelminenstraße": [
+   903,
+   1128
+  ],
+  "Simonygasse": [
+   854,
+   1068
+  ],
+  "Hernalser Friedhof": [
+   596,
+   744
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   972,
+   1215
+  ],
+  "Lazargasse": [
+   562,
+   703
+  ],
+  "Czartoryskigasse": [
+   723,
+   974
+  ],
+  "Albrechtskreithgasse": [
+   627,
+   784
+  ],
+  "Elterleinplatz": [
+   578,
+   722
+  ],
+  "Gersthof": [
+   1094,
+   1368
+  ],
+  "Hernals": [
+   826,
+   1033
+  ],
+  "Hernals, Wattgasse": [
+   369,
+   462
+  ],
+  "Antonigasse": [
+   630,
+   787
+  ],
+  "Mayssengasse": [
+   632,
+   791
+  ],
+  "Alsegger Straße/Czartoryskigasse": [
+   835,
+   1068
+  ],
+  "Palffygasse": [
+   964,
+   1204
+  ]
+ },
+ "48.25005,16.32330": {
+  "Bellevuestraße": [
+   400,
+   500
+  ],
+  "Sievering": [
+   584,
+   729
+  ],
+  "Strehlgasse": [
+   1036,
+   1386
+  ],
+  "Börnergasse": [
+   610,
+   762
+  ],
+  "Fröschelgasse": [
+   284,
+   355
+  ],
+  "Glanzing": [
+   710,
+   976
+  ],
+  "Kammerergasse": [
+   788,
+   1077
+  ],
+  "Karthäuserstraße": [
+   72,
+   90
+  ],
+  "Kleingartenverein Hackenberg": [
+   961,
+   1202
+  ]
+ },
+ "48.22018,16.39031": {
+  "Praterstern": [
+   242,
+   297
+  ],
+  "Nestroyplatz U/Praterstr.": [
+   515,
+   643
+  ],
+  "Rebhanngasse": [
+   762,
+   940
+  ],
+  "Rueppgasse": [
+   316,
+   385
+  ],
+  "Vivariumstraße": [
+   698,
+   857
+  ],
+  "Vorgartenstraße": [
+   822,
+   1023
+  ],
+  "Johannes-von-Gott-Platz": [
+   720,
+   885
+  ],
+  "Joseph-Roth-Gasse": [
+   387,
+   484
+  ],
+  "Kleine Stadtgutgasse": [
+   138,
+   158
+  ],
+  "Volkertplatz": [
+   460,
+   575
+  ],
+  "Taborstraße": [
+   717,
+   881
+  ],
+  "Leopold-Moses-Gasse": [
+   619,
+   774
+  ],
+  "Harkortstraße": [
+   656,
+   818
+  ],
+  "Erlafstraße": [
+   943,
+   1179
+  ],
+  "Molkereistraße": [
+   827,
+   1021
+  ],
+  "Max-Winter-Platz": [
+   789,
+   984
+  ],
+  "Krakauer Straße": [
+   576,
+   715
+  ],
+  "Franzensbrücke": [
+   647,
+   808
+  ],
+  "Glockengasse": [
+   731,
+   899
+  ],
+  "Heinestraße": [
+   587,
+   734
+  ],
+  "Am Tabor": [
+   727,
+   902
+  ],
+  "Karmeliterplatz": [
+   918,
+   1133
+  ],
+  "Jakov-Lind-Straße": [
+   699,
+   874
+  ],
+  "Mühlfeldgasse": [
+   101,
+   126
+  ],
+  "Nestroyplatz": [
+   596,
+   745
+  ],
+  "Nordbahnstraße": [
+   336,
+   418
+  ]
  }
 }

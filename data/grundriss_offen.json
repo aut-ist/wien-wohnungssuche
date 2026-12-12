@@ -1,114 +1,50 @@
 [
  {
-  "id": "is-173351570244",
+  "id": "is-920816502137",
   "ids": [
-   "is-173351570244",
-   "is-714010937833",
-   "is-970662035351"
+   "is-920816502137"
   ],
-  "titel": "SICHERE INVESTITION: UNBEFRISTET VERMIETETE WOHNUNG ALS LANGFRISTIGE WERTANLAGE",
+  "titel": "Genau an der Grenze zum 18ten! Hochwertige Ausführung mit Betonkernaktivierung für ein optimales Raumklima!",
   "adresse": null,
-  "flaeche": 84.0,
+  "flaeche": 76.06,
   "zimmer": 3,
-  "im_nest": false,
-  "neu_gezeichnet": false,
-  "plaene": [
-   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0010J000028GRcI-b9583128e11c4cb7a118166f3c625391",
-   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0010J000028GRcI-11a1b0eed9dd4817aa1223c744e5ddd8"
-  ],
-  "ordner": "data/grundrisse_zeichnen/is-173351570244/"
- },
- {
-  "id": "wh-1639522417",
-  "ids": [
-   "wh-1639522417",
-   "wh-1009754938",
-   "wh-839896181"
-  ],
-  "titel": "Traumhafte Dachgeschoßwohnung in 1020 Wien - mit herrlichem Rundumblick",
-  "adresse": null,
-  "flaeche": 120.0,
-  "zimmer": null,
-  "im_nest": false,
-  "neu_gezeichnet": false,
-  "plaene": [
-   "https://cache.willhaben.at/mmo/7/163/952/2417_-1550681637.jpg",
-   "https://cache.willhaben.at/mmo/7/163/952/2417_-401946821.jpg",
-   "https://cache.willhaben.at/mmo/7/163/952/2417_-181608171.jpg"
-  ],
-  "ordner": "data/grundrisse_zeichnen/wh-1639522417/"
- },
- {
-  "id": "is-304764946755",
-  "ids": [
-   "is-304764946755",
-   "wh-1436427729"
-  ],
-  "titel": "VILLAGE IM DRITTEN | Anlegerwohnung mit 3 Zimmern und 3 Freiflächen",
-  "adresse": "Hilde-Güden-Promenade 9",
-  "flaeche": 75.2,
-  "zimmer": 3,
-  "im_nest": false,
-  "neu_gezeichnet": false,
-  "plaene": [
-   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84gh-1777983496-60762fbc430844579f6fe70f90c978d5"
-  ],
-  "ordner": "data/grundrisse_zeichnen/is-304764946755/"
- },
- {
-  "id": "wh-1512308721",
-  "ids": [
-   "wh-1512308721",
-   "is-314962338138"
-  ],
-  "titel": "Gersthof-Garten-Geothermie (F1)",
-  "adresse": null,
-  "flaeche": 85.46,
-  "zimmer": 3,
-  "im_nest": false,
-  "neu_gezeichnet": false,
-  "plaene": [
-   "https://cache.willhaben.at/mmo/1/151/230/8721_-979730050.jpg",
-   "https://cache.willhaben.at/mmo/1/151/230/8721_2094925154.jpg"
-  ],
-  "ordner": "data/grundrisse_zeichnen/wh-1512308721/"
- },
- {
-  "id": "wh-1815759985",
-  "ids": [
-   "wh-1815759985",
-   "is-326776691294"
-  ],
-  "titel": "Stilvolle 4-Zimmer-Wohnung mit hochwertiger Ausstattung und Balkon!",
-  "adresse": null,
-  "flaeche": 96.0,
-  "zimmer": 4,
   "im_nest": false,
   "schaetzen": true,
   "fotos": [
-   "https://cache.willhaben.at/mmo/5/181/575/9985_-1930773389.jpg",
-   "https://cache.willhaben.at/mmo/5/181/575/9985_1149568403.jpg",
-   "https://cache.willhaben.at/mmo/5/181/575/9985_2011487602.jpg",
-   "https://cache.willhaben.at/mmo/5/181/575/9985_-1661414280.jpg",
-   "https://cache.willhaben.at/mmo/5/181/575/9985_-1213079540.jpg",
-   "https://cache.willhaben.at/mmo/5/181/575/9985_1793169541.jpg",
-   "https://cache.willhaben.at/mmo/5/181/575/9985_-722740858.webp"
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0015I00000jkp4F-1779294870-b6c6d519483549a39890d83c4226e9e6"
   ]
  },
  {
-  "id": "wh-1796258252",
+  "id": "wh-1991016798",
   "ids": [
-   "wh-1796258252"
+   "wh-1991016798",
+   "is-049183454029"
   ],
-  "titel": "VILLAGE IM DRITTEN | BAUFELD 14B | UNIKAT FÜR FREIGEISTER | ANLEGER",
-  "adresse": "Hilde-Güden-Promenade 9",
-  "flaeche": 104.87,
-  "zimmer": 4,
+  "titel": "Döblinger Cottagelage - sanierte ca. 82 m² mit Gartenblick und Potenzial für 4 Zimmer",
+  "adresse": null,
+  "flaeche": 82.0,
+  "zimmer": 3,
   "im_nest": false,
   "neu_gezeichnet": false,
   "plaene": [
-   "https://cache.willhaben.at/mmo/2/179/625/8252_-1645958073.jpg"
+   "https://cache.willhaben.at/mmo/8/199/101/6798_601317024.jpg",
+   "https://cache.willhaben.at/mmo/8/199/101/6798_1389642686.jpg"
   ],
-  "ordner": "data/grundrisse_zeichnen/wh-1796258252/"
+  "ordner": "data/grundrisse_zeichnen/wh-1991016798/"
+ },
+ {
+  "id": "is-876194890239",
+  "ids": [
+   "is-876194890239"
+  ],
+  "titel": "** WIENER ALTBAULIEBE IM 2 LIFTSTOCK - ZWISCHEN AUGARTEN &amp; PRATER **",
+  "adresse": null,
+  "flaeche": 87.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.001P9000007HJJz-1797116948-2d8f18741a314bb6bb96541112402efa"
+  ]
  }
 ]
