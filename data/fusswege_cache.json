@@ -51920,5 +51920,103 @@
    560,
    700
   ]
+ },
+ "48.19766,16.39549": {
+  "Rasumofskygasse": [
+   848,
+   1060
+  ],
+  "Rabengasse": [
+   284,
+   355
+  ],
+  "Rennweg": [
+   692,
+   865
+  ],
+  "Barichgasse": [
+   68,
+   85
+  ],
+  "Rochusgasse": [
+   485,
+   606
+  ],
+  "Viehmarktgasse": [
+   710,
+   887
+  ],
+  "Baumgasse": [
+   728,
+   910
+  ],
+  "Schlachthausgasse": [
+   908,
+   1134
+  ],
+  "Sechskrügelgasse": [
+   761,
+   952
+  ],
+  "Hintzerstraße": [
+   284,
+   356
+  ],
+  "Weyrgasse": [
+   700,
+   875
+  ],
+  "Ziehrerplatz": [
+   339,
+   424
+  ],
+  "Klimschgasse": [
+   510,
+   635
+  ],
+  "Hainburger Straße": [
+   248,
+   310
+  ],
+  "Eslarngasse": [
+   102,
+   127
+  ],
+  "Klinik Landstraße": [
+   359,
+   449
+  ],
+  "Friedensgasse": [
+   874,
+   1092
+  ],
+  "Geusaugasse": [
+   696,
+   871
+  ],
+  "Oberzellergasse": [
+   623,
+   773
+  ],
+  "Kardinal-Nagl-Platz": [
+   464,
+   581
+  ],
+  "Kleistgasse": [
+   570,
+   713
+  ],
+  "Apostelgasse": [
+   372,
+   466
+  ],
+  "Lechnerstraße": [
+   735,
+   918
+  ],
+  "Ungargasse/Neulinggasse": [
+   566,
+   708
+  ]
  }
 }

@@ -37517,18 +37517,18 @@
  "wh-2138277590": {
   "lage": {
    "adresse": "Landstraßer Hauptstraße 107",
-   "lat": 48.197985,
-   "lon": 16.395893,
+   "lat": 48.197658,
+   "lon": 16.395494,
    "sicherheit": "ungefaehr",
-   "begruendung": "ICONIA-eigene Objektseite (iconia.immo-export.at/objekt/17421107, ebenso die Schwesterobjekte 17481795/17484138 im selben Haus) setzt den Kartenpunkt auf 48.197997/16.395757 = Landstraßer Hauptstraße 107 (10 m; Gründerzeit, 5 Geschoße, passt zu \"4. Stock, Lift im Hoftrakt\" der Schwesterwohnung). Region-Feld nennt Apostelgasse (Apostelgasse 26-28 65 m entfernt). Punkt der Maklerseite, keine Hausnummer im Text."
+   "begruendung": "ICONIA-eigene Objektseite (iconia.immo-export.at/objekt/17421107, ebenso die Schwesterobjekte 17481795/17484138 im selben Haus) setzt den Kartenpunkt auf 48.197997/16.395757 beim Haus Landstraßer Hauptstraße 107 (Koordinaten aus ADRESSENOGD; Gründerzeit, 5 Geschoße, passt zu \"4. Stock, Lift im Hoftrakt\" der Schwesterwohnung). Region-Feld nennt Apostelgasse (Apostelgasse 26-28 65 m entfernt). Punkt der Maklerseite, keine Hausnummer im Text."
   },
   "datum": "2026-12-13"
  },
  "is-689996173159": {
   "lage": {
    "adresse": "Landstraßer Hauptstraße 107",
-   "lat": 48.197985,
-   "lon": 16.395893,
+   "lat": 48.197658,
+   "lon": 16.395494,
    "sicherheit": "ungefaehr",
    "begruendung": "gleiche Wohnung wie wh-2138277590 (ICONIA), siehe dort"
   },
