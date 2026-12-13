@@ -22668,7 +22668,11 @@
    "baujahr": "1958",
    "zustand": "gepflegt; Parkett/Designerfliesen, keine Sanierungsangabe"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-11-17",
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "ImmoScout24-Inserat derselben Wohnung (Strohgasse 14): \"Etagenheizung, Gas\"; Gastherme im Bad auf den Fotos (willhaben nennt nur \"Zentralheizung\")"
+  }
  },
  "wh-1448014572": {
   "lage": {
@@ -37520,7 +37524,7 @@
    "lat": 48.197658,
    "lon": 16.395494,
    "sicherheit": "ungefaehr",
-   "begruendung": "ICONIA-eigene Objektseite (iconia.immo-export.at/objekt/17421107, ebenso die Schwesterobjekte 17481795/17484138 im selben Haus) setzt den Kartenpunkt auf 48.197997/16.395757 beim Haus Landstraßer Hauptstraße 107 (Koordinaten aus ADRESSENOGD; Gründerzeit, 5 Geschoße, passt zu \"4. Stock, Lift im Hoftrakt\" der Schwesterwohnung). Region-Feld nennt Apostelgasse (Apostelgasse 26-28 65 m entfernt). Punkt der Maklerseite, keine Hausnummer im Text."
+   "begruendung": "ICONIA-eigene Objektseite (iconia.immo-export.at/objekt/17421107, ebenso die Schwesterobjekte 17481795/17484138 im selben Haus) setzt den Kartenpunkt auf 48.197997/16.395757 im Hof zwischen Landstraßer Hauptstraße 107 und Messenhausergasse 11/13 (eingetragen: LH 107, Koordinaten im Hausumriss; Gründerzeit, 5 Geschoße, passt zu \"4. Stock, Lift im Hoftrakt\" der Schwesterwohnung). Region-Feld nennt Apostelgasse (Apostelgasse 26-28 65 m entfernt). Punkt der Maklerseite, keine Hausnummer im Text."
   },
   "datum": "2026-12-13"
  },
