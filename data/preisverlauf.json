@@ -12895,7 +12895,6 @@
    "ids": [
     "wh-1198826274",
     "is-240821247989",
-    "wh-1452570194",
     "wh-2115420407",
     "wh-1307810060",
     "wh-1939547662",
@@ -12922,6 +12921,7 @@
     "wh-1103386818",
     "wh-1245767251",
     "wh-1409097818",
+    "wh-1452570194",
     "wh-1504517143",
     "wh-1583733172",
     "wh-1725525322",
@@ -12939,13 +12939,6 @@
      "preis": 1099000.0,
      "id": "wh-1198826274",
      "zuletzt": "2026-12-13"
-    },
-    {
-     "quelle": "willhaben",
-     "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1170-hernals/-neu-unten-der-balkon-oben-die-terrasse-4-zimmer-dachmaisonette-in-hernals-1452570194/",
-     "preis": 1099000.0,
-     "id": "wh-1452570194",
-     "zuletzt": "2026-11-28"
     },
     {
      "quelle": "ImmoScout24",
@@ -13041,16 +13034,16 @@
     "https://cache.willhaben.at/mmo/4/119/882/6274_-1171605150.jpg",
     "https://cache.willhaben.at/mmo/4/119/882/6274_875769572.jpg",
     "https://cache.willhaben.at/mmo/4/119/882/6274_-1157454238.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_1449324655.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_1289765435.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_445361074.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_280034747.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_-874941331.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_-981922943.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_-968403237.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_-154737387.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_1693901687.jpg",
-    "https://cache.willhaben.at/mmo/4/145/257/0194_-143139394.jpg"
+    "https://cache.willhaben.at/mmo/6/104/920/7656_1449324655.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_1289765435.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_445361074.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_280034747.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_-874941331.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_-981922943.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_-968403237.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_-154737387.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_1693901687.jpg",
+    "https://cache.willhaben.at/mmo/6/104/920/7656_-143139394.jpg"
    ],
    "freiflaeche": [
     "Terrasse",
@@ -15835,6 +15828,7 @@
    "wh-1191542837",
    "wh-1209376271",
    "wh-1449490213",
+   "wh-1548620971",
    "wh-1634911852",
    "wh-1652874346",
    "wh-1680347027",
@@ -15851,7 +15845,8 @@
    "wh-2137822264",
    "wh-815991914",
    "wh-871803992",
-   "wh-956139589"
+   "wh-956139589",
+   "wh-988164057"
   ],
   "verlauf": [
    [
@@ -15897,12 +15892,35 @@
   ],
   "online_seit": "2026-10-26",
   "stand": {
-   "id": "is-071323430235",
+   "id": "wh-988164057",
    "ids": [
+    "wh-988164057",
+    "is-111428672801",
     "is-071323430235",
+    "wh-1127134689",
+    "wh-1449490213",
+    "wh-1026015063",
+    "wh-1634911852",
+    "wh-1806371597",
+    "wh-1075528404",
+    "wh-1548620971",
     "wh-1680347027"
    ],
    "links": [
+    {
+     "quelle": "willhaben",
+     "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1040-wieden/erstbezug-4-zimmer-2026-generalrenoviert-4-liftstock-thermisch-saniertes-haus-100-gruenblick-988164057/",
+     "preis": 740000.0,
+     "id": "wh-988164057",
+     "zuletzt": "2026-12-13"
+    },
+    {
+     "quelle": "ImmoScout24",
+     "url": "https://www.immobilienscout24.at/expose/6adf17ff5c125e1024fd5cd9",
+     "preis": 740000.0,
+     "id": "is-111428672801",
+     "zuletzt": "2026-12-13"
+    },
     {
      "quelle": "ImmoScout24",
      "url": "https://www.immobilienscout24.at/expose/6a6c6d46e4215da4dd34d222",
@@ -15911,8 +15929,8 @@
      "zuletzt": "2026-12-13"
     }
    ],
-   "quelle": "ImmoScout24",
-   "url": "https://www.immobilienscout24.at/expose/6a6c6d46e4215da4dd34d222",
+   "quelle": "willhaben",
+   "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1040-wieden/erstbezug-4-zimmer-2026-generalrenoviert-4-liftstock-thermisch-saniertes-haus-100-gruenblick-988164057/",
    "titel": "ERSTBEZUG - 4 ZIMMER - 2026 GENERALRENOVIERT - 4. LIFTSTOCK - THERMISCH SANIERTES HAUS - 100% GRÜNBLICK",
    "status": "gruen",
    "gruende": [],
@@ -15924,7 +15942,7 @@
    "preis": 740000.0,
    "preis_inserat": null,
    "preis_hinweis": null,
-   "flaeche": 112.0,
+   "flaeche": 111.0,
    "zimmer": 3,
    "plz": 1040,
    "adresse": "Johann-Strauß-Gasse 22/22",
@@ -15932,9 +15950,9 @@
    "heizung": {
     "ergebnis": "gas",
     "von": "automatisch",
-    "text": "Heizung: Etagenheizung; Energieträger: Gas"
+    "text": "Heizung: Etagenheizung (willhaben); Heizungsart: Gasheizung (willhaben); Heizung: Etagenheizung (ImmoScout24)"
    },
-   "bild": "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1794571389-2e828ad87d3b486ca3b5a78ab746fb4e",
+   "bild": "https://cache.willhaben.at/mmo/7/988/164/057_-144903990_hoved.jpg",
    "erstmals": "2026-11-15",
    "neu": false,
    "preisverlauf": [
@@ -15986,7 +16004,7 @@
    "monatlich": 466.03,
    "bilder": [
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1794571389-2e828ad87d3b486ca3b5a78ab746fb4e",
-    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1790278260-442a544063f846c9a3062fde10df2c06",
+    "https://cache.willhaben.at/mmo/7/988/164/057_1706719083.jpg",
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1790502895-4dcffcfac44d4cc194f10c9d0cf067ef",
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1794571452-cd22d742149446a5a0aacbac1697fe34",
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793013945-610550b2c67e4dd7aa3b67b5b1895243",
@@ -16001,14 +16019,17 @@
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1790502913-dde214bef2ac47f1b1fa5287158361d2",
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1790273601-7326b51113f448408f626c0ce3be5066",
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1792670683-0b486d36ab6c46a0a3425d7cc4d1c33d",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_-474079201.jpg",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_797104354.jpg",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_1446076710.jpg",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_432584104.jpg",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_1743150562.jpg",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_1663682740.webp",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_-375821156.jpg",
-    "https://cache.willhaben.at/mmo/7/168/034/7027_881553415.jpg"
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1790278260-442a544063f846c9a3062fde10df2c06",
+    "https://cache.willhaben.at/mmo/7/988/164/057_709139002.jpg",
+    "https://cache.willhaben.at/mmo/7/988/164/057_-1825508220.jpg",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793006014-67cc62f601494417931b5ecc48046e94",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793004535-b344cf78ea0c4fb29c72b54b6cce0fef",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1794299950-4813ba11d2c94ae392d9c2aa45173614",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793004713-3faf5f75ed274f01b2cd0b489c9a28e1",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793007095-04d1f8ef85ea48c2a4e509c664d1a2b7",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793530662-673b6ade7bb04dbba4ef24044c629885",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793006730-d9955deffcce4fd48a3edf8d5d917bcb",
+    "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E844f-1793006906-98f9651a77954246bdea63f26623a8d2"
    ],
    "freiflaeche": [
     "Balkon"
@@ -16018,10 +16039,12 @@
    "zuletzt": "2026-12-13"
   },
   "details": {
-   "text": "## Beschreibung\n- DAS HAUS:- Das Wohnhaus liegt in zentraler Lage nächst der Phoruskirche und der Wiedner Haudtstraße\n- Die Wohnung ist großteils zu einem dicht begrünten Park ausgerichtet.\n• Das Gebäude (BJ 1960) wurde 2019 einer thermischen Sanierung unterzogen!\n• Es gibt einen Personenlift.\n• Das Haus verfügt über einen gepflegten Innenhof für Fahrräder.\n- DER ERSTBEZUG TOP 22 liegt im 4. Liftstock mit RUNDUM GRÜNBLICK.- 2026 GENERALRENOVIERUNG - ALLES NEU\n• Die Wohnung besticht durch Ihren großzügigen Grundriss.\n• Sie hat großteils eine Westausrichtung.\n- Alle Zimmer verfügen über Grünblick.\n• Sie ist im hohen 4. Liftstock gelegen.\n- DIE RAUMAUFTEILUNG:• 1Vorzimmer mit 14,70m²\n• 1 Abstellraum mit Waschmaschinenanschluss\n• 1 großes Badezimmer mit 6,90m²\n• 1 WC\n• 1Wohn- Esszimmer 40m² und Grünblick\n• offene neue Einbauküche mit Kochinsel\n• 1 Zimmer mit 18,42m² - Grünblick\n• 1 Zimmer mit 26,66m² - Grünblick\n- HIGHLIGHTS:\n- RUNDUM GRÜNBLICK\n- 2 französische Balkons mit Parkblick\n- 110 m² Wohnfläche\n- perfekter geräumiger Grundriss\n- großes Bad mit Wanne und separater Dusche\n- hoher 4. Liftstock\n- neue voll ausgestattete Einbauküche mit Kochinsel\n- thermisch saniertes Haus\n- Edelholz - Parketten\n- große bodenbündige Thermofenster\n\n-------------------------------------------------------------------------\n\n- DAS HAUSSANIERUNGSDARLEHEN:\n- Derzeit haften per Juli 2026 anteilig an der Wohnung noch € 18.000.- aus.\n- Die Verrechnung der Rückzahlung ist in den angeführten Betriebskosten bereits enthalten.\n- Auf Wunsch kann das anteilige Darlehen sofort ausbezahlt werden.\n- In diesem Fall verringern sich die Bk um € 198.- / Monat.\n\n- KAUFVETRAG:Rechtsanwälte SEREK ▪HAUSER ▪MICHTNER\nselbständige Rechtsanwälte in Kooperation\nA-1010 Wien, Fichtegasse 2a\nTel: +43/1/512 18 72 Serie\nFax: +43/1/513 49 11\nE-mail: [E-Mail-Adresse entfernt]\n- NEBENKOSTEN:Der guten Ordnung halber halten wir fest, dass, sofern im Angebot nicht anders vermerkt, bei erfolgreichem\nAbschlussfall eine Provision anfällt, die den in der Immobilienmaklerverordnung BGBI. 262 und 297/1996\nfestgelegten Sätzen entspricht – das sind 3 % des Kaufpreises zzgl. 20 % USt.\nDiese Provisionspflicht besteht auch dann, wenn Sie die Ihnen überlassenen Informationen an Dritte weitergeben.\nEs besteht ein wirtschaftliches Naheverhältnis zum Verkäufer.\nDie Vertragserrichtung und Treuhandabwicklung ist gebunden an Rechtsanwälte SEREK ▪HAUSER ▪MICHTNER\nDie Kosten betragen 1,5 % des Kaufpreises zzgl. 20 % USt., sowie Barauslagen und Beglaubigung.\nWir weisen darauf hin, dass zwischen dem Vermittler und den zu vermittelnden Dritten ein\nwirtschaftliches Naheverhältnis besteht.\n\nInfrastruktur / Entfernungen\nGesundheit\nArzt <500m\nApotheke <500m\nKlinik <1.000m\nKrankenhaus <500m\n\nKinder & Schulen\nSchule <500m\nKindergarten <500m\nUniversität <500m\nHöhere Schule <1.000m\n\nNahversorgung\nSupermarkt <500m\nBäckerei <500m\nEinkaufszentrum <500m\n\nSonstige\nGeldautomat <500m\nBank <500m\nPost <500m\nPolizei <1.000m\n\nVerkehr\nBus <500m\nU-Bahn <500m\nStraßenbahn <500m\nBahnhof <500m\nAutobahnanschluss <3.000m\n\nAngaben Entfernung Luftlinie / Quelle: OpenStreetMap\n\n## Lage\nWiedner Hauptstraße, Phorusgasse\n\n## Merkmale\n- Verfügbar ab 01.08.2026\n- Wohnung\n- Neubau\n- Erstbezug\n- Grundstück voll erschlossen\n- letzte Modernisierung 2026\n- Parkett\n- 4. Etage\n- Wohnfläche 112 m²\n- Nutzfläche 112 m²\n- Balkon\n- 3 Zimmer\n- 1 Badezimmer\n- 1 Toilette\n- Gäste WC\n- Abstellraum\n- Fahrradabstellraum\n- Einbauküche\n- Offene Küche\n- Badewanne\n- Dusche\n- Personenaufzug",
+   "text": "## ===== willhaben =====\n## Ausstattung\n- Abstellraum Anzahl: 1\n- Bad mit Dusche und Wanne\n- Einbauküche\n- Heizung: Etagenheizung\n- Heizungsart: Gasheizung\n- Abstellraum\n\n## Lage\nWiedner Hauptstraße, Phorusgasse\nRegion: Phorusgasse, Wiedner Hauptstraße\nInfrastruktur / Entfernungen\nGesundheit\nArzt Kinder / Schulen\nSchule Nahversorgung\nSupermarkt Verkehr\nU-Bahn Sonstige\nBank <500m\nPost <500m\nPolizei <1000m\n\n## Beschreibung\n- DAS HAUS:- Das Wohnhaus liegt in zentraler Lage nächst der Phoruskirche und der Wiedner Haudtstraße\n- Die Wohnung ist großteils zu einem dicht begrünten Park ausgerichtet.\n- Das Gebäude wurde 2019 einer thermischen Sanierung unterzogen!\n- Es gibt einen Personenlift.\n- Das Haus verfügt über einen gepflegten Innenhof für Fahrräder.\n- DER ERSTBEZUG TOP 22 liegt im 4. Liftstock mit RUNDUM GRÜNBLICK.- 2026 GENERALRENOVIERUNG - ALLES NEU\n- Die Wohnung besticht durch Ihren großzügigen Grundriss.\n- Sie hat großteils eine Westausrichtung. \n- Alle Zimmer verfügen über Grünblick.\n- Sie ist im hohen 4. Liftstock gelegen.\n- DIE RAUMAUFTEILUNG:- 1Vorzimmer mit 14,70m²\n- 1 Abstellraum mit Waschmaschinenanschluss\n- 1 großes Badezimmer mit 6,90m²\n- 1 WC\n- 1Wohn- Esszimmer 40m² und Grünblick\n- offene neue Einbauküche mit Kochinsel\n- 1 Kinderzimmer 13,40m² - Grünblick\n- 1 Kinderzimmer 12m² \n- HIGHLIGHTS:\n- RUNDUM GRÜNBLICK\n- 2 französische Balkons mit Parkblick\n- 110 m² Wohnfläche\n- 4 Zimmer\n- perfekter geräumiger Grundriss\n- großes Bad mit Wanne und separater Dusche \n- hoher 4. Liftstock\n- neue voll ausgestattete Einbauküche mit Kochinsel \n- thermisch saniertes Haus\n- Edelholz - Parketten\n- große bodenbündige Thermofenster\n -------------------------------------------------------------------------\n- DAS HAUSSANIERUNGSDARLEHEN:\n- Derzeit haften per Juli 2026 anteilig an der Wohnung noch EUR 18.000.- aus.\n- Die Verrechnung der Rückzahlung ist in den angeführten Betriebskosten bereits enthalten.\n- Auf Wunsch kann das anteilige Darlehen sofort ausbezahlt werden.\n- In diesem Fall verringern sich die Bk um EUR 198.- / Monat.\n- KAUFVETRAG:Rechtsanwälte SEREK HAUSER MICHTNER\nselbständige Rechtsanwälte in Kooperation\nA-1010 Wien, Fichtegasse 2a\n Tel: +43/1/512 18 72 Serie\n Fax: +43/1/513 49 11\n E-mail: office@ra-msh.at\n- NEBENKOSTEN:\n Der guten Ordnung halber halten wir fest, dass, sofern im Angebot nicht anders vermerkt, bei erfolgreichem\n Abschlussfall eine Provision anfällt, die den in der Immobilienmaklerverordnung BGBI. 262 und 297/1996\n festgelegten Sätzen entspricht - das sind 3 % des Kaufpreises zzgl. 20 % USt.\n Diese Provisionspflicht besteht auch dann, wenn Sie die Ihnen überlassenen Informationen an Dritte weitergeben.\n Es besteht ein wirtschaftliches Naheverhältnis zum Verkäufer.\n Die Vertragserrichtung und Treuhandabwicklung ist gebunden an Rechtsanwälte SEREK HAUSER MICHTNER\n Die Kosten betragen 1,5 % des Kaufpreises zzgl. 20 % USt., sowie Barauslagen und Beglaubigung.\n Wir weisen darauf hin, dass zwischen dem Vermittler und den zu vermittelnden Dritten ein\n wirtschaftliches Naheverhältnis besteht.\n\n## Preis - Detailinformation\n- monatliche Kosten (exkl. MWSt): 445,03 Eur\n- monatliche Kosten (inkl. MWSt): 466,03 Eur\n- Kaufpreis pro m²: 6666,67 Eur\n- Grunderwerbssteuer: 3.5% \n- Grundbucheintragung Kosten: 1.1% \n- Vertragserrichtungsgebuehr: Rechtsanwälte SEREK HAUSER MICHTNER 1010 Wien Fichtegasse 2a - Kosten 1,5% vom KP \n- Monatliche Reparaturrücklage (excl. MWSt): 37 Eur\n- sonstige Kosten (exkl. MWSt): 251 Eur\n\n## Zusatzinformationen\n- Stockwerk: 4. Etage / 4. Wohnetage\n- Anzahl Badezimmer: 1\n- Kabel/Sat TV\n- Energiepass gültig bis: 2029-06-12\n- Energiepass HWB: 83.41 kWh/m²/Jahr\n- Verfügbar ab: 01.08.2026\n- Baujahr: 1961\n- Anzahl WC: 1\n\n## ===== ImmoScout24 =====\n## Beschreibung\n- DAS HAUS:- Das Wohnhaus liegt in zentraler Lage nächst der Phoruskirche und der Wiedner Haudtstraße\n- Die Wohnung ist großteils zu einem dicht begrünten Park ausgerichtet.\n• Das Gebäude (BJ 1960) wurde 2019 einer thermischen Generalsanierung unterzogen!\n• Es gibt einen Personenlift.\n• Das Haus verfügt über einen gepflegten Innenhof für Fahrräder.\n- DER ERSTBEZUG TOP 22 liegt im 4. Liftstock mit RUNDUM GRÜNBLICK.- 2026 GENERALRENOVIERUNG - ALLES NEU\n• Die Wohnung besticht durch Ihren großzügigen Grundriss.\n• Sie hat großteils eine Westausrichtung.\n- Alle Zimmer verfügen über Grünblick.\n• Sie ist im hohen 4. Liftstock gelegen.\n- DIE RAUMAUFTEILUNG:• 1Vorzimmer mit 14,70m²\n• 1 Abstellraum mit Waschmaschinenanschluss\n• 1 großes Badezimmer mit 6,90m²\n• 1 WC\n• 1Wohn- Esszimmer 40m² und Grünblick\n• offene neue Einbauküche mit Kochinsel\n• 1 Zimmer mit 18,42m² - Grünblick\n• 1 Zimmer mit 26,66m² - Grünblick\n- HIGHLIGHTS:\n- RUNDUM GRÜNBLICK\n- 2 französische Balkons mit Parkblick\n- 110 m² Wohnfläche\n- perfekter geräumiger Grundriss\n- großes Bad mit Wanne und separater Dusche\n- hoher 4. Liftstock\n- neue voll ausgestattete Einbauküche mit Kochinsel\n- thermisch saniertes Haus\n- Edelholz - Parketten\n- große bodenbündige Thermofenster\n\n-------------------------------------------------------------------------\n\n- DAS HAUSSANIERUNGSDARLEHEN:\n- Derzeit haften per Juli 2026 anteilig an der Wohnung noch € 18.000.- aus.\n- Die Verrechnung der Rückzahlung ist in den angeführten Betriebskosten bereits enthalten.\n- Auf Wunsch kann das anteilige Darlehen sofort ausbezahlt werden.\n- In diesem Fall verringern sich die Bk um € 198.- / Monat.\n\n- KAUFVETRAG:Rechtsanwälte SEREK ▪HAUSER ▪MICHTNER\nselbständige Rechtsanwälte in Kooperation\nA-1010 Wien, Fichtegasse 2a\nTel: +43/1/512 18 72 Serie\nFax: +43/1/513 49 11\nE-mail: [E-Mail-Adresse entfernt]\n- NEBENKOSTEN:Der guten Ordnung halber halten wir fest, dass, sofern im Angebot nicht anders vermerkt, bei erfolgreichem\nAbschlussfall eine Provision anfällt, die den in der Immobilienmaklerverordnung BGBI. 262 und 297/1996\nfestgelegten Sätzen entspricht – das sind 3 % des Kaufpreises zzgl. 20 % USt.\nDiese Provisionspflicht besteht auch dann, wenn Sie die Ihnen überlassenen Informationen an Dritte weitergeben.\nEs besteht ein wirtschaftliches Naheverhältnis zum Verkäufer.\nDie Vertragserrichtung und Treuhandabwicklung ist gebunden an Rechtsanwälte SEREK ▪HAUSER ▪MICHTNER\nDie Kosten betragen 1,5 % des Kaufpreises zzgl. 20 % USt., sowie Barauslagen und Beglaubigung.\nWir weisen darauf hin, dass zwischen dem Vermittler und den zu vermittelnden Dritten ein\nwirtschaftliches Naheverhältnis besteht.\n\nInfrastruktur / Entfernungen\nGesundheit\nArzt <500m\nApotheke <500m\nKlinik <1.000m\nKrankenhaus <500m\n\nKinder & Schulen\nSchule <500m\nKindergarten <500m\nUniversität <500m\nHöhere Schule <1.000m\n\nNahversorgung\nSupermarkt <500m\nBäckerei <500m\nEinkaufszentrum <500m\n\nSonstige\nGeldautomat <500m\nBank <500m\nPost <500m\nPolizei <1.000m\n\nVerkehr\nBus <500m\nU-Bahn <500m\nStraßenbahn <500m\nBahnhof <500m\nAutobahnanschluss <3.000m\n\nAngaben Entfernung Luftlinie / Quelle: OpenStreetMap\n\n## Lage\nWiedner Hauptstraße, Phorusgasse\n\n## Merkmale\n- Verfügbar ab 01.08.2026\n- Wohnung\n- Neubau\n- Erstbezug\n- Grundstück voll erschlossen\n- letzte Modernisierung 2026\n- Parkett\n- 4. Etage\n- Wohnfläche 110 m²\n- Nutzfläche 110 m²\n- Balkon\n- 3 Zimmer\n- 1 Badezimmer\n- 1 Toilette\n- Gäste WC\n- Abstellraum\n- Fahrradabstellraum\n- Einbauküche\n- Offene Küche\n- Badewanne\n- Dusche\n- Fenster im Badezimmer\n- Personenaufzug\n\n## ===== ImmoScout24 =====\n## Beschreibung\n- DAS HAUS:- Das Wohnhaus liegt in zentraler Lage nächst der Phoruskirche und der Wiedner Haudtstraße\n- Die Wohnung ist großteils zu einem dicht begrünten Park ausgerichtet.\n• Das Gebäude (BJ 1960) wurde 2019 einer thermischen Sanierung unterzogen!\n• Es gibt einen Personenlift.\n• Das Haus verfügt über einen gepflegten Innenhof für Fahrräder.\n- DER ERSTBEZUG TOP 22 liegt im 4. Liftstock mit RUNDUM GRÜNBLICK.- 2026 GENERALRENOVIERUNG - ALLES NEU\n• Die Wohnung besticht durch Ihren großzügigen Grundriss.\n• Sie hat großteils eine Westausrichtung.\n- Alle Zimmer verfügen über Grünblick.\n• Sie ist im hohen 4. Liftstock gelegen.\n- DIE RAUMAUFTEILUNG:• 1Vorzimmer mit 14,70m²\n• 1 Abstellraum mit Waschmaschinenanschluss\n• 1 großes Badezimmer mit 6,90m²\n• 1 WC\n• 1Wohn- Esszimmer 40m² und Grünblick\n• offene neue Einbauküche mit Kochinsel\n• 1 Zimmer mit 18,42m² - Grünblick\n• 1 Zimmer mit 26,66m² - Grünblick\n- HIGHLIGHTS:\n- RUNDUM GRÜNBLICK\n- 2 französische Balkons mit Parkblick\n- 110 m² Wohnfläche\n- perfekter geräumiger Grundriss\n- großes Bad mit Wanne und separater Dusche\n- hoher 4. Liftstock\n- neue voll ausgestattete Einbauküche mit Kochinsel\n- thermisch saniertes Haus\n- Edelholz - Parketten\n- große bodenbündige Thermofenster\n\n-------------------------------------------------------------------------\n\n- DAS HAUSSANIERUNGSDARLEHEN:\n- Derzeit haften per Juli 2026 anteilig an der Wohnung noch € 18.000.- aus.\n- Die Verrechnung der Rückzahlung ist in den angeführten Betriebskosten bereits enthalten.\n- Auf Wunsch kann das anteilige Darlehen sofort ausbezahlt werden.\n- In diesem Fall verringern sich die Bk um € 198.- / Monat.\n\n- KAUFVETRAG:Rechtsanwälte SEREK ▪HAUSER ▪MICHTNER\nselbständige Rechtsanwälte in Kooperation\nA-1010 Wien, Fichtegasse 2a\nTel: +43/1/512 18 72 Serie\nFax: +43/1/513 49 11\nE-mail: [E-Mail-Adresse entfernt]\n- NEBENKOSTEN:Der guten Ordnung halber halten wir fest, dass, sofern im Angebot nicht anders vermerkt, bei erfolgreichem\nAbschlussfall eine Provision anfällt, die den in der Immobilienmaklerverordnung BGBI. 262 und 297/1996\nfestgelegten Sätzen entspricht – das sind 3 % des Kaufpreises zzgl. 20 % USt.\nDiese Provisionspflicht besteht auch dann, wenn Sie die Ihnen überlassenen Informationen an Dritte weitergeben.\nEs besteht ein wirtschaftliches Naheverhältnis zum Verkäufer.\nDie Vertragserrichtung und Treuhandabwicklung ist gebunden an Rechtsanwälte SEREK ▪HAUSER ▪MICHTNER\nDie Kosten betragen 1,5 % des Kaufpreises zzgl. 20 % USt., sowie Barauslagen und Beglaubigung.\nWir weisen darauf hin, dass zwischen dem Vermittler und den zu vermittelnden Dritten ein\nwirtschaftliches Naheverhältnis besteht.\n\nInfrastruktur / Entfernungen\nGesundheit\nArzt <500m\nApotheke <500m\nKlinik <1.000m\nKrankenhaus <500m\n\nKinder & Schulen\nSchule <500m\nKindergarten <500m\nUniversität <500m\nHöhere Schule <1.000m\n\nNahversorgung\nSupermarkt <500m\nBäckerei <500m\nEinkaufszentrum <500m\n\nSonstige\nGeldautomat <500m\nBank <500m\nPost <500m\nPolizei <1.000m\n\nVerkehr\nBus <500m\nU-Bahn <500m\nStraßenbahn <500m\nBahnhof <500m\nAutobahnanschluss <3.000m\n\nAngaben Entfernung Luftlinie / Quelle: OpenStreetMap\n\n## Lage\nWiedner Hauptstraße, Phorusgasse\n\n## Merkmale\n- Verfügbar ab 01.08.2026\n- Wohnung\n- Neubau\n- Erstbezug\n- Grundstück voll erschlossen\n- letzte Modernisierung 2026\n- Parkett\n- 4. Etage\n- Wohnfläche 112 m²\n- Nutzfläche 112 m²\n- Balkon\n- 3 Zimmer\n- 1 Badezimmer\n- 1 Toilette\n- Gäste WC\n- Abstellraum\n- Fahrradabstellraum\n- Einbauküche\n- Offene Küche\n- Badewanne\n- Dusche\n- Personenaufzug",
    "heizung_felder": [
-    "Heizung: Etagenheizung",
-    "Energieträger: Gas"
+    "Heizung: Etagenheizung (willhaben)",
+    "Heizungsart: Gasheizung (willhaben)",
+    "Heizung: Etagenheizung (ImmoScout24)",
+    "Energieträger: Gas (ImmoScout24)"
    ]
   }
  },
