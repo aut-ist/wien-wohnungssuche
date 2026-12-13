@@ -37516,19 +37516,23 @@
  },
  "wh-2138277590": {
   "lage": {
-   "adresse": "Apostelgasse",
-   "sicherheit": "unklar",
-   "begruendung": "Nur 'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse' (Aufzählung, keine Adresse); Hausnummer unbelegt (Apostelgasse 39 nur geraten, liegt 27 m außerhalb der Zone; Schwesterobjekt: Hoftrakt mit Lift). Versetzter Punkt (263 m) schneidet die Zonengrenze -> grau mit Lage-Frage. Hausnummer bei ICONIA erfragen (Herr Gamlich)."
+   "adresse": "Landstraßer Hauptstraße 107",
+   "lat": 48.197985,
+   "lon": 16.395893,
+   "sicherheit": "ungefaehr",
+   "begruendung": "ICONIA-eigene Objektseite (iconia.immo-export.at/objekt/17421107, ebenso die Schwesterobjekte 17481795/17484138 im selben Haus) setzt den Kartenpunkt auf 48.197997/16.395757 = Landstraßer Hauptstraße 107 (10 m; Gründerzeit, 5 Geschoße, passt zu \"4. Stock, Lift im Hoftrakt\" der Schwesterwohnung). Region-Feld nennt Apostelgasse (Apostelgasse 26-28 65 m entfernt). Punkt der Maklerseite, keine Hausnummer im Text."
   },
-  "datum": "2026-12-12"
+  "datum": "2026-12-13"
  },
  "is-689996173159": {
   "lage": {
-   "adresse": "Apostelgasse",
-   "sicherheit": "unklar",
-   "begruendung": "Nur 'Region: Kardinal-Nagl-Platz U3, Landstraßer Hauptstraße, Apostelgasse' (Aufzählung, keine Adresse); Hausnummer unbelegt (Apostelgasse 39 nur geraten, liegt 27 m außerhalb der Zone; Schwesterobjekt: Hoftrakt mit Lift). Versetzter Punkt (263 m) schneidet die Zonengrenze -> grau mit Lage-Frage. Hausnummer bei ICONIA erfragen (Herr Gamlich)."
+   "adresse": "Landstraßer Hauptstraße 107",
+   "lat": 48.197985,
+   "lon": 16.395893,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-2138277590 (ICONIA), siehe dort"
   },
-  "datum": "2026-12-12"
+  "datum": "2026-12-13"
  },
  "wh-1678091806": {
   "lage": {
@@ -37606,7 +37610,8 @@
    "sicherheit": "genau",
    "begruendung": "\"Neubauprojekt LEONORA mit 28 lichtdurchfluteten Wohnungen\", ÖRAG, HWB 28,4/fGEE 0,71 wie die geprüften LEONORA-Inserate (ÖRAG-Projektseite: Leopold-Ernst-Gasse 10, 1170). 76,47 m², 2. OG, 619.000 € = Top 10 der ÖRAG-Liste."
   },
-  "datum": "2026-12-12"
+  "datum": "2026-12-13",
+  "gleich_wie": "wh-1093467092"
  },
  "is-848397854058": {
   "lage": {
@@ -38068,5 +38073,49 @@
    "begruendung": "\"UNBEFRISTET VERMIETET an eine verlässliche Mieterin (Geburtsjahr 1950) (Nicht geeignet zur derzeitigen Eigennutzung)\""
   },
   "datum": "2026-12-12"
+ },
+ "is-920816502137": {
+  "lage": {
+   "adresse": "Lacknergasse 57",
+   "lat": 48.224812,
+   "lon": 16.331803,
+   "sicherheit": "genau",
+   "begruendung": "Inseratsfotos 16/17 (ImmoScout24): \"Preisliste Lacknergasse 57, 1170 Wien\" mit Top 7, 3.OG, 3 Zi, 76,07 m², 689.000 € frei = dieses Inserat; Aufstockung eines Zinshauses (Stadt Wien: Gründerzeit). Projekt \"Lacknergasse 57\", Baierl Immobilien/VIVU."
+  },
+  "datum": "2026-12-13"
+ },
+ "wh-1991016798": {
+  "lage": {
+   "adresse": "Lannerstraße 36",
+   "lat": 48.236253,
+   "lon": 16.342036,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Keine Adresse im Inserat. Hinweise: Cottageviertel mit Stadtvillen/Botschaftsresidenzen, \"einspurige Einbahnstraße\", Schlafzimmer \"nach Süden zur ... Einbahnstraße\" (Haus an der Nordseite), Garten hinten, Baujahr 1959, 4 Etagen mit Lift, Busse 10A/37A/40A, Türkenschanz- und Hugo-Wolf-Park. Lannerstraße 36 (Nordseite, nach 1945, EG+3, Umriss 33 m lang, ca. 14 m hoch wie auf dem Fassadenfoto, Nachbarn Villen von Fiala/Marmorek) passt am besten; andere Möglichkeiten: Nedergasse 6/8/10, Chimanistraße 30/32, Hartäckerstraße 14. Nicht belegt."
+  },
+  "datum": "2026-12-13"
+ },
+ "is-049183454029": {
+  "lage": {
+   "adresse": "Lannerstraße 36",
+   "lat": 48.236253,
+   "lon": 16.342036,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-1991016798 (PlanetHome, gleicher Text); Haus geschätzt, siehe dort"
+  },
+  "datum": "2026-12-13"
+ },
+ "is-876194890239": {
+  "lage": {
+   "adresse": "Springergasse 11",
+   "lat": 48.221603,
+   "lon": 16.387316,
+   "sicherheit": "ungefaehr",
+   "begruendung": "ImmoScout24-Text: \"Die Wohnung befindet sich in der Springergasse\", \"Altbaujuwel in der Springergasse\", Volkertmarkt nahe. Hausnummer nicht genannt; Springergasse 11 (Gründerzeit, 5 Geschoße, Straßenmitte) als wahrscheinliches Haus, ebenso möglich 4, 5, 6, 8, 15, 19, 20. Die ganze Springergasse liegt im Volkertviertel."
+  },
+  "datum": "2026-12-13"
+ },
+ "wh-988164057": {
+  "gleich_wie": "is-071323430235",
+  "datum": "2026-12-13"
  }
 }

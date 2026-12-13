@@ -9988,9 +9988,9 @@
    "wh-2138277590",
    "is-689996173159"
   ],
-  "titel": "Modernisierter 4-Zimmer-Altbau nahe U3 (ICONIA)",
-  "ergebnis": "unklar: Straße vermutlich Apostelgasse (nur Region-Feld), Hausnummer unbelegt; 39 war geraten (27 m außerhalb der Zone). Geprüft: Schwesterobjekte immo-export 17484138/17481795 (Hoftrakt mit Lift, keine Nummer), iconia.at (keine Liste), Websuche Titel (nur andere ICONIA-Objekte auf ir.at/weekend.at), 12 willhaben-Fotos (keine Fassade), Grundriss Top 4 (ohne Adresse), GEBAEUDEINFOOGD Apostelgasse (Gründerzeit: 15,17,20,22,24,26-28,29-31,36,39). Nächster Versuch: ICONIA anfragen, Street View nach Bäumen gegenüber Wohnzimmerfenster.",
-  "datum": "2026-12-12"
+  "titel": "PROVISIONSFREI - MODERNISIERTER 4 ZIMMER-ALTBAU NAHE U3",
+  "ergebnis": "ungefaehr: Landstraßer Hauptstraße 107. ICONIA-eigene Objektseite https://www.iconia.immo-export.at/objekt/17421107 (und Schwestern 17481795/17484138, gleiches Haus, '4. Stock, Lift im Hoftrakt') setzt den Kartenpunkt 48.19799749/16.395757 = LH 107 (10 m, Gründerzeit, 5 Geschoße). Region-Feld nennt Apostelgasse; Nummer im Text nicht genannt.",
+  "datum": "2026-12-13"
  },
  "wh-1678091806": {
   "ids": [
@@ -10093,5 +10093,30 @@
   "titel": "Exklusiver Wohnkomfort in Döbling",
   "ergebnis": "genau: Heiligenstädter Straße 103, Top 5 (Raiffeisen WohnBau wh-1641436991 nennt die Adresse, gleiche Wohnung); gleich_wie wh-1641436991 (Papierkorb)",
   "datum": "2026-12-12"
+ },
+ "is-920816502137": {
+  "ids": [
+   "is-920816502137"
+  ],
+  "titel": "Genau an der Grenze zum 18ten! Hochwertige Ausführung mit Betonkernaktivierung",
+  "ergebnis": "genau: Lacknergasse 57, Top 7 (3. OG, 76,07 m², 689.000 €) laut Preisliste in den Inseratsfotos (ImmoScout24 https://www.immobilienscout24.at/expose/6a73b5a268be4bc7a75c985f, Fotos 16/17). Liegt im 17. außerhalb der Hernals-Zone -> raus.",
+  "datum": "2026-12-13"
+ },
+ "wh-1991016798": {
+  "ids": [
+   "wh-1991016798",
+   "is-049183454029"
+  ],
+  "titel": "Döblinger Cottagelage - sanierte ca. 82 m² mit Gartenblick und Potenzial für 4 Zimmer",
+  "ergebnis": "ungefaehr: Lannerstraße 36 (nach 1945, EG+3, Nordseite der Straße, Umriss 33 m/ca. 14 m hoch wie Fassadenfoto, Villen daneben). Belege: Text (Cottage, einspurige Einbahnstraße, Schlafzimmer nach Süden zur Straße, Garten hinten, Bj. 1959, Lift, Busse 10A/37A/40A, Türkenschanz-/Hugo-Wolf-Park). Geprüft: keine Schwesterinserate (HWB 144,5/fGEE 2,16), Grundriss ohne Adresse, PlanetHome-Seite ohne Treffer, Websuchen Titel. Alternativen: Nedergasse 6/8/10, Chimanistraße 30/32, Hartäckerstraße 14. Bei 3 Zimmern ohnehin raus (Gürtel 14 min).",
+  "datum": "2026-12-13"
+ },
+ "is-876194890239": {
+  "ids": [
+   "is-876194890239"
+  ],
+  "titel": "WIENER ALTBAULIEBE IM 2 LIFTSTOCK - ZWISCHEN AUGARTEN & PRATER",
+  "ergebnis": "ungefaehr: Springergasse (ImmoScout24-Text: \"Die Wohnung befindet sich in der Springergasse\"), Haus Springergasse 11 geschätzt (Gründerzeit, 5 Geschoße); Nummer nicht belegt. Ganze Gasse im Volkertviertel, außerhalb der Zone -> raus. Abfotografierter Plan im Inserat (87,05 m², Kabinett 13,40, Zimmer 24,81/27,20, Küche 10,92) ohne Adresse.",
+  "datum": "2026-12-13"
  }
 }
