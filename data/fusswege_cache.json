@@ -52018,5 +52018,331 @@
    566,
    708
   ]
+ },
+ "48.19095,16.40425": {
+  "Rabengasse": [
+   644,
+   805
+  ],
+  "Viehmarktgasse": [
+   265,
+   331
+  ],
+  "Baumgasse": [
+   274,
+   343
+  ],
+  "Schlachthausgasse": [
+   514,
+   642
+  ],
+  "Stadionbrücke": [
+   856,
+   1067
+  ],
+  "Barthgasse": [
+   423,
+   529
+  ],
+  "Hermine-Jursa-Gasse": [
+   636,
+   782
+  ],
+  "Maria-Jacobi-Gasse": [
+   525,
+   656
+  ],
+  "Neu Marx": [
+   475,
+   594
+  ],
+  "St. Marx": [
+   403,
+   514
+  ],
+  "Wildgansplatz": [
+   699,
+   894
+  ],
+  "Klimschgasse": [
+   708,
+   885
+  ],
+  "Wällischgasse": [
+   586,
+   733
+  ],
+  "Erdberg": [
+   912,
+   1126
+  ],
+  "Eslarngasse": [
+   884,
+   1105
+  ],
+  "Grasbergergasse": [
+   628,
+   780
+  ],
+  "Oberzellergasse": [
+   799,
+   998
+  ],
+  "Hofmannsthalgasse": [
+   770,
+   958
+  ],
+  "Kardinal-Nagl-Platz": [
+   799,
+   998
+  ],
+  "St. Marx S/Leberstr.": [
+   513,
+   655
+  ],
+  "Lechnerstraße": [
+   762,
+   953
+  ],
+  "Litfaßstraße": [
+   785,
+   982
+  ],
+  "Ludwig-Koeßler-Platz": [
+   640,
+   800
+  ]
+ },
+ "48.23660,16.31604": {
+  "Peter-Jordan-Straße": [
+   844,
+   1056
+  ],
+  "Pötzleinsdorf": [
+   737,
+   928
+  ],
+  "Scheibenbergstraße": [
+   298,
+   372
+  ],
+  "Schöberweg": [
+   993,
+   1241
+  ],
+  "Twarochgasse": [
+   921,
+   1152
+  ],
+  "Türkenschanzplatz": [
+   796,
+   995
+  ],
+  "Alsegger Straße": [
+   862,
+   1078
+  ],
+  "Erndtgasse": [
+   573,
+   716
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   857,
+   1071
+  ],
+  "Gersthofer Friedhof": [
+   735,
+   919
+  ],
+  "Glanzing": [
+   850,
+   1062
+  ],
+  "Eckpergasse": [
+   443,
+   554
+  ],
+  "Gersthof, Herbeckstraße": [
+   478,
+   598
+  ],
+  "Kleingartenverein Alsrückenweg": [
+   1082,
+   1352
+  ],
+  "Krenngasse": [
+   895,
+   1119
+  ]
+ },
+ "48.23890,16.32225": {
+  "Peter-Jordan-Straße": [
+   289,
+   361
+  ],
+  "Pötzleinsdorf": [
+   822,
+   1035
+  ],
+  "Rodlergasse": [
+   913,
+   1142
+  ],
+  "Scheibenbergstraße": [
+   342,
+   428
+  ],
+  "Schöffelgasse": [
+   882,
+   1103
+  ],
+  "Türkenschanzplatz": [
+   519,
+   649
+  ],
+  "Gersthof, Wallrißstraße": [
+   851,
+   1064
+  ],
+  "Borkowskigasse": [
+   581,
+   726
+  ],
+  "Döblinger Friedhof": [
+   452,
+   565
+  ],
+  "Alsegger Straße": [
+   853,
+   1066
+  ],
+  "Erndtgasse": [
+   160,
+   200
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   290,
+   363
+  ],
+  "Glanzing": [
+   604,
+   755
+  ],
+  "Gustav-Pick-Gasse": [
+   433,
+   541
+  ],
+  "Eckpergasse": [
+   818,
+   1024
+  ],
+  "Gersthof, Herbeckstraße": [
+   764,
+   956
+  ],
+  "Hugo-Wolf-Park": [
+   722,
+   902
+  ],
+  "Kammerergasse": [
+   811,
+   1014
+  ],
+  "Kratzlgasse": [
+   603,
+   754
+  ]
+ },
+ "48.22061,16.33832": {
+  "Aumannplatz": [
+   932,
+   1166
+  ],
+  "Rosensteingasse": [
+   913,
+   1141
+  ],
+  "Yppengasse": [
+   615,
+   766
+  ],
+  "Sommarugagasse": [
+   782,
+   977
+  ],
+  "Vinzenzgasse": [
+   574,
+   718
+  ],
+  "Blumengasse": [
+   486,
+   608
+  ],
+  "Währinger Straße-Volksoper": [
+   906,
+   1133
+  ],
+  "Brünnlbadgasse": [
+   781,
+   976
+  ],
+  "Eduardgasse": [
+   240,
+   300
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   436,
+   545
+  ],
+  "Alser Straße": [
+   486,
+   607
+  ],
+  "Elterleinplatz": [
+   554,
+   692
+  ],
+  "Hernalser Gürtel": [
+   668,
+   835
+  ],
+  "Antonigasse": [
+   813,
+   1016
+  ],
+  "Kutschkergasse": [
+   817,
+   1019
+  ],
+  "Martinstraße": [
+   723,
+   904
+  ],
+  "Michelbeuern-AKH": [
+   429,
+   536
+  ],
+  "Palffygasse": [
+   317,
+   396
+  ]
+ },
+ "48.25394,16.28795": {
+  "Salmannsdorf": [
+   511,
+   638
+  ],
+  "Promenadeweg": [
+   668,
+   836
+  ],
+  "Celtesgasse": [
+   723,
+   904
+  ],
+  "Keylwerthgasse": [
+   377,
+   470
+  ]
  }
 }

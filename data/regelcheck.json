@@ -1,4 +1,58 @@
 {
  "datum": "2026-12-13",
- "ohne_haus": []
+ "ohne_haus": [
+  {
+   "id": "is-506609722448",
+   "titel": "Großzügige, lichtdurchflutete Wohnung im Herzen des Wiener Botschaftsviertels – ",
+   "adresse": "Strohgasse 14",
+   "erstmals": "2026-11-04",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1425560042",
+   "titel": "WOHNEN AM KUTSCHKERMARKT - CHARMANTE ALTBAUWOHNUNG IN BEGEHRTER WÄHRINGER TOPLAG",
+   "adresse": null,
+   "erstmals": "2026-12-14",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1831098022",
+   "titel": "WOHNEN AM KUTSCHKERMARKT - CHARMANTE ALTBAUWOHNUNG IN BEGEHRTER WÄHRINGER TOPLAG",
+   "adresse": null,
+   "erstmals": "2026-12-14",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1327978221",
+   "titel": "5-Zimmer-Wohnung. Herrliche Natur in der Umgebung. Absolute Ruhe! 19.Bezirk",
+   "adresse": null,
+   "erstmals": "2026-12-14",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-349016997380",
+   "titel": "Wiener Altbaucharme trifft moderne Wohnqualität – 80 m² in ruhiger Währinger Hof",
+   "adresse": "Dempschergasse 7",
+   "erstmals": "2026-12-14",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }
