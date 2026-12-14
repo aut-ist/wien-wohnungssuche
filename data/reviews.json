@@ -22653,7 +22653,8 @@
    "baujahr": "1958",
    "zustand": "gepflegt; Parkett/Designerfliesen, keine Sanierungsangabe"
   },
-  "datum": "2026-11-17"
+  "datum": "2026-12-14",
+  "gleich_wie": "wh-1122033581"
  },
  "wh-1122033581": {
   "lage": {
@@ -22664,11 +22665,13 @@
    "begruendung": "Privatverkäufer nennt auf ImmoScout24 die Adresse 'Strohgasse 14, 1030 Wien' (https://www.immobilienscout24.at/expose/6ae9c8bc16441879f269b39a; Etage 1, Baujahr 1958). willhaben wh-1122033581 (gleicher Text, gleicher Preis, privat) nennt nur 'Strohgasse'. Gegenproben: Text 'Wohnhaus aus dem Baujahr 1958 mit Lift', 'Stahlbetonkonstruktion' und Nord-Süd-Ausrichtung passen zu Strohgasse 14 (Straßentrakt nach 1945 laut Stadt Wien, Thurner-Exposé für eine andere Wohnung im Haus nennt 1961; Strohgasse verläuft Ost-West, also Fenster Straße/Hof = Nord/Süd); 'Unteres Belvedere ca. 5 Gehminuten', 'Univ"
   },
   "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 86,
    "stockwerk": "1. Stock (Lift)",
    "baujahr": "1958",
    "zustand": "gepflegt; Parkett/Designerfliesen, keine Sanierungsangabe"
   },
-  "datum": "2026-11-17",
+  "datum": "2026-12-14",
   "heizung": {
    "ergebnis": "gas",
    "begruendung": "ImmoScout24-Inserat derselben Wohnung (Strohgasse 14): \"Etagenheizung, Gas\"; Gastherme im Bad auf den Fotos (willhaben nennt nur \"Zentralheizung\")"
@@ -38121,5 +38124,83 @@
  "wh-988164057": {
   "gleich_wie": "is-071323430235",
   "datum": "2026-12-13"
+ },
+ "wh-1425560042": {
+  "lage": {
+   "adresse": "Schulgasse 31",
+   "lat": 48.224939,
+   "lon": 16.343117,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Haus 1904 mit Lift am Kutschkermarkt (Really verkauft dort auch Rohdachboden und 5 vermietete Tops, gleicher Energieausweis); Dachfotos: gegenüber 'KATHARINA-HOF' (Schulgasse 34), dahinter Turm St. Gertrud, Richtung SSO das AKH -> Südseite Schulgasse knapp westlich vom Markt; Schulgasse 33 möglich"
+  },
+  "eckdaten": {
+   "zimmer": 5,
+   "flaeche": 94.65
+  },
+  "datum": "2026-12-14"
+ },
+ "is-737567063408": {
+  "lage": {
+   "adresse": "Schulgasse 31",
+   "lat": 48.224939,
+   "lon": 16.343117,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-1425560042"
+  },
+  "eckdaten": {
+   "zimmer": 5,
+   "flaeche": 94.65
+  },
+  "datum": "2026-12-14"
+ },
+ "wh-1831098022": {
+  "lage": {
+   "adresse": "Schulgasse 31",
+   "lat": 48.224939,
+   "lon": 16.343117,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Top 21 laut Grundriss; Haus 1904 mit Lift am Kutschkermarkt, HWB 143,44/fGEE 2,67 wie Really-Rohdachboden und Wohnungspaket; Dachfotos: gegenüber 'KATHARINA-HOF' (Schulgasse 34) -> Südseite Schulgasse; Schulgasse 33 möglich"
+  },
+  "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 75.23
+  },
+  "datum": "2026-12-14",
+  "gleich_wie": "wh-1700301413"
+ },
+ "is-291390768648": {
+  "lage": {
+   "adresse": "Schulgasse 31",
+   "lat": 48.224939,
+   "lon": 16.343117,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-1831098022"
+  },
+  "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 75.23
+  },
+  "datum": "2026-12-14",
+  "gleich_wie": "wh-1700301413"
+ },
+ "wh-1327978221": {
+  "lage": {
+   "adresse": "Keylwerthgasse 5A",
+   "lat": 48.25172,
+   "lon": 16.287858,
+   "sicherheit": "ungefaehr",
+   "begruendung": "willhaben/Makler-Exposé nur Punkt mit 506 m Radius (Neustift am Walde/Salmannsdorf), Bus 35A, Hanglage mit Waldblick; nächster mehrgeschoßiger Nachkriegsbau im Kreis; alle Häuser im Kreis 26-34 min zum Gürtel"
+  },
+  "datum": "2026-12-14"
+ },
+ "is-310028100112": {
+  "lage": {
+   "adresse": "Keylwerthgasse 5A",
+   "lat": 48.25172,
+   "lon": 16.287858,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-1327978221"
+  },
+  "datum": "2026-12-14"
  }
 }

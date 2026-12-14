@@ -10118,5 +10118,41 @@
   "titel": "WIENER ALTBAULIEBE IM 2 LIFTSTOCK - ZWISCHEN AUGARTEN & PRATER",
   "ergebnis": "ungefaehr: Springergasse (ImmoScout24-Text: \"Die Wohnung befindet sich in der Springergasse\"), Haus Springergasse 11 geschätzt (Gründerzeit, 5 Geschoße); Nummer nicht belegt. Ganze Gasse im Volkertviertel, außerhalb der Zone -> raus. Abfotografierter Plan im Inserat (87,05 m², Kabinett 13,40, Zimmer 24,81/27,20, Küche 10,92) ohne Adresse.",
   "datum": "2026-12-13"
+ },
+ "wh-1425560042": {
+  "ids": [
+   "wh-1425560042",
+   "is-737567063408"
+  ],
+  "titel": "WOHNEN AM KUTSCHKERMARKT (HP, 94,65 m²)",
+  "ergebnis": "ungefaehr: Schulgasse 31 (Schulgasse 33 möglich). Makler reAlly (really.at/immobilie/17288425) nennt keine Adresse; Schwesterinserate desselben Hauses (gleicher Makler, HWB 143,44/fGEE 2,67, Baujahr 1904, Lift): Rohdachboden wh-1662843735/is-529122193377 und Wohnungspaket is-411524595075 (Top 7/20/28/29/32 unbefristet vermietet). Dachfotos des Rohdachbodens: gegenüber Fassadenschrift 'KATHARINA-HOF' (Schulgasse 34, Katharinenhof), dahinter Turm St. Gertrud, Kahlenberg links, AKH/Votivkirche Richtung SSO -> Südseite Schulgasse westlich der Kutschkergasse; Schulgasse 29 ist Nachkriegsbau, 25/27 nur 12 m hoch. Grundriss: Hochparterre-Plan ohne Adresse. Kein Street-View-Beleg (data.wien.gv.at GEBAEUDEINFOOGD ab ca. 05:10 UTC 403).",
+  "datum": "2026-12-14"
+ },
+ "wh-1831098022": {
+  "ids": [
+   "wh-1831098022",
+   "is-291390768648"
+  ],
+  "titel": "WOHNEN AM KUTSCHKERMARKT (2. Stock, Top 21, 75,23 m²)",
+  "ergebnis": "ungefaehr: Schulgasse 31, gleiches Haus wie wh-1425560042 (HWB 143,44/fGEE 2,67 wie Rohdachboden). Top 21 laut Grundriss. Neuauflage von wh-1700301413 (gleicher Titel/Text/m², damals 449.000 €, am 2026-10-28 in den Papierkorb) -> gleich_wie gesetzt.",
+  "datum": "2026-12-14"
+ },
+ "wh-1327978221": {
+  "ids": [
+   "wh-1327978221",
+   "is-310028100112"
+  ],
+  "titel": "5-Zimmer-Wohnung. Herrliche Natur ... 19.Bezirk",
+  "ergebnis": "ungefaehr: Keylwerthgasse 5A. Makler immo-company.at/objektdetail/17489790 und Exposé-PDF nennen keine Adresse, nur Punkt 48.2525/16.2887 mit 506 m Radius (Neustift am Walde/Salmannsdorf), Bus 35A, Waldblick; keine Schwesterinserate, keine Grundrisse (nur 5 Fotos). Nächstes mehrgeschoßiges Nachkriegshaus im Kreis gewählt; alle Häuser im Kreis 26-34 min zum Gürtel -> raus.",
+  "datum": "2026-12-14"
+ },
+ "is-349016997380": {
+  "ids": [
+   "is-349016997380",
+   "wh-2020640070"
+  ],
+  "titel": "Wiener Altbaucharme ... 80 m² in ruhiger Währinger Hoflage",
+  "ergebnis": "genau: Dempschergasse 7 (ImmoScout24-Adressfeld; Grundriss-Schriftfeld 'Dempschergasse 7 • 1180 Wien • 80 m²'), EG, Innenhoflage.",
+  "datum": "2026-12-14"
  }
 }
