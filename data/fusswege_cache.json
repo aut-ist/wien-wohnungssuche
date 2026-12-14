@@ -52344,5 +52344,79 @@
    377,
    470
   ]
+ },
+ "48.22494,16.34312": {
+  "Aumannplatz": [
+   576,
+   718
+  ],
+  "Sommarugagasse": [
+   840,
+   1047
+  ],
+  "Spitalgasse": [
+   673,
+   841
+  ],
+  "Sternwartestraße": [
+   753,
+   937
+  ],
+  "Vinzenzgasse": [
+   660,
+   823
+  ],
+  "Weitlofgasse": [
+   730,
+   908
+  ],
+  "Währinger Park": [
+   833,
+   1037
+  ],
+  "Währinger Straße-Volksoper": [
+   397,
+   496
+  ],
+  "Marsanogasse": [
+   1002,
+   1247
+  ],
+  "Eduardgasse": [
+   409,
+   509
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   485,
+   604
+  ],
+  "Anastasius-Grün-Gasse": [
+   828,
+   1030
+  ],
+  "Alser Straße": [
+   790,
+   987
+  ],
+  "Alserbachstraße": [
+   810,
+   1012
+  ],
+  "Gymnasiumstraße": [
+   541,
+   671
+  ],
+  "Kutschkergasse": [
+   193,
+   241
+  ],
+  "Martinstraße": [
+   231,
+   287
+  ],
+  "Michelbeuern-AKH": [
+   358,
+   447
+  ]
  }
 }

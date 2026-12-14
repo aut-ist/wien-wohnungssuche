@@ -307,5 +307,29 @@
   "heizung": "unklar (weekend.at: Gas und Luftwärmepumpe genannt)",
   "format": "keine",
   "notiz": "2026-12-07 gefunden: Neubau, 2-4 Zimmer, 46-112 m², 7 Etagen, ab 688.000 € (2 Zi 46 m²), 3 Zi 112 m² mit Terrasse 1.880.000 € (leadersnet.at); Vermarktung IMMOcontract, keine Einheitenliste, nicht auf den Portalen gefunden"
+ },
+ {
+  "name": "THE FUSION",
+  "bautraeger": null,
+  "vermarkter": "WINEGG Makler GmbH, J&P Immobilien",
+  "plz": 1040,
+  "adresse": "Kettenbrückengasse 22",
+  "url_projekt": "https://www.winegg.at/de/wohnprojekte/the-fusion-1040-wien-kettenbrueckengasse/",
+  "url_einheiten": "https://www.winegg.at/de/wohnprojekte/the-fusion-1040-wien-kettenbrueckengasse/",
+  "format": "tabelle-seitenweise",
+  "fertigstellung": "bezugsfertig",
+  "notiz": "2026-12-14: Einheitentabelle (Stg/Top, Etage, Status) blättert per JavaScript in 4 Seiten, Seite 1 ganz verkauft; 'python -m wohnungen.bautraeger tabelle' findet 0 freie Einheiten. HWB 17,18 / fGEE 0,69. Preislisten Eigennutzer/Anleger als Download."
+ },
+ {
+  "name": "Villa Anastasius",
+  "bautraeger": null,
+  "vermarkter": "Piment Immobilien & Investment GmbH, Wohn3 Team GmbH",
+  "plz": 1180,
+  "adresse": "Anastasius-Grün-Gasse 32",
+  "url_projekt": "https://www.weekend.at/de/projekt/villa-anastasius-wohnen-im-cottage-viertel/OBGC20261112164340802bde5aa1937",
+  "url_einheiten": null,
+  "format": "keine",
+  "fertigstellung": null,
+  "notiz": "2026-12-14: 10 Eigentumswohnungen 40-160 m² (Villa revitalisiert + Zubau + DG), Tiefgarage; keine eigene Projektseite mit Einheitenliste gefunden, nur Portal-/weekend.at-Inserate (Top 09: 159,7 m², 4 Zi, 2.145.000 €)."
  }
 ]
