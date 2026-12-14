@@ -1,15 +1,4 @@
 {
  "datum": "2026-12-14",
- "ohne_haus": [
-  {
-   "id": "wh-2138277590",
-   "titel": "PROVISIONSFREI - MODERNISIERTER 4 ZIMMER-ALTBAU NAHE U3",
-   "adresse": null,
-   "erstmals": "2026-12-11",
-   "probleme": [
-    "keine Hausnummer"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }

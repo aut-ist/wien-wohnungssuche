@@ -37526,15 +37526,21 @@
  },
  "wh-2138277590": {
   "lage": {
-   "sicherheit": "unklar",
-   "begruendung": "Kontrolle 2026-12-14: der Kartenpunkt der ICONIA-Seite (48.197997/16.395757) ist derselbe absichtlich versetzte Portalpunkt (willhaben Radius 263 m), also kein Beleg für Landstraßer Hauptstraße 107; Text nennt nur 'U3 Kardinal-Nagl-Platz, Galleria, Landstraßer Hauptstraße, Rochusmarkt', Region-Feld 'Apostelgasse'; Gründerzeithaus, 2003 generalsaniert, Lift im Hoftrakt, mind. 35 Tops (Schwesterwohnungen Top 12, Top 35). Rund ein Drittel des Umkreises liegt außerhalb der Zone Landstraße -> Lage offen"
+   "adresse": "Apostelgasse 25-27",
+   "lat": 48.197892,
+   "lon": 16.396789,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Haus nicht belegt: Makler-/Portalpunkt 48.197998/16.395758 ist absichtlich bis 263 m versetzt. Region-Feld nennt 'Apostelgasse'; Text: Gründerzeithaus, 2003 generalsaniert, Lift im Hoftrakt, mind. 35 Tops (Schwestern Top 12, Top 35). Apostelgasse 25-27 ist das größte Gründerzeithaus mit Hoftrakt im Kreis (77 m vom Punkt); möglich auch Apostelgasse 29-31, Landstraßer Hauptstraße 99-101, Messenhausergasse 13 (alle in der Zone)"
   },
   "datum": "2026-12-14"
  },
  "is-689996173159": {
   "lage": {
-   "sicherheit": "unklar",
-   "begruendung": "wie wh-2138277590: Maklerpunkt = versetzter Portalpunkt, Haus nicht belegt"
+   "adresse": "Apostelgasse 25-27",
+   "lat": 48.197892,
+   "lon": 16.396789,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-2138277590"
   },
   "datum": "2026-12-14"
  },
@@ -38205,6 +38211,18 @@
    "lon": 16.287858,
    "sicherheit": "ungefaehr",
    "begruendung": "wie wh-1327978221"
+  },
+  "datum": "2026-12-14"
+ },
+ "is-349016997380": {
+  "eckdaten": {
+   "stockwerk": "EG (Innenhoflage)"
+  },
+  "datum": "2026-12-14"
+ },
+ "wh-2020640070": {
+  "eckdaten": {
+   "stockwerk": "EG (Innenhoflage)"
   },
   "datum": "2026-12-14"
  }

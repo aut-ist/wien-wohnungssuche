@@ -52418,5 +52418,111 @@
    358,
    447
   ]
+ },
+ "48.19789,16.39679": {
+  "Rasumofskygasse": [
+   828,
+   1035
+  ],
+  "Rabengasse": [
+   308,
+   384
+  ],
+  "Löwengasse": [
+   848,
+   1060
+  ],
+  "Rennweg": [
+   770,
+   963
+  ],
+  "Barichgasse": [
+   248,
+   310
+  ],
+  "Rochusgasse": [
+   533,
+   667
+  ],
+  "Viehmarktgasse": [
+   733,
+   917
+  ],
+  "Baumgasse": [
+   737,
+   921
+  ],
+  "Schlachthausgasse": [
+   872,
+   1089
+  ],
+  "Sechskrügelgasse": [
+   907,
+   1134
+  ],
+  "Hintzerstraße": [
+   465,
+   581
+  ],
+  "Ziehrerplatz": [
+   519,
+   650
+  ],
+  "Klimschgasse": [
+   534,
+   665
+  ],
+  "Hainburger Straße": [
+   99,
+   124
+  ],
+  "Wällischgasse": [
+   845,
+   1057
+  ],
+  "Eslarngasse": [
+   140,
+   175
+  ],
+  "Klinik Landstraße": [
+   430,
+   537
+  ],
+  "Friedensgasse": [
+   782,
+   977
+  ],
+  "Geusaugasse": [
+   701,
+   877
+  ],
+  "Oberzellergasse": [
+   647,
+   803
+  ],
+  "Kardinal-Nagl-Platz": [
+   336,
+   420
+  ],
+  "Kleistgasse": [
+   597,
+   746
+  ],
+  "Apostelgasse": [
+   263,
+   329
+  ],
+  "Lechnerstraße": [
+   665,
+   830
+  ],
+  "Lukschgasse": [
+   941,
+   1176
+  ],
+  "Ungargasse/Neulinggasse": [
+   746,
+   933
+  ]
  }
 }
