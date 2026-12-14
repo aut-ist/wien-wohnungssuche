@@ -1,1 +1,1559 @@
-[]
+[
+ {
+  "id": "wh-2138277590",
+  "ids": [
+   "wh-2138277590",
+   "is-689996173159"
+  ],
+  "titel": "PROVISIONSFREI - MODERNISIERTER 4 ZIMMER-ALTBAU NAHE U3",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/provisionsfrei-modernisierter-4-zimmer-altbau-nahe-u3-2138277590/",
+   "https://www.immobilienscout24.at/expose/6b1a897295bf7d169b4cc7c9"
+  ],
+  "anbieter": "ICONIA GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 3. Bezirk bekannt",
+  "punkt": [
+   48.195072,
+   16.395758
+  ],
+  "versatz_m": 263,
+  "portalpunkt": [
+   48.197998,
+   16.395758
+  ],
+  "preis": 465000.0,
+  "flaeche": 76.89,
+  "zimmer": 4,
+  "stockwerk": "1",
+  "energie": {
+   "hwb": null,
+   "hwb_class": null,
+   "fgee": null,
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/wh-2138277590/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-11",
+  "portaladresse_pruefen": false,
+  "frueher": "unklar: Haus nicht belegt (Kontrolle 2026-12-14). Früher 'ungefaehr: Landstraßer Hauptstraße 107' nur aus dem Kartenpunkt der ICONIA-Seite, der aber derselbe versetzte Portalpunkt ist (willhaben Radius 263 m). Geprüft: Schwesterinserate ICONIA 17481795 (Top 12, 47,49 m²) und 17484138 (Top 35, 41,2 m²) – gleicher Text, Gründerzeithaus 2003 saniert, Lift im Hoftrakt, keine Adresse; Grundrisse (Top 4) ohne Schriftfeld; 34 Fotos ohne Fassade; Websuche (weekend.at nur dieselben Texte). Kandidaten im Kreis mit Hoftrakt und >=35 Tops: Apostelgasse 25-27 (passt zu Region-Feld 'Apostelgasse', 77 m), Apostelgasse 29-31, Landstraßer Hauptstraße 99-101, Messenhausergasse 13. Nächster Versuch: Energieausweis/Exposé bei ICONIA anfragen-frei Links, Street View Hoftrakt-Lift, web.archive.org alter Inserate.",
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 107",
+    "m": 10,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197985,
+    "lon": 16.395893
+   },
+   {
+    "adresse": "Messenhausergasse 13",
+    "m": 26,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198011,
+    "lon": 16.395409
+   },
+   {
+    "adresse": "Messenhausergasse 11",
+    "m": 27,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198215,
+    "lon": 16.395596
+   },
+   {
+    "adresse": "Messenhausergasse 14",
+    "m": 46,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198278,
+    "lon": 16.395299
+   },
+   {
+    "adresse": "Messenhausergasse 9",
+    "m": 47,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19842,
+    "lon": 16.395779
+   },
+   {
+    "adresse": "Apostelgasse 28",
+    "m": 54,
+    "bezirk": 3,
+    "lat": 48.198056,
+    "lon": 16.39648
+   },
+   {
+    "adresse": "Apostelgasse 30",
+    "m": 55,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197828,
+    "lon": 16.396454
+   },
+   {
+    "adresse": "Messenhausergasse 12",
+    "m": 56,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198462,
+    "lon": 16.395455
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 109",
+    "m": 59,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197474,
+    "lon": 16.395629
+   },
+   {
+    "adresse": "Apostelgasse 26-28",
+    "m": 65,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198217,
+    "lon": 16.396569
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 110",
+    "m": 68,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Bodensee",
+    "lat": 48.197623,
+    "lon": 16.395034
+   },
+   {
+    "adresse": "Apostelgasse 26",
+    "m": 68,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198175,
+    "lon": 16.396634
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 97",
+    "m": 72,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.198514,
+    "lon": 16.395178
+   },
+   {
+    "adresse": "Messenhausergasse 10",
+    "m": 72,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198641,
+    "lon": 16.395612
+   },
+   {
+    "adresse": "Messenhausergasse 7",
+    "m": 75,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198656,
+    "lon": 16.395984
+   },
+   {
+    "adresse": "Apostelgasse 25-27",
+    "m": 77,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197892,
+    "lon": 16.396789
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 112",
+    "m": 77,
+    "bezirk": 3,
+    "bauzeit": 1810,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Kometstern",
+    "lat": 48.197427,
+    "lon": 16.395183
+   },
+   {
+    "adresse": "Apostelgasse 33",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197577,
+    "lon": 16.396601
+   },
+   {
+    "adresse": "Apostelgasse 29-31",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197605,
+    "lon": 16.396631
+   },
+   {
+    "adresse": "Apostelgasse 24",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198338,
+    "lon": 16.39667
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 106",
+    "m": 82,
+    "bezirk": 3,
+    "bauzeit": 1822,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum grünen Kopf",
+    "lat": 48.198104,
+    "lon": 16.39467
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 99-101",
+    "m": 82,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198539,
+    "lon": 16.395009
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 111",
+    "m": 83,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197251,
+    "lon": 16.395769
+   },
+   {
+    "adresse": "Barichgasse 2",
+    "m": 83,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197794,
+    "lon": 16.394675
+   },
+   {
+    "adresse": "Apostelgasse 32-34",
+    "m": 84,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zu den drei roten Herzen",
+    "lat": 48.197298,
+    "lon": 16.396178
+   },
+   {
+    "adresse": "Apostelgasse 35",
+    "m": 88,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197398,
+    "lon": 16.396536
+   },
+   {
+    "adresse": "Apostelgasse 22",
+    "m": 88,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198591,
+    "lon": 16.396541
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 114",
+    "m": 91,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum schwarzen Kopf",
+    "lat": 48.197227,
+    "lon": 16.395335
+   },
+   {
+    "adresse": "Apostelgasse 23",
+    "m": 91,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198221,
+    "lon": 16.396932
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 104",
+    "m": 92,
+    "bezirk": 3,
+    "bauzeit": 1909,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Richter Gustav Adolf",
+    "lat": 48.198276,
+    "lon": 16.394594
+   },
+   {
+    "adresse": "Messenhausergasse 8",
+    "m": 95,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198848,
+    "lon": 16.395801
+   },
+   {
+    "adresse": "Messenhausergasse 5",
+    "m": 98,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198842,
+    "lon": 16.396148
+   },
+   {
+    "adresse": "Apostelgasse 37",
+    "m": 99,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Weißen Lamm",
+    "lat": 48.197236,
+    "lon": 16.396438
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 102",
+    "m": 101,
+    "bezirk": 3,
+    "bauzeit": 1906,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Richter Gustav Adolf",
+    "lat": 48.198376,
+    "lon": 16.394528
+   },
+   {
+    "adresse": "Apostelgasse 19-21",
+    "m": 105,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198326,
+    "lon": 16.397082
+   },
+   {
+    "adresse": "Barichgasse 3",
+    "m": 105,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19755,
+    "lon": 16.394519
+   },
+   {
+    "adresse": "Apostelgasse 20",
+    "m": 110,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198689,
+    "lon": 16.39682
+   },
+   {
+    "adresse": "Apostelgasse 36",
+    "m": 111,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Wohn- und Geschäftshaus",
+    "lat": 48.197019,
+    "lon": 16.39603
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 116",
+    "m": 111,
+    "bezirk": 3,
+    "bauzeit": 1857,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197018,
+    "lon": 16.395496
+   },
+   {
+    "adresse": "Barichgasse 4",
+    "m": 111,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19771,
+    "lon": 16.394328
+   },
+   {
+    "adresse": "Messenhausergasse 3",
+    "m": 117,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198993,
+    "lon": 16.396283
+   },
+   {
+    "adresse": "Messenhausergasse 6",
+    "m": 118,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199051,
+    "lon": 16.395981
+   },
+   {
+    "adresse": "Apostelgasse 39",
+    "m": 119,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197,
+    "lon": 16.396328
+   },
+   {
+    "adresse": "Apostelgasse 17",
+    "m": 119,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198594,
+    "lon": 16.397094
+   },
+   {
+    "adresse": "Apostelgasse 18",
+    "m": 120,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Städtischesbad.",
+    "lat": 48.198901,
+    "lon": 16.396635
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 100",
+    "m": 123,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19861,
+    "lon": 16.394375
+   },
+   {
+    "adresse": "Barichgasse 6",
+    "m": 133,
+    "bezirk": 3,
+    "bauzeit": 1884,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197644,
+    "lon": 16.394052
+   },
+   {
+    "adresse": "Apostelgasse 15",
+    "m": 133,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198746,
+    "lon": 16.397158
+   },
+   {
+    "adresse": "Barichgasse 5",
+    "m": 136,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197449,
+    "lon": 16.394126
+   },
+   {
+    "adresse": "Barmherzigengasse 3",
+    "m": 137,
+    "bezirk": 3,
+    "bauzeit": 1910,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197913,
+    "lon": 16.393912
+   },
+   {
+    "adresse": "Juchgasse 4",
+    "m": 139,
+    "bezirk": 3,
+    "bauzeit": "1884-1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19683,
+    "lon": 16.395103
+   },
+   {
+    "adresse": "Messenhausergasse 4",
+    "m": 140,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19923,
+    "lon": 16.396141
+   },
+   {
+    "adresse": "Baumgasse 1",
+    "m": 145,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196744,
+    "lon": 16.396298
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 118",
+    "m": 146,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.196686,
+    "lon": 16.395671
+   },
+   {
+    "adresse": "Barichgasse 6A",
+    "m": 146,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197604,
+    "lon": 16.393882
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 98",
+    "m": 147,
+    "bezirk": 3,
+    "bauzeit": "1860-1883",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198833,
+    "lon": 16.394228
+   },
+   {
+    "adresse": "Apostelgasse 13",
+    "m": 148,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198904,
+    "lon": 16.397225
+   },
+   {
+    "adresse": "Juchgasse 6",
+    "m": 148,
+    "bezirk": 3,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196814,
+    "lon": 16.394843
+   },
+   {
+    "adresse": "Barmherzigengasse 1",
+    "m": 152,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19807,
+    "lon": 16.393707
+   },
+   {
+    "adresse": "Barichgasse 5A",
+    "m": 153,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197396,
+    "lon": 16.39391
+   },
+   {
+    "adresse": "Juchgasse 8",
+    "m": 156,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Köhl jun. Josef",
+    "lat": 48.196802,
+    "lon": 16.394652
+   },
+   {
+    "adresse": "Hainburger Straße 44",
+    "m": 160,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198833,
+    "lon": 16.397507
+   },
+   {
+    "adresse": "Hainburger Straße 40",
+    "m": 161,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.199284,
+    "lon": 16.396762
+   },
+   {
+    "adresse": "Messenhausergasse 2",
+    "m": 162,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19941,
+    "lon": 16.396302
+   },
+   {
+    "adresse": "Barmherzigengasse 9",
+    "m": 163,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197157,
+    "lon": 16.393965
+   },
+   {
+    "adresse": "Baumgasse 3",
+    "m": 163,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196619,
+    "lon": 16.396497
+   },
+   {
+    "adresse": "Hainburger Straße 46",
+    "m": 165,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198723,
+    "lon": 16.397691
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 120",
+    "m": 167,
+    "bezirk": 3,
+    "bauzeit": 1834,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Flucht nach Ägypten. Peter und Paul.",
+    "lat": 48.196501,
+    "lon": 16.395757
+   },
+   {
+    "adresse": "Juchgasse 3",
+    "m": 168,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196504,
+    "lon": 16.395452
+   },
+   {
+    "adresse": "Keinergasse 20",
+    "m": 168,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19687,
+    "lon": 16.397272
+   },
+   {
+    "adresse": "Juchgasse 10",
+    "m": 168,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196787,
+    "lon": 16.394415
+   },
+   {
+    "adresse": "Barmherzigengasse 11",
+    "m": 170,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19698,
+    "lon": 16.394042
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 95",
+    "m": 171,
+    "bezirk": 3,
+    "bauzeit": 1887,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ludwig Richter",
+    "lat": 48.199277,
+    "lon": 16.394477
+   },
+   {
+    "adresse": "Hainburger Straße 48",
+    "m": 172,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198605,
+    "lon": 16.397886
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 96",
+    "m": 173,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199039,
+    "lon": 16.394025
+   },
+   {
+    "adresse": "Juchgasse 5",
+    "m": 173,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum grünen Lamm",
+    "lat": 48.196488,
+    "lon": 16.395228
+   },
+   {
+    "adresse": "Keinergasse 18",
+    "m": 175,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197023,
+    "lon": 16.397608
+   },
+   {
+    "adresse": "Baumgasse 5-7",
+    "m": 177,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196521,
+    "lon": 16.396656
+   },
+   {
+    "adresse": "Barmherzigengasse 4",
+    "m": 179,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19781,
+    "lon": 16.393369
+   },
+   {
+    "adresse": "Barmherzigengasse 8",
+    "m": 180,
+    "bezirk": 3,
+    "bauzeit": "1741-1780",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "name": "ehem. Rekonvaleszentenhaus der Barmherzigen Brüder",
+    "lat": 48.197249,
+    "lon": 16.393607
+   },
+   {
+    "adresse": "Juchgasse 7",
+    "m": 180,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur Maria Taferl",
+    "lat": 48.196459,
+    "lon": 16.394997
+   },
+   {
+    "adresse": "Juchgasse 12",
+    "m": 180,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196772,
+    "lon": 16.394183
+   },
+   {
+    "adresse": "Hainburger Straße 50",
+    "m": 181,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198492,
+    "lon": 16.398076
+   },
+   {
+    "adresse": "Barmherzigengasse 10",
+    "m": 184,
+    "bezirk": 3,
+    "bauzeit": 1885,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197094,
+    "lon": 16.393677
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 117",
+    "m": 186,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196369,
+    "lon": 16.396316
+   },
+   {
+    "adresse": "Barichgasse 8",
+    "m": 186,
+    "bezirk": 3,
+    "bauzeit": 1884,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197483,
+    "lon": 16.393378
+   },
+   {
+    "adresse": "Juchgasse 9",
+    "m": 187,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum roten Herz",
+    "lat": 48.196443,
+    "lon": 16.394798
+   },
+   {
+    "adresse": "Hainburger Straße 33",
+    "m": 187,
+    "bezirk": 3,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 6,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.198948,
+    "lon": 16.397842
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 93",
+    "m": 188,
+    "bezirk": 3,
+    "bauzeit": 1868,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "ehem. Körcher'sches Stiftungshaus",
+    "lat": 48.199377,
+    "lon": 16.394292
+   },
+   {
+    "adresse": "Barmherzigengasse 12",
+    "m": 190,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196939,
+    "lon": 16.393745
+   },
+   {
+    "adresse": "Hainburger Straße 52",
+    "m": 192,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198368,
+    "lon": 16.39828
+   },
+   {
+    "adresse": "Dannebergplatz 7",
+    "m": 193,
+    "bezirk": 3,
+    "bauzeit": 1908,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Berger Georg",
+    "lat": 48.19801,
+    "lon": 16.393151
+   },
+   {
+    "adresse": "Juchgasse 11",
+    "m": 193,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196429,
+    "lon": 16.394657
+   },
+   {
+    "adresse": "Hainburger Straße 36",
+    "m": 193,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199724,
+    "lon": 16.396031
+   },
+   {
+    "adresse": "Baumgasse 9-11",
+    "m": 195,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196404,
+    "lon": 16.396833
+   },
+   {
+    "adresse": "Keinergasse 14",
+    "m": 198,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197285,
+    "lon": 16.398206
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 91",
+    "m": 198,
+    "bezirk": 3,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199453,
+    "lon": 16.39423
+   },
+   {
+    "adresse": "Keinergasse 16",
+    "m": 199,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197103,
+    "lon": 16.398083
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 119",
+    "m": 200,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196247,
+    "lon": 16.396389
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 92-94",
+    "m": 200,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199267,
+    "lon": 16.393855
+   },
+   {
+    "adresse": "Keinergasse 12",
+    "m": 200,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197426,
+    "lon": 16.398307
+   },
+   {
+    "adresse": "Eslarngasse 2",
+    "m": 201,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196191,
+    "lon": 16.39572
+   },
+   {
+    "adresse": "Hainburger Straße 54",
+    "m": 201,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198272,
+    "lon": 16.398442
+   },
+   {
+    "adresse": "Juchgasse 13-15",
+    "m": 204,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196409,
+    "lon": 16.394392
+   },
+   {
+    "adresse": "Baumgasse 13",
+    "m": 205,
+    "bezirk": 3,
+    "lat": 48.196375,
+    "lon": 16.397064
+   },
+   {
+    "adresse": "Keinergasse 10",
+    "m": 205,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197645,
+    "lon": 16.398465
+   },
+   {
+    "adresse": "Barichgasse 9",
+    "m": 206,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197231,
+    "lon": 16.393227
+   },
+   {
+    "adresse": "Barichgasse 10",
+    "m": 207,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197418,
+    "lon": 16.393113
+   },
+   {
+    "adresse": "Juchgasse 14",
+    "m": 208,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196749,
+    "lon": 16.393672
+   },
+   {
+    "adresse": "Hainburger Straße 35",
+    "m": 210,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198581,
+    "lon": 16.398456
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 121",
+    "m": 212,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196146,
+    "lon": 16.396448
+   },
+   {
+    "adresse": "Keinergasse 8",
+    "m": 213,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197863,
+    "lon": 16.398623
+   },
+   {
+    "adresse": "Wassergasse 33",
+    "m": 214,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199646,
+    "lon": 16.394274
+   },
+   {
+    "adresse": "Hainburger Straße 56",
+    "m": 214,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198153,
+    "lon": 16.398637
+   },
+   {
+    "adresse": "Barmherzigengasse 16",
+    "m": 217,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196467,
+    "lon": 16.393958
+   },
+   {
+    "adresse": "Dannebergplatz 8",
+    "m": 217,
+    "bezirk": 3,
+    "bauzeit": 1908,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Berger Georg",
+    "lat": 48.197942,
+    "lon": 16.392829
+   },
+   {
+    "adresse": "Hainburger Straße 37",
+    "m": 219,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198489,
+    "lon": 16.398611
+   },
+   {
+    "adresse": "Hainburger Straße 34",
+    "m": 220,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199969,
+    "lon": 16.395625
+   },
+   {
+    "adresse": "Keinergasse 19",
+    "m": 221,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.197222,
+    "lon": 16.398498
+   },
+   {
+    "adresse": "Keinergasse 21",
+    "m": 221,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197069,
+    "lon": 16.398388
+   },
+   {
+    "adresse": "Keinergasse 17",
+    "m": 222,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197358,
+    "lon": 16.398596
+   },
+   {
+    "adresse": "Baumgasse 15",
+    "m": 222,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196235,
+    "lon": 16.397152
+   },
+   {
+    "adresse": "Barichgasse 11",
+    "m": 223,
+    "bezirk": 3,
+    "bauzeit": 1881,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197181,
+    "lon": 16.393017
+   },
+   {
+    "adresse": "Barichgasse 12",
+    "m": 224,
+    "bezirk": 3,
+    "bauzeit": 1884,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197366,
+    "lon": 16.392894
+   },
+   {
+    "adresse": "Apostelgasse 2-14",
+    "m": 224,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199782,
+    "lon": 16.397145
+   },
+   {
+    "adresse": "Juchgasse 16",
+    "m": 224,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19674,
+    "lon": 16.393408
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 123",
+    "m": 225,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Wohn- und Geschäftshaus",
+    "lat": 48.19604,
+    "lon": 16.396511
+   },
+   {
+    "adresse": "Keinergasse 15",
+    "m": 226,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197527,
+    "lon": 16.398717
+   },
+   {
+    "adresse": "Keinergasse 23",
+    "m": 226,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19691,
+    "lon": 16.398326
+   },
+   {
+    "adresse": "Eslarngasse 4",
+    "m": 227,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.195968,
+    "lon": 16.395439
+   },
+   {
+    "adresse": "Boerhaavegasse 3",
+    "m": 227,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197607,
+    "lon": 16.39276
+   },
+   {
+    "adresse": "Wassergasse 31",
+    "m": 227,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Gustav Matthies",
+    "lat": 48.199839,
+    "lon": 16.394458
+   },
+   {
+    "adresse": "Eslarngasse 1",
+    "m": 229,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.195938,
+    "lon": 16.395797
+   },
+   {
+    "adresse": "Keinergasse 13",
+    "m": 230,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197655,
+    "lon": 16.398809
+   },
+   {
+    "adresse": "Arenbergpark F",
+    "m": 230,
+    "bezirk": 3,
+    "bauzeit": 1942,
+    "nutzung": "Sonstige",
+    "name": "Gefechtsturm",
+    "lat": 48.198658,
+    "lon": 16.392827
+   },
+   {
+    "adresse": "Baumgasse 10",
+    "m": 231,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196081,
+    "lon": 16.396951
+   },
+   {
+    "adresse": "Juchgasse 19",
+    "m": 231,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196542,
+    "lon": 16.393537
+   },
+   {
+    "adresse": "Baumgasse 17-19",
+    "m": 231,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196181,
+    "lon": 16.397272
+   },
+   {
+    "adresse": "Apostelgasse 7",
+    "m": 234,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.199723,
+    "lon": 16.397562
+   },
+   {
+    "adresse": "Barmherzigengasse 18",
+    "m": 234,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19622,
+    "lon": 16.394066
+   },
+   {
+    "adresse": "Keinergasse 25",
+    "m": 235,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196733,
+    "lon": 16.398285
+   },
+   {
+    "adresse": "Barmherzigengasse 17",
+    "m": 236,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196031,
+    "lon": 16.394586
+   },
+   {
+    "adresse": "Keinergasse 11",
+    "m": 236,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19782,
+    "lon": 16.398928
+   },
+   {
+    "adresse": "Hainburger Straße 32",
+    "m": 237,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200111,
+    "lon": 16.395391
+   },
+   {
+    "adresse": "Keinergasse 22",
+    "m": 238,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196418,
+    "lon": 16.397909
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 125",
+    "m": 239,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.195926,
+    "lon": 16.396578
+   },
+   {
+    "adresse": "Barichgasse 14",
+    "m": 239,
+    "bezirk": 3,
+    "bauzeit": 1884,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197319,
+    "lon": 16.3927
+   },
+   {
+    "adresse": "Hainburger Straße 29",
+    "m": 239,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200115,
+    "lon": 16.396304
+   },
+   {
+    "adresse": "Eslarngasse 6",
+    "m": 239,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19587,
+    "lon": 16.395317
+   },
+   {
+    "adresse": "Barichgasse 13",
+    "m": 239,
+    "bezirk": 3,
+    "bauzeit": 1878,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197131,
+    "lon": 16.392813
+   }
+  ],
+  "kandidaten_radius_m": 263
+ }
+]

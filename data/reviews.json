@@ -22649,9 +22649,11 @@
    "begruendung": "Privatverkäufer nennt auf ImmoScout24 die Adresse 'Strohgasse 14, 1030 Wien' (https://www.immobilienscout24.at/expose/6ae9c8bc16441879f269b39a; Etage 1, Baujahr 1958). willhaben wh-1122033581 (gleicher Text, gleicher Preis, privat) nennt nur 'Strohgasse'. Gegenproben: Text 'Wohnhaus aus dem Baujahr 1958 mit Lift', 'Stahlbetonkonstruktion' und Nord-Süd-Ausrichtung passen zu Strohgasse 14 (Straßentrakt nach 1945 laut Stadt Wien, Thurner-Exposé für eine andere Wohnung im Haus nennt 1961; Strohgasse verläuft Ost-West, also Fenster Straße/Hof = Nord/Süd); 'Unteres Belvedere ca. 5 Gehminuten', 'Univ"
   },
   "eckdaten": {
+   "zimmer": 2,
+   "flaeche": 86,
+   "vorrang": true,
    "stockwerk": "1. Stock (Lift)",
-   "baujahr": "1958",
-   "zustand": "gepflegt; Parkett/Designerfliesen, keine Sanierungsangabe"
+   "baujahr": "1958"
   },
   "datum": "2026-12-14",
   "gleich_wie": "wh-1122033581"
@@ -22665,8 +22667,9 @@
    "begruendung": "Privatverkäufer nennt auf ImmoScout24 die Adresse 'Strohgasse 14, 1030 Wien' (https://www.immobilienscout24.at/expose/6ae9c8bc16441879f269b39a; Etage 1, Baujahr 1958). willhaben wh-1122033581 (gleicher Text, gleicher Preis, privat) nennt nur 'Strohgasse'. Gegenproben: Text 'Wohnhaus aus dem Baujahr 1958 mit Lift', 'Stahlbetonkonstruktion' und Nord-Süd-Ausrichtung passen zu Strohgasse 14 (Straßentrakt nach 1945 laut Stadt Wien, Thurner-Exposé für eine andere Wohnung im Haus nennt 1961; Strohgasse verläuft Ost-West, also Fenster Straße/Hof = Nord/Süd); 'Unteres Belvedere ca. 5 Gehminuten', 'Univ"
   },
   "eckdaten": {
-   "zimmer": 3,
+   "zimmer": 2,
    "flaeche": 86,
+   "vorrang": true,
    "stockwerk": "1. Stock (Lift)",
    "baujahr": "1958",
    "zustand": "gepflegt; Parkett/Designerfliesen, keine Sanierungsangabe"
@@ -37523,23 +37526,17 @@
  },
  "wh-2138277590": {
   "lage": {
-   "adresse": "Landstraßer Hauptstraße 107",
-   "lat": 48.197658,
-   "lon": 16.395494,
-   "sicherheit": "ungefaehr",
-   "begruendung": "ICONIA-eigene Objektseite (iconia.immo-export.at/objekt/17421107, ebenso die Schwesterobjekte 17481795/17484138 im selben Haus) setzt den Kartenpunkt auf 48.197997/16.395757 im Hof zwischen Landstraßer Hauptstraße 107 und Messenhausergasse 11/13 (eingetragen: LH 107, Koordinaten im Hausumriss; Gründerzeit, 5 Geschoße, passt zu \"4. Stock, Lift im Hoftrakt\" der Schwesterwohnung). Region-Feld nennt Apostelgasse (Apostelgasse 26-28 65 m entfernt). Punkt der Maklerseite, keine Hausnummer im Text."
+   "sicherheit": "unklar",
+   "begruendung": "Kontrolle 2026-12-14: der Kartenpunkt der ICONIA-Seite (48.197997/16.395757) ist derselbe absichtlich versetzte Portalpunkt (willhaben Radius 263 m), also kein Beleg für Landstraßer Hauptstraße 107; Text nennt nur 'U3 Kardinal-Nagl-Platz, Galleria, Landstraßer Hauptstraße, Rochusmarkt', Region-Feld 'Apostelgasse'; Gründerzeithaus, 2003 generalsaniert, Lift im Hoftrakt, mind. 35 Tops (Schwesterwohnungen Top 12, Top 35). Rund ein Drittel des Umkreises liegt außerhalb der Zone Landstraße -> Lage offen"
   },
-  "datum": "2026-12-13"
+  "datum": "2026-12-14"
  },
  "is-689996173159": {
   "lage": {
-   "adresse": "Landstraßer Hauptstraße 107",
-   "lat": 48.197658,
-   "lon": 16.395494,
-   "sicherheit": "ungefaehr",
-   "begruendung": "gleiche Wohnung wie wh-2138277590 (ICONIA), siehe dort"
+   "sicherheit": "unklar",
+   "begruendung": "wie wh-2138277590: Maklerpunkt = versetzter Portalpunkt, Haus nicht belegt"
   },
-  "datum": "2026-12-13"
+  "datum": "2026-12-14"
  },
  "wh-1678091806": {
   "lage": {
@@ -38137,7 +38134,11 @@
    "zimmer": 5,
    "flaeche": 94.65
   },
-  "datum": "2026-12-14"
+  "datum": "2026-12-14",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Laut Plan zusammengelegt aus Top 12 (67,33 m²) und ehem. Hausbesorgerwohnung Top 11 (27,90 m²): Bestandsfreiheit und Bewilligung der Zusammenlegung erfragen; Plan nennt in Kabinetten Spannteppich, in der Küche PVC"
+  }
  },
  "is-737567063408": {
   "lage": {
@@ -38151,7 +38152,11 @@
    "zimmer": 5,
    "flaeche": 94.65
   },
-  "datum": "2026-12-14"
+  "datum": "2026-12-14",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Laut Plan zusammengelegt aus Top 12 (67,33 m²) und ehem. Hausbesorgerwohnung Top 11 (27,90 m²): Bestandsfreiheit und Bewilligung der Zusammenlegung erfragen; Plan nennt in Kabinetten Spannteppich, in der Küche PVC"
+  }
  },
  "wh-1831098022": {
   "lage": {
