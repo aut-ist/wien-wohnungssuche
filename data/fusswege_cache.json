@@ -53218,5 +53218,91 @@
    858,
    1058
   ]
+ },
+ "48.21713,16.34421": {
+  "Yppengasse": [
+   620,
+   776
+  ],
+  "Skodagasse": [
+   406,
+   507
+  ],
+  "Spitalgasse": [
+   805,
+   1006
+  ],
+  "Blindengasse": [
+   674,
+   844
+  ],
+  "Währinger Straße-Volksoper": [
+   904,
+   1130
+  ],
+  "Lederergasse": [
+   882,
+   1102
+  ],
+  "Brunnenmarkt": [
+   898,
+   1123
+  ],
+  "Brünnlbadgasse": [
+   214,
+   267
+  ],
+  "Albertgasse": [
+   610,
+   763
+  ],
+  "Eduardgasse": [
+   770,
+   960
+  ],
+  "Alser Straße": [
+   144,
+   181
+  ],
+  "Elterleinplatz": [
+   705,
+   881
+  ],
+  "Florianigasse": [
+   488,
+   609
+  ],
+  "Hernalser Gürtel": [
+   290,
+   362
+  ],
+  "Josefstädter Straße": [
+   643,
+   804
+  ],
+  "Landesgerichtsstraße": [
+   821,
+   1026
+  ],
+  "Lange Gasse": [
+   562,
+   702
+  ],
+  "Laudongasse": [
+   594,
+   743
+  ],
+  "Lazarettgasse": [
+   520,
+   649
+  ],
+  "Michelbeuern-AKH": [
+   474,
+   588
+  ],
+  "Palffygasse": [
+   468,
+   586
+  ]
  }
 }
