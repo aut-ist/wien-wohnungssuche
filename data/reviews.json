@@ -38407,5 +38407,55 @@
    "begruendung": "gleiche Wohnung wie wh-1571601279; wahrscheinlich Antonigasse 85 (Ecke Lacknergasse), Alternative Nr. 77"
   },
   "datum": "2026-12-15"
+ },
+ "is-073880846913": {
+  "lage": {
+   "adresse": "Meiereistraße 14",
+   "lat": 48.209887,
+   "lon": 16.419551,
+   "sicherheit": "genau",
+   "begruendung": "Projekt \"Grünblick im Viertel Zwei\" (Value One): Projektseite value-one.com nennt Meiereistraße 14 mit Rooftop-Pool, Concierge, Fitness, Sauna, fertig 2025; dieselbe Wohnung (80,75 m², 799.300 €, 4. OG, Balkon 19,72 m² SW) inseriert Value One selbst (is-441616227585, ds-13463980)"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-830594451": {
+  "lage": {
+   "adresse": "Meiereistraße 14",
+   "lat": 48.209887,
+   "lon": 16.419551,
+   "sicherheit": "genau",
+   "begruendung": "wie is-073880846913: Grünblick im Viertel Zwei, Meiereistraße 14 (value-one.com)"
+  },
+  "datum": "2026-12-15"
+ },
+ "ds-15137245": {
+  "lage": {
+   "adresse": "Meiereistraße 14",
+   "lat": 48.209887,
+   "lon": 16.419551,
+   "sicherheit": "genau",
+   "begruendung": "wie is-073880846913: Grünblick im Viertel Zwei, Meiereistraße 14 (value-one.com)"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-1946360174": {
+  "lage": {
+   "adresse": "Meiereistraße 14",
+   "lat": 48.209887,
+   "lon": 16.419551,
+   "sicherheit": "genau",
+   "begruendung": "IMMOcontract, gleiche Wohnung wie is-073880846913 (799.300 €, 81 m²): Grünblick im Viertel Zwei, Meiereistraße 14"
+  },
+  "datum": "2026-12-15"
+ },
+ "is-180853239364": {
+  "lage": {
+   "adresse": "Engerthstraße 141",
+   "lat": 48.231686,
+   "lon": 16.395,
+   "sicherheit": "ungefaehr",
+   "begruendung": "ImmoScout-Text: \"Die Wohnung befindet sich in der Engerthstraße\", Altbau 4. Etage; erstes Foto zeigt Gründerzeit-Eckhaus mit Dachgauben neben modernem Bau mit Glasbalkonen, passt im Orthofoto zu Engerthstraße 141 (Ecke Holubstraße). Alternative Engerthstraße 151"
+  },
+  "datum": "2026-12-15"
  }
 }
