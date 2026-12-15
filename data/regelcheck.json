@@ -1,4 +1,110 @@
 {
- "datum": "2026-12-14",
- "ohne_haus": []
+ "datum": "2026-12-15",
+ "ohne_haus": [
+  {
+   "id": "is-073880846913",
+   "titel": "PROVISIONSFREI: Mitten im Grünen Prater: Hochhaus-Luxus mit Rooftop Pool, Concie",
+   "adresse": "Grüner Prater",
+   "erstmals": "2026-10-25",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-108392207818",
+   "titel": "TOP LAGE im 2. BEZIRK!!",
+   "adresse": "Floßgasse",
+   "erstmals": "2026-10-25",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-889547417 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1187948217",
+   "titel": "Zimmermannplatz 6 | Generalsanierte 4-Altbauwohnung mit 10 m² Innenhofbalkon und",
+   "adresse": "Zimmermannplatz 6",
+   "erstmals": "2026-11-27",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-937057087",
+   "titel": "Im Grünen zuhause: 87 m² in Gersthof",
+   "adresse": null,
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1544602135",
+   "titel": "!! 1020 Wien / U1-Nestroyplatz - Zirkusgasse !! Wunderschöne 3,5-Zimmer-Altbauwo",
+   "adresse": null,
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1324314683",
+   "titel": "LAGE, LAGE, LAGE: Helle 3-4 Zimmer-Wohnung mit großzügigem Grundriss",
+   "adresse": null,
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "keine Hausnummer"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1571601279",
+   "titel": "PREIS-HIGHLIGHT! DIE PERFEKTE 3-ZIMMER-WOHLFÜHL-WOHNUNG AN DER GRENZE ZUM 18. BE",
+   "adresse": null,
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-180853239364",
+   "titel": "Charmante 3-Zimmer-Altbauwohnung in zentraler Lage des 2. Wiener Gemeindebezirks",
+   "adresse": null,
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1242154595",
+   "titel": "VILLAGE IM DRITTEN | BAUFELD 14B | UNIKAT FÜR FREIGEISTER | ANLEGER",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-959374213",
+   "titel": "VILLAGE IM DRITTEN | BAUFELD 14B | 4-ZIMMER WOHNUNG MIT 3 FREIFLÄCHEN",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-12-15",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }

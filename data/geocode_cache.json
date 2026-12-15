@@ -3348,5 +3348,20 @@
   48.226053,
   16.283133
  ],
- "wiedner hauptstraße, margaretengürtel, matzleinsdorfer platz, 1050 wien": null
+ "wiedner hauptstraße, margaretengürtel, matzleinsdorfer platz, 1050 wien": null,
+ "grüner prater, 1020 wien": null,
+ "marxergasse, 1030 wien": [
+  48.208261,
+  16.384089
+ ],
+ "sofiensäle, 1030 wien": [
+  48.206893,
+  16.391066
+ ],
+ "rubenspark, 1040 wien": null,
+ "siebenbrunnengasse 44/2.19, 1050 wien": null,
+ "gumpendorfer straße, 1060 wien": [
+  48.19094,
+  16.337537
+ ]
 }

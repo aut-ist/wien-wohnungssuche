@@ -52524,5 +52524,699 @@
    746,
    933
   ]
+ },
+ "48.24950,16.30968": {
+  "Neustift, Agnesgasse": [
+   120,
+   150
+  ],
+  "Pötzleinsdorfer Friedhof": [
+   674,
+   842
+  ],
+  "Sievering": [
+   788,
+   986
+  ],
+  "Strehlgasse": [
+   398,
+   498
+  ],
+  "Ährengrubenweg": [
+   478,
+   597
+  ],
+  "Fröschelgasse": [
+   1103,
+   1379
+  ],
+  "Kammerergasse": [
+   676,
+   845
+  ],
+  "Khevenhüllerstraße": [
+   864,
+   1081
+  ],
+  "Kleingartenverein Hackenberg": [
+   250,
+   313
+  ],
+  "Neustift am Walde": [
+   512,
+   640
+  ],
+  "Neustifter Friedhof 1.Tor": [
+   779,
+   974
+  ],
+  "Neustifter Friedhof 2.Tor": [
+   934,
+   1168
+  ],
+  "Neustifter Friedhof 3.Tor": [
+   1137,
+   1421
+  ]
+ },
+ "48.20940,16.41666": {
+  "Trabrennstraße": [
+   588,
+   735
+  ],
+  "Südportalstraße": [
+   845,
+   1055
+  ],
+  "Stadionbad": [
+   536,
+   670
+  ],
+  "Ernst-Happel-Stadion": [
+   230,
+   288
+  ],
+  "Krieau": [
+   715,
+   893
+  ],
+  "Stadion": [
+   305,
+   382
+  ],
+  "Marathonweg": [
+   785,
+   981
+  ],
+  "Dr.-Natterer-Gasse": [
+   435,
+   544
+  ],
+  "Prater, Hauptallee": [
+   988,
+   1228
+  ],
+  "Pensionistenwohnhaus Prater": [
+   560,
+   700
+  ],
+  "Donaumarina, Chrastekgasse": [
+   900,
+   1124
+  ],
+  "Sturgasse": [
+   862,
+   1077
+  ]
+ },
+ "48.22540,16.34132": {
+  "Aumannplatz": [
+   458,
+   573
+  ],
+  "Sommarugagasse": [
+   721,
+   902
+  ],
+  "Sternwartestraße": [
+   858,
+   1069
+  ],
+  "Vinzenzgasse": [
+   542,
+   678
+  ],
+  "Weinhauser Gasse": [
+   854,
+   1067
+  ],
+  "Weitlofgasse": [
+   835,
+   1040
+  ],
+  "Blumengasse": [
+   850,
+   1062
+  ],
+  "Währinger Park": [
+   785,
+   974
+  ],
+  "Währinger Straße-Volksoper": [
+   586,
+   733
+  ],
+  "Eduardgasse": [
+   356,
+   445
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   367,
+   458
+  ],
+  "Anastasius-Grün-Gasse": [
+   933,
+   1162
+  ],
+  "Gymnasiumstraße": [
+   646,
+   803
+  ],
+  "Antonigasse": [
+   894,
+   1117
+  ],
+  "Kutschkergasse": [
+   289,
+   362
+  ],
+  "Martinstraße": [
+   202,
+   253
+  ],
+  "Michelbeuern-AKH": [
+   486,
+   606
+  ]
+ },
+ "48.23819,16.27918": {
+  "Neuwaldegger Straße": [
+   468,
+   765
+  ],
+  "Geroldgasse": [
+   156,
+   375
+  ],
+  "Artariastraße": [
+   589,
+   752
+  ],
+  "Mitterberg": [
+   704,
+   1176
+  ],
+  "Marswiese": [
+   378,
+   489
+  ]
+ },
+ "48.22633,16.33788": {
+  "Aumannplatz": [
+   274,
+   343
+  ],
+  "Sommarugagasse": [
+   485,
+   607
+  ],
+  "Vinzenzgasse": [
+   306,
+   383
+  ],
+  "Weinhauser Gasse": [
+   601,
+   751
+  ],
+  "Weitlofgasse": [
+   1005,
+   1257
+  ],
+  "Blumengasse": [
+   643,
+   803
+  ],
+  "Währinger Straße-Volksoper": [
+   821,
+   1026
+  ],
+  "Simonygasse": [
+   753,
+   941
+  ],
+  "Eduardgasse": [
+   459,
+   574
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   253,
+   317
+  ],
+  "Cottagegasse": [
+   867,
+   1084
+  ],
+  "Czartoryskigasse": [
+   818,
+   1020
+  ],
+  "Gersthof": [
+   687,
+   858
+  ],
+  "Gregor-Mendel-Straße": [
+   817,
+   1021
+  ],
+  "Gymnasiumstraße": [
+   786,
+   982
+  ],
+  "Antonigasse": [
+   658,
+   822
+  ],
+  "Kutschkergasse": [
+   503,
+   629
+  ],
+  "Martinstraße": [
+   354,
+   442
+  ],
+  "Michelbeuern-AKH": [
+   715,
+   894
+  ]
+ },
+ "48.21382,16.38177": {
+  "Praterstern": [
+   744,
+   930
+  ],
+  "Nestroyplatz U/Praterstr.": [
+   407,
+   509
+  ],
+  "Radetzkyplatz": [
+   681,
+   852
+  ],
+  "Riemergasse": [
+   776,
+   971
+  ],
+  "Rotenturmstraße": [
+   664,
+   830
+  ],
+  "Rudolfsplatz": [
+   885,
+   1106
+  ],
+  "Rueppgasse": [
+   755,
+   944
+  ],
+  "Salzgries": [
+   732,
+   916
+  ],
+  "Salztorbrücke": [
+   656,
+   820
+  ],
+  "Schottenring": [
+   1065,
+   1331
+  ],
+  "Schwedenplatz": [
+   400,
+   539
+  ],
+  "Stephansplatz": [
+   815,
+   1019
+  ],
+  "Tandelmarktgasse": [
+   629,
+   786
+  ],
+  "Malzgasse": [
+   950,
+   1181
+  ],
+  "Johannes-von-Gott-Platz": [
+   258,
+   322
+  ],
+  "Kleine Stadtgutgasse": [
+   774,
+   966
+  ],
+  "Taborstraße": [
+   625,
+   779
+  ],
+  "Hollandstraße": [
+   556,
+   695
+  ],
+  "Stubenbastei": [
+   808,
+   1007
+  ],
+  "Concordiaplatz": [
+   881,
+   1102
+  ],
+  "Stubentor": [
+   784,
+   977
+  ],
+  "Stubentor U": [
+   676,
+   842
+  ],
+  "Franzensbrücke": [
+   653,
+   817
+  ],
+  "Glockengasse": [
+   487,
+   609
+  ],
+  "Gredlerstraße": [
+   277,
+   346
+  ],
+  "Heinestraße": [
+   884,
+   1103
+  ],
+  "Hintere Zollamtsstraße": [
+   517,
+   644
+  ],
+  "Hoher Markt": [
+   809,
+   1011
+  ],
+  "Julius-Raab-Platz": [
+   299,
+   371
+  ],
+  "Karmeliterplatz": [
+   366,
+   457
+  ],
+  "Mitte-Landstraße": [
+   783,
+   976
+  ],
+  "Leopoldsgasse": [
+   918,
+   1147
+  ],
+  "Marienbrücke": [
+   358,
+   448
+  ],
+  "Marxergasse": [
+   823,
+   1026
+  ],
+  "Nestroyplatz": [
+   197,
+   247
+  ]
+ },
+ "48.19223,16.34829": {
+  "Pilgramgasse": [
+   489,
+   610
+  ],
+  "Bacherplatz": [
+   773,
+   966
+  ],
+  "Reinprechtsdorfer Brücke": [
+   369,
+   462
+  ],
+  "Reinprechtsdorfer Straße/Arbeitergasse": [
+   602,
+   752
+  ],
+  "Sonnenuhrgasse": [
+   306,
+   383
+  ],
+  "Stollgasse": [
+   803,
+   1004
+  ],
+  "Bezirksamt Margareten": [
+   610,
+   763
+  ],
+  "Westbahnhof": [
+   811,
+   1014
+  ],
+  "Ziegelofengasse": [
+   929,
+   1161
+  ],
+  "Zieglergasse": [
+   597,
+   746
+  ],
+  "Westbahnhof/Gerstnerstraße": [
+   855,
+   1069
+  ],
+  "Kurt-Pint-Platz": [
+   77,
+   96
+  ],
+  "Gfrornergasse": [
+   471,
+   588
+  ],
+  "Einsiedlerplatz": [
+   707,
+   884
+  ],
+  "Esterházygasse": [
+   295,
+   369
+  ],
+  "Gaudenzdorfer Gürtel": [
+   671,
+   839
+  ],
+  "Am Hundsturm": [
+   402,
+   502
+  ],
+  "Gumpendorfer Straße": [
+   740,
+   926
+  ],
+  "Hirschengasse": [
+   95,
+   119
+  ],
+  "Neubaugasse": [
+   634,
+   793
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   642,
+   803
+  ],
+  "Haus des Meeres": [
+   562,
+   702
+  ],
+  "Kettenbrückengasse": [
+   1039,
+   1300
+  ],
+  "Kohlgasse": [
+   508,
+   634
+  ],
+  "Arbeitergasse/Gürtel": [
+   858,
+   1073
+  ],
+  "Margaretengürtel": [
+   575,
+   718
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   678,
+   846
+  ],
+  "Margaretenplatz": [
+   796,
+   994
+  ],
+  "Mariahilfer Gürtel": [
+   787,
+   984
+  ],
+  "Mauthausgasse": [
+   531,
+   664
+  ]
+ },
+ "48.22890,16.32799": {
+  "Aumannplatz": [
+   651,
+   814
+  ],
+  "Richthausenstraße": [
+   678,
+   871
+  ],
+  "Schöffelgasse": [
+   384,
+   480
+  ],
+  "Sommarugagasse": [
+   435,
+   541
+  ],
+  "Türkenschanzplatz": [
+   594,
+   743
+  ],
+  "Vinzenzgasse": [
+   621,
+   774
+  ],
+  "Gersthof, Wallrißstraße": [
+   384,
+   480
+  ],
+  "Weinhauser Gasse": [
+   394,
+   493
+  ],
+  "Blumengasse": [
+   904,
+   1127
+  ],
+  "Simonygasse": [
+   236,
+   292
+  ],
+  "Hernalser Friedhof": [
+   880,
+   1106
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   822,
+   1026
+  ],
+  "Lazargasse": [
+   316,
+   411
+  ],
+  "Czartoryskigasse": [
+   161,
+   196
+  ],
+  "Alsegger Straße": [
+   435,
+   544
+  ],
+  "Gersthof": [
+   171,
+   214
+  ],
+  "Gersthofer Friedhof": [
+   735,
+   919
+  ],
+  "Gersthof, Herbeckstraße": [
+   823,
+   1029
+  ],
+  "Krenngasse": [
+   545,
+   682
+  ],
+  "Antonigasse": [
+   419,
+   521
+  ],
+  "Alsegger Straße/Czartoryskigasse": [
+   304,
+   380
+  ]
+ },
+ "48.23109,16.39267": {
+  "Pensionsversicherungsanstalt": [
+   437,
+   546
+  ],
+  "Rebhanngasse": [
+   445,
+   544
+  ],
+  "Traisengasse": [
+   723,
+   910
+  ],
+  "Walcherstraße": [
+   774,
+   964
+  ],
+  "Allerheiligenplatz": [
+   928,
+   1140
+  ],
+  "Leopold-Moses-Gasse": [
+   869,
+   1071
+  ],
+  "Krakauer Straße": [
+   667,
+   819
+  ],
+  "Bruno-Marek-Allee": [
+   308,
+   385
+  ],
+  "Haussteinstraße": [
+   434,
+   542
+  ],
+  "Therese-Ammon-Park": [
+   293,
+   366
+  ],
+  "Brigittenauer Brücke": [
+   629,
+   782
+  ],
+  "Am Tabor": [
+   912,
+   1121
+  ],
+  "Holubstraße": [
+   159,
+   199
+  ],
+  "Innstraße": [
+   530,
+   663
+  ],
+  "Jakov-Lind-Straße": [
+   812,
+   1000
+  ],
+  "Lorenz-Böhler-Unfallkrankenhaus": [
+   914,
+   1150
+  ],
+  "Nordbahnstraße": [
+   858,
+   1058
+  ]
  }
 }
