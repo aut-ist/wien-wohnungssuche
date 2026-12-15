@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1527" height="1756" viewBox="0 0 1527 1756" font-family="Helvetica, Arial, sans-serif">
+<rect width="1527" height="1756" fill="#ffffff"/>
+<polygon points="117.5,859.5 545.5,859.5 545.5,1394.5 117.5,1394.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="117.5,859.5 545.5,859.5 545.5,1394.5 117.5,1394.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="560.5,859.5 968.5,859.5 968.5,1394.5 560.5,1394.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="560.5,859.5 968.5,859.5 968.5,1394.5 560.5,1394.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="975.5,859.5 1402.5,859.5 1402.5,1394.5 975.5,1394.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="975.5,859.5 1402.5,859.5 1402.5,1394.5 975.5,1394.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="582.5,348.5 779.5,348.5 779.5,847.5 582.5,847.5" fill="#f3e2c3" stroke="none"/>
+<polygon points="582.5,348.5 779.5,348.5 779.5,847.5 582.5,847.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="789.5,348.5 946.5,348.5 946.5,591.5 1064.5,591.5 1064.5,847.5 789.5,847.5" fill="#efefec" stroke="none"/>
+<polygon points="789.5,348.5 946.5,348.5 946.5,591.5 1064.5,591.5 1064.5,847.5 789.5,847.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="1069.5,591.5 1409.5,591.5 1409.5,847.5 1069.5,847.5" fill="#f4e9d6" stroke="none"/>
+<polygon points="1069.5,591.5 1409.5,591.5 1409.5,847.5 1069.5,847.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="951.5,501.5 1064.5,501.5 1064.5,586.5 951.5,586.5" fill="#dcecf3" stroke="none"/>
+<polygon points="951.5,501.5 1064.5,501.5 1064.5,586.5 951.5,586.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<polygon points="951.5,185.5 1101.5,185.5 1101.5,494.5 951.5,494.5" fill="#dcecf3" stroke="none"/>
+<polygon points="951.5,185.5 1101.5,185.5 1101.5,494.5 951.5,494.5" fill="none" stroke="#2f2f2f" stroke-width="14.0" stroke-linejoin="miter"/>
+<line x1="207.5" y1="1394.5" x2="377.5" y2="1394.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="207.5" y1="1394.5" x2="377.5" y2="1394.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="677.5" y1="1394.5" x2="847.5" y2="1394.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="677.5" y1="1394.5" x2="847.5" y2="1394.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="1047.5" y1="1394.5" x2="1177.5" y2="1394.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="1047.5" y1="1394.5" x2="1177.5" y2="1394.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="1217.5" y1="1394.5" x2="1337.5" y2="1394.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="1217.5" y1="1394.5" x2="1337.5" y2="1394.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="1177.5" y1="591.5" x2="1307.5" y2="591.5" stroke="#ffffff" stroke-width="12.0"/>
+<line x1="1177.5" y1="591.5" x2="1307.5" y2="591.5" stroke="#6fa7cf" stroke-width="4"/>
+<line x1="789.5" y1="859.5" x2="867.5" y2="859.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="789.5" y1="859.5" x2="789.5" y2="937.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 789.5 937.5 A 78.0 78.0 0 0 0 867.5 859.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="1069.5" y1="859.5" x2="1147.5" y2="859.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="779.5" y1="649.5" x2="779.5" y2="729.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="1064.5" y1="669.5" x2="1064.5" y2="749.5" stroke="#ffffff" stroke-width="16.0"/>
+<line x1="1064.5" y1="669.5" x2="984.5" y2="669.5" stroke="#2f2f2f" stroke-width="3"/>
+<path d="M 984.5 669.5 A 80.0 80.0 0 0 0 1064.5 749.5" fill="none" stroke="#9a9a9a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="331.5" y="1121.0" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Zimmer 3</text>
+<text x="331.5" y="1165.0" font-size="32.8" fill="#555" text-anchor="middle">22,95 m²</text>
+<text x="764.5" y="1121.0" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Zimmer 2</text>
+<text x="764.5" y="1165.0" font-size="32.8" fill="#555" text-anchor="middle">21,93 m²</text>
+<text x="1189.0" y="1121.0" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Zimmer 1</text>
+<text x="1189.0" y="1165.0" font-size="32.8" fill="#555" text-anchor="middle">22,89 m²</text>
+<text x="681.0" y="592.0" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Küche</text>
+<text x="681.0" y="636.0" font-size="32.8" fill="#555" text-anchor="middle">8,79 m²</text>
+<text x="877.5" y="703.5" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Vorzimmer</text>
+<text x="877.5" y="747.5" font-size="32.8" fill="#555" text-anchor="middle">9,25 m²</text>
+<text x="1239.5" y="713.5" font-size="40.0" font-weight="700" fill="#2b2b2b" text-anchor="middle">Kabinett</text>
+<text x="1239.5" y="757.5" font-size="32.8" fill="#555" text-anchor="middle">6,66 m²</text>
+<text x="1008.0" y="539.7" font-size="28.8" font-weight="700" fill="#2b2b2b" text-anchor="middle">WC</text>
+<text x="1008.0" y="571.4" font-size="23.6" fill="#555" text-anchor="middle">1,02 m²</text>
+<text x="1026.5" y="335.7" font-size="28.8" font-weight="700" fill="#2b2b2b" text-anchor="middle">Bad</text>
+<text x="1026.5" y="367.4" font-size="23.6" fill="#555" text-anchor="middle">4,64 m²</text>
+<text x="763.5" y="136.8" font-size="38.0" font-weight="700" fill="#5b6b82" letter-spacing="1" text-anchor="middle">▲ Lichthof</text>
+<text x="117.5" y="1532.0" font-size="46.0" font-weight="700" fill="#2b2b2b">Grundriss Top 7</text>
+<text x="117.5" y="1586.0" font-size="36.0" fill="#444">Wohnfläche ca. 98,00 m²</text>
+<text x="117.5" y="1636.0" font-size="28.0" fill="#888">Nach dem abfotografierten Einreichplan neu gezeichnet; Bad im Original nur angeschnitten. Naturmaße nehmen.</text>
+<rect x="117.5" y="1668.0" width="100.0" height="10" fill="#2f2f2f"/><rect x="217.5" y="1668.0" width="100.0" height="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/><text x="117.5" y="1712.0" font-size="26.0" fill="#666">0</text><text x="317.5" y="1712.0" font-size="26.0" fill="#666" text-anchor="end">2 m</text>
+</svg>

@@ -8477,7 +8477,8 @@
    "sicherheit": "ungefaehr",
    "begruendung": "Inserat nennt Floßgasse (willhaben ADDRESS_1), Grundriss Top 6, 2. Stock, 76,39 m² ohne Adresse; Hausnummer nicht gefunden. Gleiches Haus wie wh-2051727274 (Floßgasse, Bj. 1958/63, HWB 109,5, gleicher Grundriss mit 23,4-m²-Zimmer und 10,5-m²-Zimmer, gleiche Vertragserrichterin Serek). Punkt = Mitte Floßgasse (Nominatim)"
   },
-  "datum": "2026-10-28"
+  "datum": "2026-12-15",
+  "gleich_wie": "wh-889547417"
  },
  "fm-5764379": {
   "lage": {
@@ -38225,5 +38226,186 @@
    "stockwerk": "EG (Innenhoflage)"
   },
   "datum": "2026-12-14"
+ },
+ "wh-1242154595": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.18817,
+   "lon": 16.396272,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Top Nr. 27, Hilde-Güden-Promenade 9, Bauteil 02, OG4, 1030 Wien\" (Baufeld 14B, Village im Dritten, St. Marx)"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Neubau Baufeld 14B, Fertigstellung \"2. Quartal 2027\" (weekend.at), Einzug \"Frühling 2027\" (Gleichenfeier, leadersnet.at)"
+  },
+  "gleich_wie": "fm-5801572",
+  "preis": {
+   "eigennutzer": 730000,
+   "begruendung": "Inserat: Anlegerpreis 657.000 \"zzgl. 20 % USt\"; dieselbe Einheit (Top 27, 86,60 m², OG4, 3 Zi) bietet EHL für 730.000 an (fm-5801572 \"Hilde-Güden-Promenade 9/27\")"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-959374213": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.18817,
+   "lon": 16.396272,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Top Nr. 44, Hilde-Güden-Promenade 9, Bauteil 02, OG8, 1030 Wien\" (Baufeld 14B, Village im Dritten, St. Marx)"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Neubau Baufeld 14B, Fertigstellung \"2. Quartal 2027\" (weekend.at), Einzug \"Frühling 2027\" (Gleichenfeier, leadersnet.at)"
+  },
+  "gleich_wie": "wh-2130672232",
+  "preis": {
+   "eigennutzer": 890000,
+   "begruendung": "dieselbe Einheit (101,5 m², 8. OG, 4 Zi) bei DECUS als \"EIGENNUTZER\" um 890.000 (wh-1709594456, fm-5547347); 890.000 ist also der Eigennutzerpreis, der USt-Satz im EDEX-Text ist Baustein"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-937057087": {
+  "lage": {
+   "adresse": "Wallrißstraße 58",
+   "lat": 48.233001,
+   "lon": 16.3219,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: Wallrißstraße, Turnverein Gersthof (Sportwiese Wallrißstraße 40) \"in unmittelbarer Nachbarschaft\", Blick ins Grüne, Baujahr 1960; Grundriss Top 5, 2. OG, Haus EG+3, Lageplan: schmaler Flügel nach Norden, Wohnung im Südosteck mit schräger Straßenfront = Nachkriegsbau Wallrißstraße 58 am Westrand der Turnvereinswiese (Umrisse FMZK). Nicht belegt; Alternativen 45, 59, 60"
+  },
+  "datum": "2026-12-15"
+ },
+ "is-258006403863": {
+  "lage": {
+   "adresse": "Wallrißstraße 58",
+   "lat": 48.233001,
+   "lon": 16.3219,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-937057087 (Pluskota, 87,07 m², 444.000): Wallrißstraße, Nachbar Turnverein Gersthof, Top 5, 2. OG; wahrscheinlich Nr. 58, nicht belegt"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-1187948217": {
+  "lage": {
+   "adresse": "Zimmermannplatz 6",
+   "lat": 48.217125,
+   "lon": 16.34421,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Zimmermannplatz 6, 1090 Wien, 1. Stock, Top 1ST/4-5, 115,33 m²\" (RH+ Architekten, ZIMM 6 Immobilienentwicklungs GmbH)"
+  },
+  "datum": "2026-12-15"
+ },
+ "is-748743545553": {
+  "lage": {
+   "adresse": "Zimmermannplatz 6",
+   "lat": 48.217125,
+   "lon": 16.34421,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Zimmermannplatz 6, 1090 Wien, 1. Stock, Top 1ST/4-5, 115,33 m²\" (RH+ Architekten, ZIMM 6 Immobilienentwicklungs GmbH)"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-2080370958": {
+  "lage": {
+   "adresse": "Zimmermannplatz 6",
+   "lat": 48.217125,
+   "lon": 16.34421,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Zimmermannplatz 6, 1090 Wien, 1. Stock, Top 1ST/4-5, 115,33 m²\" (RH+ Architekten, ZIMM 6 Immobilienentwicklungs GmbH)"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-1542452190": {
+  "lage": {
+   "adresse": "Zimmermannplatz 6",
+   "lat": 48.217125,
+   "lon": 16.34421,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Zimmermannplatz 6, 1090 Wien, 1. Stock, Top 1ST/4-5, 115,33 m²\" (RH+ Architekten, ZIMM 6 Immobilienentwicklungs GmbH)"
+  },
+  "datum": "2026-12-15"
+ },
+ "is-675394323578": {
+  "lage": {
+   "adresse": "Zimmermannplatz 6",
+   "lat": 48.217125,
+   "lon": 16.34421,
+   "sicherheit": "genau",
+   "begruendung": "Verkaufsplan: \"Zimmermannplatz 6, 1090 Wien, 1. Stock, Top 1ST/4-5, 115,33 m²\" (RH+ Architekten, ZIMM 6 Immobilienentwicklungs GmbH)"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-936114536": {
+  "lage": {
+   "adresse": "Staudgasse 40",
+   "lat": 48.223604,
+   "lon": 16.339971,
+   "sicherheit": "genau",
+   "begruendung": "Maison Währing, Staudgasse 40, Top 18 (2. DG): gleiche Wohnung wie Nest-Inserat wh-1439969788 und R2R wh-1723263888 (121,1 m², exakt 1.134.707 €, HWB 27,1 / fGEE 0,78, Baujahr 2023, Dachterrasse)"
+  },
+  "gleich_wie": "wh-1439969788",
+  "datum": "2026-12-15"
+ },
+ "is-820319923947": {
+  "lage": {
+   "adresse": "Staudgasse 40",
+   "lat": 48.223604,
+   "lon": 16.339971,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-936114536: Maison Währing, Staudgasse 40, Top 18 (gleich wie Nest-Inserat wh-1439969788)"
+  },
+  "gleich_wie": "wh-1439969788",
+  "datum": "2026-12-15"
+ },
+ "wh-1544602135": {
+  "lage": {
+   "adresse": "Praterstraße 35",
+   "lat": 48.215287,
+   "lon": 16.385011,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Inserat: \"im Jahr 1812 errichteten Altbauhaus\", Lage Zirkusgasse/Schrottgießergasse/Praterstraße; im Gebäuderegister hat im Umkreis nur Praterstraße 35 (Franz Reymund, 4 Geschoße) Baujahr 1812, Front nach Südost (\"drei südseitige Zimmer\"), nahe Schrottgießergasse. Kein Dokument; Alternative Zirkusgasse 1 (1781-1848). Grundriss Top 7, 98 m²"
+  },
+  "gleich_wie": "wh-1646449580",
+  "datum": "2026-12-15"
+ },
+ "wh-1324314683": {
+  "lage": {
+   "adresse": "Grabnergasse 11-13",
+   "lat": 48.19112,
+   "lon": 16.349166,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: Gumpendorf, Haus von 1971, Gumpendorfer Straße \"unmittelbar um die Ecke\", 57A Brückengasse in unmittelbarer Umgebung; Grundriss durchgehend ca. 15-16 m tief, Fenster SW und NO. Wahrscheinlichster Nachkriegsbau: Grabnergasse 11-13 (6 Geschoße, ca. 150 m von Brückengasse). Schwach belegt; Alternativen Brückengasse 6, Grabnergasse 15"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-1393658732": {
+  "lage": {
+   "adresse": "Grabnergasse 11-13",
+   "lat": 48.19112,
+   "lon": 16.349166,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-1324314683 (gleicher Titel, 555.000 €, HWB 94, gleiche Fotos); Haus wahrscheinlich Grabnergasse 11-13, nicht belegt"
+  },
+  "datum": "2026-12-15"
+ },
+ "wh-1571601279": {
+  "lage": {
+   "adresse": "Antonigasse 85",
+   "lat": 48.224913,
+   "lon": 16.332181,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: an der Grenze zum 18. (Antonigasse), PVS Sacré Coeur (Antonigasse 72) \"einige Häuser weiter stadteinwärts\", Baujahr 1963, 5. und letzter Liftstock; ungerade Seite (17.) hat dort nur zwei Nachkriegsbauten mit 5 Geschoßen: Nr. 85 (Eckhaus Lacknergasse, passt zur Eckwohnung mit Loggia, im Umkreis des versetzten Punkts) und Nr. 77 (Alternative)"
+  },
+  "datum": "2026-12-15"
+ },
+ "is-165703511789": {
+  "lage": {
+   "adresse": "Antonigasse 85",
+   "lat": 48.224913,
+   "lon": 16.332181,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-1571601279; wahrscheinlich Antonigasse 85 (Ecke Lacknergasse), Alternative Nr. 77"
+  },
+  "datum": "2026-12-15"
  }
 }
