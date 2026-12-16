@@ -886,7 +886,11 @@
    "sicherheit": "genau",
    "begruendung": "Bauträger-Seite estina.at/immobilien-projekte/krottenbachstrasse-182: Top 2.7, 1.DG, 4 Zi, 82,03 m², 810.500 (Anleger) / 899.000 (Endnutzer); Pelletanlage Stiege 1+2 wie im Inserat"
   },
-  "datum": "2026-10-26"
+  "datum": "2026-12-16",
+  "versteigerung": {
+   "ok": true,
+   "begruendung": "Fehlalarm: Treffer \"edikt\" in \"Herrn Benedikt Wawra\" (ESTINA-Kontakt); keine Versteigerung im Text"
+  }
  },
  "is-498490497227": {
   "lage": {
@@ -896,7 +900,11 @@
    "sicherheit": "genau",
    "begruendung": "Bauträger-Seite estina.at/immobilien-projekte/krottenbachstrasse-182: Top 2.7, 1.DG, 4 Zi, 82,03 m², 810.500 (Anleger) / 899.000 (Endnutzer); Pelletanlage Stiege 1+2 wie im Inserat"
   },
-  "datum": "2026-10-26"
+  "datum": "2026-12-16",
+  "versteigerung": {
+   "ok": true,
+   "begruendung": "Fehlalarm: Treffer \"edikt\" in \"Herrn Benedikt Wawra\" (ESTINA-Kontakt); keine Versteigerung im Text"
+  }
  },
  "wh-1189143375": {
   "lage": {
@@ -38685,7 +38693,11 @@
    "sicherheit": "ungefaehr",
    "begruendung": "Grundriss im Inserat: \"Top 1.5\", 95,01 m² (FindMyHome \"Erdbergstraße/5\" = Stiege 1 Top 5, keine Hausnummer). Text: 2012 fertiggestellt, \"Kombination aus historischer Substanz und Neubau\", \"Garage über die Geusaugasse\"; Fotos: Dachgeschoß mit Gauben straßenseitig, moderner Bau mit Glas-Stiegenhaus, Tiefgarage. Erdbergstraße 5-7 (nach 1945, ADRESSENOGD mit Garagen 5-7/910–912) reicht bis zur Geusaugasse (Nr. 30 dahinter); möglich bleiben Erdbergstraße 9 und das Biedermeierhaus Kundmanngasse 29 (2 Geschoße + DG) an derselben Ecke."
   },
-  "datum": "2026-12-16"
+  "datum": "2026-12-16",
+  "kosten": {
+   "betrag": 341,
+   "begruendung": "\"Betriebskosten: € 340,69 inkl. Rep-Rücklage, Garage, Lift und USt.\""
+  }
  },
  "wh-1838366105": {
   "lage": {
@@ -38754,6 +38766,20 @@
    "lon": 16.395446,
    "sicherheit": "genau",
    "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "wh-2081330210": {
+  "versteigerung": {
+   "ok": true,
+   "begruendung": "Fehlalarm: Treffer \"edikt\" in \"Herrn Benedikt Wawra\" (ESTINA-Kontakt); keine Versteigerung im Text"
+  },
+  "datum": "2026-12-16"
+ },
+ "is-122010676349": {
+  "versteigerung": {
+   "ok": true,
+   "begruendung": "Fehlalarm: Treffer \"edikt\" in \"Herrn Benedikt Wawra\" (ESTINA-Kontakt); keine Versteigerung im Text"
   },
   "datum": "2026-12-16"
  }
