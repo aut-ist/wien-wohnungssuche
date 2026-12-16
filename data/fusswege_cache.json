@@ -54454,5 +54454,99 @@
    766,
    958
   ]
+ },
+ "48.20278,16.39252": {
+  "Rasumofskygasse": [
+   342,
+   427
+  ],
+  "Radetzkyplatz": [
+   857,
+   1071
+  ],
+  "Löwengasse": [
+   418,
+   523
+  ],
+  "Barichgasse": [
+   480,
+   600
+  ],
+  "Rochusgasse": [
+   72,
+   89
+  ],
+  "Sechskrügelgasse": [
+   388,
+   485
+  ],
+  "Hintzerstraße": [
+   224,
+   280
+  ],
+  "Weyrgasse": [
+   276,
+   345
+  ],
+  "Wittelsbachstraße": [
+   515,
+   642
+  ],
+  "Ziehrerplatz": [
+   426,
+   532
+  ],
+  "Hainburger Straße": [
+   503,
+   629
+  ],
+  "Eslarngasse": [
+   618,
+   773
+  ],
+  "Klinik Landstraße": [
+   767,
+   959
+  ],
+  "Friedensgasse": [
+   846,
+   1056
+  ],
+  "Geusaugasse": [
+   187,
+   234
+  ],
+  "Am Modenapark": [
+   825,
+   1032
+  ],
+  "Hetzgasse": [
+   615,
+   768
+  ],
+  "Josef-Gall-Gasse": [
+   790,
+   986
+  ],
+  "Kardinal-Nagl-Platz": [
+   719,
+   899
+  ],
+  "Mitte-Landstraße": [
+   536,
+   670
+  ],
+  "Apostelgasse": [
+   430,
+   537
+  ],
+  "Marxergasse": [
+   661,
+   825
+  ],
+  "Ungargasse/Neulinggasse": [
+   586,
+   732
+  ]
  }
 }
