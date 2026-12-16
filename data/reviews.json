@@ -881,8 +881,8 @@
  "wh-1301343986": {
   "lage": {
    "adresse": "Krottenbachstraße 182",
-   "lat": null,
-   "lon": null,
+   "lat": 48.24947,
+   "lon": 16.30972,
    "sicherheit": "genau",
    "begruendung": "Bauträger-Seite estina.at/immobilien-projekte/krottenbachstrasse-182: Top 2.7, 1.DG, 4 Zi, 82,03 m², 810.500 (Anleger) / 899.000 (Endnutzer); Pelletanlage Stiege 1+2 wie im Inserat"
   },
@@ -895,8 +895,8 @@
  "is-498490497227": {
   "lage": {
    "adresse": "Krottenbachstraße 182",
-   "lat": null,
-   "lon": null,
+   "lat": 48.24947,
+   "lon": 16.30972,
    "sicherheit": "genau",
    "begruendung": "Bauträger-Seite estina.at/immobilien-projekte/krottenbachstrasse-182: Top 2.7, 1.DG, 4 Zi, 82,03 m², 810.500 (Anleger) / 899.000 (Endnutzer); Pelletanlage Stiege 1+2 wie im Inserat"
   },
@@ -38774,7 +38774,8 @@
    "ok": true,
    "begruendung": "Fehlalarm: Treffer \"edikt\" in \"Herrn Benedikt Wawra\" (ESTINA-Kontakt); keine Versteigerung im Text"
   },
-  "datum": "2026-12-16"
+  "datum": "2026-12-16",
+  "gleich_wie": "wh-1884749609"
  },
  "is-122010676349": {
   "versteigerung": {

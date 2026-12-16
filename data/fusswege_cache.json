@@ -54548,5 +54548,59 @@
    586,
    732
   ]
+ },
+ "48.24947,16.30972": {
+  "Neustift, Agnesgasse": [
+   123,
+   154
+  ],
+  "Pötzleinsdorfer Friedhof": [
+   677,
+   847
+  ],
+  "Sievering": [
+   792,
+   990
+  ],
+  "Strehlgasse": [
+   394,
+   493
+  ],
+  "Ährengrubenweg": [
+   481,
+   602
+  ],
+  "Fröschelgasse": [
+   1107,
+   1384
+  ],
+  "Kammerergasse": [
+   672,
+   840
+  ],
+  "Khevenhüllerstraße": [
+   868,
+   1086
+  ],
+  "Kleingartenverein Hackenberg": [
+   246,
+   307
+  ],
+  "Neustift am Walde": [
+   516,
+   644
+  ],
+  "Neustifter Friedhof 1.Tor": [
+   783,
+   978
+  ],
+  "Neustifter Friedhof 2.Tor": [
+   938,
+   1173
+  ],
+  "Neustifter Friedhof 3.Tor": [
+   1140,
+   1426
+  ]
  }
 }
