@@ -1,4 +1,133 @@
 {
- "datum": "2026-12-15",
- "ohne_haus": []
+ "datum": "2026-12-16",
+ "ohne_haus": [
+  {
+   "id": "wh-959764145",
+   "titel": "++NEU++ Platz fürs Arbeiten im Kabinett - gebrauchte 3-Zimmer-Altbauwohnung mit ",
+   "adresse": "Blindengasse",
+   "erstmals": "2026-10-31",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "fm-5626449",
+   "titel": "Mehr Raum für das, was zählt - Familienleben neu ...",
+   "adresse": "Obere Donaustraße 23",
+   "erstmals": "2026-11-01",
+   "probleme": [
+    "kein Street-View-Punkt",
+    "vermutlich weggeworfen: gleich wie wh-826320798 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-853340637545",
+   "titel": "VILLAGE IM DRITTEN | Vorsorgewohnung mit 4 Zimmern, 2 Bädern und Balkon",
+   "adresse": null,
+   "erstmals": "2026-11-01",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "fm-5755281",
+   "titel": "Wohnen am Schubertturm - Zwischen Rochusmarkt und Donaukanal - ...",
+   "adresse": "Erdbergstraße/5",
+   "erstmals": "2026-11-01",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "fm-5754660",
+   "titel": "The TAILORED - Inspired by YOU designed by ...",
+   "adresse": "Neulinggasse 27/2",
+   "erstmals": "2026-11-01",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-2080794062 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-837521834",
+   "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-11-12",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-230562271298",
+   "titel": "Viel Platz, gute Substanz - 5-Zimmer-Wohnung mit 184 m² Wohnfläche",
+   "adresse": "Herminengasse",
+   "erstmals": "2026-11-13",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "ds-15263869",
+   "titel": "Grüner Weitblick inklusive- Charmante Maisonette mit Terrasse",
+   "adresse": null,
+   "erstmals": "2026-11-13",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss",
+    "vermutlich weggeworfen: gleich wie is-866342019443 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-871972602410",
+   "titel": "HELIO TOWER | Exklusive 3-Zimmer-Wohnung mit Südbalkon, Premium-Ausstattung, Sma",
+   "adresse": null,
+   "erstmals": "2026-11-20",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1093092514",
+   "titel": "4-Zimmer-Dachgeschoßwohnung mit Einbauküche und großzügiger Dachterrasse - zu ka",
+   "adresse": null,
+   "erstmals": "2026-11-28",
+   "probleme": [
+    "keine Hausnummer"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2027877012",
+   "titel": "VILLAGE IM DRITTEN | 4-ZIMMER FAMILIENHIT MIT BALKON",
+   "adresse": null,
+   "erstmals": "2026-12-16",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1623528412",
+   "titel": "VILLAGE IM DRITTEN | 4-ZIMMER-FAMILIENHIT MIT BALKON | ANLEGER",
+   "adresse": null,
+   "erstmals": "2026-12-16",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }

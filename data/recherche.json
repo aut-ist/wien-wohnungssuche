@@ -1,1 +1,3185 @@
-[]
+[
+ {
+  "id": "wh-2027877012",
+  "ids": [
+   "wh-2027877012"
+  ],
+  "titel": "VILLAGE IM DRITTEN | 4-ZIMMER FAMILIENHIT MIT BALKON",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/village-im-dritten-4-zimmer-familienhit-mit-balkon-2027877012/"
+  ],
+  "anbieter": "EDEX Immobilien GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 3. Bezirk bekannt",
+  "punkt": [
+   48.184627,
+   16.392476
+  ],
+  "versatz_m": 259,
+  "portalpunkt": [
+   48.187607,
+   16.395874
+  ],
+  "preis": 863000.0,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": "22,5",
+   "hwb_class": "A",
+   "fgee": "0,72",
+   "fgee_class": "A"
+  },
+  "grundrisse": "data/grundrisse/wh-2027877012/",
+  "im_nest": false,
+  "dokumente": [
+   {
+    "name": "Exposé Baufeld 14A",
+    "url": "https://storage.justimmo.at/file/5icyhVUAMcLmXJJ4ZWo5vN.pdf"
+   },
+   {
+    "name": "Preisliste Baufeld 14A",
+    "url": "https://storage.justimmo.at/file/AN5yfHVFnXKubeRMX1uEz9.pdf"
+   }
+  ],
+  "erstmals": "2026-12-16",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Grasbergergasse 4",
+    "m": 176,
+    "bezirk": 3,
+    "bauzeit": 1931,
+    "architekt": "Mittag Viktor und Hauschka Karl",
+    "name": "\"Wildganshof\"",
+    "lat": 48.186624,
+    "lon": 16.397736
+   }
+  ],
+  "kandidaten_radius_m": 259
+ },
+ {
+  "id": "wh-1623528412",
+  "ids": [
+   "wh-1623528412"
+  ],
+  "titel": "VILLAGE IM DRITTEN | 4-ZIMMER-FAMILIENHIT MIT BALKON | ANLEGER",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/village-im-dritten-4-zimmer-familienhit-mit-balkon-anleger-1623528412/"
+  ],
+  "anbieter": "EDEX Immobilien GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 3. Bezirk bekannt",
+  "punkt": [
+   48.185857,
+   16.393999
+  ],
+  "versatz_m": 259,
+  "portalpunkt": [
+   48.187607,
+   16.395874
+  ],
+  "preis": 776700.0,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": "22,5",
+   "hwb_class": "A",
+   "fgee": "22,5",
+   "fgee_class": "A"
+  },
+  "grundrisse": "data/grundrisse/wh-1623528412/",
+  "im_nest": false,
+  "dokumente": [
+   {
+    "name": "Exposé Baufeld 14A",
+    "url": "https://storage.justimmo.at/file/WxgtEjDiHUQ1uNSwEwEL7B.pdf"
+   },
+   {
+    "name": "Preisliste Baufeld 14A",
+    "url": "https://storage.justimmo.at/file/Q71XdxeuyctcC7J2B4XZRR.pdf"
+   }
+  ],
+  "erstmals": "2026-12-16",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Grasbergergasse 4",
+    "m": 176,
+    "bezirk": 3,
+    "bauzeit": 1931,
+    "architekt": "Mittag Viktor und Hauschka Karl",
+    "name": "\"Wildganshof\"",
+    "lat": 48.186624,
+    "lon": 16.397736
+   }
+  ],
+  "kandidaten_radius_m": 259
+ },
+ {
+  "id": "wh-1093092514",
+  "ids": [
+   "wh-1093092514",
+   "wh-1946608220",
+   "wh-999314575",
+   "fm-5801588",
+   "wh-984464659"
+  ],
+  "titel": "4-Zimmer-Dachgeschoßwohnung mit Einbauküche und großzügiger Dachterrasse - zu kaufen in 1170 Wien",
+  "plz": 1170,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1170-hernals/4-zimmer-dachgeschosswohnung-mit-einbaukueche-und-grosszuegiger-dachterrasse-zu-kaufen-in-1170-wien-1093092514/"
+  ],
+  "anbieter": "ÖRAG Immobilien Vermittlung GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 17. Bezirk bekannt",
+  "punkt": [
+   48.221023,
+   16.327592
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 1099000.0,
+  "flaeche": 116.0,
+  "zimmer": 4,
+  "stockwerk": "0",
+  "energie": {
+   "hwb": "28,4",
+   "hwb_class": "B",
+   "fgee": "0,71",
+   "fgee_class": "A"
+  },
+  "grundrisse": "data/grundrisse/wh-1093092514/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-28",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "is-871972602410",
+  "ids": [
+   "is-871972602410"
+  ],
+  "titel": "HELIO TOWER | Exklusive 3-Zimmer-Wohnung mit Südbalkon, Premium-Ausstattung, Smart Home &amp; Tiefgarage",
+  "plz": 1030,
+  "links": [
+   "https://www.immobilienscout24.at/expose/6af6ee48527e8ad0f9b9db6c"
+  ],
+  "anbieter": "Real Good Living",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 3. Bezirk bekannt",
+  "punkt": [
+   48.182932,
+   16.413248
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 749000.0,
+  "flaeche": 79.14,
+  "zimmer": 3,
+  "stockwerk": "26",
+  "energie": {
+   "hwb": 23.24,
+   "hwb_class": "A",
+   "fgee": 0.66,
+   "fgee_class": "A+"
+  },
+  "grundrisse": "data/grundrisse/is-871972602410/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-20",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "ds-15263869",
+  "ids": [
+   "ds-15263869"
+  ],
+  "titel": "Grüner Weitblick inklusive- Charmante Maisonette mit Terrasse",
+  "plz": 1170,
+  "links": [
+   "https://immobilien.derstandard.at/detail/15263869"
+  ],
+  "anbieter": "Hubner Immobilien GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 17. Bezirk bekannt",
+  "punkt": [
+   48.238188,
+   16.279185
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 639000.0,
+  "flaeche": 129.0,
+  "zimmer": 4,
+  "stockwerk": null,
+  "energie": {
+   "hwb": 53.6,
+   "hwb_class": "C",
+   "fgee": 1.18,
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/ds-15263869/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-13",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "wh-2034396395",
+  "ids": [
+   "wh-2034396395",
+   "bt-434276253705",
+   "bt-890116227154"
+  ],
+  "titel": "Nachhaltiges Wohnen im Herzen Wiens: \"The Legacy\"",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/nachhaltiges-wohnen-im-herzen-wiens-the-legacy-2034396395/",
+   "https://www.ehl.at/objekt/75348",
+   "https://www.3si.at/de/immobilien/1030-wien-landstrasser-hauptstrasse-3-zimmer-eigentumswohnung-18978/"
+  ],
+  "anbieter": "EHL Immobilien GmbH",
+  "adresse_im_inserat": "Landstraßer Hauptstraße",
+  "lage": "Zone Landstraße: max. 10 min zu Fuß zu U Landstraße/Rochusgasse",
+  "punkt": [
+   48.197357,
+   16.395494
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 699000.0,
+  "flaeche": 84.82,
+  "zimmer": 3,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": "91,5",
+   "hwb_class": "C",
+   "fgee": "1,59",
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/wh-2034396395/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 109",
+    "m": 16,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197474,
+    "lon": 16.395629
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 114",
+    "m": 19,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum schwarzen Kopf",
+    "lat": 48.197227,
+    "lon": 16.395335
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 111",
+    "m": 24,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197251,
+    "lon": 16.395769
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 112",
+    "m": 24,
+    "bezirk": 3,
+    "bauzeit": 1810,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Kometstern",
+    "lat": 48.197427,
+    "lon": 16.395183
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 116",
+    "m": 38,
+    "bezirk": 3,
+    "bauzeit": 1857,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197018,
+    "lon": 16.395496
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 107",
+    "m": 38,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19769,
+    "lon": 16.39558
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 110",
+    "m": 45,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Bodensee",
+    "lat": 48.197623,
+    "lon": 16.395034
+   },
+   {
+    "adresse": "Apostelgasse 32-34",
+    "m": 51,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zu den drei roten Herzen",
+    "lat": 48.197298,
+    "lon": 16.396178
+   },
+   {
+    "adresse": "Apostelgasse 36",
+    "m": 55,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Wohn- und Geschäftshaus",
+    "lat": 48.197019,
+    "lon": 16.39603
+   },
+   {
+    "adresse": "Juchgasse 4",
+    "m": 65,
+    "bezirk": 3,
+    "bauzeit": "1884-1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19683,
+    "lon": 16.395103
+   },
+   {
+    "adresse": "Apostelgasse 37",
+    "m": 71,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Weißen Lamm",
+    "lat": 48.197236,
+    "lon": 16.396438
+   },
+   {
+    "adresse": "Apostelgasse 30",
+    "m": 72,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197646,
+    "lon": 16.396365
+   },
+   {
+    "adresse": "Messenhausergasse 13",
+    "m": 73,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198011,
+    "lon": 16.395409
+   },
+   {
+    "adresse": "Apostelgasse 39",
+    "m": 74,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197,
+    "lon": 16.396328
+   },
+   {
+    "adresse": "Barichgasse 3",
+    "m": 75,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19755,
+    "lon": 16.394519
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 118",
+    "m": 76,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.196686,
+    "lon": 16.395671
+   },
+   {
+    "adresse": "Apostelgasse 35",
+    "m": 77,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197398,
+    "lon": 16.396536
+   },
+   {
+    "adresse": "Juchgasse 6",
+    "m": 77,
+    "bezirk": 3,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196814,
+    "lon": 16.394843
+   },
+   {
+    "adresse": "Barichgasse 2",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197794,
+    "lon": 16.394675
+   },
+   {
+    "adresse": "Apostelgasse 33",
+    "m": 86,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197577,
+    "lon": 16.396601
+   },
+   {
+    "adresse": "Juchgasse 8",
+    "m": 88,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Köhl jun. Josef",
+    "lat": 48.196802,
+    "lon": 16.394652
+   },
+   {
+    "adresse": "Apostelgasse 29-31",
+    "m": 89,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197605,
+    "lon": 16.396631
+   },
+   {
+    "adresse": "Baumgasse 1",
+    "m": 91,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196744,
+    "lon": 16.396298
+   },
+   {
+    "adresse": "Juchgasse 3",
+    "m": 95,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196504,
+    "lon": 16.395452
+   },
+   {
+    "adresse": "Barichgasse 4",
+    "m": 95,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19771,
+    "lon": 16.394328
+   },
+   {
+    "adresse": "Messenhausergasse 11",
+    "m": 96,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198215,
+    "lon": 16.395596
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 120",
+    "m": 97,
+    "bezirk": 3,
+    "bauzeit": 1834,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Flucht nach Ägypten. Peter und Paul.",
+    "lat": 48.196501,
+    "lon": 16.395757
+   },
+   {
+    "adresse": "Juchgasse 5",
+    "m": 99,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum grünen Lamm",
+    "lat": 48.196488,
+    "lon": 16.395228
+   },
+   {
+    "adresse": "Barichgasse 5",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197449,
+    "lon": 16.394126
+   },
+   {
+    "adresse": "Juchgasse 10",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196787,
+    "lon": 16.394415
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 106",
+    "m": 103,
+    "bezirk": 3,
+    "bauzeit": 1822,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum grünen Kopf",
+    "lat": 48.198104,
+    "lon": 16.39467
+   },
+   {
+    "adresse": "Messenhausergasse 14",
+    "m": 103,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198278,
+    "lon": 16.395299
+   },
+   {
+    "adresse": "Juchgasse 7",
+    "m": 107,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur Maria Taferl",
+    "lat": 48.196459,
+    "lon": 16.394997
+   },
+   {
+    "adresse": "Apostelgasse 28",
+    "m": 107,
+    "bezirk": 3,
+    "lat": 48.198056,
+    "lon": 16.39648
+   },
+   {
+    "adresse": "Baumgasse 3",
+    "m": 111,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196619,
+    "lon": 16.396497
+   },
+   {
+    "adresse": "Barichgasse 6",
+    "m": 112,
+    "bezirk": 3,
+    "bauzeit": 1884,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197644,
+    "lon": 16.394052
+   },
+   {
+    "adresse": "Apostelgasse 25-27",
+    "m": 113,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197892,
+    "lon": 16.396789
+   },
+   {
+    "adresse": "Juchgasse 9",
+    "m": 114,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum roten Herz",
+    "lat": 48.196443,
+    "lon": 16.394798
+   },
+   {
+    "adresse": "Barmherzigengasse 9",
+    "m": 116,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197157,
+    "lon": 16.393965
+   },
+   {
+    "adresse": "Barmherzigengasse 11",
+    "m": 116,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19698,
+    "lon": 16.394042
+   },
+   {
+    "adresse": "Juchgasse 12",
+    "m": 117,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196772,
+    "lon": 16.394183
+   },
+   {
+    "adresse": "Barichgasse 5A",
+    "m": 118,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197396,
+    "lon": 16.39391
+   },
+   {
+    "adresse": "Messenhausergasse 9",
+    "m": 120,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19842,
+    "lon": 16.395779
+   },
+   {
+    "adresse": "Juchgasse 11",
+    "m": 120,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196429,
+    "lon": 16.394657
+   }
+  ],
+  "kandidaten_radius_m": 120
+ },
+ {
+  "id": "wh-1139361846",
+  "ids": [
+   "wh-1139361846"
+  ],
+  "titel": "Erstbezug mit Garten und Terrasse",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/erstbezug-mit-garten-und-terrasse-1139361846/"
+  ],
+  "anbieter": "ESTINA Immobilien GmbH",
+  "adresse_im_inserat": "Landstraßer Hauptstraße",
+  "lage": "Zone Landstraße: max. 10 min zu Fuß zu U Landstraße/Rochusgasse",
+  "punkt": [
+   48.197357,
+   16.395494
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 575000.0,
+  "flaeche": 79.8,
+  "zimmer": 3,
+  "stockwerk": "0",
+  "energie": {
+   "hwb": "83,5",
+   "hwb_class": "C",
+   "fgee": "1,57",
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/wh-1139361846/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 109",
+    "m": 16,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197474,
+    "lon": 16.395629
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 114",
+    "m": 19,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum schwarzen Kopf",
+    "lat": 48.197227,
+    "lon": 16.395335
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 111",
+    "m": 24,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197251,
+    "lon": 16.395769
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 112",
+    "m": 24,
+    "bezirk": 3,
+    "bauzeit": 1810,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Kometstern",
+    "lat": 48.197427,
+    "lon": 16.395183
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 116",
+    "m": 38,
+    "bezirk": 3,
+    "bauzeit": 1857,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197018,
+    "lon": 16.395496
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 107",
+    "m": 38,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19769,
+    "lon": 16.39558
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 110",
+    "m": 45,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Bodensee",
+    "lat": 48.197623,
+    "lon": 16.395034
+   },
+   {
+    "adresse": "Apostelgasse 32-34",
+    "m": 51,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zu den drei roten Herzen",
+    "lat": 48.197298,
+    "lon": 16.396178
+   },
+   {
+    "adresse": "Apostelgasse 36",
+    "m": 55,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Wohn- und Geschäftshaus",
+    "lat": 48.197019,
+    "lon": 16.39603
+   },
+   {
+    "adresse": "Juchgasse 4",
+    "m": 65,
+    "bezirk": 3,
+    "bauzeit": "1884-1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19683,
+    "lon": 16.395103
+   },
+   {
+    "adresse": "Apostelgasse 37",
+    "m": 71,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Weißen Lamm",
+    "lat": 48.197236,
+    "lon": 16.396438
+   },
+   {
+    "adresse": "Apostelgasse 30",
+    "m": 72,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197646,
+    "lon": 16.396365
+   },
+   {
+    "adresse": "Messenhausergasse 13",
+    "m": 73,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198011,
+    "lon": 16.395409
+   },
+   {
+    "adresse": "Apostelgasse 39",
+    "m": 74,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197,
+    "lon": 16.396328
+   },
+   {
+    "adresse": "Barichgasse 3",
+    "m": 75,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19755,
+    "lon": 16.394519
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 118",
+    "m": 76,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.196686,
+    "lon": 16.395671
+   },
+   {
+    "adresse": "Apostelgasse 35",
+    "m": 77,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197398,
+    "lon": 16.396536
+   },
+   {
+    "adresse": "Juchgasse 6",
+    "m": 77,
+    "bezirk": 3,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196814,
+    "lon": 16.394843
+   },
+   {
+    "adresse": "Barichgasse 2",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197794,
+    "lon": 16.394675
+   },
+   {
+    "adresse": "Apostelgasse 33",
+    "m": 86,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197577,
+    "lon": 16.396601
+   },
+   {
+    "adresse": "Juchgasse 8",
+    "m": 88,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Köhl jun. Josef",
+    "lat": 48.196802,
+    "lon": 16.394652
+   },
+   {
+    "adresse": "Apostelgasse 29-31",
+    "m": 89,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197605,
+    "lon": 16.396631
+   },
+   {
+    "adresse": "Baumgasse 1",
+    "m": 91,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196744,
+    "lon": 16.396298
+   },
+   {
+    "adresse": "Juchgasse 3",
+    "m": 95,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196504,
+    "lon": 16.395452
+   },
+   {
+    "adresse": "Barichgasse 4",
+    "m": 95,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19771,
+    "lon": 16.394328
+   },
+   {
+    "adresse": "Messenhausergasse 11",
+    "m": 96,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198215,
+    "lon": 16.395596
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 120",
+    "m": 97,
+    "bezirk": 3,
+    "bauzeit": 1834,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Flucht nach Ägypten. Peter und Paul.",
+    "lat": 48.196501,
+    "lon": 16.395757
+   },
+   {
+    "adresse": "Juchgasse 5",
+    "m": 99,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum grünen Lamm",
+    "lat": 48.196488,
+    "lon": 16.395228
+   },
+   {
+    "adresse": "Barichgasse 5",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197449,
+    "lon": 16.394126
+   },
+   {
+    "adresse": "Juchgasse 10",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196787,
+    "lon": 16.394415
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 106",
+    "m": 103,
+    "bezirk": 3,
+    "bauzeit": 1822,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum grünen Kopf",
+    "lat": 48.198104,
+    "lon": 16.39467
+   },
+   {
+    "adresse": "Messenhausergasse 14",
+    "m": 103,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198278,
+    "lon": 16.395299
+   },
+   {
+    "adresse": "Juchgasse 7",
+    "m": 107,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur Maria Taferl",
+    "lat": 48.196459,
+    "lon": 16.394997
+   },
+   {
+    "adresse": "Apostelgasse 28",
+    "m": 107,
+    "bezirk": 3,
+    "lat": 48.198056,
+    "lon": 16.39648
+   },
+   {
+    "adresse": "Baumgasse 3",
+    "m": 111,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196619,
+    "lon": 16.396497
+   },
+   {
+    "adresse": "Barichgasse 6",
+    "m": 112,
+    "bezirk": 3,
+    "bauzeit": 1884,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197644,
+    "lon": 16.394052
+   },
+   {
+    "adresse": "Apostelgasse 25-27",
+    "m": 113,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197892,
+    "lon": 16.396789
+   },
+   {
+    "adresse": "Juchgasse 9",
+    "m": 114,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum roten Herz",
+    "lat": 48.196443,
+    "lon": 16.394798
+   },
+   {
+    "adresse": "Barmherzigengasse 9",
+    "m": 116,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197157,
+    "lon": 16.393965
+   },
+   {
+    "adresse": "Barmherzigengasse 11",
+    "m": 116,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19698,
+    "lon": 16.394042
+   },
+   {
+    "adresse": "Juchgasse 12",
+    "m": 117,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196772,
+    "lon": 16.394183
+   },
+   {
+    "adresse": "Barichgasse 5A",
+    "m": 118,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.197396,
+    "lon": 16.39391
+   },
+   {
+    "adresse": "Messenhausergasse 9",
+    "m": 120,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19842,
+    "lon": 16.395779
+   },
+   {
+    "adresse": "Juchgasse 11",
+    "m": 120,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.196429,
+    "lon": 16.394657
+   }
+  ],
+  "kandidaten_radius_m": 120
+ },
+ {
+  "id": "fm-5629836",
+  "ids": [
+   "fm-5629836"
+  ],
+  "titel": "The Legacy - Zukunft berührt Geschichte",
+  "plz": 1030,
+  "links": [
+   "https://www.findmyhome.at/5629836"
+  ],
+  "anbieter": "WINEGG Makler GmbH",
+  "adresse_im_inserat": "Landstraßer Hauptstraße 144/18",
+  "lage": "Zone Landstraße: max. 10 min zu Fuß zu U Landstraße/Rochusgasse",
+  "punkt": [
+   48.202157,
+   16.391047
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 699000.0,
+  "flaeche": 84.82,
+  "zimmer": 3,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": 91.5,
+   "hwb_class": "C",
+   "fgee": 1.59,
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/fm-5629836/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 58",
+    "m": 23,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "geschosse": 6,
+    "nutzung": "betriebliche Nutzung",
+    "architekt": "Kramer Siegfried",
+    "name": "Filiale der Ersten Österreichischen Spar-Casse",
+    "lat": 48.202145,
+    "lon": 16.390735
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 55-57",
+    "m": 31,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Zum guten Hirten",
+    "lat": 48.202173,
+    "lon": 16.391458
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 59",
+    "m": 48,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Mondschein",
+    "lat": 48.201955,
+    "lon": 16.391624
+   },
+   {
+    "adresse": "Rochusgasse 2",
+    "m": 48,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kramer Siegfried",
+    "lat": 48.201729,
+    "lon": 16.390942
+   },
+   {
+    "adresse": "Rochusmarkt B",
+    "m": 48,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.202575,
+    "lon": 16.391231
+   },
+   {
+    "adresse": "Rochusmarkt M",
+    "m": 48,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.202587,
+    "lon": 16.391126
+   },
+   {
+    "adresse": "Rochusgasse 1",
+    "m": 65,
+    "bezirk": 3,
+    "bauzeit": 1788,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Peregrinus",
+    "lat": 48.201589,
+    "lon": 16.391219
+   },
+   {
+    "adresse": "Kundmanngasse 30-32",
+    "m": 66,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum weißen Kreuz",
+    "lat": 48.202151,
+    "lon": 16.39193
+   },
+   {
+    "adresse": "Erdbergstraße 1",
+    "m": 68,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "ehem. Wohnhaus Ziehrers",
+    "lat": 48.202651,
+    "lon": 16.391593
+   },
+   {
+    "adresse": "Kundmanngasse 34",
+    "m": 69,
+    "bezirk": 3,
+    "bauzeit": 1962,
+    "architekt": "Riedl Ferdinand und Kotas Robert",
+    "lat": 48.202124,
+    "lon": 16.391978
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 64",
+    "m": 70,
+    "bezirk": 3,
+    "bauzeit": "1781-1848",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur unbefleckten Jungfrau Maria",
+    "lat": 48.20161,
+    "lon": 16.391518
+   },
+   {
+    "adresse": "Pfarrhofgasse 1",
+    "m": 70,
+    "bezirk": 3,
+    "bauzeit": "Vor 1683",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Pfarrkirche hl. Rochus und Sebastian (Rochuskirche)",
+    "lat": 48.201817,
+    "lon": 16.390257
+   },
+   {
+    "adresse": "Kundmanngasse 39",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201829,
+    "lon": 16.391982
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 66",
+    "m": 82,
+    "bezirk": 3,
+    "bauzeit": 1800,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Weinstock",
+    "lat": 48.201519,
+    "lon": 16.391606
+   },
+   {
+    "adresse": "Erdbergstraße 2",
+    "m": 83,
+    "bezirk": 3,
+    "bauzeit": 1787,
+    "lat": 48.20251,
+    "lon": 16.392032
+   },
+   {
+    "adresse": "Sechskrügelgasse 2",
+    "m": 84,
+    "bezirk": 3,
+    "bauzeit": 1911,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kramer Siegfried",
+    "lat": 48.202377,
+    "lon": 16.389964
+   },
+   {
+    "adresse": "Rochusgasse 3-5",
+    "m": 90,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201425,
+    "lon": 16.390543
+   },
+   {
+    "adresse": "Kundmanngasse 35",
+    "m": 91,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202063,
+    "lon": 16.392264
+   },
+   {
+    "adresse": "Rasumofskygasse 31",
+    "m": 93,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.20298,
+    "lon": 16.391244
+   },
+   {
+    "adresse": "Erdbergstraße 3",
+    "m": 93,
+    "bezirk": 3,
+    "lat": 48.202759,
+    "lon": 16.391909
+   },
+   {
+    "adresse": "Kundmanngasse 32",
+    "m": 94,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202367,
+    "lon": 16.392279
+   },
+   {
+    "adresse": "Rochusgasse 6",
+    "m": 98,
+    "bezirk": 3,
+    "bauzeit": 1815,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Rabel Joseph",
+    "lat": 48.201537,
+    "lon": 16.390115
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 63",
+    "m": 99,
+    "bezirk": 3,
+    "bauzeit": "1884-1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201575,
+    "lon": 16.392048
+   },
+   {
+    "adresse": "Rasumofskygasse 34",
+    "m": 100,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.203051,
+    "lon": 16.390941
+   },
+   {
+    "adresse": "Kundmanngasse 37",
+    "m": 101,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201858,
+    "lon": 16.392329
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 47-49",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.203061,
+    "lon": 16.39084
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 48",
+    "m": 104,
+    "bezirk": 3,
+    "bauzeit": 1787,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zu den drei Löwen",
+    "lat": 48.202777,
+    "lon": 16.389992
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 68",
+    "m": 104,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201357,
+    "lon": 16.391772
+   },
+   {
+    "adresse": "Sechskrügelgasse 1",
+    "m": 105,
+    "bezirk": 3,
+    "bauzeit": 1895,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201876,
+    "lon": 16.389691
+   },
+   {
+    "adresse": "Kundmanngasse 33",
+    "m": 107,
+    "bezirk": 3,
+    "bauzeit": 1870,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202228,
+    "lon": 16.39249
+   },
+   {
+    "adresse": "Rochusgasse 7",
+    "m": 111,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "name": "Hainischhaus",
+    "lat": 48.201363,
+    "lon": 16.390132
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 46",
+    "m": 117,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202875,
+    "lon": 16.389903
+   },
+   {
+    "adresse": "Rochusgasse 8",
+    "m": 118,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201477,
+    "lon": 16.38983
+   },
+   {
+    "adresse": "Sechskrügelgasse 3",
+    "m": 118,
+    "bezirk": 3,
+    "bauzeit": 1911,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201785,
+    "lon": 16.389565
+   },
+   {
+    "adresse": "Rasumofskygasse 32",
+    "m": 119,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.203221,
+    "lon": 16.391137
+   }
+  ],
+  "kandidaten_radius_m": 120
+ },
+ {
+  "id": "fm-5755281",
+  "ids": [
+   "fm-5755281"
+  ],
+  "titel": "Wohnen am Schubertturm - Zwischen Rochusmarkt und Donaukanal - ...",
+  "plz": 1030,
+  "links": [
+   "https://www.findmyhome.at/5755281"
+  ],
+  "anbieter": "Neutor Real GmbH",
+  "adresse_im_inserat": "Erdbergstraße/5",
+  "lage": "Zone Landstraße: max. 10 min zu Fuß zu U Landstraße/Rochusgasse",
+  "punkt": [
+   48.202748,
+   16.392612
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 740000.0,
+  "flaeche": 94.91,
+  "zimmer": 3,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": 154.04,
+   "hwb_class": "C",
+   "fgee": 1.14,
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/fm-5755281/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Erdbergstraße 5-9",
+    "m": 3,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202769,
+    "lon": 16.392596
+   },
+   {
+    "adresse": "Erdbergstraße 5-7",
+    "m": 8,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202776,
+    "lon": 16.392519
+   },
+   {
+    "adresse": "Kundmanngasse 30-32",
+    "m": 26,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202545,
+    "lon": 16.392429
+   },
+   {
+    "adresse": "Kundmanngasse 29",
+    "m": 32,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "name": "Petrus - Apotheke",
+    "lat": 48.202507,
+    "lon": 16.392843
+   },
+   {
+    "adresse": "Kundmanngasse 31",
+    "m": 39,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202403,
+    "lon": 16.392714
+   },
+   {
+    "adresse": "Kundmanngasse 26",
+    "m": 41,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202981,
+    "lon": 16.393036
+   },
+   {
+    "adresse": "Kundmanngasse 21-27",
+    "m": 43,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 14,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.20279,
+    "lon": 16.393195
+   },
+   {
+    "adresse": "Kundmanngasse 32",
+    "m": 49,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202367,
+    "lon": 16.392279
+   },
+   {
+    "adresse": "Erdbergstraße 2",
+    "m": 51,
+    "bezirk": 3,
+    "bauzeit": 1787,
+    "lat": 48.20251,
+    "lon": 16.392032
+   },
+   {
+    "adresse": "Erdbergstraße 3",
+    "m": 52,
+    "bezirk": 3,
+    "lat": 48.202759,
+    "lon": 16.391909
+   },
+   {
+    "adresse": "Kundmanngasse 33",
+    "m": 59,
+    "bezirk": 3,
+    "bauzeit": 1870,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202228,
+    "lon": 16.39249
+   },
+   {
+    "adresse": "Erdbergstraße 8",
+    "m": 63,
+    "bezirk": 3,
+    "bauzeit": 1794,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur Stadt Tabor",
+    "lat": 48.2025,
+    "lon": 16.393369
+   },
+   {
+    "adresse": "Kundmanngasse 24",
+    "m": 70,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.203185,
+    "lon": 16.393288
+   },
+   {
+    "adresse": "Erdbergstraße 1",
+    "m": 76,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "ehem. Wohnhaus Ziehrers",
+    "lat": 48.202651,
+    "lon": 16.391593
+   },
+   {
+    "adresse": "Kundmanngasse 35",
+    "m": 76,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.2021,
+    "lon": 16.39231
+   },
+   {
+    "adresse": "Kundmanngasse 23-25",
+    "m": 80,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.203079,
+    "lon": 16.393573
+   },
+   {
+    "adresse": "Kundmanngasse 34",
+    "m": 84,
+    "bezirk": 3,
+    "bauzeit": 1962,
+    "architekt": "Riedl Ferdinand und Kotas Robert",
+    "lat": 48.202124,
+    "lon": 16.391978
+   },
+   {
+    "adresse": "Erdbergstraße 10",
+    "m": 87,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.202451,
+    "lon": 16.393697
+   },
+   {
+    "adresse": "Rasumofskygasse 29",
+    "m": 97,
+    "bezirk": 3,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 6,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Telephon-Zentrale.",
+    "lat": 48.203236,
+    "lon": 16.391536
+   },
+   {
+    "adresse": "Kundmanngasse 37",
+    "m": 101,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201858,
+    "lon": 16.392329
+   },
+   {
+    "adresse": "Rochusmarkt B",
+    "m": 104,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.202575,
+    "lon": 16.391231
+   },
+   {
+    "adresse": "Kundmanngasse 22",
+    "m": 105,
+    "bezirk": 3,
+    "bauzeit": 1876,
+    "architekt": "Machitka und Schmoranz",
+    "name": "Schule",
+    "lat": 48.203446,
+    "lon": 16.393567
+   },
+   {
+    "adresse": "Rasumofskygasse 31",
+    "m": 105,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.20298,
+    "lon": 16.391244
+   },
+   {
+    "adresse": "Kundmanngasse 21",
+    "m": 105,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 14,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.203265,
+    "lon": 16.393798
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 55-57",
+    "m": 107,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Zum guten Hirten",
+    "lat": 48.202173,
+    "lon": 16.391458
+   },
+   {
+    "adresse": "Kundmanngasse 39",
+    "m": 112,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.201829,
+    "lon": 16.391982
+   },
+   {
+    "adresse": "Rochusmarkt M",
+    "m": 112,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.202587,
+    "lon": 16.391126
+   },
+   {
+    "adresse": "Erdbergstraße 12-14",
+    "m": 114,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "name": "Zu den zwei weißen Schuhen, Zum blauen Stren",
+    "lat": 48.202311,
+    "lon": 16.394007
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 59",
+    "m": 115,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum Mondschein",
+    "lat": 48.201955,
+    "lon": 16.391624
+   },
+   {
+    "adresse": "Erdbergstraße 15",
+    "m": 116,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "name": "Gasthof zum römischen Kaiser",
+    "lat": 48.202718,
+    "lon": 16.394176
+   },
+   {
+    "adresse": "Rasumofskygasse 27",
+    "m": 118,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.203746,
+    "lon": 16.392096
+   },
+   {
+    "adresse": "Rasumofskygasse 28",
+    "m": 119,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.203467,
+    "lon": 16.391421
+   },
+   {
+    "adresse": "Rasumofskygasse 30",
+    "m": 119,
+    "bezirk": 3,
+    "lat": 48.203372,
+    "lon": 16.391312
+   }
+  ],
+  "kandidaten_radius_m": 120
+ },
+ {
+  "id": "fm-5754660",
+  "ids": [
+   "fm-5754660"
+  ],
+  "titel": "The TAILORED - Inspired by YOU designed by ...",
+  "plz": 1030,
+  "links": [
+   "https://www.findmyhome.at/5754660"
+  ],
+  "anbieter": "3SI Makler GmbH",
+  "adresse_im_inserat": "Neulinggasse 27/2",
+  "lage": "Zone Landstraße: max. 10 min zu Fuß zu U Landstraße/Rochusgasse",
+  "punkt": [
+   48.19944,
+   16.393532
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 959000.0,
+  "flaeche": 109.8,
+  "zimmer": 4,
+  "stockwerk": null,
+  "energie": {
+   "hwb": 121.6,
+   "hwb_class": "D",
+   "fgee": null,
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/fm-5754660/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 92-94",
+    "m": 14,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199499,
+    "lon": 16.393359
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 90",
+    "m": 34,
+    "bezirk": 3,
+    "bauzeit": 1799,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Zum hl. Peregrin",
+    "lat": 48.199745,
+    "lon": 16.393487
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 96",
+    "m": 39,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199098,
+    "lon": 16.393629
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 91",
+    "m": 52,
+    "bezirk": 3,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199453,
+    "lon": 16.39423
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 83-85",
+    "m": 56,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19991,
+    "lon": 16.393801
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 93",
+    "m": 57,
+    "bezirk": 3,
+    "bauzeit": 1868,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "ehem. Körcher'sches Stiftungshaus",
+    "lat": 48.199377,
+    "lon": 16.394292
+   },
+   {
+    "adresse": "Wassergasse 33",
+    "m": 60,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199646,
+    "lon": 16.394274
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 88",
+    "m": 65,
+    "bezirk": 3,
+    "bauzeit": 1911,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kramer Siegfried",
+    "name": "Wohn und Geschäftshaus",
+    "lat": 48.199987,
+    "lon": 16.393226
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 95",
+    "m": 72,
+    "bezirk": 3,
+    "bauzeit": 1887,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ludwig Richter",
+    "lat": 48.199277,
+    "lon": 16.394477
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 81",
+    "m": 73,
+    "bezirk": 3,
+    "bauzeit": 1845,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200096,
+    "lon": 16.393608
+   },
+   {
+    "adresse": "Wassergasse 36",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.199964,
+    "lon": 16.394223
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 86",
+    "m": 82,
+    "bezirk": 3,
+    "bauzeit": 1901,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200092,
+    "lon": 16.393011
+   },
+   {
+    "adresse": "Wassergasse 31",
+    "m": 82,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Gustav Matthies",
+    "lat": 48.199839,
+    "lon": 16.394458
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 98",
+    "m": 85,
+    "bezirk": 3,
+    "bauzeit": "1860-1883",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.198833,
+    "lon": 16.394228
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 79",
+    "m": 92,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.20026,
+    "lon": 16.393436
+   },
+   {
+    "adresse": "Neulinggasse 8",
+    "m": 94,
+    "bezirk": 3,
+    "bauzeit": 1930,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Faber Percy",
+    "lat": 48.199364,
+    "lon": 16.392264
+   },
+   {
+    "adresse": "Wassergasse 34",
+    "m": 95,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200098,
+    "lon": 16.394353
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 84",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": 1882,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200251,
+    "lon": 16.392887
+   },
+   {
+    "adresse": "Arenbergpark F",
+    "m": 102,
+    "bezirk": 3,
+    "bauzeit": 1942,
+    "nutzung": "Sonstige",
+    "name": "Gefechtsturm",
+    "lat": 48.198658,
+    "lon": 16.392827
+   },
+   {
+    "adresse": "Wassergasse 29",
+    "m": 103,
+    "bezirk": 3,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Gustav Matthies",
+    "lat": 48.200006,
+    "lon": 16.394621
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 100",
+    "m": 112,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19861,
+    "lon": 16.394375
+   },
+   {
+    "adresse": "Wassergasse 32",
+    "m": 112,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200225,
+    "lon": 16.394475
+   },
+   {
+    "adresse": "Ziehrerplatz 4-5",
+    "m": 113,
+    "bezirk": 3,
+    "bauzeit": 1930,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Faber Percy",
+    "lat": 48.199567,
+    "lon": 16.392024
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 75-77",
+    "m": 117,
+    "bezirk": 3,
+    "bauzeit": 1910,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Arnold Heymann",
+    "lat": 48.200471,
+    "lon": 16.393214
+   },
+   {
+    "adresse": "Hintzerstraße 1",
+    "m": 120,
+    "bezirk": 3,
+    "bauzeit": 1901,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.200382,
+    "lon": 16.392751
+   }
+  ],
+  "kandidaten_radius_m": 120
+ },
+ {
+  "id": "is-853340637545",
+  "ids": [
+   "is-853340637545",
+   "wh-1247391235"
+  ],
+  "titel": "VILLAGE IM DRITTEN | Vorsorgewohnung mit 4 Zimmern, 2 Bädern und Balkon",
+  "plz": 1030,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1030-landstrasse/village-im-dritten-vorsorgewohnung-mit-4-zimmern-2-baedern-und-balkon-1247391235/",
+   "https://www.immobilienscout24.at/expose/6ad7840da1df1a068af9e0d8"
+  ],
+  "anbieter": "EDEX Immobilien GmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 3. Bezirk bekannt",
+  "punkt": [
+   48.187818,
+   16.404914
+  ],
+  "versatz_m": 264,
+  "portalpunkt": [
+   48.189185,
+   16.400617
+  ],
+  "preis": 756000.0,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": 22.5,
+   "hwb_class": "A",
+   "fgee": 22.5,
+   "fgee_class": "A"
+  },
+  "grundrisse": "data/grundrisse/is-853340637545/",
+  "im_nest": false,
+  "dokumente": [
+   {
+    "name": "Exposé Baufeld 14A",
+    "url": "https://storage.justimmo.at/file/WxgtEjDiHUQ1uNSwEwEL7B.pdf"
+   },
+   {
+    "name": "Preisliste Baufeld 14A",
+    "url": "https://storage.justimmo.at/file/Q71XdxeuyctcC7J2B4XZRR.pdf"
+   }
+  ],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 173",
+    "m": 38,
+    "bezirk": 3,
+    "lat": 48.189121,
+    "lon": 16.40012
+   },
+   {
+    "adresse": "Rennweg 95",
+    "m": 47,
+    "bezirk": 3,
+    "bauzeit": 1980,
+    "architekt": "Duniecki Arthur",
+    "name": "Zweigstelle der Zentralsparkasse und Kommerzialbank Wien",
+    "lat": 48.188783,
+    "lon": 16.400417
+   },
+   {
+    "adresse": "Dr.-Bohr-Gasse 7",
+    "m": 53,
+    "bezirk": 3,
+    "bauzeit": 1984,
+    "architekt": "Neumann Heinz und Steiner Eric",
+    "name": "Druck- und Verlagsgebäude \" Vorwärts \"",
+    "lat": 48.188759,
+    "lon": 16.400948
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 148A",
+    "m": 64,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.18958,
+    "lon": 16.399988
+   },
+   {
+    "adresse": "Rennweg 102",
+    "m": 93,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188952,
+    "lon": 16.39941
+   },
+   {
+    "adresse": "Rennweg 100",
+    "m": 110,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189169,
+    "lon": 16.399141
+   },
+   {
+    "adresse": "Rennweg 98",
+    "m": 123,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.1893,
+    "lon": 16.398968
+   },
+   {
+    "adresse": "Rennweg 96",
+    "m": 141,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189437,
+    "lon": 16.398761
+   },
+   {
+    "adresse": "Rennweg 93A",
+    "m": 146,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.189747,
+    "lon": 16.398837
+   },
+   {
+    "adresse": "Rennweg 94",
+    "m": 170,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189648,
+    "lon": 16.398432
+   },
+   {
+    "adresse": "Schlachthausgasse 54",
+    "m": 180,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190755,
+    "lon": 16.401188
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 169",
+    "m": 194,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.190919,
+    "lon": 16.400857
+   },
+   {
+    "adresse": "Rennweg 93",
+    "m": 195,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.190036,
+    "lon": 16.398325
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 148",
+    "m": 199,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190878,
+    "lon": 16.399756
+   },
+   {
+    "adresse": "Schlachthausgasse 52",
+    "m": 201,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190912,
+    "lon": 16.401392
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 146",
+    "m": 212,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.191056,
+    "lon": 16.400077
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 167",
+    "m": 219,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "lat": 48.191155,
+    "lon": 16.400737
+   },
+   {
+    "adresse": "Schlachthausgasse 50",
+    "m": 222,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.191067,
+    "lon": 16.401591
+   },
+   {
+    "adresse": "Rennweg 91",
+    "m": 225,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "Pfarrhof",
+    "lat": 48.190232,
+    "lon": 16.398017
+   },
+   {
+    "adresse": "Viehmarktgasse 3",
+    "m": 230,
+    "bezirk": 3,
+    "name": "Berufsschule für Fleischer",
+    "lat": 48.189429,
+    "lon": 16.403692
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 165",
+    "m": 235,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "Hotel Gabriel",
+    "lat": 48.191295,
+    "lon": 16.400488
+   },
+   {
+    "adresse": "Schlachthausgasse 48",
+    "m": 243,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.19122,
+    "lon": 16.40179
+   },
+   {
+    "adresse": "Rennweg 92",
+    "m": 245,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.190126,
+    "lon": 16.397626
+   },
+   {
+    "adresse": "Viehmarktgasse 5-7",
+    "m": 254,
+    "bezirk": 3,
+    "bauzeit": 1879,
+    "architekt": "Frey Rudolf",
+    "name": "Alter Zentralviehmarkt St. Marx",
+    "lat": 48.189037,
+    "lon": 16.404032
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 163",
+    "m": 260,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "name": "Zur Weintraube",
+    "lat": 48.191514,
+    "lon": 16.400367
+   }
+  ],
+  "kandidaten_radius_m": 264
+ },
+ {
+  "id": "fm-5807673",
+  "ids": [
+   "fm-5807673",
+   "fm-5765651",
+   "fm-5776294"
+  ],
+  "titel": "Nachhaltiges Wohnen im Herzen Wiens: \"The ...",
+  "plz": 1030,
+  "links": [
+   "https://www.findmyhome.at/5807673"
+  ],
+  "anbieter": "EHL Wohnen GmbH",
+  "adresse_im_inserat": "Landstraßer Hauptstraße/18",
+  "lage": "Zone Landstraße: max. 10 min zu Fuß zu U Landstraße/Rochusgasse",
+  "punkt": [
+   48.204447,
+   16.387802
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 699000.0,
+  "flaeche": 84.82,
+  "zimmer": 3,
+  "stockwerk": "3",
+  "energie": {
+   "hwb": 91.5,
+   "hwb_class": "C",
+   "fgee": 1.59,
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/fm-5807673/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-11-01",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Landstraßer Hauptstraße 18",
+    "m": 14,
+    "bezirk": 3,
+    "bauzeit": 1896,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204542,
+    "lon": 16.387931
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 20",
+    "m": 22,
+    "bezirk": 3,
+    "bauzeit": 1893,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Brüder Ayreder",
+    "lat": 48.204424,
+    "lon": 16.388097
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 14-16",
+    "m": 27,
+    "bezirk": 3,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204682,
+    "lon": 16.387716
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 22",
+    "m": 35,
+    "bezirk": 3,
+    "bauzeit": 1878,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204166,
+    "lon": 16.388007
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 12",
+    "m": 41,
+    "bezirk": 3,
+    "bauzeit": 1901,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "W. Lischka",
+    "lat": 48.20478,
+    "lon": 16.387565
+   },
+   {
+    "adresse": "Beatrixgasse 1",
+    "m": 47,
+    "bezirk": 3,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204667,
+    "lon": 16.387267
+   },
+   {
+    "adresse": "Baumannstraße 5",
+    "m": 48,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Jakob Wohlschläger",
+    "lat": 48.20411,
+    "lon": 16.387408
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 21",
+    "m": 48,
+    "bezirk": 3,
+    "bauzeit": 1911,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Haybäck Karl",
+    "lat": 48.204608,
+    "lon": 16.388405
+   },
+   {
+    "adresse": "Baumannstraße 3",
+    "m": 51,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Jakob Wohlschläger",
+    "lat": 48.204231,
+    "lon": 16.387203
+   },
+   {
+    "adresse": "Baumannstraße 7",
+    "m": 53,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Jakob Wohlschläger",
+    "lat": 48.203988,
+    "lon": 16.387596
+   },
+   {
+    "adresse": "Seidlgasse 41",
+    "m": 54,
+    "bezirk": 3,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Josef Zoller",
+    "lat": 48.204817,
+    "lon": 16.388281
+   },
+   {
+    "adresse": "Beatrixgasse 3",
+    "m": 54,
+    "bezirk": 3,
+    "bauzeit": 1902,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ignatz Steinitz",
+    "lat": 48.204457,
+    "lon": 16.387071
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 24",
+    "m": 57,
+    "bezirk": 3,
+    "bauzeit": 1878,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204138,
+    "lon": 16.388409
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 23",
+    "m": 58,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Leopold Fuchs",
+    "lat": 48.204501,
+    "lon": 16.388576
+   },
+   {
+    "adresse": "Seidlgasse 36",
+    "m": 59,
+    "bezirk": 3,
+    "bauzeit": 1875,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Ferdinand Schlaf",
+    "lat": 48.204954,
+    "lon": 16.388053
+   },
+   {
+    "adresse": "Baumannstraße 9",
+    "m": 65,
+    "bezirk": 3,
+    "bauzeit": 1903,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Jakob Wohlschläger",
+    "lat": 48.203865,
+    "lon": 16.38777
+   },
+   {
+    "adresse": "Beatrixgasse 4",
+    "m": 70,
+    "bezirk": 3,
+    "bauzeit": 1803,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204699,
+    "lon": 16.386938
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 26",
+    "m": 74,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204005,
+    "lon": 16.388553
+   },
+   {
+    "adresse": "Seidlgasse 39",
+    "m": 75,
+    "bezirk": 3,
+    "bauzeit": 1875,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "nicht genannt",
+    "lat": 48.204969,
+    "lon": 16.388434
+   },
+   {
+    "adresse": "Beatrixgasse 4A",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": 1803,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204508,
+    "lon": 16.386761
+   },
+   {
+    "adresse": "Seidlgasse 34",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": 1876,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "nicht genannt",
+    "lat": 48.205096,
+    "lon": 16.388195
+   },
+   {
+    "adresse": "Baumannstraße 4",
+    "m": 78,
+    "bezirk": 3,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Jabkob Wohlschläger",
+    "lat": 48.203984,
+    "lon": 16.387009
+   },
+   {
+    "adresse": "Baumannstraße 6",
+    "m": 79,
+    "bezirk": 3,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ludwig Schmidl",
+    "lat": 48.203849,
+    "lon": 16.387231
+   },
+   {
+    "adresse": "Weyrgasse 8",
+    "m": 81,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Leopold Fuchs",
+    "lat": 48.204506,
+    "lon": 16.388887
+   },
+   {
+    "adresse": "Gärtnergasse 17",
+    "m": 81,
+    "bezirk": 3,
+    "bauzeit": 1899,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Firma Kupka und Orgelmeister Architekten und Stadtbaumeister",
+    "lat": 48.205173,
+    "lon": 16.387764
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 8",
+    "m": 83,
+    "bezirk": 3,
+    "bauzeit": 1844,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.205059,
+    "lon": 16.387157
+   },
+   {
+    "adresse": "Baumannstraße 8",
+    "m": 86,
+    "bezirk": 3,
+    "bauzeit": 1903,
+    "geschosse": 5,
+    "nutzung": "Sonstige",
+    "architekt": "Jakob Wohlschläger",
+    "lat": 48.203721,
+    "lon": 16.387416
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 28",
+    "m": 90,
+    "bezirk": 3,
+    "bauzeit": 1823,
+    "geschosse": 4,
+    "nutzung": "Sonstige",
+    "architekt": "Gerl Peter",
+    "name": "Sünnhof",
+    "lat": 48.203886,
+    "lon": 16.388684
+   },
+   {
+    "adresse": "Beatrixgasse 4B",
+    "m": 90,
+    "bezirk": 3,
+    "bauzeit": 1803,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Wohnhaus Adalbert Stifters",
+    "lat": 48.204325,
+    "lon": 16.386596
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 27",
+    "m": 90,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Josef Falter",
+    "lat": 48.204235,
+    "lon": 16.388967
+   },
+   {
+    "adresse": "Gärtnergasse 15",
+    "m": 95,
+    "bezirk": 3,
+    "lat": 48.205295,
+    "lon": 16.387873
+   },
+   {
+    "adresse": "Baumannstraße 10",
+    "m": 97,
+    "bezirk": 3,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Sonstige",
+    "lat": 48.203592,
+    "lon": 16.387581
+   },
+   {
+    "adresse": "Seidlgasse 37",
+    "m": 97,
+    "bezirk": 3,
+    "bauzeit": 1877,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Architekt und Stadtbaumeister M. Löffler",
+    "lat": 48.205138,
+    "lon": 16.388603
+   },
+   {
+    "adresse": "Beatrixgasse 3A",
+    "m": 98,
+    "bezirk": 3,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ignaz Steinitz",
+    "lat": 48.204,
+    "lon": 16.386658
+   },
+   {
+    "adresse": "Weyrgasse 9",
+    "m": 98,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Siegfried Kramer",
+    "lat": 48.204377,
+    "lon": 16.389113
+   },
+   {
+    "adresse": "Seidlgasse 32",
+    "m": 98,
+    "bezirk": 3,
+    "bauzeit": 1876,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "nicht genannt",
+    "lat": 48.205248,
+    "lon": 16.388348
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 13",
+    "m": 100,
+    "bezirk": 3,
+    "bauzeit": 1853,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stadtbaumeister Eduard Kuschée",
+    "lat": 48.205276,
+    "lon": 16.387284
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 30",
+    "m": 107,
+    "bezirk": 3,
+    "bauzeit": 1825,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Gerl Peter",
+    "name": "\"Zum grünen Kranz\"",
+    "lat": 48.203771,
+    "lon": 16.388823
+   },
+   {
+    "adresse": "Beatrixgasse 6",
+    "m": 108,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204133,
+    "lon": 16.386424
+   },
+   {
+    "adresse": "Weyrgasse 6",
+    "m": 108,
+    "bezirk": 3,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Leopold Fuchs",
+    "lat": 48.204743,
+    "lon": 16.389186
+   },
+   {
+    "adresse": "Czapkagasse 8",
+    "m": 108,
+    "bezirk": 3,
+    "bauzeit": 1911,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Haybäck Karl",
+    "lat": 48.205041,
+    "lon": 16.388953
+   },
+   {
+    "adresse": "Landstraßer Hauptstraße 29",
+    "m": 110,
+    "bezirk": 3,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Haybäck Karl",
+    "name": "Wohn- und Geschäftshaus",
+    "lat": 48.204068,
+    "lon": 16.389172
+   },
+   {
+    "adresse": "Beatrixgasse 5",
+    "m": 113,
+    "bezirk": 3,
+    "bauzeit": 1934,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Hermann Stiegholzer",
+    "name": "Wohn- und Geschäftshaus",
+    "lat": 48.203871,
+    "lon": 16.386544
+   },
+   {
+    "adresse": "Beatrixgasse 12",
+    "m": 115,
+    "bezirk": 3,
+    "bauzeit": "vor 1848",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.204074,
+    "lon": 16.386362
+   },
+   {
+    "adresse": "Czapkagasse 2",
+    "m": 117,
+    "bezirk": 3,
+    "lat": 48.205479,
+    "lon": 16.38811
+   }
+  ],
+  "kandidaten_radius_m": 120
+ },
+ {
+  "id": "wh-959764145",
+  "ids": [
+   "wh-959764145",
+   "fm-5809827",
+   "is-196345282651",
+   "is-073307607413",
+   "is-403462086086",
+   "is-464888918035",
+   "is-575078531294",
+   "is-600736623946",
+   "is-631389439619",
+   "wh-1648052407",
+   "wh-817725482",
+   "wh-2086733191",
+   "wh-1469290580",
+   "wh-1559901491",
+   "wh-1835936144",
+   "wh-852986211",
+   "wh-1670839552",
+   "wh-2046595416",
+   "wh-856307101",
+   "wh-1961853595",
+   "wh-1057709132",
+   "wh-2081073344",
+   "wh-1071868136",
+   "wh-882017651",
+   "wh-1983139275",
+   "wh-2072873266",
+   "fm-5771441",
+   "fm-5772613",
+   "fm-5774229",
+   "fm-5776915",
+   "fm-5778320",
+   "fm-5779113",
+   "fm-5782809",
+   "fm-5785297",
+   "fm-5788900",
+   "fm-5790757",
+   "fm-5792393",
+   "fm-5794018",
+   "fm-5795623",
+   "fm-5798093",
+   "fm-5800375",
+   "fm-5803431",
+   "fm-5809059"
+  ],
+  "titel": "++NEU++ Platz fürs Arbeiten im Kabinett - gebrauchte 3-Zimmer-Altbauwohnung mit hofseitigem Zimmer in der Josefstadt",
+  "plz": 1080,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1080-josefstadt/-neu-platz-fuers-arbeiten-im-kabinett-gebrauchte-3-zimmer-altbauwohnung-mit-hofseitigem-zimmer-in-der-josefstadt-959764145/",
+   "https://www.findmyhome.at/5809827",
+   "https://www.immobilienscout24.at/expose/6b0e744475536ad0550b2b5d",
+   "https://www.immobilienscout24.at/expose/6b1135cd8687cc70c372ae29",
+   "https://www.immobilienscout24.at/expose/6b16a89c709704860af48632",
+   "https://www.immobilienscout24.at/expose/6b1d8d5b4ee85396bd5b0f4d",
+   "https://www.immobilienscout24.at/expose/6b20322c83dd4bec0f09e19d",
+   "https://www.immobilienscout24.at/expose/6b1ace3395bf7d169b4d3313",
+   "https://www.immobilienscout24.at/expose/6b13e54f43d7e5bc1a69b3da"
+  ],
+  "anbieter": "Adonia Realitätenvermittlung GmbH",
+  "adresse_im_inserat": "Blindengasse",
+  "lage": "8. Bezirk",
+  "punkt": [
+   48.211838,
+   16.340706
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 495000.0,
+  "flaeche": 87.02,
+  "zimmer": 3,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": "76,3",
+   "hwb_class": null,
+   "fgee": "1,45",
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/wh-959764145/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-10-31",
+  "portaladresse_pruefen": false,
+  "frueher": "unklar: Blindengasse (Adonia), Top 19 (3. Stock+Mezzanin) bzw. Top 12; Hausnummer nicht gefunden. Geprüft: Schwester-Inserate = nur die beiden Adonia-Wohnungen (gleicher EA HWB 76,3, keine Nummer); Grundrisse angesehen (Top 19/Top 12, Schriftfeld nur 'Blindengasse', Ausbau Dachgeschoss+Lift im Haus); Adonia-Website nicht auffindbar; Websuchen 'Blindengasse Top 19 Dachgeschossausbau Lift Adonia', 'Adonia Blindengasse Top 12' ohne Treffer (Adamant-Top-19 ist anderes Haus)."
+ }
+]

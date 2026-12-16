@@ -1,1 +1,234 @@
-[]
+[
+ {
+  "id": "fm-5810252",
+  "ids": [
+   "fm-5810252",
+   "fm-5793611",
+   "fm-5807107",
+   "wh-1505585880",
+   "wh-1056215553",
+   "is-675683018245",
+   "is-432726247465",
+   "is-975831180226",
+   "fm-5778406",
+   "fm-5762142",
+   "fm-5773352",
+   "fm-5776468",
+   "fm-5781798",
+   "fm-5787397",
+   "fm-5800597",
+   "wh-1852106530",
+   "wh-2001272669",
+   "wh-1571171469",
+   "wh-836743046",
+   "wh-1930844849",
+   "wh-1564852448",
+   "wh-1976681473",
+   "wh-1067490371",
+   "wh-1734424426",
+   "is-594301583629",
+   "is-609770693520",
+   "is-176099570527",
+   "is-443038564847",
+   "is-196150955123",
+   "is-605571985402",
+   "is-613343361953",
+   "ds-15287152",
+   "ds-15287153",
+   "ds-15309946",
+   "ds-15314381",
+   "ds-15320728",
+   "fm-5762143",
+   "is-863616823266",
+   "wh-805443931"
+  ],
+  "titel": "ABOVE THE CROWDS: DACHGESCHOSS-MAISONETTE + EIGENER ...",
+  "adresse": "Kreuzgasse 30/11",
+  "flaeche": 78.54,
+  "zimmer": 3,
+  "im_nest": true,
+  "neu_gezeichnet": true,
+  "plaene": [
+   "https://media.findmyhome.at/md1/3/5810252/s1/qbC7a3VM6jpHdVN2cKsHg3.jpg",
+   "https://media.findmyhome.at/md1/3/5810252/s1/2qaiUfLNHUo5pwV4QawQCY.jpg",
+   "https://media.findmyhome.at/md1/3/5810252/s1/onnTu6fK5PE64oDviwAyaH.jpg",
+   "https://cache.willhaben.at/mmo/1/106/749/0371_2052598415.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/fm-5810252/"
+ },
+ {
+  "id": "wh-1838366105",
+  "ids": [
+   "wh-1838366105",
+   "fm-5805941",
+   "bt-766976873633",
+   "fm-5775148",
+   "fm-5780525",
+   "fm-5788397",
+   "fm-5802025",
+   "wh-910295385",
+   "ds-15296808"
+  ],
+  "titel": "Grünes Wohnen in der Stadt: Ihr neues Zuhause im 3. Bezirk",
+  "adresse": "Beatrixgasse 24",
+  "flaeche": 92.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/2VvShHr9w16TEw1cUTkI9b.jpg",
+   "https://cache.willhaben.at/mmo/5/910/295/385_-1491182418.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/6JBx6T8rga3WwgON3xU2Ue.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/5fkhyY1YzkaeAITPZ8TFA5.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/i4RktrgqjsSpcRxAaqlrN.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/6emuYRXRoJzbyXT8Kd631v.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/2HLtRwX7Cvc3VEQtVU9V5J.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/2gEMuAuQYVXV0v2Ug3vEWR.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/tXE4kPUBzJSlDcH1bGWMz.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/7fHth3C8CmHegYOGfv7EFs.jpg",
+   "https://files.justimmo.at/public/pic/fullhd_unbranded/6VpbPa7A1EpxWfMHvp9att.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1838366105/"
+ },
+ {
+  "id": "fm-5755281",
+  "ids": [
+   "fm-5755281"
+  ],
+  "titel": "Wohnen am Schubertturm - Zwischen Rochusmarkt und Donaukanal - ...",
+  "adresse": "Erdbergstraße/5",
+  "flaeche": 94.91,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://media.findmyhome.at/md1/3/5755281/s1/rsMuD2i17eCpEBJeZ7YCX1.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/WAHz8PmusUnAvEoSNMKH7R.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/9EStkGmVtFwpNMoUH1eRFD.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/3bmtvumhy6FqJ1rd3wSxqJ.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/oUNQbrPxZRwLyDodWP8gYG.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/CDZ9BmGjgQrB8aTLS8mdvE.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/rE3VQRciw2eGm4mFZdSL2A.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/Smh47wok6RFMRxT7d24wtN.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/3f6k1sEfuPNqBgRCchENW7.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/mw1QRz65Co7PVWEvv9Jrn5.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/7wkrRL9ypFjBhZdzVKCbKD.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/K46KXcxWZqEZBT9d3ouJDL.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/Ajw5z6XUB9LKvzK4uitq22.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/AjFawtMATHWfVAUkdTct24.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/QSCL6JNrFNjdKNBiNtiGFY.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/rWwGw8M84fJenXjmJt87p3.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/GiV88eMQmN3H8L6a555RM5.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/1cLD2unYVpVXCsc8cmi3pU.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/jgwUNGGSVTyWfgKmUE4DxJ.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/wwCSAGbtqNhbLC92FKyzjB.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/wKfKe9dEZ64udETLL7nku7.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/k8GfeZY93AmDAHZAaHUrk1.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/h7zKt6auF4FMXZBBfWeMYF.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/oAxrrmxNhvreSAgt2VuiaX.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/Kaiam2ugKdEr2pzMUubwpL.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/xubhfLD2wN1dWbYVJVxSgT.jpeg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/xNUjQqe4C61EkWMeSVPPtT.jpg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/XU4GyTUqvm21JJULuKcLpK.jpg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/MtKJ5sem7o5HuNbcwPgBzM.jpg",
+   "https://media.findmyhome.at/md1/3/5755281/s1/wbCb9J4XEnj1p9KhDBpU7K.jpg"
+  ]
+ },
+ {
+  "id": "wh-837521834",
+  "ids": [
+   "wh-837521834"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+  "adresse": "Hilde-Güden-Promenade 9",
+  "flaeche": 105.04,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/4/837/521/834_2112670688.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-837521834/"
+ },
+ {
+  "id": "is-853340637545",
+  "ids": [
+   "is-853340637545",
+   "wh-1247391235"
+  ],
+  "titel": "VILLAGE IM DRITTEN | Vorsorgewohnung mit 4 Zimmern, 2 Bädern und Balkon",
+  "adresse": null,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/5/124/739/1235_-1186081793.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/is-853340637545/"
+ },
+ {
+  "id": "ds-15263869",
+  "ids": [
+   "ds-15263869"
+  ],
+  "titel": "Grüner Weitblick inklusive- Charmante Maisonette mit Terrasse",
+  "adresse": null,
+  "flaeche": 129.0,
+  "zimmer": 4,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://ic.ds.at/4a68CQ/plain/immoimporte/edireal/-30000610/1004541725/0_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/oTk65g/plain/immoimporte/edireal/-30000610/1004541725/1_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/P4CRgA/plain/immoimporte/edireal/-30000610/1004541725/2_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/LTulsg/plain/immoimporte/edireal/-30000610/1004541725/3_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/xDlEsA/plain/immoimporte/edireal/-30000610/1004541725/4_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/BFv_tg/plain/immoimporte/edireal/-30000610/1004541725/5_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/-_X7jw/plain/immoimporte/edireal/-30000610/1004541725/6_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/LZxBlA/plain/immoimporte/edireal/-30000610/1004541725/7_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/PjU4TQ/plain/immoimporte/edireal/-30000610/1004541725/8_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/mp1X1A/plain/immoimporte/edireal/-30000610/1004541725/9_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/bKFXSg/plain/immoimporte/edireal/-30000610/1004541725/10_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/sefLgg/plain/immoimporte/edireal/-30000610/1004541725/11_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/yso9LQ/plain/immoimporte/edireal/-30000610/1004541725/12_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/-gaTXg/plain/immoimporte/edireal/-30000610/1004541725/13_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/ZTfYGw/plain/immoimporte/edireal/-30000610/1004541725/14_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/BRnTiQ/plain/immoimporte/edireal/-30000610/1004541725/15_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/v-BP-w/plain/immoimporte/edireal/-30000610/1004541725/16_q_179500379200020261118T130952.jpg",
+   "https://ic.ds.at/uFzj-Q/plain/immoimporte/edireal/-30000610/1004541725/17_q_179500379200020261118T130952.jpg"
+  ]
+ },
+ {
+  "id": "wh-2027877012",
+  "ids": [
+   "wh-2027877012"
+  ],
+  "titel": "VILLAGE IM DRITTEN | 4-ZIMMER FAMILIENHIT MIT BALKON",
+  "adresse": null,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/202/787/7012_-35425963.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2027877012/"
+ },
+ {
+  "id": "wh-1623528412",
+  "ids": [
+   "wh-1623528412"
+  ],
+  "titel": "VILLAGE IM DRITTEN | 4-ZIMMER-FAMILIENHIT MIT BALKON | ANLEGER",
+  "adresse": null,
+  "flaeche": 102.89,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/162/352/8412_-35425963.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1623528412/"
+ }
+]

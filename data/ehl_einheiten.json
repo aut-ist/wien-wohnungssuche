@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-16",
  "projekte": [
   {
    "schluessel": "ehl-apostelhof-1030-wien",
@@ -3577,6 +3577,17 @@
      "balkon": "12,36 m²"
     },
     {
+     "top": "17",
+     "stiege": "",
+     "geschoss": "5. Etage",
+     "zimmer": "3",
+     "flaeche": "68,74 m2",
+     "eigennutzer": "€ 485.000,-",
+     "href": "https://www.ehl.at/objekt/79998",
+     "loggia": "4,38 m²",
+     "balkon": "11,46 m²"
+    },
+    {
      "top": "19",
      "stiege": "",
      "geschoss": "5. Etage",
@@ -4576,16 +4587,6 @@
      "zimmer": "1.5",
      "flaeche": "32,41 m2",
      "eigennutzer": "€ 316.600,-",
-     "href": "https://www.ehl.at/objekt/76405",
-     "loggia": "6,84 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "EG",
-     "zimmer": "1.5",
-     "flaeche": "32,41 m2",
-     "eigennutzer": "€ 316.600,-",
      "href": "https://www.ehl.at/objekt/76406",
      "loggia": "6,83 m²"
     },
@@ -5441,16 +5442,6 @@
      "eigennutzer": "€ 746.900,-",
      "href": "https://www.ehl.at/objekt/76504",
      "balkon": "10,08 m²"
-    },
-    {
-     "top": "",
-     "stiege": "",
-     "geschoss": "6. Etage",
-     "zimmer": "2",
-     "flaeche": "45,42 m2",
-     "eigennutzer": "€ 520.500,-",
-     "href": "https://www.ehl.at/objekt/76505",
-     "balkon": "7,42 m²"
     },
     {
      "top": "",
