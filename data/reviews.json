@@ -17328,11 +17328,12 @@
    "betrag": 378,
    "begruendung": "Nicht im Inserat; gleich große Schwesterwohnung im selben Projekt (107,81 m², Balkon 15,33 m², infina.at Objekt 40428): 'Betriebskosten 297,73 € inkl. USt', 'Heizkosten 80,03 € inkl. USt'; Rücklage nicht genannt"
   },
-  "datum": "2026-11-15",
+  "datum": "2026-12-16",
   "zone": {
    "ok": true,
    "begruendung": "Saad 2026-11-15: Neubauprojekt Obere Donaustraße 23 (3SI) zwischen Augarten und Donaukanal wieder rein, trotz Lage knapp außerhalb der blauen Zone"
-  }
+  },
+  "gleich_wie": "wh-826320798"
  },
  "wh-1364778822": {
   "lage": {
@@ -36681,7 +36682,14 @@
  },
  "wh-1093092514": {
   "gleich_wie": "fm-5801588",
-  "datum": "2026-12-06"
+  "datum": "2026-12-16",
+  "lage": {
+   "adresse": "Leopold-Ernst-Gasse 10",
+   "lat": 48.221237,
+   "lon": 16.335675,
+   "sicherheit": "genau",
+   "begruendung": "LEONORA (ÖRAG): \"In der ruhigen ... Leopold-Ernst-Gasse 10 in 1170 Wien entsteht LEONORA\" (ÖRAG-Projektseite, ImmoScout24-Projektinserate), gleicher EA HWB 28,4/fGEE 0,71 wie alle LEONORA-Wohnungen; 4-Zimmer-DG mit Dachterrasse."
+  }
  },
  "is-261017280739": {
   "gleich_wie": "fm-5799050",
@@ -38482,5 +38490,271 @@
    "begruendung": "ImmoScout-Text: \"Die Wohnung befindet sich in der Engerthstraße\", Altbau 4. Etage; erstes Foto zeigt Gründerzeit-Eckhaus mit Dachgauben neben modernem Bau mit Glasbalkonen, passt im Orthofoto zu Engerthstraße 141 (Ecke Holubstraße). Alternative Engerthstraße 151"
   },
   "datum": "2026-12-15"
+ },
+ "wh-2027877012": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "Inserat: \"LAGE Otto-Preminger-Straße 16, 1030 Wien\" (Village im Dritten, Baufeld 14A, auch villageimdritten.at/bauphase-3: \"Baufeld 14A NATÜRLICH DRAUSSEN Otto-Preminger-Straße 16\"); Punkt laut ADRESSENOGD. Stiege/Top nicht genannt."
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Erstbezug, \"Fertigstellung: voraussichtlich 2027\"; Monat weder im Inserat noch auf villageimdritten.at genannt – Termin erfragen"
+  },
+  "preis": {
+   "eigennutzer": 863000,
+   "begruendung": "Eigennutzer-Inserat derselben Wohnung (EDEX, 102,89 m², 3. Etage, Balkon 10,52 + Loggia 7,71 m²) zeigt 863.000 €; das Anleger-Inserat wh-1623528412 nennt 776.700 € zzgl. USt"
+  },
+  "datum": "2026-12-16"
+ },
+ "wh-1623528412": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "Inserat: \"Otto-Preminger-Straße 16 | Hilde-Güden-Promenade 7 | 1030 Wien\" (Village im Dritten, Baufeld 14A); Punkt laut ADRESSENOGD"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Vorsorgewohnung im Erstbezug (nicht vermietet), \"Fertigstellung: voraussichtlich 2027\" – Termin erfragen"
+  },
+  "gleich_wie": "wh-2027877012",
+  "preis": {
+   "eigennutzer": 863000,
+   "begruendung": "\"Kaufpreis versteht sich zuzüglich 20 % Umsatzsteuer\" (776.700 € netto); dieselbe Wohnung (EDEX, 102,89 m², 3. Etage, gleiche Freiflächen) wird als Eigennutzerwohnung um 863.000 € angeboten (wh-2027877012)"
+  },
+  "datum": "2026-12-16"
+ },
+ "is-853340637545": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "Inserat: \"LAGE Otto-Preminger-Straße 16, 1030 Wien / Hilde-Güden-Promenade 7\" (Village im Dritten, Baufeld 14A); Punkt laut ADRESSENOGD"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Vorsorgewohnung im Erstbezug (nicht vermietet), \"Fertigstellung: voraussichtlich 2027\" – Termin erfragen"
+  },
+  "preis": {
+   "eigennutzer": 907200,
+   "begruendung": "\"Der angeführte Kaufpreis versteht sich zuzüglich 20 % Umsatzsteuer\", Eigennutzerpreis \"auf Anfrage\": 756.000 € + 20 %"
+  },
+  "datum": "2026-12-16"
+ },
+ "wh-1247391235": {
+  "lage": {
+   "adresse": "Otto-Preminger-Straße 16",
+   "lat": 48.188894,
+   "lon": 16.396168,
+   "sicherheit": "genau",
+   "begruendung": "Gleiches Inserat wie is-853340637545 (EDEX, Village im Dritten Baufeld 14A, Otto-Preminger-Straße 16)"
+  },
+  "datum": "2026-12-16"
+ },
+ "wh-837521834": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.18817,
+   "lon": 16.396272,
+   "sicherheit": "genau",
+   "begruendung": "Inserat nennt Hilde-Güden-Promenade 9 (Village im Dritten, Baufeld 14B, Region St. Marx); willhaben-Punkt lag falsch bei Rochusgasse (48.2017/16.3917), richtiger Punkt laut ADRESSENOGD"
+  },
+  "datum": "2026-12-16"
+ },
+ "is-871972602410": {
+  "lage": {
+   "adresse": "Döblerhofstraße 10",
+   "lat": 48.185377,
+   "lon": 16.413307,
+   "sicherheit": "genau",
+   "begruendung": "\"im modernen HELIO TOWER ... Teil des Wohnensembles THE MARKS\"; Helio Tower = Döblerhofstraße 10, 1030 (BUWOG-Projektbeschreibung, world-architects.com); Punkt laut ADRESSENOGD. 26. Etage."
+  },
+  "datum": "2026-12-16"
+ },
+ "ds-15263869": {
+  "lage": {
+   "adresse": "Lorenz-Bayer-Platz 2",
+   "lat": 48.214896,
+   "lon": 16.326712,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Gleiche Wohnung wie ViennaEstate \"Loren-Bayer-Platz\" (ds-15276157) und Confido (is-866342019443): gleicher EA HWB 53,6/fGEE 1,18, 128,71–129 m², 639.000 €. Text: \"Infrastruktur in der Frauengasse\", Parhamerplatz/Adelheid-Popp-Park. Confido-Punkt 48.214906/16.326311 liegt an der Ostseite des Lorenz-Bayer-Platzes; Haus Nr. 2 als wahrscheinlichstes, auch Nr. 1–6 oder Frauengasse ungerade möglich."
+  },
+  "gleich_wie": "is-866342019443",
+  "datum": "2026-12-16"
+ },
+ "wh-959764145": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-16"
+ },
+ "fm-5754660": {
+  "gleich_wie": "wh-2080794062",
+  "datum": "2026-12-16"
+ },
+ "wh-2034396395": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "Projekt The Legacy: \"Das historische Wiener Eckhaus in der Landstraßer Hauptstraße 144\" (WINEGG-Inserat fm-5629836 \"Landstraßer Hauptstraße 144/18\" = Top 18, gleiche Wohnung 84,82 m², 3. OG, 699.000 €, HWB 91,5); weekend.at-Projektseite The Legacy. Punkt laut ADRESSENOGD (144/1). Der Portalpunkt lag falsch bei Nr. 109–114."
+  },
+  "datum": "2026-12-16"
+ },
+ "bt-434276253705": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "The Legacy, Landstraßer Hauptstraße 144 (Top 18)"
+  },
+  "datum": "2026-12-16"
+ },
+ "bt-890116227154": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "The Legacy, Landstraßer Hauptstraße 144 (Top 18)"
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5629836": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "Inserat: \"Landstraßer Hauptstraße 144/18\", Text \"Eckhaus in der Landstraßer Hauptstraße 144\"; Punkt laut ADRESSENOGD (Portalpunkt lag falsch bei Nr. 58)"
+  },
+  "gleich_wie": "wh-2034396395",
+  "datum": "2026-12-16"
+ },
+ "fm-5807673": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"The Legacy\", Top 18 (\"Landstraßer Hauptstraße/18\" ist die Top-Nummer, nicht das Haus); gleiche Wohnung wie WINEGG \"Landstraßer Hauptstraße 144/18\" (84,82 m², 3. OG, 699.000 €, HWB 91,5)"
+  },
+  "gleich_wie": "wh-2034396395",
+  "datum": "2026-12-16"
+ },
+ "fm-5765651": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "The Legacy, Landstraßer Hauptstraße 144 (Top 18)"
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5776294": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "The Legacy, Landstraßer Hauptstraße 144 (Top 18)"
+  },
+  "datum": "2026-12-16"
+ },
+ "wh-1139361846": {
+  "lage": {
+   "adresse": "Landstraßer Hauptstraße 144",
+   "lat": 48.194125,
+   "lon": 16.397309,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"Das traditionsreiche Eckhaus in der Landstraßer Hauptstraße 144\" (The Legacy, ESTINA; weekend.at-Projektseite listet diese EG-Wohnung 79,8 m² mit Terrasse 38,29 m² und Garten); Punkt laut ADRESSENOGD. Portalpunkt lag falsch bei Nr. 109–114."
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5755281": {
+  "lage": {
+   "adresse": "Erdbergstraße 5-7",
+   "lat": 48.202776,
+   "lon": 16.392519,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Grundriss im Inserat: \"Top 1.5\", 95,01 m² (FindMyHome \"Erdbergstraße/5\" = Stiege 1 Top 5, keine Hausnummer). Text: 2012 fertiggestellt, \"Kombination aus historischer Substanz und Neubau\", \"Garage über die Geusaugasse\"; Fotos: Dachgeschoß mit Gauben straßenseitig, moderner Bau mit Glas-Stiegenhaus, Tiefgarage. Erdbergstraße 5-7 (nach 1945, ADRESSENOGD mit Garagen 5-7/910–912) reicht bis zur Geusaugasse (Nr. 30 dahinter); möglich bleiben Erdbergstraße 9 und das Biedermeierhaus Kundmanngasse 29 (2 Geschoße + DG) an derselben Ecke."
+  },
+  "datum": "2026-12-16"
+ },
+ "wh-1838366105": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5805941": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "bt-766976873633": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5775148": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5780525": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5788397": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
+ },
+ "fm-5802025": {
+  "lage": {
+   "adresse": "Ljuba-Welitsch-Promenade 22",
+   "lat": 48.187642,
+   "lon": 16.395446,
+   "sicherheit": "genau",
+   "begruendung": "EHL \"Park Flats – Top 7, 4 Zimmer\" (Village im Dritten): FindMyHome-Anschrift \"Ljuba-Welitsch-Promenade 22/7\", Park-Flats-Pläne \"Ljuba-Welitsch-Promenade 22, Stiege 1, 1030 Wien\"; Punkt 22/1 laut ADRESSENOGD. NICHT die private Beatrixgasse-24-Wohnung (wh-910295385, 3 Zimmer, Papierkorb), mit der die Automatik sie wegen gleicher m²/Preis zusammengelegt hat."
+  },
+  "datum": "2026-12-16"
  }
 }

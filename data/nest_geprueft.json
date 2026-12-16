@@ -10244,5 +10244,116 @@
   "titel": "Charmante 3-Zimmer-Altbauwohnung in zentraler Lage des 2. Wiener Gemeindebezirks",
   "ergebnis": "ungefaehr: Engerthstraße 141 (Ecke Holubstraße; Text nennt Engerthstraße, Foto Gründerzeit-Eckhaus mit Gauben + modernem Nachbarbau, Orthofoto). Alternative Engerthstraße 151. Keine Schwester-Inserate.",
   "datum": "2026-12-15"
+ },
+ "wh-2027877012": {
+  "ids": [
+   "wh-2027877012"
+  ],
+  "titel": "VILLAGE IM DRITTEN | 4-ZIMMER FAMILIENHIT MIT BALKON",
+  "ergebnis": "genau: Otto-Preminger-Straße 16 (Baufeld 14A, laut Inserat und villageimdritten.at/bauphase-3); Stiege/Top nicht genannt. Außerhalb der Zonen.",
+  "datum": "2026-12-16"
+ },
+ "wh-1623528412": {
+  "ids": [
+   "wh-1623528412"
+  ],
+  "titel": "VILLAGE IM DRITTEN | 4-ZIMMER-FAMILIENHIT MIT BALKON | ANLEGER",
+  "ergebnis": "genau: Otto-Preminger-Straße 16 (Inserat); gleiche Wohnung wie wh-2027877012 (gleich_wie gesetzt). Außerhalb der Zonen.",
+  "datum": "2026-12-16"
+ },
+ "is-853340637545": {
+  "ids": [
+   "is-853340637545",
+   "wh-1247391235"
+  ],
+  "titel": "VILLAGE IM DRITTEN | Vorsorgewohnung mit 4 Zimmern",
+  "ergebnis": "genau: Otto-Preminger-Straße 16 (Inserat, Baufeld 14A). Außerhalb der Zonen.",
+  "datum": "2026-12-16"
+ },
+ "wh-1093092514": {
+  "ids": [
+   "wh-1093092514",
+   "wh-1946608220",
+   "wh-999314575",
+   "fm-5801588",
+   "wh-984464659"
+  ],
+  "titel": "4-Zimmer-Dachgeschoßwohnung (LEONORA)",
+  "ergebnis": "genau: Leopold-Ernst-Gasse 10 (LEONORA, ÖRAG-Projektseite, EA HWB 28,4/fGEE 0,71 wie alle LEONORA-Wohnungen).",
+  "datum": "2026-12-16"
+ },
+ "is-871972602410": {
+  "ids": [
+   "is-871972602410"
+  ],
+  "titel": "HELIO TOWER | Exklusive 3-Zimmer-Wohnung",
+  "ergebnis": "genau: Döblerhofstraße 10 (Helio Tower, THE MARKS; BUWOG-Projektbeschreibung, world-architects.com). 26. Etage. Außerhalb der Zonen.",
+  "datum": "2026-12-16"
+ },
+ "ds-15263869": {
+  "ids": [
+   "ds-15263869"
+  ],
+  "titel": "Grüner Weitblick inklusive- Charmante Maisonette mit Terrasse",
+  "ergebnis": "ungefaehr: Lorenz-Bayer-Platz 2 (Schwester ViennaEstate nennt \"Loren-Bayer-Platz\", Confido-Punkt an der Ostseite des Platzes, Text Frauengasse); gleich_wie is-866342019443 (Papierkorb). 17. außerhalb.",
+  "datum": "2026-12-16"
+ },
+ "wh-2034396395": {
+  "ids": [
+   "wh-2034396395",
+   "bt-434276253705",
+   "bt-890116227154"
+  ],
+  "titel": "The Legacy (EHL)",
+  "ergebnis": "genau: Landstraßer Hauptstraße 144, Top 18 (WINEGG fm-5629836 \"Landstraßer Hauptstraße 144/18\", Text \"Eckhaus in der Landstraßer Hauptstraße 144\", weekend.at). Portalpunkt war falsch (Nr. 109–114). Außerhalb der Zone.",
+  "datum": "2026-12-16"
+ },
+ "wh-1139361846": {
+  "ids": [
+   "wh-1139361846"
+  ],
+  "titel": "Erstbezug mit Garten und Terrasse (ESTINA, The Legacy)",
+  "ergebnis": "genau: Landstraßer Hauptstraße 144, EG (Text: \"Eckhaus in der Landstraßer Hauptstraße 144\"; weekend.at The Legacy). Außerhalb der Zone.",
+  "datum": "2026-12-16"
+ },
+ "fm-5629836": {
+  "ids": [
+   "fm-5629836"
+  ],
+  "titel": "The Legacy - Zukunft berührt Geschichte",
+  "ergebnis": "genau: Landstraßer Hauptstraße 144/18 (Inserat); gleich_wie wh-2034396395. Der FindMyHome-Punkt lag falsch bei Nr. 58 (Rochusmarkt). Außerhalb der Zone.",
+  "datum": "2026-12-16"
+ },
+ "fm-5807673": {
+  "ids": [
+   "fm-5807673",
+   "fm-5765651",
+   "fm-5776294"
+  ],
+  "titel": "Nachhaltiges Wohnen im Herzen Wiens: The Legacy (EHL)",
+  "ergebnis": "genau: Landstraßer Hauptstraße 144, Top 18 (\"/18\" ist die Top-Nummer; gleiche Wohnung wie fm-5629836); gleich_wie wh-2034396395. Außerhalb der Zone.",
+  "datum": "2026-12-16"
+ },
+ "fm-5755281": {
+  "ids": [
+   "fm-5755281"
+  ],
+  "titel": "Wohnen am Schubertturm",
+  "ergebnis": "ungefaehr: Erdbergstraße 5-7, Top 1.5 (Grundriss im Inserat), 2. OG/DG. Belege: Baujahr 2012 Alt+Neu, Garage über Geusaugasse (Erdbergstraße 5-7 reicht bis Geusaugasse 30, Garagenadressen 5-7/910–912). Alternativen Erdbergstraße 9, Kundmanngasse 29. \"Schubertturm\" per Websuche nicht gefunden; Neutor-Seite nicht geprüft.",
+  "datum": "2026-12-16"
+ },
+ "wh-1838366105": {
+  "ids": [
+   "wh-1838366105",
+   "fm-5805941",
+   "bt-766976873633",
+   "fm-5775148",
+   "fm-5780525",
+   "fm-5788397",
+   "fm-5802025"
+  ],
+  "titel": "Grünes Wohnen in der Stadt (EHL Park Flats Top 7)",
+  "ergebnis": "genau: Ljuba-Welitsch-Promenade 22, Stiege 1 Top 7 (FindMyHome \"22/7\", Park-Flats-Pläne). War fälschlich mit Privatwohnung Beatrixgasse 24 (Papierkorb) zusammengelegt und grün; jetzt raus (Village im Dritten).",
+  "datum": "2026-12-16"
  }
 }
