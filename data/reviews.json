@@ -37658,7 +37658,8 @@
    "sicherheit": "genau",
    "begruendung": "\"Neubauprojekt LEONORA mit 28 lichtdurchfluteten Wohnungen\", ÖRAG, HWB 28,4/fGEE 0,71 wie die geprüften LEONORA-Inserate (ÖRAG-Projektseite: Leopold-Ernst-Gasse 10, 1170). 76,47 m², 2. OG, 619.000 € = Top 10 der ÖRAG-Liste."
   },
-  "datum": "2026-12-12"
+  "datum": "2026-12-17",
+  "gleich_wie": "wh-1093467092"
  },
  "wh-1921606673": {
   "lage": {
@@ -38783,5 +38784,36 @@
    "begruendung": "Fehlalarm: Treffer \"edikt\" in \"Herrn Benedikt Wawra\" (ESTINA-Kontakt); keine Versteigerung im Text"
   },
   "datum": "2026-12-16"
+ },
+ "wh-1078220847": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.1881857,
+   "lon": 16.3962812,
+   "sicherheit": "genau",
+   "begruendung": "EHL-Preisliste/Planmappe (storage.justimmo.at): \"Hilde-Güden-Promenade 9, TOP 52, 3 Zimmer, 75,16 m², 9. Etage, € 690.000\" (Village im Dritten, Baufeld 14B, Aspanggründe). Punkt: OSM-Hausnummer 9. Der alte Kartenpunkt (Landstraßer Hauptstraße 64) war falsch geokodiert."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-2104745729": {
+  "lage": {
+   "adresse": "Hilde-Güden-Promenade 9",
+   "lat": 48.1881857,
+   "lon": 16.3962812,
+   "sicherheit": "genau",
+   "begruendung": "EHL-Preisliste/Planmappe (storage.justimmo.at): \"Hilde-Güden-Promenade 9, TOP 10, 3 Zimmer, 86,36 m², 1. Etage, € 682.000\" (Village im Dritten, Baufeld 14B, Aspanggründe). Punkt: OSM-Hausnummer 9. Der alte Kartenpunkt (Landstraßer Hauptstraße 64) war falsch geokodiert."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-808986202": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-17"
+ },
+ "wh-986176208": {
+  "lage": {
+   "sicherheit": "unklar",
+   "begruendung": "nur \"4. Wiener Gemeindebezirk\", \"Karlsplatz, Staatsoper, Naschmarkt fußläufig\" (Gruppe liegt im Papierkorb, nicht recherchiert)"
+  },
+  "datum": "2026-12-17"
  }
 }

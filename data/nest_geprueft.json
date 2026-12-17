@@ -10355,5 +10355,21 @@
   "titel": "Grünes Wohnen in der Stadt (EHL Park Flats Top 7)",
   "ergebnis": "genau: Ljuba-Welitsch-Promenade 22, Stiege 1 Top 7 (FindMyHome \"22/7\", Park-Flats-Pläne). War fälschlich mit Privatwohnung Beatrixgasse 24 (Papierkorb) zusammengelegt und grün; jetzt raus (Village im Dritten).",
   "datum": "2026-12-16"
+ },
+ "wh-1078220847": {
+  "ids": [
+   "wh-1078220847"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN (EHL)",
+  "ergebnis": "genau: Hilde-Güden-Promenade 9, Top 52 (75,16 m², 9. Etage, € 690.000) laut EHL-Preisliste und Planmappe https://storage.justimmo.at/file/y76Hyc2KKWxrMVb4DL9x1G.pdf; Village im Dritten Baufeld 14B, Aspanggründe -> außerhalb der Zone (raus). Alter Kartenpunkt Landstraßer Hauptstraße 64 war falsch geokodiert.",
+  "datum": "2026-12-17"
+ },
+ "wh-2104745729": {
+  "ids": [
+   "wh-2104745729"
+  ],
+  "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN (EHL)",
+  "ergebnis": "genau: Hilde-Güden-Promenade 9, Top 10 (86,36 m², 1. Etage, € 682.000) laut EHL-Preisliste und Planmappe https://storage.justimmo.at/file/y76Hyc2KKWxrMVb4DL9x1G.pdf; Village im Dritten Baufeld 14B, Aspanggründe -> außerhalb der Zone (raus). Alter Kartenpunkt Landstraßer Hauptstraße 64 war falsch geokodiert.",
+  "datum": "2026-12-17"
  }
 }
