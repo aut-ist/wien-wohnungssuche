@@ -55712,5 +55712,139 @@
    177,
    219
   ]
+ },
+ "48.20878,16.33964": {
+  "Piaristengasse": [
+   820,
+   1025
+  ],
+  "Schottenfeldgasse": [
+   267,
+   333
+  ],
+  "Yppengasse": [
+   805,
+   1006
+  ],
+  "Strozzigasse": [
+   631,
+   789
+  ],
+  "Thaliastraße": [
+   90,
+   112
+  ],
+  "Theater in der Josefstadt": [
+   831,
+   1038
+  ],
+  "Urban-Loritz-Platz": [
+   739,
+   925
+  ],
+  "Vogelweidplatz/Stadthalle": [
+   782,
+   977
+  ],
+  "Blindengasse": [
+   182,
+   227
+  ],
+  "Burggasse/Zieglergasse": [
+   674,
+   842
+  ],
+  "Neustiftgasse/Zieglergasse": [
+   537,
+   671
+  ],
+  "Westbahnstraße/Zieglergasse": [
+   875,
+   1094
+  ],
+  "Lerchenfelder Straße": [
+   60,
+   75
+  ],
+  "Lederergasse": [
+   679,
+   849
+  ],
+  "Brunnengasse": [
+   255,
+   319
+  ],
+  "Brunnenmarkt": [
+   372,
+   465
+  ],
+  "Brünnlbadgasse": [
+   792,
+   990
+  ],
+  "Burggasse-Stadthalle": [
+   499,
+   624
+  ],
+  "Albertgasse": [
+   373,
+   466
+  ],
+  "Florianigasse": [
+   578,
+   722
+  ],
+  "Haberlgasse": [
+   666,
+   833
+  ],
+  "Hernalser Gürtel": [
+   676,
+   845
+  ],
+  "Josefstädter Straße": [
+   243,
+   304
+  ],
+  "Kaiserstraße/Burggasse": [
+   393,
+   492
+  ],
+  "Kaiserstraße/Neustiftgasse": [
+   241,
+   301
+  ],
+  "Kaiserstraße": [
+   618,
+   772
+  ],
+  "Kirchstetterngasse": [
+   686,
+   855
+  ],
+  "Thaliastraße/Koppstraße": [
+   317,
+   397
+  ],
+  "Laudongasse": [
+   788,
+   985
+  ],
+  "Thaliastraße/Haberlgasse": [
+   591,
+   738
+  ],
+  "Moeringgasse": [
+   670,
+   838
+  ],
+  "Burggasse/Neubaugasse": [
+   834,
+   1043
+  ],
+  "Neustiftgasse/Neubaugasse": [
+   708,
+   886
+  ]
  }
 }
