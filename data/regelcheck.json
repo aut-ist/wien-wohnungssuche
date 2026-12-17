@@ -1,13 +1,131 @@
 {
- "datum": "2026-12-16",
+ "datum": "2026-12-17",
  "ohne_haus": [
   {
-   "id": "is-230562271298",
-   "titel": "Viel Platz, gute Substanz - 5-Zimmer-Wohnung mit 184 m² Wohnfläche",
-   "adresse": "Herminengasse",
+   "id": "wh-808986202",
+   "titel": "++NEU++ Ein Zimmer zum Hof - gebrauchte 3-Zimmer-Altbauwohnung mit Wohnküche und",
+   "adresse": "Blindengasse",
+   "erstmals": "2026-10-31",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "ds-15324003",
+   "titel": "Geräumige 3-Zimmer-Wohnung ca. 76 m² mit Balkon - zu kaufen in 1170 Wien",
+   "adresse": "Leopold-Ernst-Gasse 10",
    "erstmals": "2026-11-13",
    "probleme": [
+    "kein Grundriss",
+    "vermutlich weggeworfen: gleich wie wh-1093467092 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1842405758",
+   "titel": "JOSEFSTADT ALTBAU | Eigentumswohnungen im 8. Bezirk",
+   "adresse": null,
+   "erstmals": "2026-12-03",
+   "probleme": [
     "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1700878078",
+   "titel": "***Großzügige 4-Zimmer-Wohnung mit Charme und Komfort***",
+   "adresse": null,
+   "erstmals": "2026-12-03",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1634098134",
+   "titel": "Großzügige 3,5-Zimmer-Wohnung nahe Nestroyplatz und Prater",
+   "adresse": null,
+   "erstmals": "2026-12-03",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1608340534",
+   "titel": "**EXKLUSIVER DACHGESCHOSS-TRAUM NAHE PRATERSTERN! 123 m² MAISONETTE MIT BALKON, ",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2065166139",
+   "titel": "EXKLUSIVER DACHGESCHOSS-TRAUM NAHE PRATERSTERN! 102 m² MAISONETTE MIT TERRASSE, ",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1507187903",
+   "titel": "DACHGESCHOSS-TRAUM NAHE PRATERSTERN! EXKLUSIVE 102 m² MAISONETTE MIT TERRASSE, G",
+   "adresse": null,
+   "erstmals": "2026-12-08",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1249859608",
+   "titel": "4-Zimmer-Dachterrassen-Maisonette mit Panoramablick in 1090 Wien",
+   "adresse": null,
+   "erstmals": "2026-12-17",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1565713931",
+   "titel": "# SQ - GEPFLEGTE ALTBAUWOHNUNG - ca. 90m² - 3 ZIMMER - 1170 WIEN - 2.OG",
+   "adresse": null,
+   "erstmals": "2026-12-17",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1078220847",
+   "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-12-17",
+   "probleme": [
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2104745729",
+   "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN",
+   "adresse": "Hilde-Güden-Promenade 9",
+   "erstmals": "2026-12-17",
+   "probleme": [
     "kein Grundriss"
    ],
    "im_nest": false
