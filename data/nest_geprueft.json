@@ -10371,5 +10371,79 @@
   "titel": "UNIKAT FÜR FREIGEISTER - VILLAGE IM DRITTEN (EHL)",
   "ergebnis": "genau: Hilde-Güden-Promenade 9, Top 10 (86,36 m², 1. Etage, € 682.000) laut EHL-Preisliste und Planmappe https://storage.justimmo.at/file/y76Hyc2KKWxrMVb4DL9x1G.pdf; Village im Dritten Baufeld 14B, Aspanggründe -> außerhalb der Zone (raus). Alter Kartenpunkt Landstraßer Hauptstraße 64 war falsch geokodiert.",
   "datum": "2026-12-17"
+ },
+ "wh-1565713931": {
+  "ids": [
+   "wh-1565713931",
+   "fm-5811636",
+   "is-051033023283"
+  ],
+  "titel": "SQ - GEPFLEGTE ALTBAUWOHNUNG - ca. 90m² - 3 ZIMMER - 1170 WIEN - 2.OG",
+  "ergebnis": "genau: Hernalser Hauptstraße 52, Top 13 (Schwester-Inserat STADTQUARTIER mit gleichen Fotos nennt die Hausnummer: https://www.findmyhome.at/5811621; Top 13 im Grundriss). Liegt nicht im Hernals-Stück der Zone.",
+  "datum": "2026-12-17"
+ },
+ "wh-1249859608": {
+  "ids": [
+   "wh-1249859608",
+   "wh-941292599",
+   "ds-15203683"
+  ],
+  "titel": "4-Zimmer-Dachterrassen-Maisonette mit Panoramablick in 1090 Wien",
+  "ergebnis": "ungefaehr: Althanstraße 35, Top 19 (Kreis 258 m der Maklerseite https://www.realgoodliving.at/objektdetail/17048674, D-Haltestelle vor dem Haus, 4 Geschoße, Orthofoto Eck-Dachterrasse mit Glasdach). Alternativen Althanstraße 47, 53. Gleiche Wohnung wie wh-941292599/ds-15203683.",
+  "datum": "2026-12-17"
+ },
+ "wh-1608340534": {
+  "ids": [
+   "wh-1608340534"
+  ],
+  "titel": "Kotel DG-Maisonette Top 14 Novaragasse",
+  "ergebnis": "ungefaehr: Novaragasse 41 (ungefaehr): Text \"in der Novaragasse nahe dem Praterstern\"; Schnitt der Portal-/Kotel-Umkreise lässt Nr. 36A–41, Eckwinkel/Seitenlänge des DG-Plans Top 14 passen zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues DG. Alternative 38A. Belege https://www.kotel-immo.at/wohnbauprojekt/17481162. Außerhalb der Zone. Top 14.",
+  "datum": "2026-12-17"
+ },
+ "wh-2065166139": {
+  "ids": [
+   "wh-2065166139"
+  ],
+  "titel": "Kotel DG-Maisonette Top 15 Novaragasse",
+  "ergebnis": "ungefaehr: Novaragasse 41 (ungefaehr): Text \"in der Novaragasse nahe dem Praterstern\"; Schnitt der Portal-/Kotel-Umkreise lässt Nr. 36A–41, Eckwinkel/Seitenlänge des DG-Plans Top 14 passen zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues DG. Alternative 38A. Belege https://www.kotel-immo.at/wohnbauprojekt/17481162. Außerhalb der Zone. Top 15.",
+  "datum": "2026-12-17"
+ },
+ "wh-1507187903": {
+  "ids": [
+   "wh-1507187903",
+   "is-257441104537"
+  ],
+  "titel": "Kotel Altbau Top 6 Novaragasse",
+  "ergebnis": "ungefaehr: Novaragasse 41 (ungefaehr): Text \"in der Novaragasse nahe dem Praterstern\"; Schnitt der Portal-/Kotel-Umkreise lässt Nr. 36A–41, Eckwinkel/Seitenlänge des DG-Plans Top 14 passen zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues DG. Alternative 38A. Belege https://www.kotel-immo.at/wohnbauprojekt/17481162. Außerhalb der Zone. Top 6 (1. OG, 99,70 m²).",
+  "datum": "2026-12-17"
+ },
+ "wh-1700878078": {
+  "ids": [
+   "wh-1700878078",
+   "is-233975610241"
+  ],
+  "titel": "Großzügige 4-Zimmer-Wohnung (Kotel)",
+  "ergebnis": "genau: Rotensterngasse 33-35, Stiege 4, Top 1 (Text \"Rotensterngasse\", \"Stiege: 4\", nur 33-35 hat Stiege 4 laut ADRESSENOGD). Außerhalb der Zone.",
+  "datum": "2026-12-17"
+ },
+ "wh-1634098134": {
+  "ids": [
+   "wh-1634098134",
+   "is-937946890722"
+  ],
+  "titel": "Großzügige 3,5-Zimmer-Wohnung nahe Nestroyplatz (Kotel)",
+  "ergebnis": "genau: Weintraubengasse 24, Stiege 2, Top 22 (Grundriss-Überschrift im Inserat). Außerhalb der Zone.",
+  "datum": "2026-12-17"
+ },
+ "wh-1842405758": {
+  "ids": [
+   "wh-1842405758",
+   "is-645504987162",
+   "is-991063836883",
+   "wh-1384755728"
+  ],
+  "titel": "JOSEFSTADT ALTBAU (Kotel)",
+  "ergebnis": "genau: Blindengasse 4, Top 19 (Grundriss + Lagekarte im Inserat). Gleiche Wohnung wie Adamant wh-1652851908 (Papierkorb seit 29.10.) -> gleich_wie gesetzt.",
+  "datum": "2026-12-17"
  }
 }

@@ -1695,13 +1695,13 @@
  },
  "is-170267545275": {
   "lage": {
-   "adresse": null,
-   "lat": 48.2212,
-   "lon": 16.3606,
+   "adresse": "Althanstraße 35",
+   "lat": 48.228799,
+   "lon": 16.359222,
    "sicherheit": "ungefaehr",
-   "begruendung": "weekend.at-Titel des Maklers: 'Dachterrassen-Maisonette mit Panoramablick in Bestlage des 9. Bezirks – Nähe Lycée Français' (https://www.weekend.at/de/immobilie/dachterrassen-maisonette-mit-panoramablick-in-bestlage-des-9-bezirks-naehe-lycee-francais/OBGC20260719113417191f319101ca3); Text: 'Straßenbahnlinie D hält direkt vor dem Haus'. D fährt durch die Porzellangasse, Haltestelle Bauernfeldplatz liegt 110 m vom Lycée (Liechtensteinstraße 37a). Grundriss: Top 19, Eck-Dachterrasse mit schrägem Winkel (Eckhaus). Bisheriger Punkt (48.230967,16.355609) liegt ca. 1 km nördlich falsch."
+   "begruendung": "Maklerseite realgoodliving.at/objektdetail/17048674: Kreis 258 m um 48.2289/16.3579; D-Haltestelle Althanstraße direkt vor Nr. 35; Gründerzeit 4 Geschoße = 3. OG + DG-Maisonette; Orthofoto: ausgebautes Dach, Eck-Dachterrasse mit Glasdach (Althanstraße/Badgasse). Alternativen Althanstraße 47, 53. Top 19 laut Grundriss."
   },
-  "datum": "2026-10-28"
+  "datum": "2026-12-17"
  },
  "ds-15279449": {
   "lage": {
@@ -2558,13 +2558,14 @@
  },
  "ds-15203683": {
   "lage": {
-   "adresse": null,
-   "lat": 48.2212,
-   "lon": 16.3606,
+   "adresse": "Althanstraße 35",
+   "lat": 48.228799,
+   "lon": 16.359222,
    "sicherheit": "ungefaehr",
-   "begruendung": "weekend.at-Titel des Maklers: 'Dachterrassen-Maisonette mit Panoramablick in Bestlage des 9. Bezirks – Nähe Lycée Français' (https://www.weekend.at/de/immobilie/dachterrassen-maisonette-mit-panoramablick-in-bestlage-des-9-bezirks-naehe-lycee-francais/OBGC20260719113417191f319101ca3); Text: 'Straßenbahnlinie D hält direkt vor dem Haus'. D fährt durch die Porzellangasse, Haltestelle Bauernfeldplatz liegt 110 m vom Lycée (Liechtensteinstraße 37a). Grundriss: Top 19, Eck-Dachterrasse mit schrägem Winkel (Eckhaus). Bisheriger Punkt (48.230967,16.355609) liegt ca. 1 km nördlich falsch."
+   "begruendung": "Maklerseite realgoodliving.at/objektdetail/17048674: Kreis 258 m um 48.2289/16.3579; D-Haltestelle Althanstraße direkt vor Nr. 35; Gründerzeit 4 Geschoße = 3. OG + DG-Maisonette; Orthofoto: ausgebautes Dach, Eck-Dachterrasse mit Glasdach (Althanstraße/Badgasse). Alternativen Althanstraße 47, 53. Top 19 laut Grundriss."
   },
-  "datum": "2026-10-28"
+  "datum": "2026-12-17",
+  "gleich_wie": "wh-941292599"
  },
  "wh-1193068115": {
   "lage": {
@@ -38813,6 +38814,182 @@
   "lage": {
    "sicherheit": "unklar",
    "begruendung": "nur \"4. Wiener Gemeindebezirk\", \"Karlsplatz, Staatsoper, Naschmarkt fußläufig\" (Gruppe liegt im Papierkorb, nicht recherchiert)"
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-1565713931": {
+  "lage": {
+   "adresse": "Hernalser Hauptstraße 52",
+   "lat": 48.217288,
+   "lon": 16.3355,
+   "sicherheit": "genau",
+   "begruendung": "Schwester-Inserat desselben Maklers (wh-1804312233/fm-5811621, gleiche Fotos) nennt \"Hernalser Hauptstraße 52 … Top 8\"; Grundriss dieser Wohnung \"TOP 13\", 89,49 m²; Text \"direkt an der Hernalser Hauptstraße\", \"Region Elterleinplatz\"."
+  },
+  "datum": "2026-12-17"
+ },
+ "fm-5811636": {
+  "lage": {
+   "adresse": "Hernalser Hauptstraße 52",
+   "lat": 48.217288,
+   "lon": 16.3355,
+   "sicherheit": "genau",
+   "begruendung": "Schwester-Inserat desselben Maklers (wh-1804312233/fm-5811621, gleiche Fotos) nennt \"Hernalser Hauptstraße 52 … Top 8\"; Grundriss dieser Wohnung \"TOP 13\", 89,49 m²; Text \"direkt an der Hernalser Hauptstraße\", \"Region Elterleinplatz\"."
+  },
+  "datum": "2026-12-17"
+ },
+ "is-051033023283": {
+  "lage": {
+   "adresse": "Hernalser Hauptstraße 52",
+   "lat": 48.217288,
+   "lon": 16.3355,
+   "sicherheit": "genau",
+   "begruendung": "Schwester-Inserat desselben Maklers (wh-1804312233/fm-5811621, gleiche Fotos) nennt \"Hernalser Hauptstraße 52 … Top 8\"; Grundriss dieser Wohnung \"TOP 13\", 89,49 m²; Text \"direkt an der Hernalser Hauptstraße\", \"Region Elterleinplatz\"."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-1249859608": {
+  "lage": {
+   "adresse": "Althanstraße 35",
+   "lat": 48.228799,
+   "lon": 16.359222,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Maklerseite realgoodliving.at/objektdetail/17048674: Kreis 258 m um 48.2289/16.3579; D-Haltestelle Althanstraße direkt vor Nr. 35; Gründerzeit 4 Geschoße = 3. OG + DG-Maisonette; Orthofoto: ausgebautes Dach, Eck-Dachterrasse mit Glasdach (Althanstraße/Badgasse). Alternativen Althanstraße 47, 53. Top 19 laut Grundriss."
+  },
+  "datum": "2026-12-17",
+  "gleich_wie": "wh-941292599"
+ },
+ "wh-1608340534": {
+  "lage": {
+   "adresse": "Novaragasse 41",
+   "lat": 48.218402,
+   "lon": 16.387514,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: \"in der Novaragasse nahe dem Praterstern\", Projekt Kotel (Top 6, 8A, 14, 15). Schnitt aller 8 Portal-/Kotel-Umkreise lässt Novaragasse 36A–41; Eckwinkel und 11,9-m-Seite des DG-Plans Top 14 passen nur zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues Dach mit Dachfenstern (DG 2022). Alternative 38A. Top 14."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-2065166139": {
+  "lage": {
+   "adresse": "Novaragasse 41",
+   "lat": 48.218402,
+   "lon": 16.387514,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: \"in der Novaragasse nahe dem Praterstern\", Projekt Kotel (Top 6, 8A, 14, 15). Schnitt aller 8 Portal-/Kotel-Umkreise lässt Novaragasse 36A–41; Eckwinkel und 11,9-m-Seite des DG-Plans Top 14 passen nur zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues Dach mit Dachfenstern (DG 2022). Alternative 38A. Top 15."
+  },
+  "datum": "2026-12-17",
+  "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 102.14
+  }
+ },
+ "wh-1507187903": {
+  "lage": {
+   "adresse": "Novaragasse 41",
+   "lat": 48.218402,
+   "lon": 16.387514,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: \"in der Novaragasse nahe dem Praterstern\", Projekt Kotel (Top 6, 8A, 14, 15). Schnitt aller 8 Portal-/Kotel-Umkreise lässt Novaragasse 36A–41; Eckwinkel und 11,9-m-Seite des DG-Plans Top 14 passen nur zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues Dach mit Dachfenstern (DG 2022). Alternative 38A. Top 6."
+  },
+  "datum": "2026-12-17"
+ },
+ "is-257441104537": {
+  "lage": {
+   "adresse": "Novaragasse 41",
+   "lat": 48.218402,
+   "lon": 16.387514,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Text: \"in der Novaragasse nahe dem Praterstern\", Projekt Kotel (Top 6, 8A, 14, 15). Schnitt aller 8 Portal-/Kotel-Umkreise lässt Novaragasse 36A–41; Eckwinkel und 11,9-m-Seite des DG-Plans Top 14 passen nur zu Nr. 41 (Ecke Kleine Stadtgutgasse), Orthofoto neues Dach mit Dachfenstern (DG 2022). Alternative 38A. Top 6."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-1700878078": {
+  "lage": {
+   "adresse": "Rotensterngasse 33-35",
+   "lat": 48.216954,
+   "lon": 16.386424,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"Diese Wohnung in der Rotensterngasse\", \"Neubau aus dem Jahr 1960\", Feld \"Stiege: 4\"; laut ADRESSENOGD hat nur Rotensterngasse 33-35 eine Stiege 4 (Punkt 33-35/4); Türschild Top 1 auf Foto."
+  },
+  "datum": "2026-12-17"
+ },
+ "is-233975610241": {
+  "lage": {
+   "adresse": "Rotensterngasse 33-35",
+   "lat": 48.216954,
+   "lon": 16.386424,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"Diese Wohnung in der Rotensterngasse\", \"Neubau aus dem Jahr 1960\", Feld \"Stiege: 4\"; laut ADRESSENOGD hat nur Rotensterngasse 33-35 eine Stiege 4 (Punkt 33-35/4); Türschild Top 1 auf Foto."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-1634098134": {
+  "lage": {
+   "adresse": "Weintraubengasse 24",
+   "lat": 48.217456,
+   "lon": 16.387162,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss im Inserat: \"Vorschlag Zimmerplanung – Weintraubengasse 24 · Stiege 2 · Top 22\", 89,96 m²; Inserat nennt Stiege 2, Nachkriegsbau."
+  },
+  "datum": "2026-12-17"
+ },
+ "is-937946890722": {
+  "lage": {
+   "adresse": "Weintraubengasse 24",
+   "lat": 48.217456,
+   "lon": 16.387162,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss im Inserat: \"Vorschlag Zimmerplanung – Weintraubengasse 24 · Stiege 2 · Top 22\", 89,96 m²; Inserat nennt Stiege 2, Nachkriegsbau."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-1842405758": {
+  "lage": {
+   "adresse": "Blindengasse 4",
+   "lat": 48.208783,
+   "lon": 16.339643,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss \"TOP 19\", \"BLINDENGASSE\", Lagekarte markiert Haus Nr. 4 (Ostseite, nördlich Lerchenfelder Straße); Entfernungen Straßenbahn 25 m/U6 Thaliastraße passen; Adamant-Liste \"Top 19, 3. Etage, 85 m²\"."
+  },
+  "datum": "2026-12-17",
+  "gleich_wie": "wh-1652851908"
+ },
+ "is-645504987162": {
+  "lage": {
+   "adresse": "Blindengasse 4",
+   "lat": 48.208783,
+   "lon": 16.339643,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss \"TOP 19\", \"BLINDENGASSE\", Lagekarte markiert Haus Nr. 4 (Ostseite, nördlich Lerchenfelder Straße); Entfernungen Straßenbahn 25 m/U6 Thaliastraße passen; Adamant-Liste \"Top 19, 3. Etage, 85 m²\"."
+  },
+  "datum": "2026-12-17"
+ },
+ "is-991063836883": {
+  "lage": {
+   "adresse": "Blindengasse 4",
+   "lat": 48.208783,
+   "lon": 16.339643,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss \"TOP 19\", \"BLINDENGASSE\", Lagekarte markiert Haus Nr. 4 (Ostseite, nördlich Lerchenfelder Straße); Entfernungen Straßenbahn 25 m/U6 Thaliastraße passen; Adamant-Liste \"Top 19, 3. Etage, 85 m²\"."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-1384755728": {
+  "lage": {
+   "adresse": "Blindengasse 4",
+   "lat": 48.208783,
+   "lon": 16.339643,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss \"TOP 19\", \"BLINDENGASSE\", Lagekarte markiert Haus Nr. 4 (Ostseite, nördlich Lerchenfelder Straße); Entfernungen Straßenbahn 25 m/U6 Thaliastraße passen; Adamant-Liste \"Top 19, 3. Etage, 85 m²\"."
+  },
+  "datum": "2026-12-17"
+ },
+ "wh-941292599": {
+  "lage": {
+   "adresse": "Althanstraße 35",
+   "lat": 48.228799,
+   "lon": 16.359222,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Maklerseite realgoodliving.at/objektdetail/17048674: Kreis 258 m um 48.2289/16.3579; D-Haltestelle Althanstraße direkt vor Nr. 35; Gründerzeit 4 Geschoße = 3. OG + DG-Maisonette; Orthofoto: ausgebautes Dach, Eck-Dachterrasse mit Glasdach (Althanstraße/Badgasse). Alternativen Althanstraße 47, 53. Top 19 laut Grundriss."
   },
   "datum": "2026-12-17"
  }
