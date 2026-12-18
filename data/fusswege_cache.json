@@ -56358,5 +56358,165 @@
    915,
    1145
   ]
+ },
+ "48.22496,16.34284": {
+  "Aumannplatz": [
+   560,
+   698
+  ],
+  "Sommarugagasse": [
+   823,
+   1026
+  ],
+  "Spitalgasse": [
+   689,
+   862
+  ],
+  "Sternwartestraße": [
+   770,
+   958
+  ],
+  "Vinzenzgasse": [
+   644,
+   803
+  ],
+  "Weitlofgasse": [
+   746,
+   928
+  ],
+  "Blumengasse": [
+   951,
+   1187
+  ],
+  "Währinger Park": [
+   850,
+   1058
+  ],
+  "Währinger Straße-Volksoper": [
+   414,
+   517
+  ],
+  "Marsanogasse": [
+   1018,
+   1268
+  ],
+  "Eduardgasse": [
+   392,
+   488
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   468,
+   583
+  ],
+  "Anastasius-Grün-Gasse": [
+   845,
+   1051
+  ],
+  "Alser Straße": [
+   806,
+   1008
+  ],
+  "Alserbachstraße": [
+   826,
+   1033
+  ],
+  "Gymnasiumstraße": [
+   558,
+   692
+  ],
+  "Kutschkergasse": [
+   209,
+   262
+  ],
+  "Martinstraße": [
+   215,
+   266
+  ],
+  "Michelbeuern-AKH": [
+   374,
+   468
+  ]
+ },
+ "48.22490,16.36439": {
+  "Bauernfeldplatz": [
+   459,
+   574
+  ],
+  "Roßauer Lände": [
+   381,
+   477
+  ],
+  "Schlickgasse": [
+   626,
+   782
+  ],
+  "Berggasse": [
+   750,
+   937
+  ],
+  "Sensengasse": [
+   964,
+   1206
+  ],
+  "Spitalgasse": [
+   866,
+   1083
+  ],
+  "Wallensteinplatz": [
+   695,
+   869
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   496,
+   620
+  ],
+  "Canisiusgasse": [
+   872,
+   1090
+  ],
+  "Alserbachstraße": [
+   571,
+   713
+  ],
+  "Althanstraße": [
+   568,
+   710
+  ],
+  "Franz-Josefs-Bahnhof": [
+   254,
+   317
+  ],
+  "Friedensbrücke": [
+   301,
+   376
+  ],
+  "Seegasse": [
+   276,
+   345
+  ],
+  "Gaußplatz": [
+   658,
+   823
+  ],
+  "Gerhardusgasse": [
+   804,
+   1005
+  ],
+  "Karl-Meißl-Straße": [
+   858,
+   1072
+  ],
+  "Obere Augartenstraße": [
+   875,
+   1094
+  ],
+  "Obere Donaustraße": [
+   831,
+   1038
+  ],
+  "Augasse": [
+   740,
+   925
+  ]
  }
 }
