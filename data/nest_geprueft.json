@@ -10125,8 +10125,8 @@
    "is-737567063408"
   ],
   "titel": "WOHNEN AM KUTSCHKERMARKT (HP, 94,65 m²)",
-  "ergebnis": "ungefaehr: Schulgasse 31 (Schulgasse 33 möglich). Makler reAlly (really.at/immobilie/17288425) nennt keine Adresse; Schwesterinserate desselben Hauses (gleicher Makler, HWB 143,44/fGEE 2,67, Baujahr 1904, Lift): Rohdachboden wh-1662843735/is-529122193377 und Wohnungspaket is-411524595075 (Top 7/20/28/29/32 unbefristet vermietet). Dachfotos des Rohdachbodens: gegenüber Fassadenschrift 'KATHARINA-HOF' (Schulgasse 34, Katharinenhof), dahinter Turm St. Gertrud, Kahlenberg links, AKH/Votivkirche Richtung SSO -> Südseite Schulgasse westlich der Kutschkergasse; Schulgasse 29 ist Nachkriegsbau, 25/27 nur 12 m hoch. Grundriss: Hochparterre-Plan ohne Adresse. Kein Street-View-Beleg (data.wien.gv.at GEBAEUDEINFOOGD ab ca. 05:10 UTC 403).",
-  "datum": "2026-12-14"
+  "ergebnis": "ungefaehr: Schulgasse 33 (korrigiert 2026-12-18, vorher 31): zwei gebogene Erker im Grundriss der 2. Etage (wh-2116640679) = FMZK-Erker nur bei Schulgasse 33. ungefaehr: Schulgasse 31 (Schulgasse 33 möglich). Makler reAlly (really.at/immobilie/17288425) nennt keine Adresse; Schwesterinserate desselben Hauses (gleicher Makler, HWB 143,44/fGEE 2,67, Baujahr 1904, Lift): Rohdachboden wh-1662843735/is-529122193377 und Wohnungspaket is-411524595075 (Top 7/20/28/29/32 unbefristet vermietet). Dachfotos des Rohdachbodens: gegenüber Fassadenschrift 'KATHARINA-HOF' (Schulgasse 34, Katharinenhof), dahinter Turm St. Gertrud, Kahlenberg links, AKH/Votivkirche Richtung SSO -> Südseite Schulgasse westlich der Kutschkergasse; Schulgasse 29 ist Nachkriegsbau, 25/27 nur 12 m hoch. Grundriss: Hochparterre-Plan ohne Adresse. Kein Street-View-Beleg (data.wien.gv.at GEBAEUDEINFOOGD ab ca. 05:10 UTC 403).",
+  "datum": "2026-12-18"
  },
  "wh-1831098022": {
   "ids": [
@@ -10134,8 +10134,8 @@
    "is-291390768648"
   ],
   "titel": "WOHNEN AM KUTSCHKERMARKT (2. Stock, Top 21, 75,23 m²)",
-  "ergebnis": "ungefaehr: Schulgasse 31, gleiches Haus wie wh-1425560042 (HWB 143,44/fGEE 2,67 wie Rohdachboden). Top 21 laut Grundriss. Neuauflage von wh-1700301413 (gleicher Titel/Text/m², damals 449.000 €, am 2026-10-28 in den Papierkorb) -> gleich_wie gesetzt.",
-  "datum": "2026-12-14"
+  "ergebnis": "ungefaehr: Schulgasse 33 (korrigiert 2026-12-18, vorher 31): zwei gebogene Erker im Grundriss der 2. Etage (wh-2116640679) = FMZK-Erker nur bei Schulgasse 33. ungefaehr: Schulgasse 31, gleiches Haus wie wh-1425560042 (HWB 143,44/fGEE 2,67 wie Rohdachboden). Top 21 laut Grundriss. Neuauflage von wh-1700301413 (gleicher Titel/Text/m², damals 449.000 €, am 2026-10-28 in den Papierkorb) -> gleich_wie gesetzt.",
+  "datum": "2026-12-18"
  },
  "wh-1327978221": {
   "ids": [
@@ -10445,5 +10445,40 @@
   "titel": "JOSEFSTADT ALTBAU (Kotel)",
   "ergebnis": "genau: Blindengasse 4, Top 19 (Grundriss + Lagekarte im Inserat). Gleiche Wohnung wie Adamant wh-1652851908 (Papierkorb seit 29.10.) -> gleich_wie gesetzt.",
   "datum": "2026-12-17"
+ },
+ "wh-2116640679": {
+  "ids": [
+   "wh-2116640679",
+   "is-257761660896"
+  ],
+  "titel": "RARITÄT IN WÄHRING - GESAMTE 2. ETAGE | DIREKT AM KUTSCHKERMARKT",
+  "ergebnis": "ungefaehr: Schulgasse 33 (2. Etage, Top 21/22/23). Schwesterinserate reAlly (HWB 143,44/fGEE 2,67, Bj. 1904): wh-1831098022 (Top 21), wh-1425560042, Rohdachboden wh-1662843735, Paket is-411524595075 -> Südseite Schulgasse beim Kutschkermarkt (Dachfotos, KATHARINA-HOF gegenüber). Neu: Grundriss zeigt zwei gebogene Erker an der Straßenfront; FMZK-Baukörper (data.wien.gv.at FMZKBKMOGD) hat nur bei Schulgasse 33 zwei gebogene Erker (Klasse 12, ca. 4,5 m breit, 15 m auseinander), Schulgasse 31 keinen. really.at/immobiliensuche listet das Etagen-Inserat noch nicht; Fotos (cache.willhaben.at) in der Cloud 403.",
+  "datum": "2026-12-18"
+ },
+ "wh-1459128262": {
+  "ids": [
+   "wh-1459128262",
+   "is-674451460024"
+  ],
+  "titel": "EXKLUSIVES MAISONETTE-PENTHOUSE MIT EINEM BEEINDRUCKENDEN PANORAMABLICK ÜBER WIEN",
+  "ergebnis": "genau: Lustkandlgasse 46 = dieselbe DG-Maisonette wie wh-1489629937 (Papierkorb; RIWOG/KLASAN/Agoreal/E&V: 125,41 m², 2 Terrassen ca. 29-30 m², 1.090.000 €, HWB 102,27, DG 2014), dort belegt (KLASAN-Bild 'Lustkandlgasse 46'). gleich_wie wh-1489629937 gesetzt. Hinweis: handschriftliche Notiz '9-48' auf dem Einreichplan und Agoreal nennen Nr. 48 (Nachbarhaus).",
+  "datum": "2026-12-18"
+ },
+ "wh-2035208663": {
+  "ids": [
+   "wh-2035208663"
+  ],
+  "titel": "Dachgeschossjuwel im 9. Bezirk - 3 Zimmer mit Wohlfühlcharakter auf 2 Ebenen",
+  "ergebnis": "genau: Glasergasse 17, Top 61 (2. DG). Beleg: Grundriss-Schriftfeld 'GLASERGASSE 17', 'TOP 61 | 2. DG', 78,11 m² wie Inserat; Koordinaten GEBAEUDEINFOOGD.",
+  "datum": "2026-12-18"
+ },
+ "wh-790396258": {
+  "ids": [
+   "wh-790396258",
+   "is-207687025604"
+  ],
+  "titel": "NEUER PREIS: ca. 84 m² in Wien - südseitiges Wohnen, WG, Büro oder Praxis - 189.000 EUR",
+  "ergebnis": "ungefaehr: Mariengasse 12 (Kandidat, nicht belegt). willhaben-Punkt um 264 m versetzt; Text: Nähe Hernalser Hauptstraße, EG, Straßenfenster nach Süden, Bj. 1900. Keine Schwesterinserate (REMAX First, HWB 133/fGEE 2,14); Grundriss ohne Adresse; remax.at gesperrt, weekend.at-Kopie (OBGC20260218191743849343f159973) ohne Adresse/Fotos (Captcha). Ganzer Umkreis außerhalb der Hernals-Zone -> raus.",
+  "datum": "2026-12-18"
  }
 }

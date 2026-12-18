@@ -38149,17 +38149,17 @@
  },
  "wh-1425560042": {
   "lage": {
-   "adresse": "Schulgasse 31",
-   "lat": 48.224939,
-   "lon": 16.343117,
+   "adresse": "Schulgasse 33",
+   "lat": 48.224959,
+   "lon": 16.342839,
    "sicherheit": "ungefaehr",
-   "begruendung": "Haus 1904 mit Lift am Kutschkermarkt (Really verkauft dort auch Rohdachboden und 5 vermietete Tops, gleicher Energieausweis); Dachfotos: gegenüber 'KATHARINA-HOF' (Schulgasse 34), dahinter Turm St. Gertrud, Richtung SSO das AKH -> Südseite Schulgasse knapp westlich vom Markt; Schulgasse 33 möglich"
+   "begruendung": "Korrigiert 2026-12-18 (vorher Schulgasse 31): Grundriss der 2. Etage (wh-2116640679, gleiches Haus, HWB 143,44/fGEE 2,67) zeigt zwei gebogene Erker an der Straßenfront; laut Stadt-Wien-Baukörperkarte (FMZK) hat nur Schulgasse 33 zwei gebogene Erker, Nr. 31 keinen. Südseite Schulgasse aus den Dachfotos (KATHARINA-HOF gegenüber)"
   },
   "eckdaten": {
    "zimmer": 5,
    "flaeche": 94.65
   },
-  "datum": "2026-12-14",
+  "datum": "2026-12-18",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "Laut Plan zusammengelegt aus Top 12 (67,33 m²) und ehem. Hausbesorgerwohnung Top 11 (27,90 m²): Bestandsfreiheit und Bewilligung der Zusammenlegung erfragen; Plan nennt in Kabinetten Spannteppich, in der Küche PVC"
@@ -38167,17 +38167,17 @@
  },
  "is-737567063408": {
   "lage": {
-   "adresse": "Schulgasse 31",
-   "lat": 48.224939,
-   "lon": 16.343117,
+   "adresse": "Schulgasse 33",
+   "lat": 48.224959,
+   "lon": 16.342839,
    "sicherheit": "ungefaehr",
-   "begruendung": "wie wh-1425560042"
+   "begruendung": "Korrigiert 2026-12-18 (vorher Schulgasse 31): Grundriss der 2. Etage (wh-2116640679, gleiches Haus, HWB 143,44/fGEE 2,67) zeigt zwei gebogene Erker an der Straßenfront; laut Stadt-Wien-Baukörperkarte (FMZK) hat nur Schulgasse 33 zwei gebogene Erker, Nr. 31 keinen. Südseite Schulgasse aus den Dachfotos (KATHARINA-HOF gegenüber)"
   },
   "eckdaten": {
    "zimmer": 5,
    "flaeche": 94.65
   },
-  "datum": "2026-12-14",
+  "datum": "2026-12-18",
   "zustand": {
    "ergebnis": "hinweis",
    "begruendung": "Laut Plan zusammengelegt aus Top 12 (67,33 m²) und ehem. Hausbesorgerwohnung Top 11 (27,90 m²): Bestandsfreiheit und Bewilligung der Zusammenlegung erfragen; Plan nennt in Kabinetten Spannteppich, in der Küche PVC"
@@ -38185,32 +38185,32 @@
  },
  "wh-1831098022": {
   "lage": {
-   "adresse": "Schulgasse 31",
-   "lat": 48.224939,
-   "lon": 16.343117,
+   "adresse": "Schulgasse 33",
+   "lat": 48.224959,
+   "lon": 16.342839,
    "sicherheit": "ungefaehr",
-   "begruendung": "Top 21 laut Grundriss; Haus 1904 mit Lift am Kutschkermarkt, HWB 143,44/fGEE 2,67 wie Really-Rohdachboden und Wohnungspaket; Dachfotos: gegenüber 'KATHARINA-HOF' (Schulgasse 34) -> Südseite Schulgasse; Schulgasse 33 möglich"
+   "begruendung": "Korrigiert 2026-12-18 (vorher Schulgasse 31): Grundriss der 2. Etage (wh-2116640679, gleiches Haus, HWB 143,44/fGEE 2,67) zeigt zwei gebogene Erker an der Straßenfront; laut Stadt-Wien-Baukörperkarte (FMZK) hat nur Schulgasse 33 zwei gebogene Erker, Nr. 31 keinen. Südseite Schulgasse aus den Dachfotos (KATHARINA-HOF gegenüber)"
   },
   "eckdaten": {
    "zimmer": 3,
    "flaeche": 75.23
   },
-  "datum": "2026-12-14",
+  "datum": "2026-12-18",
   "gleich_wie": "wh-1700301413"
  },
  "is-291390768648": {
   "lage": {
-   "adresse": "Schulgasse 31",
-   "lat": 48.224939,
-   "lon": 16.343117,
+   "adresse": "Schulgasse 33",
+   "lat": 48.224959,
+   "lon": 16.342839,
    "sicherheit": "ungefaehr",
-   "begruendung": "wie wh-1831098022"
+   "begruendung": "Korrigiert 2026-12-18 (vorher Schulgasse 31): Grundriss der 2. Etage (wh-2116640679, gleiches Haus, HWB 143,44/fGEE 2,67) zeigt zwei gebogene Erker an der Straßenfront; laut Stadt-Wien-Baukörperkarte (FMZK) hat nur Schulgasse 33 zwei gebogene Erker, Nr. 31 keinen. Südseite Schulgasse aus den Dachfotos (KATHARINA-HOF gegenüber)"
   },
   "eckdaten": {
    "zimmer": 3,
    "flaeche": 75.23
   },
-  "datum": "2026-12-14",
+  "datum": "2026-12-18",
   "gleich_wie": "wh-1700301413"
  },
  "wh-1327978221": {
@@ -38992,5 +38992,89 @@
    "begruendung": "Maklerseite realgoodliving.at/objektdetail/17048674: Kreis 258 m um 48.2289/16.3579; D-Haltestelle Althanstraße direkt vor Nr. 35; Gründerzeit 4 Geschoße = 3. OG + DG-Maisonette; Orthofoto: ausgebautes Dach, Eck-Dachterrasse mit Glasdach (Althanstraße/Badgasse). Alternativen Althanstraße 47, 53. Top 19 laut Grundriss."
   },
   "datum": "2026-12-17"
+ },
+ "wh-2116640679": {
+  "lage": {
+   "adresse": "Schulgasse 33",
+   "lat": 48.224959,
+   "lon": 16.342839,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Gleiches Haus wie die reAlly-Schwesterinserate (HWB 143,44/fGEE 2,67, Bj. 1904, Lift, Kutschkermarkt; dort Südseite Schulgasse aus Dachfotos). Grundriss 2. Etage zeigt zwei gebogene Erker an der Straßenfront; laut Stadt-Wien-Baukörperkarte (FMZK) hat nur Schulgasse 33 zwei gebogene Erker (je ca. 4,5 m, ca. 15 m auseinander), Nr. 31 keinen"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "3 Wohnungen (Top 21/22 Leerstand, Top 23 \"BEFRISTET BIS 06.2027\"); Zusammenlegung mit \"überschaubarem Renovierungs- und Adaptierungsbedarf\""
+  },
+  "datum": "2026-12-18"
+ },
+ "is-257761660896": {
+  "lage": {
+   "adresse": "Schulgasse 33",
+   "lat": 48.224959,
+   "lon": 16.342839,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-2116640679: reAlly-Schwesterinserate + zwei gebogene Erker im Grundriss = FMZK-Erker nur bei Schulgasse 33"
+  },
+  "datum": "2026-12-18"
+ },
+ "wh-1459128262": {
+  "lage": {
+   "adresse": "Lustkandlgasse 46",
+   "lat": 48.229498,
+   "lon": 16.352012,
+   "sicherheit": "genau",
+   "begruendung": "Dieselbe DG-Maisonette wie wh-1489629937 (Lustkandlgasse, 2 Terrassen ca. 30 m², 1.090.000 €, HWB 102/102,27, Gas), dort belegt als Lustkandlgasse 46 (KLASAN-Bild beschriftet)"
+  },
+  "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 130
+  },
+  "gleich_wie": "wh-1489629937",
+  "datum": "2026-12-18"
+ },
+ "is-674451460024": {
+  "lage": {
+   "adresse": "Lustkandlgasse 46",
+   "lat": 48.229498,
+   "lon": 16.352012,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1459128262 = wh-1489629937"
+  },
+  "gleich_wie": "wh-1489629937",
+  "datum": "2026-12-18"
+ },
+ "wh-790396258": {
+  "lage": {
+   "adresse": "Mariengasse 12",
+   "lat": 48.218699,
+   "lon": 16.325441,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Willhaben-Punkt um bis 264 m versetzt (Gschwandnergasse/Mariengasse); \"unmittelbare Nähe zur Hernalser Hauptstraße\", EG, Straßenfenster nach Süden -> Haus an der Nordseite einer Gasse, Bj. 1900; Mariengasse 12 (Gründerzeit, Nordseite) wahrscheinlichstes Haus, nicht belegt. Der ganze Umkreis liegt außerhalb der Hernals-Zone"
+  },
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "\"2023/2024 vollständig renoviert\"; EG, Straßenfenster Milchglas; Verkauf im Bieterverfahren DAVE (11.–25.1.2027)"
+  },
+  "datum": "2026-12-18"
+ },
+ "is-207687025604": {
+  "lage": {
+   "adresse": "Mariengasse 12",
+   "lat": 48.218699,
+   "lon": 16.325441,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-790396258"
+  },
+  "datum": "2026-12-18"
+ },
+ "wh-2035208663": {
+  "lage": {
+   "adresse": "Glasergasse 17",
+   "lat": 48.224899,
+   "lon": 16.36439,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss: Schriftfeld \"GLASERGASSE 17\", \"TOP 61 | 2. DG\", 78,11 m² wie Inserat"
+  },
+  "datum": "2026-12-18"
  }
 }
