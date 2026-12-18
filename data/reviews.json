@@ -39002,8 +39002,8 @@
    "begruendung": "Gleiches Haus wie die reAlly-Schwesterinserate (HWB 143,44/fGEE 2,67, Bj. 1904, Lift, Kutschkermarkt; dort Südseite Schulgasse aus Dachfotos). Grundriss 2. Etage zeigt zwei gebogene Erker an der Straßenfront; laut Stadt-Wien-Baukörperkarte (FMZK) hat nur Schulgasse 33 zwei gebogene Erker (je ca. 4,5 m, ca. 15 m auseinander), Nr. 31 keinen"
   },
   "zustand": {
-   "ergebnis": "hinweis",
-   "begruendung": "3 Wohnungen (Top 21/22 Leerstand, Top 23 \"BEFRISTET BIS 06.2027\"); Zusammenlegung mit \"überschaubarem Renovierungs- und Adaptierungsbedarf\""
+   "ergebnis": "raus",
+   "begruendung": "Drei getrennte Wohnungen (Top 21/22 leer, Top 23 befristet bis 06.2027, Heizung teils \"Ofen\"); als eine Wohnung nur mit \"Renovierungs- und Adaptierungsbedarf\" zusammenzulegen. Top 21 (75,23 m²) lag schon am 2026-10-28 im Papierkorb (wh-1700301413)"
   },
   "datum": "2026-12-18"
  },
@@ -39015,7 +39015,11 @@
    "sicherheit": "ungefaehr",
    "begruendung": "wie wh-2116640679: reAlly-Schwesterinserate + zwei gebogene Erker im Grundriss = FMZK-Erker nur bei Schulgasse 33"
   },
-  "datum": "2026-12-18"
+  "datum": "2026-12-18",
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "wie wh-2116640679: drei Wohnungen, Zusammenlegung braucht Renovierung; Top 21 im Papierkorb"
+  }
  },
  "wh-1459128262": {
   "lage": {
