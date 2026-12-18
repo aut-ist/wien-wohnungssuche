@@ -1,1 +1,69 @@
-[]
+[
+ {
+  "id": "wh-2035208663",
+  "ids": [
+   "wh-2035208663"
+  ],
+  "titel": "Dachgeschossjuwel im 9. Bezirk - 3 Zimmer mit Wohlfühlcharakter auf 2 Ebenen",
+  "adresse": "Glasergasse 17",
+  "flaeche": 78.11,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/3/203/520/8663_1645203034.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2035208663/"
+ },
+ {
+  "id": "wh-2116640679",
+  "ids": [
+   "wh-2116640679",
+   "is-257761660896"
+  ],
+  "titel": "RARITÄT IN WÄHRING - GESAMTE 2. ETAGE | DIREKT AM KUTSCHKERMARKT",
+  "adresse": null,
+  "flaeche": 178.0,
+  "zimmer": 7,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/9/211/664/0679_929132591.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2116640679/"
+ },
+ {
+  "id": "wh-1459128262",
+  "ids": [
+   "wh-1459128262",
+   "is-674451460024"
+  ],
+  "titel": "EXKLUSIVES MAISONETTE-PENTHOUSE MIT EINEM BEEINDRUCKENDEN PANORAMABLICK ÜBER WIEN",
+  "adresse": null,
+  "flaeche": 130.0,
+  "zimmer": null,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/2/145/912/8262_-1171575973.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1459128262/"
+ },
+ {
+  "id": "wh-790396258",
+  "ids": [
+   "wh-790396258",
+   "is-207687025604"
+  ],
+  "titel": "NEUER PREIS: ca. 84 m² in Wien - südseitiges Wohnen, WG, Büro oder Praxis - 189.000 EUR",
+  "adresse": null,
+  "flaeche": 84.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/8/790/396/258_-935035431.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-790396258/"
+ }
+]

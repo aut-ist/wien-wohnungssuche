@@ -1,4 +1,38 @@
 {
- "datum": "2026-12-17",
- "ohne_haus": []
+ "datum": "2026-12-18",
+ "ohne_haus": [
+  {
+   "id": "wh-2116640679",
+   "titel": "RARITÄT IN WÄHRING - GESAMTE 2. ETAGE | DIREKT AM KUTSCHKERMARKT",
+   "adresse": null,
+   "erstmals": "2026-12-18",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1459128262",
+   "titel": "EXKLUSIVES MAISONETTE-PENTHOUSE MIT EINEM BEEINDRUCKENDEN PANORAMABLICK ÜBER WIE",
+   "adresse": null,
+   "erstmals": "2026-12-18",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-790396258",
+   "titel": "NEUER PREIS: ca. 84 m² in Wien - südseitiges Wohnen, WG, Büro oder Praxis - 189.",
+   "adresse": null,
+   "erstmals": "2026-12-18",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }

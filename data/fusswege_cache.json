@@ -55846,5 +55846,517 @@
    708,
    886
   ]
+ },
+ "48.18743,16.39965": {
+  "Rabengasse": [
+   670,
+   835
+  ],
+  "Viehmarktgasse": [
+   336,
+   418
+  ],
+  "Baumgasse": [
+   661,
+   823
+  ],
+  "Barthgasse": [
+   858,
+   1069
+  ],
+  "Hermine-Jursa-Gasse": [
+   986,
+   1228
+  ],
+  "Maria-Jacobi-Gasse": [
+   640,
+   795
+  ],
+  "Neu Marx": [
+   390,
+   483
+  ],
+  "St. Marx": [
+   208,
+   257
+  ],
+  "Wildgansplatz": [
+   276,
+   346
+  ],
+  "Klimschgasse": [
+   643,
+   798
+  ],
+  "Heinrich-Drimmel-Platz": [
+   721,
+   898
+  ],
+  "Grasbergergasse": [
+   154,
+   194
+  ],
+  "Oberzellergasse": [
+   559,
+   696
+  ],
+  "Hofmannsthalgasse": [
+   297,
+   371
+  ],
+  "St. Marx S/Leberstr.": [
+   85,
+   102
+  ],
+  "Litfaßstraße": [
+   465,
+   579
+  ],
+  "Molitorgasse": [
+   741,
+   924
+  ]
+ },
+ "48.20451,16.38566": {
+  "Rasumofskygasse": [
+   734,
+   917
+  ],
+  "Radetzkyplatz": [
+   742,
+   928
+  ],
+  "Löwengasse": [
+   836,
+   1045
+  ],
+  "Riemergasse": [
+   652,
+   816
+  ],
+  "Rochusgasse": [
+   462,
+   577
+  ],
+  "Schwarzenbergplatz": [
+   827,
+   1034
+  ],
+  "Sechskrügelgasse": [
+   250,
+   312
+  ],
+  "Stadtpark": [
+   434,
+   543
+  ],
+  "Hintzerstraße": [
+   661,
+   827
+  ],
+  "Weihburggasse": [
+   572,
+   716
+  ],
+  "Weyrgasse": [
+   324,
+   404
+  ],
+  "Ziehrerplatz": [
+   771,
+   964
+  ],
+  "Akademietheater": [
+   690,
+   864
+  ],
+  "Stubenbastei": [
+   497,
+   621
+  ],
+  "Liebenberggasse": [
+   613,
+   768
+  ],
+  "Himmelpfortgasse": [
+   783,
+   978
+  ],
+  "Schellinggasse": [
+   841,
+   1052
+  ],
+  "Stubentor": [
+   467,
+   584
+  ],
+  "Stubentor U": [
+   433,
+   542
+  ],
+  "Geusaugasse": [
+   767,
+   959
+  ],
+  "Am Modenapark": [
+   622,
+   777
+  ],
+  "Hetzgasse": [
+   778,
+   973
+  ],
+  "Hintere Zollamtsstraße": [
+   660,
+   825
+  ],
+  "Julius-Raab-Platz": [
+   762,
+   952
+  ],
+  "Mitte-Landstraße": [
+   164,
+   205
+  ],
+  "Lisztstraße": [
+   730,
+   912
+  ],
+  "Marxergasse": [
+   321,
+   401
+  ],
+  "Ungargasse/Neulinggasse": [
+   506,
+   632
+  ]
+ },
+ "48.23868,16.32151": {
+  "Peter-Jordan-Straße": [
+   336,
+   420
+  ],
+  "Pötzleinsdorf": [
+   859,
+   1081
+  ],
+  "Scheibenbergstraße": [
+   378,
+   473
+  ],
+  "Schöffelgasse": [
+   919,
+   1148
+  ],
+  "Türkenschanzplatz": [
+   556,
+   695
+  ],
+  "Gersthof, Wallrißstraße": [
+   888,
+   1110
+  ],
+  "Borkowskigasse": [
+   627,
+   784
+  ],
+  "Döblinger Friedhof": [
+   533,
+   667
+  ],
+  "Alsegger Straße": [
+   889,
+   1112
+  ],
+  "Erndtgasse": [
+   196,
+   246
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   372,
+   465
+  ],
+  "Glanzing": [
+   686,
+   857
+  ],
+  "Gustav-Pick-Gasse": [
+   514,
+   643
+  ],
+  "Eckpergasse": [
+   855,
+   1069
+  ],
+  "Gersthof, Herbeckstraße": [
+   801,
+   1001
+  ],
+  "Hugo-Wolf-Park": [
+   803,
+   1004
+  ],
+  "Kammerergasse": [
+   893,
+   1116
+  ],
+  "Kratzlgasse": [
+   684,
+   856
+  ]
+ },
+ "48.23164,16.35819": {
+  "Spittelau": [
+   251,
+   313
+  ],
+  "Sternwartestraße": [
+   752,
+   939
+  ],
+  "Döblinger Hauptstraße/Gatterburggasse": [
+   934,
+   1165
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   985,
+   1230
+  ],
+  "Weitlofgasse": [
+   821,
+   1026
+  ],
+  "Wexstraße": [
+   952,
+   1190
+  ],
+  "Währinger Park": [
+   905,
+   1126
+  ],
+  "Währinger Straße-Volksoper": [
+   979,
+   1224
+  ],
+  "Marsanogasse": [
+   655,
+   814
+  ],
+  "Jägerstraße": [
+   1053,
+   1316
+  ],
+  "Brigittaplatz": [
+   1312,
+   1639
+  ],
+  "Canisiusgasse": [
+   544,
+   680
+  ],
+  "Anastasius-Grün-Gasse": [
+   715,
+   894
+  ],
+  "Alserbachstraße": [
+   734,
+   918
+  ],
+  "Althanstraße": [
+   400,
+   500
+  ],
+  "Franz-Josefs-Bahnhof": [
+   606,
+   758
+  ],
+  "Friedensbrücke": [
+   610,
+   761
+  ],
+  "Gerhardusgasse": [
+   1117,
+   1396
+  ],
+  "Glatzgasse": [
+   363,
+   452
+  ],
+  "Guneschgasse": [
+   722,
+   900
+  ],
+  "Hardtgasse": [
+   832,
+   1035
+  ],
+  "Gürtelbrücke": [
+   967,
+   1208
+  ],
+  "Liechtenwerder Platz": [
+   170,
+   212
+  ],
+  "Nußdorfer Straße": [
+   388,
+   486
+  ],
+  "Augasse": [
+   240,
+   300
+  ]
+ },
+ "48.22489,16.36438": {
+  "Bauernfeldplatz": [
+   458,
+   572
+  ],
+  "Roßauer Lände": [
+   382,
+   478
+  ],
+  "Schlickgasse": [
+   625,
+   781
+  ],
+  "Berggasse": [
+   749,
+   936
+  ],
+  "Sensengasse": [
+   963,
+   1205
+  ],
+  "Spitalgasse": [
+   866,
+   1082
+  ],
+  "Wallensteinplatz": [
+   696,
+   870
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   497,
+   621
+  ],
+  "Canisiusgasse": [
+   871,
+   1088
+  ],
+  "Alserbachstraße": [
+   570,
+   712
+  ],
+  "Althanstraße": [
+   567,
+   709
+  ],
+  "Franz-Josefs-Bahnhof": [
+   253,
+   316
+  ],
+  "Friedensbrücke": [
+   302,
+   377
+  ],
+  "Seegasse": [
+   275,
+   344
+  ],
+  "Gaußplatz": [
+   659,
+   824
+  ],
+  "Gerhardusgasse": [
+   805,
+   1006
+  ],
+  "Karl-Meißl-Straße": [
+   858,
+   1073
+  ],
+  "Obere Augartenstraße": [
+   876,
+   1095
+  ],
+  "Obere Donaustraße": [
+   832,
+   1039
+  ],
+  "Augasse": [
+   739,
+   924
+  ]
+ },
+ "48.21947,16.32109": {
+  "Redtenbachergasse": [
+   786,
+   982
+  ],
+  "Richthausenstraße": [
+   473,
+   592
+  ],
+  "Rosensteingasse": [
+   460,
+   575
+  ],
+  "Römergasse": [
+   645,
+   806
+  ],
+  "Schuhmeierplatz": [
+   698,
+   872
+  ],
+  "Blumengasse": [
+   946,
+   1183
+  ],
+  "Wilhelminenstraße": [
+   299,
+   374
+  ],
+  "Hernalser Friedhof": [
+   652,
+   815
+  ],
+  "Lazargasse": [
+   735,
+   919
+  ],
+  "Albrechtskreithgasse": [
+   56,
+   64
+  ],
+  "Elterleinplatz": [
+   732,
+   914
+  ],
+  "Hernals": [
+   607,
+   758
+  ],
+  "Hernals, Wattgasse": [
+   203,
+   254
+  ],
+  "Johann-Nepomuk-Berger-Platz": [
+   897,
+   1121
+  ],
+  "Familienplatz": [
+   492,
+   615
+  ],
+  "Mayssengasse": [
+   521,
+   652
+  ],
+  "Frauengasse": [
+   915,
+   1145
+  ]
  }
 }
