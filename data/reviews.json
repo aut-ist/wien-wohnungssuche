@@ -39148,6 +39148,9 @@
   "kosten": {
    "betrag": 610,
    "begruendung": "ImmoScout24 \"Monatliche Kosten 609,72 €\" brutto (BK 243,10 + Sonstige 208,40 + Heizkosten 107,19 netto + USt.)"
+  },
+  "eckdaten": {
+   "baujahr": "1962"
   }
  }
 }
