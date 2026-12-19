@@ -2,65 +2,12 @@
  "datum": "2026-12-19",
  "ohne_haus": [
   {
-   "id": "wh-1997612256",
-   "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung mit Wohnküche und hofseitigem Zimmer i",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-988164057",
-   "titel": "ERSTBEZUG - 4 ZIMMER - 2026 GENERALRENOVIERT - 4. LIFTSTOCK - THERMISCH SANIERTE",
+   "id": "wh-1702474017",
+   "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUK",
    "adresse": "Johann-Strauß-Gasse 22/22",
    "erstmals": "2026-11-15",
    "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1702474017",
-   "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUK",
-   "adresse": null,
-   "erstmals": "2026-11-28",
-   "probleme": [
-    "keine Hausnummer"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "is-605883898842",
-   "titel": "Lichtdurchflutete 4 Zimmer Dachgeschoß-Maisonette mit Terrasse im Herzen des 18.",
-   "adresse": "Gentzgasse",
-   "erstmals": "2026-12-19",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "fm-5813588",
-   "titel": "Großzügiges Wohnen in bester Döblinger Lage",
-   "adresse": null,
-   "erstmals": "2026-12-19",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "is-918990532244",
-   "titel": "URSULINENHOF | Großzügiges Wohnen in exklusiver Grünruhelage – zwei Balkone und ",
-   "adresse": null,
-   "erstmals": "2026-12-19",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
+    "vermutlich weggeworfen: gleich wie wh-1209376271 (Papierkorb) -> gleich_wie setzen"
    ],
    "im_nest": false
   }

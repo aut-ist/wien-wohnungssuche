@@ -56976,5 +56976,91 @@
    211,
    261
   ]
+ },
+ "48.22672,16.34641": {
+  "Aumannplatz": [
+   666,
+   832
+  ],
+  "Spitalgasse": [
+   628,
+   785
+  ],
+  "Sternwartestraße": [
+   412,
+   512
+  ],
+  "Vinzenzgasse": [
+   973,
+   1216
+  ],
+  "Weitlofgasse": [
+   536,
+   668
+  ],
+  "Währinger Park": [
+   675,
+   841
+  ],
+  "Währinger Straße-Volksoper": [
+   219,
+   269
+  ],
+  "Marsanogasse": [
+   661,
+   818
+  ],
+  "Eduardgasse": [
+   709,
+   886
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   797,
+   997
+  ],
+  "Canisiusgasse": [
+   692,
+   861
+  ],
+  "Cottagegasse": [
+   955,
+   1192
+  ],
+  "Anastasius-Grün-Gasse": [
+   487,
+   606
+  ],
+  "Alserbachstraße": [
+   538,
+   663
+  ],
+  "Glatzgasse": [
+   867,
+   1079
+  ],
+  "Gymnasiumstraße": [
+   382,
+   475
+  ],
+  "Kutschkergasse": [
+   151,
+   189
+  ],
+  "Martinstraße": [
+   294,
+   368
+  ],
+  "Michelbeuern-AKH": [
+   531,
+   661
+  ],
+  "Nußdorfer Straße": [
+   776,
+   965
+  ],
+  "Augasse": [
+   961,
+   1196
+  ]
  }
 }
