@@ -39080,5 +39080,62 @@
    "begruendung": "Grundriss: Schriftfeld \"GLASERGASSE 17\", \"TOP 61 | 2. DG\", 78,11 m² wie Inserat"
   },
   "datum": "2026-12-18"
+ },
+ "wh-1819702784": {
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Revitalisierung, \"Fertigstellung Herbst 2026\"; Küche nur Anschlüsse (\"Küchennische (nur Anschlüsse)\")"
+  },
+  "datum": "2026-12-19"
+ },
+ "wh-1997612256": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-19"
+ },
+ "wh-1702474017": {
+  "lage": {
+   "adresse": "Johann-Strauß-Gasse 22/22",
+   "lat": 48.187836,
+   "lon": 16.367827,
+   "sicherheit": "genau",
+   "begruendung": "Gleiche Wohnung wie H.S.-Inserat wh-988164057 (gleiches Grundriss-Foto _1706719083, TOP 22, 4. Liftstock, HWB 83,41/fGEE 1,932); dort belegt: Infina nennt \"Johann-Strauß-Gasse 22, 1040 Wien\" mit demselben Energieausweis"
+  },
+  "gleich_wie": "wh-988164057",
+  "datum": "2026-12-19"
+ },
+ "fm-5813588": {
+  "lage": {
+   "adresse": "Döblinger Hauptstraße 7",
+   "lat": 48.233888,
+   "lon": 16.352678,
+   "sicherheit": "genau",
+   "begruendung": "Gleiche Wohnung wie Wolke 7 wh-1524692429 (Papierkorb) und Yellowbird/WISION (HWB 68,9, fGEE 1,34, Baujahr 1992, 6. Stock, 4 Zi, 699.000 €); dort belegt: Grundriss \"TOP 51 (61), STG 3, 116,65 m2\", Fensterblick, ADRESSENOGD Döblinger Hauptstraße 7/Stiege 3; passt zu \"Supermarkt direkt im Gebäude\" (Eurospar Billrothstraße 2) und Fitnesscenter"
+  },
+  "gleich_wie": "wh-1524692429",
+  "datum": "2026-12-19"
+ },
+ "is-675956032732": {
+  "lage": {
+   "adresse": "Döblinger Hauptstraße 7",
+   "lat": 48.233888,
+   "lon": 16.352678,
+   "sicherheit": "genau",
+   "begruendung": "wie fm-5813588 (gleiches Inserat Novel Real): Döblinger Hauptstraße 7, Stiege 3, Top 51"
+  },
+  "datum": "2026-12-19"
+ },
+ "is-605883898842": {
+  "gleich_wie": "is-776900537341",
+  "datum": "2026-12-19"
+ },
+ "is-918990532244": {
+  "lage": {
+   "adresse": "Gentzgasse 14-20",
+   "lat": 48.226719,
+   "lon": 16.346411,
+   "sicherheit": "genau",
+   "begruendung": "Titel \"URSULINENHOF\"; Gebäuderegister der Stadt Wien (GEBAEUDEINFOOGD) führt \"Ursulinenhof\" = Gentzgasse 14-20 (nach 1945, bis 7 Geschoße; Inserat: Baujahr 1962, 7 Etagen, parkähnlicher Innenhof); RE/MAX wh-817984311 \"Ursulinenhof … Gentzgasse\" bestätigt. Top 17+18, Stiege unbekannt"
+  },
+  "datum": "2026-12-19"
  }
 }
