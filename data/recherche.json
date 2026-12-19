@@ -1,1 +1,1882 @@
-[]
+[
+ {
+  "id": "fm-5813588",
+  "ids": [
+   "fm-5813588",
+   "is-675956032732"
+  ],
+  "titel": "Großzügiges Wohnen in bester Döblinger Lage",
+  "plz": 1190,
+  "links": [
+   "https://www.findmyhome.at/5813588",
+   "https://www.immobilienscout24.at/expose/6b255799dfc104e2bd0a4903"
+  ],
+  "anbieter": "Novel Real Immobilien GmbH",
+  "adresse_im_inserat": null,
+  "lage": "19. Bezirk (genaue Adresse nicht angegeben)",
+  "punkt": [
+   48.237056,
+   16.356884
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 699000.0,
+  "flaeche": 117.0,
+  "zimmer": 4,
+  "stockwerk": "6",
+  "energie": {
+   "hwb": 68.9,
+   "hwb_class": "C",
+   "fgee": 1.34,
+   "fgee_class": "C"
+  },
+  "grundrisse": "data/grundrisse/fm-5813588/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-19",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "is-605883898842",
+  "ids": [
+   "is-605883898842"
+  ],
+  "titel": "Lichtdurchflutete 4 Zimmer Dachgeschoß-Maisonette mit Terrasse im Herzen des 18. Bezirks",
+  "plz": 1180,
+  "links": [
+   "https://www.immobilienscout24.at/expose/6b25597bdfc104e2bd0a4a7e"
+  ],
+  "anbieter": "IMMOLADIES GmbH",
+  "adresse_im_inserat": "Gentzgasse",
+  "lage": "18. Bezirk",
+  "punkt": [
+   48.231275,
+   16.329708
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 795000.0,
+  "flaeche": 122.63,
+  "zimmer": 4,
+  "stockwerk": null,
+  "energie": null,
+  "grundrisse": "data/grundrisse/is-605883898842/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-19",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "is-918990532244",
+  "ids": [
+   "is-918990532244"
+  ],
+  "titel": "URSULINENHOF | Großzügiges Wohnen in exklusiver Grünruhelage – zwei Balkone und Erweiterungsoption auf 208 m²",
+  "plz": 1180,
+  "links": [
+   "https://www.immobilienscout24.at/expose/6b25470edfc104e2bd0a3b28"
+  ],
+  "anbieter": "von Stein Immobilien GmbH",
+  "adresse_im_inserat": null,
+  "lage": "18. Bezirk (genaue Adresse nicht angegeben)",
+  "punkt": [
+   48.224127,
+   16.344019
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 890000.0,
+  "flaeche": 133.83,
+  "zimmer": 4,
+  "stockwerk": null,
+  "energie": null,
+  "grundrisse": "data/grundrisse/is-918990532244/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-19",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "wh-1702474017",
+  "ids": [
+   "wh-1702474017",
+   "wh-2008513484",
+   "wh-2134667798",
+   "wh-1763603440",
+   "wh-956139589",
+   "wh-815991914",
+   "wh-2137822264",
+   "wh-1937793605",
+   "wh-1951894544",
+   "wh-1276629145",
+   "wh-1755828502",
+   "wh-831923031"
+  ],
+  "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUKÜCHE",
+  "plz": 1040,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1040-wieden/4-zimmer-erstbezug-2026-generalrenoviert-gruenlage-4-liftstock-einbaukueche-1702474017/"
+  ],
+  "anbieter": "H.S. Immomakler",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 4. Bezirk bekannt",
+  "punkt": [
+   48.184558,
+   16.374133
+  ],
+  "versatz_m": 265,
+  "portalpunkt": [
+   48.18773,
+   16.36925
+  ],
+  "preis": 740000.0,
+  "flaeche": 110.0,
+  "zimmer": 4,
+  "stockwerk": "4",
+  "energie": {
+   "hwb": "83,41",
+   "hwb_class": "C",
+   "fgee": "1932",
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/wh-1702474017/",
+  "im_nest": false,
+  "dokumente": [
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   },
+   {
+    "name": "Dokument 1",
+    "url": "https://storage.justimmo.at/file/8jEiRX8VY9vdeZKviABsb7.pdf"
+   },
+   {
+    "name": "LINK ZUR WOHNUNG",
+    "url": "https://www.hs-immo.at/objekt/17338357?from=193302"
+   }
+  ],
+  "erstmals": "2026-11-28",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Schönburgstraße 13",
+    "m": 6,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187687,
+    "lon": 16.369204
+   },
+   {
+    "adresse": "Schönburgstraße 11",
+    "m": 22,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187871,
+    "lon": 16.36904
+   },
+   {
+    "adresse": "Schönburgstraße 15",
+    "m": 26,
+    "bezirk": 4,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187506,
+    "lon": 16.369364
+   },
+   {
+    "adresse": "Schönburgstraße 30",
+    "m": 28,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18761,
+    "lon": 16.368922
+   },
+   {
+    "adresse": "Schönburgstraße 32",
+    "m": 39,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolf",
+    "lat": 48.187394,
+    "lon": 16.36911
+   },
+   {
+    "adresse": "Seisgasse 2",
+    "m": 45,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187801,
+    "lon": 16.368653
+   },
+   {
+    "adresse": "Schönburgstraße 9",
+    "m": 46,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188062,
+    "lon": 16.36887
+   },
+   {
+    "adresse": "Schönburgstraße 17",
+    "m": 49,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187331,
+    "lon": 16.369521
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 31",
+    "m": 62,
+    "bezirk": 4,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187445,
+    "lon": 16.368531
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 33",
+    "m": 68,
+    "bezirk": 4,
+    "bauzeit": 1899,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18723,
+    "lon": 16.368723
+   },
+   {
+    "adresse": "Schönburgstraße 7",
+    "m": 69,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188238,
+    "lon": 16.368713
+   },
+   {
+    "adresse": "Schönburgstraße 26",
+    "m": 69,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188085,
+    "lon": 16.368492
+   },
+   {
+    "adresse": "Schönburgstraße 19",
+    "m": 72,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187152,
+    "lon": 16.369681
+   },
+   {
+    "adresse": "Schönburgstraße 36",
+    "m": 75,
+    "bezirk": 4,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolph",
+    "lat": 48.187062,
+    "lon": 16.369408
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 29",
+    "m": 75,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187772,
+    "lon": 16.368242
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 35",
+    "m": 81,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolf",
+    "lat": 48.187048,
+    "lon": 16.368883
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 26",
+    "m": 85,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolf",
+    "lat": 48.18733,
+    "lon": 16.36828
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 27",
+    "m": 86,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187908,
+    "lon": 16.36812
+   },
+   {
+    "adresse": "Kolschitzkygasse 20",
+    "m": 87,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187211,
+    "lon": 16.370131
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 28",
+    "m": 88,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolf",
+    "lat": 48.187146,
+    "lon": 16.368445
+   },
+   {
+    "adresse": "Kolschitzkygasse 14-18",
+    "m": 89,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187598,
+    "lon": 16.370437
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 37",
+    "m": 93,
+    "bezirk": 4,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolf",
+    "lat": 48.18691,
+    "lon": 16.369005
+   },
+   {
+    "adresse": "Schönburgstraße 5",
+    "m": 94,
+    "bezirk": 4,
+    "bauzeit": "vor 1848",
+    "geschosse": 1,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188429,
+    "lon": 16.368543
+   },
+   {
+    "adresse": "Schönburgstraße 24",
+    "m": 94,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188292,
+    "lon": 16.368309
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 24",
+    "m": 94,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187653,
+    "lon": 16.367988
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 30",
+    "m": 97,
+    "bezirk": 4,
+    "bauzeit": 1900,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Swoboda Adalbert C.",
+    "lat": 48.186978,
+    "lon": 16.368593
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 25",
+    "m": 99,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188042,
+    "lon": 16.368003
+   },
+   {
+    "adresse": "Kolschitzkygasse 15",
+    "m": 105,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186993,
+    "lon": 16.370124
+   },
+   {
+    "adresse": "Seisgasse 7",
+    "m": 106,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Kmunke Rudolf",
+    "lat": 48.187276,
+    "lon": 16.367991
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 22",
+    "m": 106,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187836,
+    "lon": 16.367827
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 32",
+    "m": 110,
+    "bezirk": 4,
+    "bauzeit": 1901,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "J. Gartner",
+    "lat": 48.186804,
+    "lon": 16.36875
+   },
+   {
+    "adresse": "Rainergasse 11",
+    "m": 110,
+    "bezirk": 4,
+    "bauzeit": 1705,
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "architekt": "von Hildebrandt Johann Lucas",
+    "name": "Schönburg-Starhemberg-Palais",
+    "lat": 48.188655,
+    "lon": 16.369753
+   },
+   {
+    "adresse": "Schönburgstraße 38",
+    "m": 112,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186761,
+    "lon": 16.369676
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 23",
+    "m": 112,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188172,
+    "lon": 16.367891
+   },
+   {
+    "adresse": "Kolschitzkygasse 9-13",
+    "m": 117,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187105,
+    "lon": 16.370514
+   },
+   {
+    "adresse": "Schönburgstraße 3",
+    "m": 118,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188613,
+    "lon": 16.368375
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 20",
+    "m": 120,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188004,
+    "lon": 16.367683
+   },
+   {
+    "adresse": "Seisgasse 8",
+    "m": 120,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187395,
+    "lon": 16.367707
+   },
+   {
+    "adresse": "Schönburgstraße 23",
+    "m": 127,
+    "bezirk": 4,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186729,
+    "lon": 16.370061
+   },
+   {
+    "adresse": "Rainergasse 17",
+    "m": 127,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188528,
+    "lon": 16.368022
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 39",
+    "m": 128,
+    "bezirk": 4,
+    "bauzeit": 1897,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Roth Leopold Alois und Kmunke Rudolf",
+    "lat": 48.186584,
+    "lon": 16.369298
+   },
+   {
+    "adresse": "Rainergasse 13",
+    "m": 129,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188826,
+    "lon": 16.368672
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 21",
+    "m": 129,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18832,
+    "lon": 16.367761
+   },
+   {
+    "adresse": "Schönburgstraße 40",
+    "m": 130,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18662,
+    "lon": 16.369799
+   },
+   {
+    "adresse": "Kolschitzkygasse 30",
+    "m": 135,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186597,
+    "lon": 16.368587
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 34",
+    "m": 141,
+    "bezirk": 4,
+    "bauzeit": 1900,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Ambor Adolph",
+    "lat": 48.186472,
+    "lon": 16.369043
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 30",
+    "m": 142,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188454,
+    "lon": 16.370832
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 41",
+    "m": 143,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186454,
+    "lon": 16.369414
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 32",
+    "m": 144,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188115,
+    "lon": 16.371101
+   },
+   {
+    "adresse": "Schönburgstraße 42",
+    "m": 147,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186489,
+    "lon": 16.369915
+   },
+   {
+    "adresse": "Schönburgstraße 25",
+    "m": 149,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186557,
+    "lon": 16.370214
+   },
+   {
+    "adresse": "Kolschitzkygasse 23",
+    "m": 151,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186419,
+    "lon": 16.368735
+   },
+   {
+    "adresse": "Alois-Drasche-Park W",
+    "m": 152,
+    "bezirk": 4,
+    "nutzung": "Sonstige",
+    "lat": 48.187051,
+    "lon": 16.367478
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 43",
+    "m": 157,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186335,
+    "lon": 16.369521
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 36",
+    "m": 160,
+    "bezirk": 4,
+    "bauzeit": 1900,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18629,
+    "lon": 16.369202
+   },
+   {
+    "adresse": "Kolschitzkygasse 12",
+    "m": 161,
+    "bezirk": 4,
+    "bauzeit": 1890,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "I. Bauer",
+    "lat": 48.18772,
+    "lon": 16.371414
+   },
+   {
+    "adresse": "Schönburgstraße 20",
+    "m": 162,
+    "bezirk": 4,
+    "bauzeit": 1878,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188823,
+    "lon": 16.367815
+   },
+   {
+    "adresse": "Schönburgstraße 44",
+    "m": 163,
+    "bezirk": 4,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186361,
+    "lon": 16.370029
+   },
+   {
+    "adresse": "Rainergasse 21",
+    "m": 163,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187885,
+    "lon": 16.367072
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 19",
+    "m": 167,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18861,
+    "lon": 16.367432
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 34",
+    "m": 169,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.188097,
+    "lon": 16.371454
+   },
+   {
+    "adresse": "Schönburgstraße 27",
+    "m": 172,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186416,
+    "lon": 16.370457
+   },
+   {
+    "adresse": "Kolschitzkygasse 7",
+    "m": 172,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187562,
+    "lon": 16.371555
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 45",
+    "m": 173,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.1862,
+    "lon": 16.369642
+   },
+   {
+    "adresse": "Rainergasse 22",
+    "m": 173,
+    "bezirk": 4,
+    "bauzeit": "1781-1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "name": "ehem. Palais Thurn-Valsassina",
+    "lat": 48.188253,
+    "lon": 16.367062
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 28",
+    "m": 175,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18888,
+    "lon": 16.370864
+   },
+   {
+    "adresse": "Kolschitzkygasse 10",
+    "m": 179,
+    "bezirk": 4,
+    "bauzeit": 1890,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187816,
+    "lon": 16.371656
+   },
+   {
+    "adresse": "Schönburgstraße 46",
+    "m": 179,
+    "bezirk": 4,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186238,
+    "lon": 16.370142
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 38",
+    "m": 180,
+    "bezirk": 4,
+    "bauzeit": 1900,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186117,
+    "lon": 16.369357
+   },
+   {
+    "adresse": "Schönburgstraße 18",
+    "m": 181,
+    "bezirk": 4,
+    "bauzeit": 1877,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188958,
+    "lon": 16.367651
+   },
+   {
+    "adresse": "Rainergasse 23",
+    "m": 181,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187869,
+    "lon": 16.36682
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 26",
+    "m": 182,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189027,
+    "lon": 16.370739
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 17",
+    "m": 186,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188739,
+    "lon": 16.36725
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 40-42",
+    "m": 189,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187363,
+    "lon": 16.37173
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 47",
+    "m": 189,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186071,
+    "lon": 16.369759
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 29",
+    "m": 190,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188665,
+    "lon": 16.371395
+   },
+   {
+    "adresse": "Rainergasse 9A",
+    "m": 190,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189335,
+    "lon": 16.370127
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 31",
+    "m": 192,
+    "bezirk": 4,
+    "bauzeit": "vor 1848",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188511,
+    "lon": 16.371563
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 33",
+    "m": 192,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18834,
+    "lon": 16.371669
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 27",
+    "m": 193,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188835,
+    "lon": 16.371256
+   },
+   {
+    "adresse": "Rainergasse 16",
+    "m": 193,
+    "bezirk": 4,
+    "bauzeit": 1842,
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189461,
+    "lon": 16.369377
+   },
+   {
+    "adresse": "Seisgasse 7A",
+    "m": 194,
+    "bezirk": 4,
+    "bauzeit": 1912,
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "name": "ehem. Säuglings-Fürsorge Pavillon",
+    "lat": 48.186832,
+    "lon": 16.367007
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 24",
+    "m": 195,
+    "bezirk": 4,
+    "bauzeit": "vor 1848",
+    "geschosse": 2,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189238,
+    "lon": 16.370593
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 35",
+    "m": 196,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188174,
+    "lon": 16.371812
+   },
+   {
+    "adresse": "Rainergasse 24",
+    "m": 196,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188083,
+    "lon": 16.366658
+   },
+   {
+    "adresse": "Schönburgstraße 16",
+    "m": 197,
+    "bezirk": 4,
+    "bauzeit": 1877,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18907,
+    "lon": 16.367518
+   },
+   {
+    "adresse": "Schönburgstraße 48",
+    "m": 197,
+    "bezirk": 4,
+    "bauzeit": 1906,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Berger Eduard",
+    "lat": 48.186094,
+    "lon": 16.37027
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 40",
+    "m": 197,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.185967,
+    "lon": 16.369495
+   },
+   {
+    "adresse": "Seisgasse 14",
+    "m": 197,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187023,
+    "lon": 16.366809
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 38",
+    "m": 197,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187652,
+    "lon": 16.3719
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 10-14",
+    "m": 198,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 8,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188619,
+    "lon": 16.366933
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 25",
+    "m": 198,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.189002,
+    "lon": 16.37111
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 15",
+    "m": 201,
+    "bezirk": 4,
+    "bauzeit": 1878,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188846,
+    "lon": 16.367115
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 37",
+    "m": 202,
+    "bezirk": 4,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Nell Julius",
+    "lat": 48.188019,
+    "lon": 16.371935
+   },
+   {
+    "adresse": "Rainergasse 14",
+    "m": 203,
+    "bezirk": 4,
+    "bauzeit": 1905,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Richter Gustav Adolf",
+    "lat": 48.189495,
+    "lon": 16.369928
+   },
+   {
+    "adresse": "Rainergasse 25",
+    "m": 204,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187706,
+    "lon": 16.366496
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 22",
+    "m": 205,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189393,
+    "lon": 16.370431
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 49",
+    "m": 205,
+    "bezirk": 4,
+    "bauzeit": "1884-1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.185941,
+    "lon": 16.369874
+   },
+   {
+    "adresse": "Schelleingasse 36",
+    "m": 206,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.186217,
+    "lon": 16.37084
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 23",
+    "m": 206,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189189,
+    "lon": 16.370955
+   },
+   {
+    "adresse": "Schelleingasse 28-30",
+    "m": 209,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186453,
+    "lon": 16.371311
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 42",
+    "m": 213,
+    "bezirk": 4,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Wagner jun. Otto",
+    "lat": 48.185834,
+    "lon": 16.369614
+   },
+   {
+    "adresse": "Schönburgstraße 14",
+    "m": 213,
+    "bezirk": 4,
+    "bauzeit": 1877,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189184,
+    "lon": 16.367379
+   },
+   {
+    "adresse": "Rainergasse 27",
+    "m": 215,
+    "bezirk": 4,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187409,
+    "lon": 16.366395
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 21",
+    "m": 215,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18936,
+    "lon": 16.370808
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 13",
+    "m": 217,
+    "bezirk": 4,
+    "bauzeit": 1878,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188956,
+    "lon": 16.366968
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 39",
+    "m": 220,
+    "bezirk": 4,
+    "bauzeit": 1911,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Reiser Ignaz",
+    "name": "Kolschitzky-Hof",
+    "lat": 48.187692,
+    "lon": 16.372214
+   },
+   {
+    "adresse": "Rainergasse 29",
+    "m": 224,
+    "bezirk": 4,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Sinnenberg Josef",
+    "lat": 48.187345,
+    "lon": 16.366289
+   },
+   {
+    "adresse": "Trappelgasse 4",
+    "m": 225,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18821,
+    "lon": 16.366308
+   },
+   {
+    "adresse": "Seisgasse 18",
+    "m": 225,
+    "bezirk": 4,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Sinnenberg Josef",
+    "lat": 48.186873,
+    "lon": 16.366501
+   },
+   {
+    "adresse": "Kolschitzkygasse 6",
+    "m": 226,
+    "bezirk": 4,
+    "bauzeit": 1903,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Mandeltort (Manhardt) Hugo",
+    "lat": 48.188005,
+    "lon": 16.372271
+   },
+   {
+    "adresse": "Schaumburgergasse 15",
+    "m": 226,
+    "bezirk": 4,
+    "bauzeit": 1813,
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189762,
+    "lon": 16.3691
+   },
+   {
+    "adresse": "Schelleingasse 26",
+    "m": 226,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186984,
+    "lon": 16.372079
+   },
+   {
+    "adresse": "Schaumburgergasse 20",
+    "m": 228,
+    "bezirk": 4,
+    "bauzeit": 1898,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Neumann Alexander",
+    "lat": 48.189758,
+    "lon": 16.368782
+   },
+   {
+    "adresse": "Schönburgstraße 12",
+    "m": 229,
+    "bezirk": 4,
+    "bauzeit": 1879,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189298,
+    "lon": 16.367246
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 20",
+    "m": 229,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189691,
+    "lon": 16.370181
+   },
+   {
+    "adresse": "Rainergasse 7",
+    "m": 230,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189546,
+    "lon": 16.370728
+   },
+   {
+    "adresse": "Schelleingasse 31",
+    "m": 230,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186073,
+    "lon": 16.371107
+   },
+   {
+    "adresse": "Seisgasse 9",
+    "m": 230,
+    "bezirk": 4,
+    "bauzeit": "1884-1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Bretschneider Friedrich",
+    "lat": 48.186668,
+    "lon": 16.366586
+   },
+   {
+    "adresse": "Rainergasse 26-28",
+    "m": 231,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187882,
+    "lon": 16.366147
+   },
+   {
+    "adresse": "Schelleingasse 44",
+    "m": 232,
+    "bezirk": 4,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Wagner jun. Otto",
+    "lat": 48.185648,
+    "lon": 16.369369
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 11",
+    "m": 233,
+    "bezirk": 4,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Endl Adolf",
+    "lat": 48.18906,
+    "lon": 16.366825
+   },
+   {
+    "adresse": "Schönburgstraße 31",
+    "m": 233,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.185903,
+    "lon": 16.370795
+   },
+   {
+    "adresse": "Schönburgstraße 50",
+    "m": 234,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18581,
+    "lon": 16.370528
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 8",
+    "m": 234,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188919,
+    "lon": 16.366644
+   },
+   {
+    "adresse": "Schelleingasse 37",
+    "m": 235,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.185709,
+    "lon": 16.370145
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 41",
+    "m": 235,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18748,
+    "lon": 16.372392
+   },
+   {
+    "adresse": "Radeckgasse 1",
+    "m": 237,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Wagner jun. Otto",
+    "lat": 48.185634,
+    "lon": 16.368695
+   },
+   {
+    "adresse": "Schelleingasse 46",
+    "m": 239,
+    "bezirk": 4,
+    "bauzeit": 1902,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Wagner jun. Otto",
+    "lat": 48.185581,
+    "lon": 16.369192
+   },
+   {
+    "adresse": "Schelleingasse 27-29",
+    "m": 240,
+    "bezirk": 4,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.186103,
+    "lon": 16.371378
+   },
+   {
+    "adresse": "Schelleingasse 39",
+    "m": 240,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.185615,
+    "lon": 16.369901
+   },
+   {
+    "adresse": "Hauslabgasse 2",
+    "m": 242,
+    "bezirk": 4,
+    "bauzeit": 1907,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Hauschulz Carl und Würzel Hans",
+    "lat": 48.186035,
+    "lon": 16.367208
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 18",
+    "m": 242,
+    "bezirk": 4,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Förster Emil",
+    "lat": 48.189839,
+    "lon": 16.370058
+   },
+   {
+    "adresse": "Trappelgasse 6",
+    "m": 243,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188338,
+    "lon": 16.366103
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 17",
+    "m": 245,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18978,
+    "lon": 16.370453
+   },
+   {
+    "adresse": "Graf-Starhemberg-Gasse 43",
+    "m": 246,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.187337,
+    "lon": 16.372512
+   },
+   {
+    "adresse": "Kolschitzkygasse 4",
+    "m": 246,
+    "bezirk": 4,
+    "bauzeit": 1874,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Funk Leopold",
+    "lat": 48.188068,
+    "lon": 16.372521
+   },
+   {
+    "adresse": "Rainergasse 5",
+    "m": 246,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189627,
+    "lon": 16.370954
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 9",
+    "m": 247,
+    "bezirk": 4,
+    "bauzeit": 1883,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Endl Adolf",
+    "lat": 48.189157,
+    "lon": 16.366697
+   },
+   {
+    "adresse": "Schaumburgergasse 13",
+    "m": 247,
+    "bezirk": 4,
+    "bauzeit": 1894,
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189942,
+    "lon": 16.368948
+   },
+   {
+    "adresse": "Schelleingasse 41",
+    "m": 248,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.185521,
+    "lon": 16.369648
+   },
+   {
+    "adresse": "Hauslabgasse 1",
+    "m": 249,
+    "bezirk": 4,
+    "bauzeit": 1906,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Beer Josef",
+    "lat": 48.185868,
+    "lon": 16.367386
+   },
+   {
+    "adresse": "Trappelgasse 3",
+    "m": 249,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.188104,
+    "lon": 16.365944
+   },
+   {
+    "adresse": "Radeckgasse 3",
+    "m": 250,
+    "bezirk": 4,
+    "bauzeit": 1904,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Wagner jun. Otto",
+    "lat": 48.185502,
+    "lon": 16.368807
+   },
+   {
+    "adresse": "Schaumburgergasse 18",
+    "m": 250,
+    "bezirk": 4,
+    "bauzeit": 1892,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.18994,
+    "lon": 16.368633
+   },
+   {
+    "adresse": "Rainergasse 31",
+    "m": 251,
+    "bezirk": 4,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Sinnenberg Josef",
+    "lat": 48.187451,
+    "lon": 16.365897
+   },
+   {
+    "adresse": "Radeckgasse 2",
+    "m": 252,
+    "bezirk": 4,
+    "bauzeit": 1903,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Stigler Karl",
+    "lat": 48.185537,
+    "lon": 16.368428
+   },
+   {
+    "adresse": "Blechturmgasse 22",
+    "m": 253,
+    "bezirk": 4,
+    "bauzeit": 1907,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "architekt": "Würzl Hans",
+    "lat": 48.186498,
+    "lon": 16.366384
+   },
+   {
+    "adresse": "Johann-Strauß-Gasse 4-6",
+    "m": 253,
+    "bezirk": 4,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Gedenktafel für Johann-Strauß-Sterbehaus",
+    "lat": 48.188999,
+    "lon": 16.366423
+   },
+   {
+    "adresse": "Rainergasse 6-8",
+    "m": 254,
+    "bezirk": 4,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.189803,
+    "lon": 16.370675
+   }
+  ],
+  "kandidaten_radius_m": 265
+ },
+ {
+  "id": "wh-1997612256",
+  "ids": [
+   "wh-1997612256",
+   "fm-5813638",
+   "is-073307607413",
+   "is-234513576991",
+   "is-403462086086",
+   "is-575078531294",
+   "is-600736623946",
+   "is-631389439619",
+   "is-761188048664",
+   "wh-1648052407",
+   "wh-817725482",
+   "wh-2086733191",
+   "wh-1469290580",
+   "wh-1559901491",
+   "wh-1835936144",
+   "wh-852986211",
+   "wh-1670839552",
+   "wh-2046595416",
+   "wh-856307101",
+   "wh-1961853595",
+   "wh-1057709132",
+   "wh-2081073344",
+   "wh-1071868136",
+   "wh-882017651",
+   "wh-1983139275",
+   "wh-2072873266",
+   "wh-959764145",
+   "wh-808986202",
+   "fm-5771441",
+   "fm-5772613",
+   "fm-5774229",
+   "fm-5776915",
+   "fm-5778320",
+   "fm-5779113",
+   "fm-5782809",
+   "fm-5785297",
+   "fm-5788900",
+   "fm-5790757",
+   "fm-5792393",
+   "fm-5794018",
+   "fm-5795623",
+   "fm-5798093",
+   "fm-5800375",
+   "fm-5803431",
+   "fm-5809059",
+   "fm-5809827",
+   "fm-5811779",
+   "is-464888918035"
+  ],
+  "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung mit Wohnküche und hofseitigem Zimmer in der Josefstadt",
+  "plz": 1080,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1080-josefstadt/-neu-gebrauchte-3-zimmer-altbauwohnung-mit-wohnkueche-und-hofseitigem-zimmer-in-der-josefstadt-1997612256/",
+   "https://www.findmyhome.at/5813638",
+   "https://www.immobilienscout24.at/expose/6b1135cd8687cc70c372ae29",
+   "https://www.immobilienscout24.at/expose/6b23a0a4571fc79c42fa2234",
+   "https://www.immobilienscout24.at/expose/6b16a89c709704860af48632",
+   "https://www.immobilienscout24.at/expose/6b20322c83dd4bec0f09e19d",
+   "https://www.immobilienscout24.at/expose/6b1ace3395bf7d169b4d3313",
+   "https://www.immobilienscout24.at/expose/6b13e54f43d7e5bc1a69b3da",
+   "https://www.immobilienscout24.at/expose/6b2586bdd0a114d28c3037c7"
+  ],
+  "anbieter": "Adonia Realitätenvermittlung GmbH",
+  "adresse_im_inserat": "Blindengasse",
+  "lage": "8. Bezirk",
+  "punkt": [
+   48.211838,
+   16.340706
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 495000.0,
+  "flaeche": 87.02,
+  "zimmer": 3,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": "76,3",
+   "hwb_class": null,
+   "fgee": "1,45",
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/wh-1997612256/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-10-31",
+  "portaladresse_pruefen": false,
+  "frueher": "unklar: Blindengasse (Adonia), Top 19 (3. Stock+Mezzanin) bzw. Top 12; Hausnummer nicht gefunden. Geprüft: Schwester-Inserate = nur die beiden Adonia-Wohnungen (gleicher EA HWB 76,3, keine Nummer); Grundrisse angesehen (Top 19/Top 12, Schriftfeld nur 'Blindengasse', Ausbau Dachgeschoss+Lift im Haus); Adonia-Website nicht auffindbar; Websuchen 'Blindengasse Top 19 Dachgeschossausbau Lift Adonia', 'Adonia Blindengasse Top 12' ohne Treffer (Adamant-Top-19 ist anderes Haus)."
+ }
+]
