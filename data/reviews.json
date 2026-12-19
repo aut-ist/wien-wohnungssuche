@@ -39136,6 +39136,18 @@
    "sicherheit": "genau",
    "begruendung": "Titel \"URSULINENHOF\"; Gebäuderegister der Stadt Wien (GEBAEUDEINFOOGD) führt \"Ursulinenhof\" = Gentzgasse 14-20 (nach 1945, bis 7 Geschoße; Inserat: Baujahr 1962, 7 Etagen, parkähnlicher Innenhof); RE/MAX wh-817984311 \"Ursulinenhof … Gentzgasse\" bestätigt. Top 17+18, Stiege unbekannt"
   },
-  "datum": "2026-12-19"
+  "datum": "2026-12-19",
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "ImmoScout24: \"Heizung: Etagenheizung, Gas\"; Gastherme im Badfoto"
+  },
+  "zustand": {
+   "ergebnis": "ok",
+   "begruendung": "\"Modernisiert\", Parkett, Küche/Bad neu; keine Vermietung erwähnt; Energieausweis \"in Arbeit\""
+  },
+  "kosten": {
+   "betrag": 610,
+   "begruendung": "ImmoScout24 \"Monatliche Kosten 609,72 €\" brutto (BK 243,10 + Sonstige 208,40 + Heizkosten 107,19 netto + USt.)"
+  }
  }
 }
