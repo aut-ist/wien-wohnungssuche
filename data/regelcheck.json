@@ -2,22 +2,12 @@
  "datum": "2026-12-20",
  "ohne_haus": [
   {
-   "id": "wh-1200533560",
-   "titel": "TRADITION TRIFFT WOHNKOMFORT | Elegante Altbauwohnung in Toplage",
-   "adresse": null,
-   "erstmals": "2026-11-15",
-   "probleme": [
-    "keine Hausnummer"
-   ],
-   "im_nest": false
-  },
-  {
    "id": "wh-1702474017",
    "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUK",
    "adresse": "Johann-Strauß-Gasse 22/22",
    "erstmals": "2026-11-15",
    "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1209376271 (Papierkorb) -> gleich_wie setzen"
+    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
    ],
    "im_nest": false
   }

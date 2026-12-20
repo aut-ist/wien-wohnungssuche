@@ -39152,5 +39152,13 @@
   "eckdaten": {
    "baujahr": "1962"
   }
+ },
+ "wh-1200533560": {
+  "lage": {
+   "sicherheit": "unklar",
+   "begruendung": "nur \"im begehrten 4. Wiener Gemeindebezirk\", \"Karlsplatz, Staatsoper, Naschmarkt bequem fußläufig\" (keine Straße)"
+  },
+  "gleich_wie": "wh-986176208",
+  "datum": "2026-12-20"
  }
 }
