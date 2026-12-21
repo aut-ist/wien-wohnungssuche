@@ -10513,5 +10513,39 @@
   "titel": "Lichtdurchflutete 4 Zimmer Dachgeschoß-Maisonette (Gentzgasse)",
   "ergebnis": "gleich wie is-776900537341 (IMMOLADIES, HWB 100,6/fGEE 1,88, 122,63 m², Papierkorb seit 15.11.); Hausnummer weiter unbelegt (früher: Gentzgasse 117/119/121 vermutet).",
   "datum": "2026-12-19"
+ },
+ "is-061994416956": {
+  "ids": [
+   "is-061994416956",
+   "is-817687372383"
+  ],
+  "titel": "4-Zimmer-Wohnung im 2. Obergeschoss",
+  "ergebnis": "genau: Lederergasse 13 Top 6 (2. OG, 106,99 m²) laut Ediktsdatei 30 E 9/26x (edikte.justiz.gv.at); Zwangsversteigerung, unbefristet vermietet seit 1941 -> raus",
+  "datum": "2026-12-21"
+ },
+ "wh-1410906901": {
+  "ids": [
+   "wh-1410906901",
+   "wh-1391559218",
+   "wh-1395444340",
+   "wh-1690381876",
+   "wh-821383362",
+   "wh-1763724626",
+   "wh-1046544721",
+   "wh-2056298779"
+  ],
+  "titel": "STILWOHNUNG - 15m² BALKON - 100% HOFLAGE - 2. LIFTSTOCK - RENOVIERUNGSBEDARF",
+  "ergebnis": "ungefähr: Untere Weißgerberstraße 19 (Eckhaus 1914, Haybäck; GEBAEUDEINFOOGD), Alternative Custozzagasse 11/13 (1914). hs-immo.at/objekt/16510267 + Exposé nennen nur 'Adamsgasse, Kunsthaus Wien'; justimmo-PDF Einreichplan Top 9 ohne Adresse, keine Schwester-Inserate mit Hausnummer. Renovierungsbedarf + rote Zone -> raus",
+  "datum": "2026-12-21"
+ },
+ "wh-1469666296": {
+  "ids": [
+   "wh-1469666296",
+   "fm-5801821",
+   "fm-5814320"
+  ],
+  "titel": "Möblierte 5-Zimmer-Altbauwohnung mit Hofbalkon nahe dem Augarten",
+  "ergebnis": "ungefähr: Taborstraße 87 – 'Straßenbahnlinien 2 und 5 direkt vor der Haustür' = nur Am Tabor; willhaben-Kreis 259 m endet dort. Alternativen Taborstraße 85/78, Nordwestbahnstraße 3-5. Adonia-Inserate (weekend.at, ImmoScout) ohne Adresse, Fotos ohne Straßenblick, kein Grundriss. Außerhalb Augarten-Süd -> raus",
+  "datum": "2026-12-21"
  }
 }
