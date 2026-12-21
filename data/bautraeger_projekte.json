@@ -442,5 +442,50 @@
   "parser": "tabelle",
   "fertigstellung": "Regelgeschosse (totalsaniert) Bezug nach Vereinbarung, Dachgeschoss Ende 2027",
   "heizung": "Luftwärmepumpe, Fußbodenheizung (Saad 2026-11-22: von Saad gefunden, Top 11)"
+ },
+ {
+  "schluessel": "leibenfrostgasse-8-1040",
+  "name": "Leibenfrostgasse 8",
+  "bautraeger": null,
+  "vermarkter": "WINEGG Makler GmbH",
+  "plz": 1040,
+  "adresse": "Leibenfrostgasse 8",
+  "url_projekt": "https://www.winegg.at/de/wohnprojekte/leibenfrostgasse-8-1040-wien-leibenfrostgasse/",
+  "url_einheiten": "https://www.winegg.at/de/wohnprojekte/leibenfrostgasse-8-1040-wien-leibenfrostgasse/",
+  "parser": "tabelle",
+  "fertigstellung": "bezugsfertig (laut Seite)",
+  "heizung": null,
+  "lat": 48.189995,
+  "lon": 16.364017
+ },
+ {
+  "schluessel": "krongasse-6-1050",
+  "name": "Krongasse 6",
+  "bautraeger": null,
+  "vermarkter": "WINEGG Makler GmbH",
+  "plz": 1050,
+  "adresse": "Krongasse 6",
+  "url_projekt": "https://www.winegg.at/de/wohnprojekte/krongasse-6-1050-wien-krongasse/",
+  "url_einheiten": "https://www.winegg.at/de/wohnprojekte/krongasse-6-1050-wien-krongasse/",
+  "parser": "tabelle",
+  "fertigstellung": "bezugsfertig (laut Seite)",
+  "heizung": "Fernwärme, Fußbodenheizung (laut Projektseite)",
+  "lat": 48.192076,
+  "lon": 16.362984
+ },
+ {
+  "schluessel": "seisgasse-18-1040",
+  "name": "Seisgasse 18",
+  "bautraeger": null,
+  "vermarkter": "WINEGG Makler GmbH",
+  "plz": 1040,
+  "adresse": "Seisgasse 18",
+  "url_projekt": "https://www.winegg.at/de/wohnprojekte/seisgasse-18-1040-wien-seisgasse/",
+  "url_einheiten": "https://www.winegg.at/de/wohnprojekte/seisgasse-18-1040-wien-seisgasse/",
+  "parser": "tabelle",
+  "fertigstellung": "bezugsfertig (laut Seite)",
+  "heizung": null,
+  "lat": 48.186873,
+  "lon": 16.366501
  }
 ]
