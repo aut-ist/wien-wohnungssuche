@@ -2,45 +2,12 @@
  "datum": "2026-12-21",
  "ohne_haus": [
   {
-   "id": "wh-1469666296",
-   "titel": "++NEU++ Möblierte 5-Zimmer-Altbauwohnung mit Hofbalkon und zwei separaten Küchen",
-   "adresse": null,
-   "erstmals": "2026-10-25",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
    "id": "wh-1702474017",
    "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUK",
    "adresse": "Johann-Strauß-Gasse 22/22",
    "erstmals": "2026-11-15",
    "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1410906901",
-   "titel": "STILWOHNUNG - 15m² BALKON - 100% HOFLAGE - HERRLICHES GRÜNDERZEITHAUS - 2. LIFTS",
-   "adresse": null,
-   "erstmals": "2026-11-21",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "is-061994416956",
-   "titel": "4-Zimmer-Wohnung im 2. Obergeschoss",
-   "adresse": "Lederergasse",
-   "erstmals": "2026-11-26",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
+    "vermutlich weggeworfen: gleich wie wh-1209376271 (Papierkorb) -> gleich_wie setzen"
    ],
    "im_nest": false
   }
