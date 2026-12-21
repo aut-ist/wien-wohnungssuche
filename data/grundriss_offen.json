@@ -1,1 +1,43 @@
-[]
+[
+ {
+  "id": "is-061994416956",
+  "ids": [
+   "is-061994416956",
+   "is-817687372383"
+  ],
+  "titel": "4-Zimmer-Wohnung im 2. Obergeschoss",
+  "adresse": "Lederergasse",
+  "flaeche": 106.99,
+  "zimmer": 4,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0012000001E84fr-1795522107-26caf4e94a2c447fb97038483cd76239"
+  ],
+  "ordner": "data/grundrisse_zeichnen/is-061994416956/"
+ },
+ {
+  "id": "wh-1410906901",
+  "ids": [
+   "wh-1410906901",
+   "wh-1391559218",
+   "wh-1395444340",
+   "wh-1690381876",
+   "wh-821383362",
+   "wh-1763724626",
+   "wh-1046544721",
+   "wh-2056298779"
+  ],
+  "titel": "STILWOHNUNG - 15m² BALKON - 100% HOFLAGE - HERRLICHES GRÜNDERZEITHAUS - 2. LIFTSTOCK - RENOVIERUNGSBEDARF",
+  "adresse": null,
+  "flaeche": 115.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/1/141/090/6901_-1814070756.jpg",
+   "https://cache.willhaben.at/mmo/1/141/090/6901_-259399404.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1410906901/"
+ }
+]

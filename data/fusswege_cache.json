@@ -57294,5 +57294,289 @@
    47,
    59
   ]
+ },
+ "48.22705,16.38318": {
+  "Rauscherstraße": [
+   638,
+   792
+  ],
+  "Rebhanngasse": [
+   580,
+   726
+  ],
+  "Rueppgasse": [
+   801,
+   1001
+  ],
+  "Traisengasse": [
+   1165,
+   1457
+  ],
+  "Malzgasse": [
+   779,
+   973
+  ],
+  "Wasnergasse": [
+   507,
+   628
+  ],
+  "Volkertplatz": [
+   608,
+   760
+  ],
+  "Taborstraße": [
+   875,
+   1094
+  ],
+  "Krakauer Straße": [
+   868,
+   1080
+  ],
+  "Bruno-Marek-Allee": [
+   869,
+   1080
+  ],
+  "Heinestraße": [
+   478,
+   597
+  ],
+  "Am Tabor": [
+   256,
+   317
+  ],
+  "Innstraße": [
+   837,
+   1046
+  ],
+  "Karl-Meißl-Straße": [
+   731,
+   913
+  ],
+  "Mühlfeldgasse": [
+   953,
+   1181
+  ],
+  "Nordbahnstraße": [
+   594,
+   742
+  ],
+  "Nordwestbahnstraße": [
+   223,
+   279
+  ],
+  "Obere Augartenstraße": [
+   710,
+   886
+  ]
+ },
+ "48.19164,16.38976": {
+  "Rabengasse": [
+   952,
+   1186
+  ],
+  "Rennweg": [
+   397,
+   496
+  ],
+  "Barichgasse": [
+   959,
+   1199
+  ],
+  "Viehmarktgasse": [
+   1026,
+   1282
+  ],
+  "Schloss Belvedere": [
+   872,
+   1091
+  ],
+  "Quartier Belvedere": [
+   776,
+   971
+  ],
+  "Unteres Belvedere": [
+   741,
+   926
+  ],
+  "St. Marx": [
+   781,
+   976
+  ],
+  "Wildgansplatz": [
+   857,
+   1088
+  ],
+  "Ziehrerplatz": [
+   909,
+   1137
+  ],
+  "Klimschgasse": [
+   788,
+   983
+  ],
+  "Eslarngasse": [
+   904,
+   1131
+  ],
+  "Fasangasse": [
+   504,
+   630
+  ],
+  "Klinik Landstraße": [
+   623,
+   779
+  ],
+  "Heinrich-Drimmel-Platz": [
+   482,
+   602
+  ],
+  "Oberzellergasse": [
+   676,
+   845
+  ],
+  "Kleistgasse": [
+   419,
+   524
+  ],
+  "Kölblgasse": [
+   277,
+   347
+  ],
+  "St. Marx S/Leberstr.": [
+   840,
+   1047
+  ],
+  "Mommsengasse": [
+   915,
+   1144
+  ],
+  "Ungargasse/Neulinggasse": [
+   769,
+   962
+  ]
+ },
+ "48.21006,16.39387": {
+  "Rasumofskygasse": [
+   486,
+   607
+  ],
+  "Nestroyplatz U/Praterstr.": [
+   879,
+   1098
+  ],
+  "Radetzkyplatz": [
+   288,
+   360
+  ],
+  "Löwengasse": [
+   394,
+   492
+  ],
+  "Rochusgasse": [
+   805,
+   1007
+  ],
+  "Vivariumstraße": [
+   696,
+   867
+  ],
+  "Weyrgasse": [
+   730,
+   912
+  ],
+  "Wittelsbachstraße": [
+   560,
+   700
+  ],
+  "Franzensbrücke": [
+   409,
+   511
+  ],
+  "Geusaugasse": [
+   624,
+   780
+  ],
+  "Prater, Hauptallee": [
+   1215,
+   1518
+  ],
+  "Hetzgasse": [
+   210,
+   262
+  ],
+  "Hintere Zollamtsstraße": [
+   518,
+   647
+  ],
+  "Josef-Gall-Gasse": [
+   835,
+   1044
+  ],
+  "Julius-Raab-Platz": [
+   776,
+   966
+  ],
+  "Kurzbauergasse": [
+   706,
+   883
+  ],
+  "Mitte-Landstraße": [
+   824,
+   1030
+  ],
+  "Marxergasse": [
+   630,
+   788
+  ],
+  "Nestroyplatz": [
+   901,
+   1123
+  ]
+ },
+ "48.20515,16.40963": {
+  "Trabrennstraße": [
+   1002,
+   1146
+  ],
+  "Südportalstraße": [
+   1036,
+   1189
+  ],
+  "Stadionbrücke": [
+   795,
+   965
+  ],
+  "Stadionbad": [
+   539,
+   541
+  ],
+  "Wittelsbachstraße": [
+   760,
+   917
+  ],
+  "Rustenschacherallee": [
+   436,
+   516
+  ],
+  "Wasserwiese": [
+   848,
+   998
+  ],
+  "Ernst-Happel-Stadion": [
+   861,
+   942
+  ],
+  "Friedensgasse": [
+   635,
+   745
+  ],
+  "Prater, Hauptallee": [
+   742,
+   822
+  ],
+  "Lukschgasse": [
+   435,
+   494
+  ]
  }
 }
