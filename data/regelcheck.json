@@ -2,66 +2,12 @@
  "datum": "2026-12-22",
  "ohne_haus": [
   {
-   "id": "wh-1084115106",
-   "titel": "++NEU++ 3-Zimmer-Altbauwohnung in gebrauchtem Zustand mit Wohnküche, hofseitigem",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-988164057",
-   "titel": "ERSTBEZUG - 4 ZIMMER - 2026 GENERALRENOVIERT - 4. LIFTSTOCK - THERMISCH SANIERTE",
+   "id": "wh-1242309811",
+   "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUK",
    "adresse": "Johann-Strauß-Gasse 22/22",
    "erstmals": "2026-11-15",
    "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1905858405",
-   "titel": "Top 6/ Genau an der Grenze zum 18ten! Hochwertige Ausführung mit Betonkernaktivi",
-   "adresse": null,
-   "erstmals": "2026-12-22",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-794532063",
-   "titel": "Top 7/ Genau an der Grenze zum 18ten! Hochwertige Ausführung mit Betonkernaktivi",
-   "adresse": null,
-   "erstmals": "2026-12-22",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "is-494962066942",
-   "titel": "Top 5/ Höchster Wohnkomfort in Top Lage inkl. Einbauküche! Fertigstellung Q1 202",
-   "adresse": null,
-   "erstmals": "2026-12-22",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "is-078560564713",
-   "titel": "Gesamtpaket: 6 vermietete Wohnungen im Gründerzeithaus mit Lift – 1170 Wien",
-   "adresse": null,
-   "erstmals": "2026-12-22",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
+    "vermutlich weggeworfen: gleich wie wh-1209376271 (Papierkorb) -> gleich_wie setzen"
    ],
    "im_nest": false
   }
