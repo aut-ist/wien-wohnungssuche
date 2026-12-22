@@ -39588,5 +39588,84 @@
    "begruendung": "Zwangsversteigerung 4.3.2027 (Ediktsdatei 30 E 9/26x), \"Unbefristetes Bestandverhältnis seit 12.11.1941\""
   },
   "datum": "2026-12-21"
+ },
+ "wh-861248068": {
+  "lage": {
+   "sicherheit": "unklar",
+   "begruendung": "Text nennt nur \"im 19. Bezirk\", keine Straße oder Landmarke (Wohnung liegt seit 25.10. im Papierkorb als wh-1819822940)"
+  },
+  "datum": "2026-12-22"
+ },
+ "wh-1905858405": {
+  "lage": {
+   "adresse": "Lacknergasse 57",
+   "lat": 48.224812,
+   "lon": 16.331803,
+   "sicherheit": "genau",
+   "begruendung": "Projekt Lacknergasse 57 (VIVU/BAG, Aufstockung Zinshaus, gleicher Text): Schwester-Inserat is-920816502137 mit Preisliste \"Lacknergasse 57, 1170 Wien\" in den Fotos; Top 6"
+  },
+  "datum": "2026-12-22"
+ },
+ "is-790687337965": {
+  "lage": {
+   "adresse": "Lacknergasse 57",
+   "lat": 48.224812,
+   "lon": 16.331803,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-1905858405: Projekt Lacknergasse 57, Top 6 (Preisliste im Schwester-Inserat is-920816502137)"
+  },
+  "datum": "2026-12-22"
+ },
+ "wh-794532063": {
+  "lage": {
+   "adresse": "Lacknergasse 57",
+   "lat": 48.224812,
+   "lon": 16.331803,
+   "sicherheit": "genau",
+   "begruendung": "Projekt Lacknergasse 57 (VIVU/BAG): Preisliste \"Lacknergasse 57, 1170 Wien\" im Schwester-Inserat is-920816502137 nennt Top 7, 3. OG, 3 Zi, 76,07 m² (damals 689.000 €, jetzt 658.500 €)"
+  },
+  "datum": "2026-12-22"
+ },
+ "is-209130571984": {
+  "lage": {
+   "adresse": "Lacknergasse 57",
+   "lat": 48.224812,
+   "lon": 16.331803,
+   "sicherheit": "genau",
+   "begruendung": "wie wh-794532063: Lacknergasse 57, Top 7"
+  },
+  "datum": "2026-12-22"
+ },
+ "is-494962066942": {
+  "lage": {
+   "adresse": "Lacknergasse 57",
+   "lat": 48.224812,
+   "lon": 16.331803,
+   "sicherheit": "genau",
+   "begruendung": "Top 5 desselben VIVU/BAG-Projekts (gleiche Fotos/Ausstattung wie Top 6/7, ImmoScout-Punkt liegt exakt auf Lacknergasse 57); Preisliste Lacknergasse 57 im Schwester-Inserat is-920816502137"
+  },
+  "datum": "2026-12-22"
+ },
+ "is-078560564713": {
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"Gesamtpaket: 6 vermietete Wohnungen im Gründerzeithaus\": Zinshaus-Paket, vermietet"
+  },
+  "datum": "2026-12-22"
+ },
+ "wh-1084115106": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-22"
+ },
+ "wh-1242309811": {
+  "lage": {
+   "adresse": "Johann-Strauß-Gasse 22/22",
+   "lat": 48.187836,
+   "lon": 16.367827,
+   "sicherheit": "genau",
+   "begruendung": "Neu-Inserat von wh-1702474017 (H.S., gleicher Titel, Top 22, 4. Liftstock, HWB 83,41/fGEE 1,932); Infina nennt Johann-Strauß-Gasse 22"
+  },
+  "gleich_wie": "wh-988164057",
+  "datum": "2026-12-22"
  }
 }
