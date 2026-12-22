@@ -57578,5 +57578,569 @@
    435,
    494
   ]
+ },
+ "48.22701,16.33453": {
+  "Aumannplatz": [
+   204,
+   255
+  ],
+  "Schöffelgasse": [
+   820,
+   1025
+  ],
+  "Sommarugagasse": [
+   282,
+   352
+  ],
+  "Vinzenzgasse": [
+   288,
+   360
+  ],
+  "Gersthof, Wallrißstraße": [
+   770,
+   962
+  ],
+  "Weinhauser Gasse": [
+   427,
+   534
+  ],
+  "Blumengasse": [
+   599,
+   749
+  ],
+  "Simonygasse": [
+   549,
+   686
+  ],
+  "Eduardgasse": [
+   639,
+   799
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   426,
+   533
+  ],
+  "Lazargasse": [
+   780,
+   995
+  ],
+  "Czartoryskigasse": [
+   614,
+   766
+  ],
+  "Alsegger Straße": [
+   871,
+   1089
+  ],
+  "Gersthof": [
+   513,
+   641
+  ],
+  "Gregor-Mendel-Straße": [
+   751,
+   940
+  ],
+  "Gymnasiumstraße": [
+   953,
+   1189
+  ],
+  "Antonigasse": [
+   465,
+   581
+  ],
+  "Kutschkergasse": [
+   712,
+   891
+  ],
+  "Martinstraße": [
+   563,
+   704
+  ],
+  "Michelbeuern-AKH": [
+   894,
+   1119
+  ],
+  "Alsegger Straße/Czartoryskigasse": [
+   855,
+   1069
+  ]
+ },
+ "48.22201,16.33457": {
+  "Aumannplatz": [
+   686,
+   858
+  ],
+  "Richthausenstraße": [
+   992,
+   1239
+  ],
+  "Rosensteingasse": [
+   708,
+   884
+  ],
+  "Yppengasse": [
+   869,
+   1083
+  ],
+  "Sommarugagasse": [
+   535,
+   669
+  ],
+  "Vinzenzgasse": [
+   328,
+   410
+  ],
+  "Weinhauser Gasse": [
+   999,
+   1249
+  ],
+  "Blumengasse": [
+   252,
+   316
+  ],
+  "Simonygasse": [
+   766,
+   958
+  ],
+  "Eduardgasse": [
+   432,
+   540
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   220,
+   275
+  ],
+  "Lazargasse": [
+   797,
+   1016
+  ],
+  "Czartoryskigasse": [
+   806,
+   1006
+  ],
+  "Alser Straße": [
+   795,
+   994
+  ],
+  "Elterleinplatz": [
+   471,
+   588
+  ],
+  "Hernalser Gürtel": [
+   977,
+   1222
+  ],
+  "Antonigasse": [
+   537,
+   671
+  ],
+  "Kutschkergasse": [
+   867,
+   1084
+  ],
+  "Martinstraße": [
+   718,
+   898
+  ],
+  "Michelbeuern-AKH": [
+   682,
+   852
+  ],
+  "Palffygasse": [
+   647,
+   808
+  ]
+ },
+ "48.22418,16.32972": {
+  "Aumannplatz": [
+   746,
+   932
+  ],
+  "Richthausenstraße": [
+   712,
+   890
+  ],
+  "Rosensteingasse": [
+   503,
+   629
+  ],
+  "Schöffelgasse": [
+   905,
+   1131
+  ],
+  "Sommarugagasse": [
+   278,
+   348
+  ],
+  "Vinzenzgasse": [
+   443,
+   553
+  ],
+  "Weinhauser Gasse": [
+   689,
+   862
+  ],
+  "Blumengasse": [
+   291,
+   363
+  ],
+  "Simonygasse": [
+   434,
+   542
+  ],
+  "Hernalser Friedhof": [
+   940,
+   1174
+  ],
+  "Eduardgasse": [
+   809,
+   1012
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   597,
+   746
+  ],
+  "Lazargasse": [
+   470,
+   606
+  ],
+  "Czartoryskigasse": [
+   472,
+   589
+  ],
+  "Albrechtskreithgasse": [
+   971,
+   1214
+  ],
+  "Elterleinplatz": [
+   607,
+   759
+  ],
+  "Gersthof": [
+   673,
+   842
+  ],
+  "Hernals, Wattgasse": [
+   714,
+   892
+  ],
+  "Antonigasse": [
+   209,
+   261
+  ],
+  "Alsegger Straße/Czartoryskigasse": [
+   703,
+   879
+  ],
+  "Palffygasse": [
+   952,
+   1190
+  ]
+ },
+ "48.21506,16.33988": {
+  "Schottenfeldgasse": [
+   923,
+   1154
+  ],
+  "Yppengasse": [
+   256,
+   320
+  ],
+  "Skodagasse": [
+   571,
+   713
+  ],
+  "Thaliastraße": [
+   707,
+   884
+  ],
+  "Blindengasse": [
+   522,
+   653
+  ],
+  "Lerchenfelder Straße": [
+   688,
+   860
+  ],
+  "Lederergasse": [
+   942,
+   1177
+  ],
+  "Brunnengasse": [
+   710,
+   888
+  ],
+  "Brunnenmarkt": [
+   526,
+   657
+  ],
+  "Brünnlbadgasse": [
+   353,
+   441
+  ],
+  "Albertgasse": [
+   656,
+   820
+  ],
+  "Eduardgasse": [
+   883,
+   1101
+  ],
+  "Alser Straße": [
+   242,
+   302
+  ],
+  "Elterleinplatz": [
+   661,
+   827
+  ],
+  "Florianigasse": [
+   603,
+   754
+  ],
+  "Haberlgasse": [
+   743,
+   926
+  ],
+  "Hernalser Gürtel": [
+   26,
+   33
+  ],
+  "Josefstädter Straße": [
+   392,
+   490
+  ],
+  "Lange Gasse": [
+   704,
+   880
+  ],
+  "Laudongasse": [
+   678,
+   847
+  ],
+  "Michelbeuern-AKH": [
+   665,
+   831
+  ],
+  "Frauengasse": [
+   654,
+   818
+  ],
+  "Palffygasse": [
+   429,
+   536
+  ]
+ },
+ "48.22143,16.36962": {
+  "Bauernfeldplatz": [
+   738,
+   923
+  ],
+  "Roßauer Lände": [
+   358,
+   516
+  ],
+  "Rudolfsplatz": [
+   766,
+   957
+  ],
+  "Salztorbrücke": [
+   796,
+   994
+  ],
+  "Schlickgasse": [
+   496,
+   620
+  ],
+  "Schottenring": [
+   431,
+   640
+  ],
+  "Schottentor": [
+   763,
+   954
+  ],
+  "Schwarzspanierstraße": [
+   820,
+   1025
+  ],
+  "Berggasse": [
+   652,
+   815
+  ],
+  "Tandelmarktgasse": [
+   784,
+   978
+  ],
+  "Malzgasse": [
+   804,
+   995
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   654,
+   816
+  ],
+  "Liechtensteinstraße/Schottentor": [
+   747,
+   934
+  ],
+  "Taborstraße": [
+   1035,
+   1282
+  ],
+  "Börse": [
+   712,
+   890
+  ],
+  "Hollandstraße": [
+   823,
+   1024
+  ],
+  "Concordiaplatz": [
+   878,
+   1097
+  ],
+  "Franz-Josefs-Bahnhof": [
+   809,
+   1008
+  ],
+  "Friedensbrücke": [
+   716,
+   893
+  ],
+  "Seegasse": [
+   692,
+   862
+  ],
+  "Gaußplatz": [
+   423,
+   526
+  ],
+  "Helferstorferstraße": [
+   908,
+   1135
+  ],
+  "Karl-Meißl-Straße": [
+   751,
+   936
+  ],
+  "Leopoldsgasse": [
+   652,
+   812
+  ],
+  "Obere Augartenstraße": [
+   539,
+   671
+  ],
+  "Obere Donaustraße": [
+   233,
+   291
+  ]
+ },
+ "48.24097,16.33335": {
+  "Peter-Jordan-Straße": [
+   776,
+   970
+  ],
+  "Rodlergasse": [
+   76,
+   90
+  ],
+  "Sauerburggasse": [
+   834,
+   1042
+  ],
+  "Bellevuestraße": [
+   929,
+   1162
+  ],
+  "Sieveringer Straße": [
+   1011,
+   1258
+  ],
+  "Türkenschanzplatz": [
+   943,
+   1177
+  ],
+  "Blaasstraße": [
+   838,
+   1046
+  ],
+  "Borkowskigasse": [
+   567,
+   704
+  ],
+  "Börnergasse": [
+   736,
+   920
+  ],
+  "Chimanistraße": [
+   713,
+   886
+  ],
+  "Daringergasse": [
+   564,
+   706
+  ],
+  "Dänenstraße": [
+   389,
+   484
+  ],
+  "Döblinger Friedhof": [
+   486,
+   602
+  ],
+  "Erndtgasse": [
+   1052,
+   1315
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   648,
+   804
+  ],
+  "Flotowgasse": [
+   264,
+   325
+  ],
+  "Obkirchergasse": [
+   919,
+   1143
+  ],
+  "Glanzing": [
+   731,
+   914
+  ],
+  "Gregor-Mendel-Straße": [
+   846,
+   1055
+  ],
+  "Gustav-Pick-Gasse": [
+   439,
+   549
+  ],
+  "Hugo-Wolf-Park": [
+   292,
+   365
+  ],
+  "Kratzlgasse": [
+   180,
+   226
+  ],
+  "Krottenbachstraße": [
+   463,
+   574
+  ],
+  "Linnéplatz": [
+   615,
+   766
+  ],
+  "Obersteinergasse": [
+   715,
+   888
+  ],
+  "Oberdöbling": [
+   1011,
+   1258
+  ]
  }
 }
