@@ -5275,5 +5275,49 @@
   "ergebnis": "schoen",
   "am": "2026-12-19",
   "plaene": []
+ },
+ "wh-2056395591": {
+  "ids": [
+   "wh-2056395591"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-23",
+  "plaene": [
+   "1331707474706365"
+  ]
+ },
+ "wh-1746809471": {
+  "ids": [
+   "wh-1746809471",
+   "is-749387557008"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-23",
+  "plaene": [
+   "a0a54a89d96ac647"
+  ]
+ },
+ "wh-1700509995": {
+  "ids": [
+   "wh-1700509995",
+   "is-935977519566"
+  ],
+  "ergebnis": "neu_gezeichnet",
+  "am": "2026-12-23",
+  "plaene": [
+   "17253534bce8e080",
+   "f0d094988cd8d898"
+  ]
+ },
+ "is-687600373463": {
+  "ids": [
+   "is-687600373463"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-23",
+  "plaene": [
+   "6b7d4d49bb3e3666"
+  ],
+  "notiz": "Vermarktungsplan Top 4 von der ImmoScout-Detailseite -> docs/grundrisse/is-687600373463.jpg (grundriss_bilder.json)"
  }
 }

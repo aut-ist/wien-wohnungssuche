@@ -10573,5 +10573,47 @@
   "titel": "Top 5/ Höchster Wohnkomfort in Top Lage inkl. Einbauküche!",
   "ergebnis": "genau: Lacknergasse 57, Top 5 – Schwester-Inserat is-920816502137 (ImmoScout https://www.immobilienscout24.at/expose/6a73b5a268be4bc7a75c985f, Fotos 16/17: Preisliste 'Lacknergasse 57, 1170 Wien'); weekend.at nennt für dasselbe VIVU-Projekt eine Dachterrassenwohnung 'in der Lacknergasse, an der Grenze zum 18.'. Liegt im 17. außerhalb der Hernals-Zone -> raus.",
   "datum": "2026-12-22"
+ },
+ "wh-2056395591": {
+  "ids": [
+   "wh-2056395591"
+  ],
+  "titel": "Exklusives Dachgeschossjuwel nahe Alois-Drasche-Park",
+  "ergebnis": "genau: Seisgasse 18, Top 17 (1. DG, 124,25 m²) laut EHL-Preisliste/Planmappe https://storage.justimmo.at/file/kw7CQbTrPzP5XRJBp8sRAN.pdf; liegt außerhalb der Wieden-Zone -> raus",
+  "datum": "2026-12-23"
+ },
+ "wh-1746809471": {
+  "ids": [
+   "wh-1746809471",
+   "is-749387557008"
+  ],
+  "titel": "Exklusives Penthouse im 18. Bezirk: 45 m² Dachterrasse",
+  "ergebnis": "genau: Weitlofgasse 9 (Eden & Ivy, Sangreal), Top 2 laut Grundriss; gleiche Wohnung wie Brutkasten wh-1125947689 (121 m², 998.000 €, gleiches Foto) -> gleich_wie",
+  "datum": "2026-12-23"
+ },
+ "wh-1700509995": {
+  "ids": [
+   "wh-1700509995",
+   "is-935977519566"
+  ],
+  "titel": "Exklusive Dachgeschoss-Maisonette in Nußdorf",
+  "ergebnis": "ungefaehr: Zahnradbahnstraße 17B (Haus 4). Belege: Text 'an der Endstation D', BJ 2011, 'Stiege: 4', Garage, Kleinkinderspielplatz; Orthofoto zeigt Würfel-Wohnanlage neben der D-Schleife = ADRESSENOGD 17A Haus 1-3/17B Haus 1-7 (Haus 4 nur bei 17B); Nachbarwürfel mit roter Fassade auf Fotos. Brehm-Webseite ohne Inserat, weekend.at-Altinserat offline, Overpass gesperrt",
+  "datum": "2026-12-23"
+ },
+ "wh-1290750347": {
+  "ids": [
+   "wh-1290750347"
+  ],
+  "titel": "1190 Wien: Anlage mit Wohnrecht",
+  "ergebnis": "ungefaehr: An den langen Lüssen 1 (Text nennt die Straße, BJ 1962, 3-geschoßig; auch 3/5 möglich); raus wegen lebenslangem Wohnrecht und Gürtelzeit",
+  "datum": "2026-12-23"
+ },
+ "is-687600373463": {
+  "ids": [
+   "is-687600373463"
+  ],
+  "titel": "Charmante Altbauwohnung mit großzügigem Wohnsalon nahe der Volksoper",
+  "ergebnis": "ungefaehr: Sechsschimmelgasse 23 (Top 4 laut Plan). Belege: ImmoScout-Detailseite https://www.immobilienscout24.at/expose/6b2a5819d5204813892ea5c8 (BJ 1900, 1. Etage, Lift, 'unmittelbare Nähe zur Volksoper'); Fassadenfoto gelbes Gründerzeithaus, Hausnummer am Tor endet auf 3; GEBAEUDEINFOOGD Sechsschimmelgasse 23 Baujahr 1900, 5 Geschoße, 170 m von der Volksoper. Andere Kandidaten: Lustkandlgasse 13, Fuchsthallergasse 13, Bleichergasse 13. Keine Schwester-Inserate (BeFirst sonst nur Villa Jahn), Websuche ohne Treffer",
+  "datum": "2026-12-23"
  }
 }
