@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-22",
+ "datum": "2026-12-23",
  "ohne_haus": [
   {
    "id": "wh-1242309811",
@@ -8,6 +8,61 @@
    "erstmals": "2026-11-15",
    "probleme": [
     "vermutlich weggeworfen: gleich wie wh-1209376271 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2056395591",
+   "titel": "Exklusives Dachgeschossjuwel nahe Alois-Drasche-Park - Erstbezug mit großzügiger",
+   "adresse": "Seisgasse",
+   "erstmals": "2026-11-25",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1746809471",
+   "titel": "Exklusives Penthouse im 18. Bezirk: 45 m² Dachterrasse und Wohnen über den Däche",
+   "adresse": null,
+   "erstmals": "2026-12-23",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1700509995",
+   "titel": "Exklusive Dachgeschoss-Maisonette in Nußdorf, Terrassen, Weitblick, Ruhelage & G",
+   "adresse": null,
+   "erstmals": "2026-12-23",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1290750347",
+   "titel": "1190 Wien: Anlage mit Wohnrecht, freier Mietzins, 89 m²",
+   "adresse": null,
+   "erstmals": "2026-12-23",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "is-687600373463",
+   "titel": "Charmante Altbauwohnung mit großzügigem Wohnsalon in Bestlage nahe der Volksoper",
+   "adresse": null,
+   "erstmals": "2026-12-23",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
    ],
    "im_nest": false
   }

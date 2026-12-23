@@ -3412,5 +3412,30 @@
   16.288239
  ],
  "supermarkt 150, 1050 wien": null,
- "bahnhof 450, 1050 wien": null
+ "bahnhof 450, 1050 wien": null,
+ "billrothstraße 23, 1190 wien": [
+  48.235611,
+  16.349998
+ ],
+ "kalvarienberggasse 42/24, 1170 wien": [
+  48.222474,
+  16.335132
+ ],
+ "gumpendorferstraße / stumpergasse, 1060 wien": null,
+ "gumpendorferstraße, 1060 wien": [
+  48.19094,
+  16.337537
+ ],
+ "ybbsstraße 38, 1020 wien": [
+  48.222608,
+  16.401507
+ ],
+ "währing 330m, 1180 wien": [
+  48.23411,
+  16.321608
+ ],
+ "karlsgasse, 1040 wien": [
+  48.19804,
+  16.370552
+ ]
 }

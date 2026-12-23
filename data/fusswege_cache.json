@@ -58142,5 +58142,531 @@
    1011,
    1258
   ]
+ },
+ "48.18708,16.36764": {
+  "Kolschitzkygasse": [
+   394,
+   492
+  ],
+  "Bacherplatz": [
+   903,
+   1129
+  ],
+  "Rainergasse": [
+   126,
+   158
+  ],
+  "Belvederegasse": [
+   437,
+   547
+  ],
+  "Siebenbrunnengasse": [
+   790,
+   987
+  ],
+  "Spengergasse": [
+   776,
+   971
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   464,
+   580
+  ],
+  "Hauptbahnhof": [
+   602,
+   752
+  ],
+  "Hauptbahnhof Süd": [
+   753,
+   941
+  ],
+  "Gertrude-Fröhlich-Sandner-Straße": [
+   819,
+   1024
+  ],
+  "Taubstummengasse": [
+   795,
+   992
+  ],
+  "Blechturmgasse": [
+   331,
+   414
+  ],
+  "Ziegelofengasse": [
+   764,
+   954
+  ],
+  "Columbusplatz": [
+   877,
+   1093
+  ],
+  "Johann-Strauß-Gasse": [
+   306,
+   382
+  ],
+  "Kliebergasse": [
+   585,
+   732
+  ],
+  "Laurenzgasse": [
+   412,
+   516
+  ],
+  "Leibenfrostgasse": [
+   470,
+   587
+  ],
+  "Argentinierstraße": [
+   658,
+   823
+  ],
+  "Margaretenplatz": [
+   892,
+   1115
+  ],
+  "Mayerhofgasse": [
+   585,
+   732
+  ],
+  "Mommsengasse": [
+   772,
+   964
+  ],
+  "Karl-Popper-Straße": [
+   876,
+   1095
+  ]
+ },
+ "48.18756,16.36836": {
+  "Kolschitzkygasse": [
+   338,
+   422
+  ],
+  "Bacherplatz": [
+   961,
+   1201
+  ],
+  "Rainergasse": [
+   60,
+   75
+  ],
+  "Belvederegasse": [
+   376,
+   470
+  ],
+  "Siebenbrunnengasse": [
+   858,
+   1073
+  ],
+  "Spengergasse": [
+   845,
+   1057
+  ],
+  "Quartier Belvedere": [
+   836,
+   1044
+  ],
+  "Südtiroler Pl. - Hbf.": [
+   408,
+   510
+  ],
+  "Hauptbahnhof": [
+   545,
+   681
+  ],
+  "Hauptbahnhof Süd": [
+   698,
+   873
+  ],
+  "Gertrude-Fröhlich-Sandner-Straße": [
+   763,
+   953
+  ],
+  "Taubstummengasse": [
+   734,
+   915
+  ],
+  "Blechturmgasse": [
+   388,
+   485
+  ],
+  "Ziegelofengasse": [
+   752,
+   940
+  ],
+  "Columbusplatz": [
+   822,
+   1026
+  ],
+  "Johann-Strauß-Gasse": [
+   261,
+   326
+  ],
+  "Kliebergasse": [
+   651,
+   814
+  ],
+  "Laurenzgasse": [
+   481,
+   602
+  ],
+  "Leibenfrostgasse": [
+   425,
+   531
+  ],
+  "Argentinierstraße": [
+   602,
+   752
+  ],
+  "Margaretenplatz": [
+   940,
+   1175
+  ],
+  "Mayerhofgasse": [
+   528,
+   660
+  ],
+  "Mommsengasse": [
+   715,
+   894
+  ],
+  "Karl-Popper-Straße": [
+   820,
+   1025
+  ],
+  "Paulanergasse": [
+   761,
+   951
+  ]
+ },
+ "48.21445,16.39503": {
+  "Praterstern": [
+   606,
+   749
+  ],
+  "Nestroyplatz U/Praterstr.": [
+   708,
+   884
+  ],
+  "Radetzkyplatz": [
+   465,
+   579
+  ],
+  "Vivariumstraße": [
+   69,
+   87
+  ],
+  "Joseph-Roth-Gasse": [
+   848,
+   1040
+  ],
+  "Kleine Stadtgutgasse": [
+   749,
+   917
+  ],
+  "Welthandelsplatz": [
+   783,
+   978
+  ],
+  "Messe-Prater": [
+   721,
+   901
+  ],
+  "Erlafstraße": [
+   911,
+   1136
+  ],
+  "Molkereistraße": [
+   606,
+   756
+  ],
+  "Max-Winter-Platz": [
+   883,
+   1102
+  ],
+  "Franzensbrücke": [
+   241,
+   301
+  ],
+  "Hetzgasse": [
+   760,
+   947
+  ],
+  "Hintere Zollamtsstraße": [
+   654,
+   815
+  ],
+  "Josef-Gall-Gasse": [
+   547,
+   684
+  ],
+  "Kurzbauergasse": [
+   318,
+   398
+  ],
+  "Mühlfeldgasse": [
+   781,
+   949
+  ],
+  "Nestroyplatz": [
+   730,
+   909
+  ]
+ },
+ "48.22856,16.34520": {
+  "Aumannplatz": [
+   672,
+   840
+  ],
+  "Spitalgasse": [
+   843,
+   1051
+  ],
+  "Sternwartestraße": [
+   337,
+   422
+  ],
+  "Vinzenzgasse": [
+   1004,
+   1256
+  ],
+  "Weitlofgasse": [
+   314,
+   392
+  ],
+  "Währinger Park": [
+   417,
+   522
+  ],
+  "Währinger Straße-Volksoper": [
+   529,
+   661
+  ],
+  "Marsanogasse": [
+   586,
+   727
+  ],
+  "Eduardgasse": [
+   800,
+   995
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   829,
+   1036
+  ],
+  "Canisiusgasse": [
+   651,
+   814
+  ],
+  "Cottagegasse": [
+   698,
+   873
+  ],
+  "Anastasius-Grün-Gasse": [
+   412,
+   515
+  ],
+  "Alserbachstraße": [
+   864,
+   1078
+  ],
+  "Glatzgasse": [
+   782,
+   977
+  ],
+  "Gregor-Mendel-Straße": [
+   824,
+   1030
+  ],
+  "Gymnasiumstraße": [
+   125,
+   156
+  ],
+  "Hardtgasse": [
+   778,
+   973
+  ],
+  "Kutschkergasse": [
+   246,
+   303
+  ],
+  "Martinstraße": [
+   301,
+   376
+  ],
+  "Michelbeuern-AKH": [
+   622,
+   770
+  ],
+  "Nußdorfer Straße": [
+   690,
+   862
+  ],
+  "Augasse": [
+   879,
+   1100
+  ]
+ },
+ "48.25786,16.35722": {
+  "Nußdorf, Beethovengang": [
+   523,
+   654
+  ],
+  "Sickenberggasse": [
+   676,
+   842
+  ],
+  "Bretschneidergasse": [
+   758,
+   947
+  ],
+  "Döblinger Bad": [
+   794,
+   992
+  ],
+  "Fernsprechamt Heiligenstadt": [
+   487,
+   608
+  ],
+  "Grinzinger Straße": [
+   795,
+   994
+  ],
+  "Halteraugasse": [
+   895,
+   1118
+  ],
+  "Hohe Warte": [
+   663,
+   828
+  ],
+  "Kreilplatz": [
+   962,
+   1197
+  ],
+  "Armbrustergasse": [
+   468,
+   585
+  ],
+  "Neugebauerweg": [
+   588,
+   734
+  ],
+  "Nußdorf": [
+   689,
+   862
+  ]
+ },
+ "48.25661,16.34268": {
+  "Bretschneidergasse": [
+   532,
+   665
+  ],
+  "Feuerwache Grinzing": [
+   794,
+   992
+  ],
+  "Grinzing": [
+   116,
+   145
+  ],
+  "Himmelstraße": [
+   464,
+   580
+  ],
+  "An den langen Lüssen": [
+   422,
+   528
+  ],
+  "Neugebauerweg": [
+   658,
+   822
+  ],
+  "Oberer Reisenbergweg": [
+   585,
+   732
+  ],
+  "Paradisgasse": [
+   760,
+   950
+  ]
+ },
+ "48.22651,16.34478": {
+  "Aumannplatz": [
+   524,
+   655
+  ],
+  "Spitalgasse": [
+   655,
+   818
+  ],
+  "Sternwartestraße": [
+   525,
+   654
+  ],
+  "Vinzenzgasse": [
+   856,
+   1070
+  ],
+  "Weitlofgasse": [
+   502,
+   625
+  ],
+  "Währinger Park": [
+   605,
+   754
+  ],
+  "Währinger Straße-Volksoper": [
+   347,
+   434
+  ],
+  "Marsanogasse": [
+   774,
+   960
+  ],
+  "Eduardgasse": [
+   612,
+   763
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   681,
+   851
+  ],
+  "Canisiusgasse": [
+   890,
+   1112
+  ],
+  "Cottagegasse": [
+   886,
+   1105
+  ],
+  "Anastasius-Grün-Gasse": [
+   600,
+   748
+  ],
+  "Alserbachstraße": [
+   676,
+   845
+  ],
+  "Gymnasiumstraße": [
+   313,
+   388
+  ],
+  "Kutschkergasse": [
+   58,
+   70
+  ],
+  "Martinstraße": [
+   152,
+   190
+  ],
+  "Michelbeuern-AKH": [
+   434,
+   538
+  ],
+  "Nußdorfer Straße": [
+   878,
+   1095
+  ]
  }
 }
