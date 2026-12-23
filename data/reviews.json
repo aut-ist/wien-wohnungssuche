@@ -36690,8 +36690,7 @@
   "datum": "2026-12-04"
  },
  "wh-1093092514": {
-  "gleich_wie": "fm-5801588",
-  "datum": "2026-12-16",
+  "datum": "2026-12-23",
   "lage": {
    "adresse": "Leopold-Ernst-Gasse 10",
    "lat": 48.221237,
@@ -39753,6 +39752,21 @@
    "sicherheit": "ungefaehr",
    "begruendung": "ImmoScout: 9. Bezirk, 'unmittelbare Nähe zur Volksoper', BJ 1900, 1. Etage, Lift, Top 4. Fassadenfoto: gelbes Gründerzeithaus, Hausnummer am Tor endet auf 3. Sechsschimmelgasse 23 (GEBAEUDEINFOOGD Baujahr 1900, 5 Geschoße, ~170 m von der Volksoper) passt als einziges; weitere Kandidaten Lustkandlgasse 13, Fuchsthallergasse 13, Bleichergasse 13"
   },
-  "datum": "2026-12-23"
+  "datum": "2026-12-23",
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "ImmoScout-Detailseite: \"Heizung: Zentralheizung, Gas\""
+  },
+  "eckdaten": {
+   "stockwerk": "1. Etage"
+  },
+  "zustand": {
+   "ergebnis": "ok",
+   "begruendung": "ImmoScout: \"Altbau, Gepflegt\", modernes Bad, offene Küche; keine Vermietung erwähnt"
+  },
+  "kosten": {
+   "betrag": 368.36,
+   "begruendung": "ImmoScout-Detailseite: \"Monatliche Kosten 368,36 €\" (Betriebskosten + sonstige Kosten inkl. USt.)"
+  }
  }
 }
