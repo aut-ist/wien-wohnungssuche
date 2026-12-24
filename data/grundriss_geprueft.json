@@ -5319,5 +5319,26 @@
    "6b7d4d49bb3e3666"
   ],
   "notiz": "Vermarktungsplan Top 4 von der ImmoScout-Detailseite -> docs/grundrisse/is-687600373463.jpg (grundriss_bilder.json)"
+ },
+ "wh-1976302449": {
+  "ids": [
+   "wh-1976302449",
+   "is-253168420681"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-24",
+  "plaene": [],
+  "notiz": "Inseratsfotos ohne Plan; Vermarktungsplan aus dem angehängten Plan-PDF (S. 7) -> docs/grundrisse/wh-1976302449.jpg (grundriss_bilder.json)"
+ },
+ "wh-1702187880": {
+  "ids": [
+   "wh-1702187880",
+   "is-303269929780"
+  ],
+  "ergebnis": "schoen",
+  "am": "2026-12-24",
+  "plaene": [
+   "2d694e2959996c0e"
+  ]
  }
 }

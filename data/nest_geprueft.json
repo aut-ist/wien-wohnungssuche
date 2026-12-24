@@ -10615,5 +10615,64 @@
   "titel": "Charmante Altbauwohnung mit großzügigem Wohnsalon nahe der Volksoper",
   "ergebnis": "ungefaehr: Sechsschimmelgasse 23 (Top 4 laut Plan). Belege: ImmoScout-Detailseite https://www.immobilienscout24.at/expose/6b2a5819d5204813892ea5c8 (BJ 1900, 1. Etage, Lift, 'unmittelbare Nähe zur Volksoper'); Fassadenfoto gelbes Gründerzeithaus, Hausnummer am Tor endet auf 3; GEBAEUDEINFOOGD Sechsschimmelgasse 23 Baujahr 1900, 5 Geschoße, 170 m von der Volksoper. Andere Kandidaten: Lustkandlgasse 13, Fuchsthallergasse 13, Bleichergasse 13. Keine Schwester-Inserate (BeFirst sonst nur Villa Jahn), Websuche ohne Treffer",
   "datum": "2026-12-23"
+ },
+ "wh-1976302449": {
+  "ids": [
+   "wh-1976302449",
+   "is-253168420681"
+  ],
+  "titel": "HELLE HOFSEITIGE ALTBAU-RARITÄT IN WÄHRING",
+  "ergebnis": "genau: Hofstattgasse 20, Top 15 (3. OG, 3,5 Zi, 85,12 m², 689.000 €). Beleg: Preisliste des Maklers im Inserat https://storage.justimmo.at/file/oSSXkiCoNhKFa6uiPnjnW7.pdf ('1180 Wien - HOFSTATTGASSE 20'); Text nennt Hofstattgasse, 40/41 Aumannplatz 200 m",
+  "datum": "2026-12-24"
+ },
+ "wh-1241434825": {
+  "ids": [
+   "wh-1241434825"
+  ],
+  "titel": "Dreizimmerwohnung mit Loggia in Wien-Döbling",
+  "ergebnis": "genau: Heiligenstädter Straße 81-87, Stiege 3, Tür 48 (im Inseratstext genannt); Wohnanlage 1972, GEBAEUDEINFOOGD-Kandidat 'nach 1945', 7 Geschoße. Rote Zone Heiligenstadt -> raus",
+  "datum": "2026-12-24"
+ },
+ "wh-1896238711": {
+  "ids": [
+   "wh-1896238711",
+   "is-695889049140"
+  ],
+  "titel": "Nußdorf - Stilvoll & Exklusiv | 3-Zimmer-Designwohnung",
+  "ergebnis": "ungefaehr: Zahnradbahnstraße 10 (Nußdorf). Hinweise: Wohnanlage mit Lift, Tiefgarage, Fernwärme, begrünter Innenhof (Fotos); OSM-Wohnanlagen im 252-m-Umkreis: Zahnradbahnstraße 10, Bockkellerstraße 1, Kahlenberger Straße 17. Keine Schwester-Inserate (NOVARIA, ohne Energieausweis), Websuchen ('NOVARIA Nußdorf Stilvoll & Exklusiv', 'NOVARIA Marmor Kücheninsel 839.000') ohne Treffer, keine Dokumente; Grundriss ohne Adresse. In jedem Fall Nußdorf: 16 min zum Gürtel -> raus (3 Zimmer)",
+  "datum": "2026-12-24"
+ },
+ "wh-872911907": {
+  "ids": [
+   "wh-872911907"
+  ],
+  "titel": "Erstbezug nach Sanierung: DG-Maisonette nächst TRIIIPLE",
+  "ergebnis": "ungefaehr: Schlachthausgasse 1 (Eckhaus an der 18er-Station Ludwig-Koeßler-Platz). Hinweise: 'Eckhaus', 'Straßenbahn 18 hält rund 30 m vom Haus', U3 Schlachthausgasse 5 min, Donaukanal 3 min, 4 Stockwerke + DG, 27 Wohnungen. Teo Immobilien: keine Schwester-Inserate, Matterport (Cloudflare) nicht lesbar, Websuche ohne Treffer. Erdberg, außerhalb der Zone -> raus",
+  "datum": "2026-12-24"
+ },
+ "wh-1626621402": {
+  "ids": [
+   "wh-1626621402"
+  ],
+  "titel": "2 Gehminuten zur U3: 3-Zimmer-Wohnung mit Loggia | Parkblick",
+  "ergebnis": "ungefaehr: Kardinal-Nagl-Platz 14. Hinweise: U3 Kardinal-Nagl-Platz 2 min, '77A und N75 vor der Haustüre' (77A fährt Erdbergstraße, Station am Park), 'Parkblick', Mezzanin; Alternativen Rüdengasse 14/16, Kardinal-Nagl-Platz 1. Wolke 7: keine Schwester-Inserate, kein Exposé online. Außerhalb der Zone Landstraße -> raus",
+  "datum": "2026-12-24"
+ },
+ "wh-2139824926": {
+  "ids": [
+   "wh-2139824926",
+   "is-303153180468"
+  ],
+  "titel": "LEBEN IM ALTHAN-PARK - 3 Zimmer Neubau",
+  "ergebnis": "genau: Nordbergstraße 15 (Althanpark, 6B47, Bau 2016-2018, delta-group.at/references/althan-park), Top 2.35, 5. OG; willhaben-Kartenpunkt ohne Versatz = Hauspunkt Nordbergstraße 15. Rote Zone Lichtental-Nord -> raus",
+  "datum": "2026-12-24"
+ },
+ "wh-1852611392": {
+  "ids": [
+   "wh-1852611392"
+  ],
+  "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung Blindengasse",
+  "ergebnis": "gleich_wie wh-942897670 (Papierkorb 31.10.): gleicher Makler Adonia, gleicher Text 'Top 12, 1. Stock nach Mezzanin', 87,02 m², 495.000 €, HWB 76,3/fGEE 1,45 -> weggeworfen",
+  "datum": "2026-12-24"
  }
 }

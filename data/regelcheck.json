@@ -2,99 +2,12 @@
  "datum": "2026-12-24",
  "ohne_haus": [
   {
-   "id": "wh-1852611392",
-   "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung mit Wohnküche und Kabinett in der Blin",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1242309811",
-   "titel": "4 ZIMMER - ERSTBEZUG - 2026 GENERALRENOVIERT - GRÜNLAGE - 4. LIFTSTOCK - EINBAUK",
-   "adresse": "Johann-Strauß-Gasse 22/22",
-   "erstmals": "2026-11-15",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-1770891658 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1976302449",
-   "titel": "HELLE HOFSEITIGE ALTBAU-RARITÄT IN WÄHRING * BALKON IN ERRICHTUNG * FISCHGRÄTPAR",
-   "adresse": null,
-   "erstmals": "2026-12-24",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
    "id": "wh-1702187880",
    "titel": "Dachgeschosswohnung mit Grünblick - 3 Zimmer im 18. Bezirk",
    "adresse": null,
    "erstmals": "2026-12-24",
    "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1241434825",
-   "titel": "Dreizimmerwohnung mit Loggia in Wien-Döbling",
-   "adresse": null,
-   "erstmals": "2026-12-24",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1896238711",
-   "titel": "Nußdorf - Stilvoll & Exklusiv | 3-Zimmer-Designwohnung in Bestlage",
-   "adresse": null,
-   "erstmals": "2026-12-24",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-872911907",
-   "titel": "Erstbezug nach Sanierung: DG-Maisonette mit Terrasse nächst TRIIIPLE | Klima | L",
-   "adresse": null,
-   "erstmals": "2026-12-24",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1626621402",
-   "titel": "2 Gehminuten zur U3: 3-Zimmer-Wohnung mit Loggia | Parkblick",
-   "adresse": null,
-   "erstmals": "2026-12-24",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-2139824926",
-   "titel": "LEBEN IM ALTHAN-PARK - 3 Zimmer Neubau Traum mit Balkon in absoluter Hofruhelage",
-   "adresse": "Nordbergstraße",
-   "erstmals": "2026-12-24",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
+    "keine Hausnummer"
    ],
    "im_nest": false
   }

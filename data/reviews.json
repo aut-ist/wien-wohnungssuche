@@ -19656,8 +19656,8 @@
   "datum": "2026-11-15"
  },
  "is-071323430235": {
-  "gleich_wie": "wh-1680347027",
-  "datum": "2026-11-15"
+  "gleich_wie": "wh-1360430531",
+  "datum": "2026-12-24"
  },
  "wh-1770891658": {
   "gleich_wie": "wh-1680347027",
@@ -38143,8 +38143,8 @@
   "datum": "2026-12-13"
  },
  "wh-988164057": {
-  "gleich_wie": "is-071323430235",
-  "datum": "2026-12-13"
+  "gleich_wie": "wh-1360430531",
+  "datum": "2026-12-24"
  },
  "wh-1425560042": {
   "lage": {
@@ -39664,8 +39664,8 @@
    "sicherheit": "genau",
    "begruendung": "Neu-Inserat von wh-1702474017 (H.S., gleicher Titel, Top 22, 4. Liftstock, HWB 83,41/fGEE 1,932); Infina nennt Johann-Strauß-Gasse 22"
   },
-  "gleich_wie": "wh-988164057",
-  "datum": "2026-12-23"
+  "gleich_wie": "wh-1360430531",
+  "datum": "2026-12-24"
  },
  "fm-5810252": {
   "kosten": {
@@ -39768,5 +39768,199 @@
    "betrag": 368.36,
    "begruendung": "ImmoScout-Detailseite: \"Monatliche Kosten 368,36 €\" (Betriebskosten + sonstige Kosten inkl. USt.)"
   }
+ },
+ "wh-1778765922": {
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Dachgeschoß-Neubau Top 35/36: \"Fertigstellung Herbst 2026\", \"Verfügbar ab: 2027\" – Übergabetermin erfragen"
+  },
+  "datum": "2026-12-24",
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  }
+ },
+ "is-561490673973": {
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Revitalisierung: \"Voraussichtliche Fertigstellung Herbst 2026\", \"Verfügbar ab Ende 2026\" – Termin erfragen"
+  },
+  "datum": "2026-12-24",
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  }
+ },
+ "wh-1976302449": {
+  "lage": {
+   "adresse": "Hofstattgasse 20",
+   "lat": 48.2290511,
+   "lon": 16.3380448,
+   "sicherheit": "genau",
+   "begruendung": "Preisliste des Maklers (storage.justimmo.at/file/oSSXkiCoNhKFa6uiPnjnW7.pdf): \"1180 Wien - HOFSTATTGASSE 20\", Top 15, 3.OG, 3,5 Zi, 85,12 m², Balkon 9,56 m², 689.000 €"
+  },
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "\"Heizung: Etagenheizung\", \"Heizungsart: Gasheizung\""
+  },
+  "datum": "2026-12-24"
+ },
+ "is-253168420681": {
+  "lage": {
+   "adresse": "Hofstattgasse 20",
+   "lat": 48.2290511,
+   "lon": 16.3380448,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-1976302449; Preisliste: Hofstattgasse 20 Top 15"
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-1702187880": {
+  "lage": {
+   "sicherheit": "unklar",
+   "begruendung": "Widerspruch: willhaben-Punkt (±263 m) im Cottage bei Richard-Kralik-Platz, Maklerseite lifestyle-properties.at (Objekt 4995) zeigt Punkt Bastiengasse/Hockegasse (Gersthof, 1,8 km entfernt); Fotos: DG über eingezäunter Wiese, Villen mit Türmchen. Haus offen"
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-1241434825": {
+  "lage": {
+   "adresse": "Heiligenstädter Straße 81-87",
+   "lat": 48.24562,
+   "lon": 16.361364,
+   "sicherheit": "genau",
+   "begruendung": "\"Heiligenstädter Straße 81-87, Stiege 3, Tür 48 liegt im 4. Obergeschoss einer Wohnanlage aus dem Jahr 1972\""
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-1896238711": {
+  "lage": {
+   "adresse": "Zahnradbahnstraße 10",
+   "lat": 48.26022,
+   "lon": 16.36273,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Nußdorf, Wohnanlage mit Lift, Tiefgarage, Fernwärme, begrünter Innenhof (Fotos: Blöcke mit Balkonen um Grünhof); im 252-m-Umkreis des Portalpunkts sind Zahnradbahnstraße 10 und Bockkellerstraße 1 solche mehrteiligen Wohnanlagen. Haus nicht belegt"
+  },
+  "datum": "2026-12-24"
+ },
+ "is-695889049140": {
+  "lage": {
+   "adresse": "Zahnradbahnstraße 10",
+   "lat": 48.26022,
+   "lon": 16.36273,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-1896238711; Haus nicht belegt (Alternative Bockkellerstraße 1)"
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-872911907": {
+  "lage": {
+   "adresse": "Schlachthausgasse 1",
+   "lat": 48.1961196,
+   "lon": 16.4101586,
+   "sicherheit": "ungefaehr",
+   "begruendung": "\"Eckhaus\", \"Straßenbahn 18 hält rund 30 m vom Haus\", U3 Schlachthausgasse 5 Gehminuten, Donaukanal 3 min: passt zum Eckhaus an der Station Ludwig-Koeßler-Platz (Linie 18), im 258-m-Umkreis; Hausnummer nicht belegt"
+  },
+  "heizung": {
+   "ergebnis": "gas",
+   "begruendung": "\"Fußbodenheizung, Gastherme aus 2026 für Heizung und Warmwasser\", \"Gas-Etagenheizung\""
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-1626621402": {
+  "lage": {
+   "adresse": "Kardinal-Nagl-Platz 14",
+   "lat": 48.198275,
+   "lon": 16.402419,
+   "sicherheit": "ungefaehr",
+   "begruendung": "\"U3-Station Kardinal-Nagl-Platz in 2 Gehminuten\", \"Buslinien 77A und N75 vor der Haustüre\", \"Parkblick\": Haus an der Erdbergstraße gegenüber dem Park Kardinal-Nagl-Platz (77A-Station); Alternativen Rüdengasse 14/16, Kardinal-Nagl-Platz 1"
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-2139824926": {
+  "lage": {
+   "adresse": "Nordbergstraße 15",
+   "lat": 48.2291929,
+   "lon": 16.3606605,
+   "sicherheit": "genau",
+   "begruendung": "\"Wohnensemble Althan-Park\", Top 2.35, 5. OG, Baujahr 2018 = Althanpark (6B47, ehem. Postdirektion Nordbergstraße, Bau 2016–2018); willhaben-Kartenpunkt ohne Versatz 48.229176,16.36066 = Hauspunkt Nordbergstraße 15"
+  },
+  "datum": "2026-12-24"
+ },
+ "is-303153180468": {
+  "lage": {
+   "adresse": "Nordbergstraße 15",
+   "lat": 48.2291929,
+   "lon": 16.3606605,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-2139824926 (Althan-Park Top 2.35)"
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-1852611392": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-24"
+ },
+ "wh-1229743371": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  },
+  "datum": "2026-12-24"
+ },
+ "is-723804879108": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  },
+  "datum": "2026-12-24"
+ },
+ "is-201685722002": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  },
+  "datum": "2026-12-24"
+ },
+ "is-579832300617": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  },
+  "datum": "2026-12-24"
+ },
+ "wh-1963128884": {
+  "lage": {
+   "adresse": "Erdbergstraße 172",
+   "lat": 48.19404,
+   "lon": 16.40921,
+   "sicherheit": "genau",
+   "begruendung": "Text: \"im neu errichteten Dachgeschoss der Erdbergstraße 172\" / \"Wohnprojekt Erdbergstraße 172\"; Punkt zwischen den Nachbarhäusern Erdbergstraße 170 und 174 (OSM), Erdberg"
+  },
+  "datum": "2026-12-24"
+ },
+ "is-303269929780": {
+  "lage": {
+   "sicherheit": "unklar",
+   "begruendung": "gleiche Wohnung wie wh-1702187880; Haus offen (Cottage oder Gersthof/Hockegasse)"
+  },
+  "datum": "2026-12-24"
  }
 }

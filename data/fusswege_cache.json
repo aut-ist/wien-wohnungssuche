@@ -59536,5 +59536,193 @@
    796,
    996
   ]
+ },
+ "48.22905,16.33804": {
+  "Aumannplatz": [
+   186,
+   232
+  ],
+  "Sommarugagasse": [
+   599,
+   748
+  ],
+  "Sternwartestraße": [
+   868,
+   1084
+  ],
+  "Vinzenzgasse": [
+   497,
+   621
+  ],
+  "Gersthof, Wallrißstraße": [
+   838,
+   1047
+  ],
+  "Weinhauser Gasse": [
+   495,
+   618
+  ],
+  "Weitlofgasse": [
+   844,
+   1055
+  ],
+  "Währinger Park": [
+   848,
+   1058
+  ],
+  "Simonygasse": [
+   778,
+   973
+  ],
+  "Eduardgasse": [
+   756,
+   945
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   554,
+   693
+  ],
+  "Cottagegasse": [
+   638,
+   797
+  ],
+  "Czartoryskigasse": [
+   879,
+   1096
+  ],
+  "Anastasius-Grün-Gasse": [
+   942,
+   1178
+  ],
+  "Gersthof": [
+   661,
+   826
+  ],
+  "Gregor-Mendel-Straße": [
+   510,
+   637
+  ],
+  "Gymnasiumstraße": [
+   616,
+   767
+  ],
+  "Antonigasse": [
+   758,
+   947
+  ],
+  "Kutschkergasse": [
+   576,
+   720
+  ],
+  "Linnéplatz": [
+   720,
+   900
+  ],
+  "Martinstraße": [
+   429,
+   537
+  ],
+  "Michelbeuern-AKH": [
+   984,
+   1228
+  ]
+ },
+ "48.22919,16.36066": {
+  "Spittelau": [
+   521,
+   652
+  ],
+  "Bauernfeldplatz": [
+   788,
+   985
+  ],
+  "Sternwartestraße": [
+   739,
+   924
+  ],
+  "Wallensteinplatz": [
+   803,
+   1002
+  ],
+  "Klosterneuburger Straße/Wallensteinstraße": [
+   651,
+   812
+  ],
+  "Wexstraße": [
+   1010,
+   1280
+  ],
+  "Währinger Straße-Volksoper": [
+   960,
+   1199
+  ],
+  "Marsanogasse": [
+   837,
+   1044
+  ],
+  "Jägerstraße": [
+   1111,
+   1407
+  ],
+  "Brigittaplatz": [
+   1057,
+   1319
+  ],
+  "Canisiusgasse": [
+   539,
+   674
+  ],
+  "Anastasius-Grün-Gasse": [
+   804,
+   1005
+  ],
+  "Alserbachstraße": [
+   630,
+   788
+  ],
+  "Althanstraße": [
+   126,
+   157
+  ],
+  "Franz-Josefs-Bahnhof": [
+   323,
+   404
+  ],
+  "Friedensbrücke": [
+   276,
+   343
+  ],
+  "Seegasse": [
+   605,
+   756
+  ],
+  "Gaußplatz": [
+   764,
+   953
+  ],
+  "Gerhardusgasse": [
+   881,
+   1098
+  ],
+  "Glatzgasse": [
+   703,
+   878
+  ],
+  "Gürtelbrücke": [
+   1024,
+   1298
+  ],
+  "Liechtenwerder Platz": [
+   536,
+   670
+  ],
+  "Nußdorfer Straße": [
+   626,
+   783
+  ],
+  "Augasse": [
+   291,
+   364
+  ]
  }
 }
