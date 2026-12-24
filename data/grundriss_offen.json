@@ -1,1 +1,158 @@
-[]
+[
+ {
+  "id": "wh-1976302449",
+  "ids": [
+   "wh-1976302449",
+   "is-253168420681"
+  ],
+  "titel": "HELLE HOFSEITIGE ALTBAU-RARITÄT IN WÄHRING * BALKON IN ERRICHTUNG * FISCHGRÄTPARKETT & FLÜGELTÜREN",
+  "adresse": null,
+  "flaeche": 85.12,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/9/197/630/2449_872885199.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1669789706.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-778967325.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-408821906.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1983750052.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1076285009.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1206395749.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1575718255.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_2090850327.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-761798391.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1068616181.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-2078000141.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1492684008.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1105921666.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-198075439.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1273745194.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1564800008.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-1919124289.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1950694039.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1152836829.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1538395778.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-481106509.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_-45214460.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_941474317.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1052681581.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_85554871.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_274044944.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1055188008.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_877325225.jpg",
+   "https://cache.willhaben.at/mmo/9/197/630/2449_1337822227.jpg"
+  ]
+ },
+ {
+  "id": "wh-1702187880",
+  "ids": [
+   "wh-1702187880",
+   "is-303269929780"
+  ],
+  "titel": "Dachgeschosswohnung mit Grünblick - 3 Zimmer im 18. Bezirk",
+  "adresse": null,
+  "flaeche": 76.3,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/0/170/218/7880_-1426405583.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1702187880/"
+ },
+ {
+  "id": "wh-1241434825",
+  "ids": [
+   "wh-1241434825"
+  ],
+  "titel": "Dreizimmerwohnung mit Loggia in Wien-Döbling",
+  "adresse": null,
+  "flaeche": 85.0,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/5/124/143/4825_-641312626.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1241434825/"
+ },
+ {
+  "id": "wh-1896238711",
+  "ids": [
+   "wh-1896238711",
+   "is-695889049140"
+  ],
+  "titel": "Nußdorf - Stilvoll & Exklusiv | 3-Zimmer-Designwohnung in Bestlage",
+  "adresse": null,
+  "flaeche": 84.12,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/1/189/623/8711_-1743832065.png"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-1896238711/"
+ },
+ {
+  "id": "wh-872911907",
+  "ids": [
+   "wh-872911907"
+  ],
+  "titel": "Erstbezug nach Sanierung: DG-Maisonette mit Terrasse nächst TRIIIPLE | Klima | Lift | U3 in Gehnähe",
+  "adresse": null,
+  "flaeche": 93.83,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/7/872/911/907_2027360448.jpg",
+   "https://cache.willhaben.at/mmo/7/872/911/907_469863875.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-872911907/"
+ },
+ {
+  "id": "wh-1626621402",
+  "ids": [
+   "wh-1626621402"
+  ],
+  "titel": "2 Gehminuten zur U3: 3-Zimmer-Wohnung mit Loggia | Parkblick",
+  "adresse": null,
+  "flaeche": 75.26,
+  "zimmer": 3,
+  "im_nest": false,
+  "schaetzen": true,
+  "fotos": [
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-1097462922.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_961533493.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-188342353.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-928869052.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_674907690.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_760308835.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-1042335138.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-128400804.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_844392.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_99032246.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-436011335.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_-301428171.jpg",
+   "https://cache.willhaben.at/mmo/2/162/662/1402_1530805552.jpg"
+  ]
+ },
+ {
+  "id": "wh-2139824926",
+  "ids": [
+   "wh-2139824926",
+   "is-303153180468"
+  ],
+  "titel": "LEBEN IM ALTHAN-PARK - 3 Zimmer Neubau Traum mit Balkon in absoluter Hofruhelage",
+  "adresse": "Nordbergstraße",
+  "flaeche": 76.94,
+  "zimmer": 3,
+  "im_nest": false,
+  "neu_gezeichnet": false,
+  "plaene": [
+   "https://cache.willhaben.at/mmo/6/213/982/4926_1551709563.jpg"
+  ],
+  "ordner": "data/grundrisse_zeichnen/wh-2139824926/"
+ }
+]
