@@ -60162,5 +60162,197 @@
    137,
    171
   ]
+ },
+ "48.23257,16.34348": {
+  "Aumannplatz": [
+   762,
+   952
+  ],
+  "Sternwartestraße": [
+   624,
+   779
+  ],
+  "Blaasstraße": [
+   557,
+   696
+  ],
+  "Weinhauser Gasse": [
+   1080,
+   1350
+  ],
+  "Weitlofgasse": [
+   449,
+   562
+  ],
+  "Währinger Park": [
+   279,
+   348
+  ],
+  "Währinger Straße-Volksoper": [
+   915,
+   1144
+  ],
+  "Marsanogasse": [
+   605,
+   751
+  ],
+  "Chimanistraße": [
+   741,
+   926
+  ],
+  "Cottagegasse": [
+   217,
+   272
+  ],
+  "Anastasius-Grün-Gasse": [
+   548,
+   685
+  ],
+  "Dänenstraße": [
+   841,
+   1051
+  ],
+  "Gatterburggasse": [
+   868,
+   1085
+  ],
+  "Glatzgasse": [
+   748,
+   935
+  ],
+  "Gregor-Mendel-Straße": [
+   439,
+   549
+  ],
+  "Guneschgasse": [
+   957,
+   1196
+  ],
+  "Gymnasiumstraße": [
+   318,
+   398
+  ],
+  "Hardtgasse": [
+   621,
+   776
+  ],
+  "Krottenbachstraße": [
+   865,
+   1082
+  ],
+  "Kutschkergasse": [
+   752,
+   934
+  ],
+  "Linnéplatz": [
+   636,
+   796
+  ],
+  "Martinstraße": [
+   668,
+   835
+  ],
+  "Nußdorfer Straße": [
+   629,
+   786
+  ],
+  "Obersteinergasse": [
+   860,
+   1074
+  ]
+ },
+ "48.24374,16.33538": {
+  "Peter-Jordan-Straße": [
+   1046,
+   1307
+  ],
+  "Rodlergasse": [
+   309,
+   386
+  ],
+  "Sauerburggasse": [
+   473,
+   591
+  ],
+  "Bellevuestraße": [
+   730,
+   912
+  ],
+  "Sieveringer Straße": [
+   659,
+   824
+  ],
+  "Blaasstraße": [
+   946,
+   1183
+  ],
+  "Borkowskigasse": [
+   880,
+   1099
+  ],
+  "Börnergasse": [
+   537,
+   671
+  ],
+  "Chimanistraße": [
+   808,
+   1010
+  ],
+  "Daringergasse": [
+   342,
+   428
+  ],
+  "Dänenstraße": [
+   634,
+   792
+  ],
+  "Döblinger Friedhof": [
+   828,
+   1027
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   952,
+   1189
+  ],
+  "Flotowgasse": [
+   399,
+   499
+  ],
+  "Obkirchergasse": [
+   567,
+   709
+  ],
+  "Gustav-Pick-Gasse": [
+   764,
+   954
+  ],
+  "Hugo-Wolf-Park": [
+   595,
+   743
+  ],
+  "Kratzlgasse": [
+   543,
+   679
+  ],
+  "Krottenbachstraße": [
+   587,
+   734
+  ],
+  "Linnéplatz": [
+   768,
+   960
+  ],
+  "Oberdöbling": [
+   729,
+   911
+  ],
+  "Obersteinergasse": [
+   761,
+   951
+  ],
+  "Paradisgasse": [
+   850,
+   1063
+  ]
  }
 }
