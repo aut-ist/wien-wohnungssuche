@@ -39823,10 +39823,13 @@
  },
  "wh-1702187880": {
   "lage": {
-   "sicherheit": "unklar",
-   "begruendung": "Widerspruch: willhaben-Punkt (±263 m) im Cottage bei Richard-Kralik-Platz, Maklerseite lifestyle-properties.at (Objekt 4995) zeigt Punkt Bastiengasse/Hockegasse (Gersthof, 1,8 km entfernt); Fotos: DG über eingezäunter Wiese, Villen mit Türmchen. Haus offen"
+   "adresse": "Hockegasse 49",
+   "lat": 48.236733,
+   "lon": 16.318237,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Nur '18. Bezirk', 1. DG, 4 Etagen, 76,3 m², Gastherme, 4.980 €/m². Maklerseite lifestyle-properties.at (Objekt 4995) setzt den Punkt Bastiengasse/Hockegasse (Gersthof); die Entfernungsliste desselben Inserats auf infina.at ('U-Bahn 2470 m, Bahnhof 930 m, Schule 90 m, Straßenbahn 310 m') passt genau zu diesem Punkt (U6 Währinger Str. 2,5 km, S45 Gersthof 0,94 km, Schulzentrum Bastiengasse), nicht zum willhaben-Punkt im Cottage (U6 dort 0,9 km). Drohnenfotos: Grün mit eingezäunter Wiese, Nachkriegsblock mit Blechdach, Villen. Haus nicht belegt: Hockegasse 49 als nächstes Wohnhaus, ebenso möglich Hockegasse 43, Bastiengasse 55-77, Scheibenbergstraße; Gegenkandidat Cottage (Colloredogasse 16/18)."
   },
-  "datum": "2026-12-24"
+  "datum": "2026-12-25"
  },
  "wh-1241434825": {
   "lage": {
@@ -39958,9 +39961,183 @@
  },
  "is-303269929780": {
   "lage": {
-   "sicherheit": "unklar",
-   "begruendung": "gleiche Wohnung wie wh-1702187880; Haus offen (Cottage oder Gersthof/Hockegasse)"
+   "adresse": "Hockegasse 49",
+   "lat": 48.236733,
+   "lon": 16.318237,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Nur '18. Bezirk', 1. DG, 4 Etagen, 76,3 m², Gastherme, 4.980 €/m². Maklerseite lifestyle-properties.at (Objekt 4995) setzt den Punkt Bastiengasse/Hockegasse (Gersthof); die Entfernungsliste desselben Inserats auf infina.at ('U-Bahn 2470 m, Bahnhof 930 m, Schule 90 m, Straßenbahn 310 m') passt genau zu diesem Punkt (U6 Währinger Str. 2,5 km, S45 Gersthof 0,94 km, Schulzentrum Bastiengasse), nicht zum willhaben-Punkt im Cottage (U6 dort 0,9 km). Drohnenfotos: Grün mit eingezäunter Wiese, Nachkriegsblock mit Blechdach, Villen. Haus nicht belegt: Hockegasse 49 als nächstes Wohnhaus, ebenso möglich Hockegasse 43, Bastiengasse 55-77, Scheibenbergstraße; Gegenkandidat Cottage (Colloredogasse 16/18)."
   },
-  "datum": "2026-12-24"
+  "datum": "2026-12-25"
+ },
+ "wh-922335474": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "gleich_wie": "wh-1944054963",
+  "datum": "2026-12-25"
+ },
+ "wh-1058736687": {
+  "lage": {
+   "adresse": "Gentzgasse 40-42/27",
+   "lat": 48.227158,
+   "lon": 16.342918,
+   "sicherheit": "genau",
+   "begruendung": "Gleiche Wohnung wie wh-1129776374 (Papierkorb): ImmoBrief 'Top 27', DG-Maisonette 98,11 m², Terrassen 31,10 m², 985.000 €, HWB 40/fGEE 0,52; dort belegt als Gentzgasse 40-42 Top 27 (weekend.at-Projektliste, immosan.at/objekt/11847)."
+  },
+  "eckdaten": {
+   "zimmer": 3,
+   "flaeche": 98.11,
+   "vorrang": true
+  },
+  "gleich_wie": "wh-1129776374",
+  "datum": "2026-12-25"
+ },
+ "wh-1107964422": {
+  "lage": {
+   "adresse": "Turmburggasse 2-8",
+   "lat": 48.192287,
+   "lon": 16.35304,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfotos des Inserats zeigen das Nachkriegs-Eckhaus mit dem Geschäft 'pcp.at Personalmarketing' im Erdgeschoß; pcp.at nennt als Wiener Adresse 'Turmburggasse 2-4, 1060 Wien'. Haus laut Stadt Wien 'Turmburggasse 2-8', nach 1945, 8 Geschoße (Inserat: Bj. 1965, Stiege 6, Lift); 'U4 2 Gehminuten' = Pilgramgasse."
+  },
+  "datum": "2026-12-25"
+ },
+ "wh-1078387343": {
+  "lage": {
+   "adresse": "Leystraße 161",
+   "lat": 48.22814,
+   "lon": 16.39479,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Nur '2. Bezirk', 'U1', DG, Bj. 2010; Maklerseite immo-company.at/objektdetail/17525634 zeigt denselben Punkt (Taborstraße 120, ±269 m). Im Umkreis nur Nordbahnviertel-Neubauten (Leystraße/Bruno-Marek-Allee/Vorgartenstraße, U1 Vorgartenstraße, Rudolf-Bednar-Park); Terrassenfoto zeigt solche Neubauten. Haus nicht belegt, Leystraße 161 als nächstes Neubauhaus."
+  },
+  "datum": "2026-12-25"
+ },
+ "wh-1609594380": {
+  "lage": {
+   "adresse": "Erdbergstraße 123",
+   "lat": 48.195038,
+   "lon": 16.408532,
+   "sicherheit": "genau",
+   "begruendung": "Angehängter Energieausweis (storage.justimmo.at/file/BK8SrwuCHDEZFBicTkivcN.pdf): 'Erdbergstraße 123, 1030', Baujahr 1975 wie im Inserat; 'U3-Station Schlachthausgasse in wenigen Gehminuten'."
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "'Die Wohnung ist derzeit vermietet. Der Mietvertrag läuft im Jahr 2035 aus.'"
+  },
+  "datum": "2026-12-25"
+ },
+ "is-055731238786": {
+  "lage": {
+   "adresse": "Leystraße 161",
+   "lat": 48.22814,
+   "lon": 16.39479,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-1078387343"
+  },
+  "datum": "2026-12-25"
+ },
+ "is-824313976155": {
+  "lage": {
+   "adresse": "Turmburggasse 2-8",
+   "lat": 48.192287,
+   "lon": 16.35304,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-1107964422 (Fassadenfoto mit pcp.at, Turmburggasse 2-4)"
+  },
+  "datum": "2026-12-25"
+ },
+ "wh-1488876240": {
+  "lage": {
+   "adresse": "Turmburggasse 2-8",
+   "lat": 48.192287,
+   "lon": 16.35304,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-1107964422"
+  },
+  "datum": "2026-12-25"
+ },
+ "is-552849997268": {
+  "lage": {
+   "adresse": "Turmburggasse 2-8",
+   "lat": 48.192287,
+   "lon": 16.35304,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-1107964422"
+  },
+  "datum": "2026-12-25"
+ },
+ "fm-5792367": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-922335474/wh-1944054963 (Papierkorb); Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "datum": "2026-12-25"
+ },
+ "fm-5812654": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-922335474/wh-1944054963 (Papierkorb); Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "datum": "2026-12-25"
+ },
+ "is-469418583255": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-922335474/wh-1944054963 (Papierkorb); Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "datum": "2026-12-25"
+ },
+ "wh-2105447425": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-922335474/wh-1944054963 (Papierkorb); Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "datum": "2026-12-25"
+ },
+ "fm-5807898": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-922335474/wh-1944054963 (Papierkorb); Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "datum": "2026-12-25"
+ },
+ "is-457470955102": {
+  "lage": {
+   "adresse": "Sollingergasse 31",
+   "lat": 48.243735,
+   "lon": 16.335376,
+   "sicherheit": "ungefaehr",
+   "begruendung": "gleiche Wohnung wie wh-922335474/wh-1944054963 (Papierkorb); Gleiche Wohnung wie wh-1944054963 (Papierkorb): RIWOG, Top 12, ca. 150 m², 45 m² Dachterrasse, 1.199.000 €, Bj. 1909, 4. Stock/DG. Text: 'Krottenbachstraße nur rund 150 Meter entfernt', Weinberggasse 'wenige Meter'. Gründerzeithaus im Suchkreis: Sollingergasse 31 (auch 29/33, Weinberggasse 44, Rodlergasse 21-25 möglich)."
+  },
+  "datum": "2026-12-25"
+ },
+ "fm-5816491": {
+  "lage": {
+   "adresse": "Hockegasse 49",
+   "lat": 48.236733,
+   "lon": 16.318237,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Nur '18. Bezirk', 1. DG, 4 Etagen, 76,3 m², Gastherme, 4.980 €/m². Maklerseite lifestyle-properties.at (Objekt 4995) setzt den Punkt Bastiengasse/Hockegasse (Gersthof); die Entfernungsliste desselben Inserats auf infina.at ('U-Bahn 2470 m, Bahnhof 930 m, Schule 90 m, Straßenbahn 310 m') passt genau zu diesem Punkt (U6 Währinger Str. 2,5 km, S45 Gersthof 0,94 km, Schulzentrum Bastiengasse), nicht zum willhaben-Punkt im Cottage (U6 dort 0,9 km). Drohnenfotos: Grün mit eingezäunter Wiese, Nachkriegsblock mit Blechdach, Villen. Haus nicht belegt: Hockegasse 49 als nächstes Wohnhaus, ebenso möglich Hockegasse 43, Bastiengasse 55-77, Scheibenbergstraße; Gegenkandidat Cottage (Colloredogasse 16/18)."
+  },
+  "datum": "2026-12-25"
  }
 }

@@ -10674,5 +10674,65 @@
   "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung Blindengasse",
   "ergebnis": "gleich_wie wh-942897670 (Papierkorb 31.10.): gleicher Makler Adonia, gleicher Text 'Top 12, 1. Stock nach Mezzanin', 87,02 m², 495.000 €, HWB 76,3/fGEE 1,45 -> weggeworfen",
   "datum": "2026-12-24"
+ },
+ "wh-922335474": {
+  "ids": [
+   "wh-922335474",
+   "fm-5792367",
+   "fm-5812654",
+   "is-469418583255",
+   "wh-2105447425",
+   "fm-5807898",
+   "is-457470955102"
+  ],
+  "titel": "Luxus in der Weinberggasse - rund 45m2 Dachterrasse mit Traumblick I Ruhelage I Klimaanlage I Nähe Obkirchermarkt, Sievering und Grinzing",
+  "ergebnis": "ungefähr: Sollingergasse 31 (Gründerzeit-Kandidat; auch 29/33, Weinberggasse 44); gleich_wie wh-1944054963 (Papierkorb), dieselbe RIWOG-Wohnung Top 12",
+  "datum": "2026-12-25"
+ },
+ "wh-1058736687": {
+  "ids": [
+   "wh-1058736687"
+  ],
+  "titel": "Provisionsfreie, traumhafte Dachgeschosswohnung mit umfangreicher Ausstattung - Nähe Kutschkermarkt",
+  "ergebnis": "genau: Gentzgasse 40-42/27; gleich_wie wh-1129776374 (Papierkorb), Beleg dort (weekend.at-Projektliste, immosan.at/objekt/11847)",
+  "datum": "2026-12-25"
+ },
+ "wh-1107964422": {
+  "ids": [
+   "wh-1107964422",
+   "is-824313976155",
+   "wh-1488876240",
+   "is-552849997268"
+  ],
+  "titel": "Großzügige 4-Zi-Wohnung in Top Lage und U-Bahn-Nähe!",
+  "ergebnis": "genau: Turmburggasse 2-8 (Fassadenfoto mit EG-Geschäft pcp.at; pcp.at/kontakt: Turmburggasse 2-4, 1060; Nachkriegsbau 8 Geschoße, Inserat Bj. 1965)",
+  "datum": "2026-12-25"
+ },
+ "wh-1078387343": {
+  "ids": [
+   "wh-1078387343",
+   "is-055731238786"
+  ],
+  "titel": "3-Zimmer - Wohnung mit atemberaubendem Blick auf die Stadt! 2. Bezirk. U1",
+  "ergebnis": "ungefähr: Leystraße 161 (Nordbahnviertel-Neubau im Kreis um den Makler-/Portalpunkt Taborstraße 120 ±269 m; immo-company.at/objektdetail/17525634 ohne Adresse; Websuche ohne Treffer; Stadt-WFS lieferte heute keine Kandidaten)",
+  "datum": "2026-12-25"
+ },
+ "wh-1609594380": {
+  "ids": [
+   "wh-1609594380"
+  ],
+  "titel": "\"Mitten im Dritten\"-Wohnung mit top Anbindung in guter Lage!",
+  "ergebnis": "genau: Erdbergstraße 123 (Energieausweis storage.justimmo.at/file/BK8SrwuCHDEZFBicTkivcN.pdf, Bj. 1975); vermietet bis 2035 -> raus",
+  "datum": "2026-12-25"
+ },
+ "wh-1702187880": {
+  "ids": [
+   "wh-1702187880",
+   "fm-5816491",
+   "is-303269929780"
+  ],
+  "titel": "Dachgeschosswohnung mit Grünblick - 3 Zimmer im 18. Bezirk",
+  "ergebnis": "ungefähr: Hockegasse 49 (Gersthof). Maklerpunkt lifestyle-properties.at Bastiengasse/Hockegasse + infina.at-Entfernungen (U-Bahn 2470 m, S45 930 m, Schule 90 m) passen zusammen; willhaben-Kreis Richard-Kralik-Platz widerspricht (dort U6 0,9 km). Hausnummer offen (Hockegasse 43/49, Bastiengasse 55-77).",
+  "datum": "2026-12-25"
  }
 }
