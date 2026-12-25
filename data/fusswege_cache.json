@@ -59724,5 +59724,443 @@
    291,
    364
   ]
+ },
+ "48.24332,16.33376": {
+  "Peter-Jordan-Straße": [
+   923,
+   1154
+  ],
+  "Rodlergasse": [
+   295,
+   364
+  ],
+  "Sauerburggasse": [
+   609,
+   762
+  ],
+  "Bellevuestraße": [
+   669,
+   836
+  ],
+  "Sieveringer Straße": [
+   779,
+   974
+  ],
+  "Borkowskigasse": [
+   858,
+   1070
+  ],
+  "Börnergasse": [
+   476,
+   595
+  ],
+  "Chimanistraße": [
+   875,
+   1094
+  ],
+  "Daringergasse": [
+   340,
+   425
+  ],
+  "Dänenstraße": [
+   612,
+   763
+  ],
+  "Döblinger Friedhof": [
+   753,
+   936
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   829,
+   1036
+  ],
+  "Flotowgasse": [
+   466,
+   583
+  ],
+  "Obkirchergasse": [
+   686,
+   858
+  ],
+  "Glanzing": [
+   881,
+   1099
+  ],
+  "Gustav-Pick-Gasse": [
+   642,
+   802
+  ],
+  "Hugo-Wolf-Park": [
+   560,
+   699
+  ],
+  "Kratzlgasse": [
+   421,
+   526
+  ],
+  "Krottenbachstraße": [
+   655,
+   818
+  ],
+  "Linnéplatz": [
+   837,
+   1045
+  ],
+  "Oberdöbling": [
+   848,
+   1061
+  ],
+  "Obersteinergasse": [
+   828,
+   1036
+  ],
+  "Paradisgasse": [
+   887,
+   1109
+  ]
+ },
+ "48.23035,16.34034": {
+  "Aumannplatz": [
+   428,
+   535
+  ],
+  "Sommarugagasse": [
+   861,
+   1076
+  ],
+  "Sternwartestraße": [
+   582,
+   728
+  ],
+  "Vinzenzgasse": [
+   754,
+   943
+  ],
+  "Blaasstraße": [
+   692,
+   865
+  ],
+  "Weinhauser Gasse": [
+   763,
+   954
+  ],
+  "Weitlofgasse": [
+   559,
+   698
+  ],
+  "Währinger Park": [
+   562,
+   701
+  ],
+  "Währinger Straße-Volksoper": [
+   873,
+   1092
+  ],
+  "Marsanogasse": [
+   831,
+   1033
+  ],
+  "Eduardgasse": [
+   826,
+   1033
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   684,
+   856
+  ],
+  "Cottagegasse": [
+   352,
+   440
+  ],
+  "Anastasius-Grün-Gasse": [
+   657,
+   821
+  ],
+  "Dänenstraße": [
+   896,
+   1120
+  ],
+  "Gersthof": [
+   958,
+   1197
+  ],
+  "Gregor-Mendel-Straße": [
+   478,
+   598
+  ],
+  "Gymnasiumstraße": [
+   330,
+   410
+  ],
+  "Kutschkergasse": [
+   624,
+   781
+  ],
+  "Linnéplatz": [
+   684,
+   855
+  ],
+  "Martinstraße": [
+   478,
+   599
+  ],
+  "Nußdorfer Straße": [
+   935,
+   1169
+  ]
+ },
+ "48.19462,16.35076": {
+  "Pilgramgasse": [
+   276,
+   346
+  ],
+  "Bacherplatz": [
+   766,
+   957
+  ],
+  "Preßgasse": [
+   900,
+   1125
+  ],
+  "Reinprechtsdorfer Brücke": [
+   585,
+   731
+  ],
+  "Reinprechtsdorfer Straße/Arbeitergasse": [
+   822,
+   1028
+  ],
+  "Siebensterngasse": [
+   662,
+   828
+  ],
+  "Kirchengasse": [
+   798,
+   998
+  ],
+  "Sonnenuhrgasse": [
+   588,
+   735
+  ],
+  "Stiftgasse": [
+   936,
+   1170
+  ],
+  "Stollgasse": [
+   858,
+   1072
+  ],
+  "Bezirksamt Margareten": [
+   576,
+   719
+  ],
+  "Westbahnhof": [
+   885,
+   1106
+  ],
+  "Ziegelofengasse": [
+   717,
+   896
+  ],
+  "Zieglergasse": [
+   406,
+   508
+  ],
+  "Kurt-Pint-Platz": [
+   343,
+   429
+  ],
+  "Köstlergasse": [
+   639,
+   799
+  ],
+  "Gfrornergasse": [
+   752,
+   939
+  ],
+  "Esterházygasse": [
+   38,
+   47
+  ],
+  "Am Hundsturm": [
+   668,
+   835
+  ],
+  "Schönbrunner Straße/Kettenbrückengasse": [
+   821,
+   1026
+  ],
+  "Hirschengasse": [
+   173,
+   216
+  ],
+  "Neubaugasse": [
+   377,
+   471
+  ],
+  "Mariahilfer Straße/Kaiserstraße": [
+   727,
+   908
+  ],
+  "Haus des Meeres": [
+   289,
+   361
+  ],
+  "Kettenbrückengasse": [
+   763,
+   954
+  ],
+  "Kohlgasse": [
+   731,
+   914
+  ],
+  "Margaretengürtel": [
+   847,
+   1059
+  ],
+  "Margaretenplatz/Schönbrunner Straße": [
+   465,
+   582
+  ],
+  "Margaretenplatz": [
+   584,
+   729
+  ],
+  "Mariahilfer Gürtel": [
+   920,
+   1151
+  ],
+  "Mauthausgasse": [
+   797,
+   996
+  ]
+ },
+ "48.22965,16.39582": {
+  "Pensionsversicherungsanstalt": [
+   169,
+   211
+  ],
+  "Rebhanngasse": [
+   462,
+   578
+  ],
+  "Vorgartenstraße": [
+   689,
+   856
+  ],
+  "Vorgartenstraße U": [
+   598,
+   745
+  ],
+  "Walcherstraße": [
+   519,
+   649
+  ],
+  "Joseph-Roth-Gasse": [
+   850,
+   1062
+  ],
+  "Leopold-Moses-Gasse": [
+   735,
+   918
+  ],
+  "Harkortstraße": [
+   899,
+   1113
+  ],
+  "Krakauer Straße": [
+   597,
+   746
+  ],
+  "Bruno-Marek-Allee": [
+   205,
+   256
+  ],
+  "Haussteinstraße": [
+   189,
+   237
+  ],
+  "Therese-Ammon-Park": [
+   465,
+   581
+  ],
+  "Brigittenauer Brücke": [
+   803,
+   999
+  ],
+  "Holubstraße": [
+   257,
+   321
+  ],
+  "Innstraße": [
+   797,
+   992
+  ],
+  "Jakov-Lind-Straße": [
+   635,
+   794
+  ],
+  "Nordbahnstraße": [
+   844,
+   1053
+  ]
+ },
+ "48.19481,16.41102": {
+  "Viehmarktgasse": [
+   802,
+   1003
+  ],
+  "Baumgasse": [
+   536,
+   668
+  ],
+  "Schlachthausgasse": [
+   271,
+   336
+  ],
+  "Stadionbrücke": [
+   380,
+   475
+  ],
+  "Barthgasse": [
+   349,
+   434
+  ],
+  "Hermine-Jursa-Gasse": [
+   686,
+   856
+  ],
+  "Maria-Jacobi-Gasse": [
+   936,
+   1168
+  ],
+  "Rustenschacherallee": [
+   762,
+   952
+  ],
+  "Wasserwiese": [
+   568,
+   710
+  ],
+  "Wällischgasse": [
+   274,
+   343
+  ],
+  "Erdberg": [
+   398,
+   498
+  ],
+  "Kardinal-Nagl-Platz": [
+   721,
+   901
+  ],
+  "Lechnerstraße": [
+   499,
+   624
+  ],
+  "Ludwig-Koeßler-Platz": [
+   137,
+   171
+  ]
  }
 }
