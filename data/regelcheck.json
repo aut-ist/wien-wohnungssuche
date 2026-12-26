@@ -1,4 +1,37 @@
 {
- "datum": "2026-12-25",
- "ohne_haus": []
+ "datum": "2026-12-26",
+ "ohne_haus": [
+  {
+   "id": "wh-1799455753",
+   "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung mit Wohnküche, hofseitigem Zimmer und ",
+   "adresse": "Blindengasse",
+   "erstmals": "2026-10-31",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1142059625",
+   "titel": "Urbane Gartenwohnung mit großer Terrasse, Garagenplatz in zentraler Lage!",
+   "adresse": null,
+   "erstmals": "2026-11-22",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-2043149795",
+   "titel": "ALTBAU im STUWERVIERTEL + RUHELAGE + VENEDIGER-AU-PARK + nahe WU-CAMPUS und PRAT",
+   "adresse": null,
+   "erstmals": "2026-12-26",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  }
+ ]
 }

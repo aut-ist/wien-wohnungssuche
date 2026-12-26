@@ -1,1 +1,2128 @@
-[]
+[
+ {
+  "id": "wh-2043149795",
+  "ids": [
+   "wh-2043149795",
+   "is-934141537236"
+  ],
+  "titel": "ALTBAU im STUWERVIERTEL + RUHELAGE + VENEDIGER-AU-PARK + nahe WU-CAMPUS und PRATER!",
+  "plz": 1020,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1020-leopoldstadt/altbau-im-stuwerviertel-ruhelage-venediger-au-park-nahe-wu-campus-und-prater-2043149795/",
+   "https://www.immobilienscout24.at/expose/6b2ecee34130f9e1ba3e61ea"
+  ],
+  "anbieter": "Hacker & Partner GesmbH",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 2. Bezirk bekannt",
+  "punkt": [
+   48.223083,
+   16.395722
+  ],
+  "versatz_m": 259,
+  "portalpunkt": [
+   48.221333,
+   16.3958
+  ],
+  "preis": 498000.0,
+  "flaeche": 82.5,
+  "zimmer": 4,
+  "stockwerk": null,
+  "energie": {
+   "hwb": "126,1",
+   "hwb_class": "D",
+   "fgee": "2,32",
+   "fgee_class": "D"
+  },
+  "grundrisse": "data/grundrisse/wh-2043149795/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-26",
+  "portaladresse_pruefen": false,
+  "frueher": null,
+  "kandidaten": [
+   {
+    "adresse": "Lassallestraße 4",
+    "m": 71,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220791,
+    "lon": 16.396304
+   },
+   {
+    "adresse": "Lassallestraße 6",
+    "m": 71,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220904,
+    "lon": 16.396514
+   },
+   {
+    "adresse": "Lassallestraße 2",
+    "m": 74,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220706,
+    "lon": 16.396147
+   },
+   {
+    "adresse": "Lassallestraße 8",
+    "m": 76,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221,
+    "lon": 16.396692
+   },
+   {
+    "adresse": "Lassallestraße 10",
+    "m": 87,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221127,
+    "lon": 16.396928
+   },
+   {
+    "adresse": "Lassallestraße 12",
+    "m": 102,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221261,
+    "lon": 16.397172
+   },
+   {
+    "adresse": "Lassallestraße 3",
+    "m": 111,
+    "bezirk": 2,
+    "bauzeit": 1989,
+    "architekt": "Holzbauer, Hlaweniczka, Glück, Lintl und Lippert",
+    "name": "IBM Hauptverwaltung",
+    "lat": 48.221533,
+    "lon": 16.394333
+   },
+   {
+    "adresse": "Venediger Au 2",
+    "m": 115,
+    "bezirk": 2,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220378,
+    "lon": 16.396377
+   },
+   {
+    "adresse": "Ybbsstraße 3",
+    "m": 127,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220398,
+    "lon": 16.396786
+   },
+   {
+    "adresse": "Ybbsstraße 5",
+    "m": 127,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220505,
+    "lon": 16.396988
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 4",
+    "m": 129,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221143,
+    "lon": 16.397512
+   },
+   {
+    "adresse": "Ybbsstraße 7",
+    "m": 130,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220607,
+    "lon": 16.397181
+   },
+   {
+    "adresse": "Ybbsstraße 9",
+    "m": 136,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220714,
+    "lon": 16.397382
+   },
+   {
+    "adresse": "Lassallestraße 14",
+    "m": 139,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221523,
+    "lon": 16.397659
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 6",
+    "m": 144,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221003,
+    "lon": 16.397678
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 3",
+    "m": 148,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221287,
+    "lon": 16.397796
+   },
+   {
+    "adresse": "Ybbsstraße 6",
+    "m": 154,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22031,
+    "lon": 16.397192
+   },
+   {
+    "adresse": "Ybbsstraße 4",
+    "m": 154,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220214,
+    "lon": 16.397011
+   },
+   {
+    "adresse": "Ybbsstraße 8",
+    "m": 157,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220444,
+    "lon": 16.397444
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 5",
+    "m": 159,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221177,
+    "lon": 16.397926
+   },
+   {
+    "adresse": "Lassallestraße 16",
+    "m": 160,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221652,
+    "lon": 16.3979
+   },
+   {
+    "adresse": "Ybbsstraße 10",
+    "m": 161,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220524,
+    "lon": 16.397594
+   },
+   {
+    "adresse": "Venediger Au 3",
+    "m": 167,
+    "bezirk": 2,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219974,
+    "lon": 16.396763
+   },
+   {
+    "adresse": "Ybbsstraße 12",
+    "m": 170,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220662,
+    "lon": 16.397852
+   },
+   {
+    "adresse": "Lassallestraße 18",
+    "m": 181,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221784,
+    "lon": 16.398143
+   },
+   {
+    "adresse": "Ybbsstraße 15-21",
+    "m": 187,
+    "bezirk": 2,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "name": "Hermann-Fischer-Hof",
+    "lat": 48.221301,
+    "lon": 16.398327
+   },
+   {
+    "adresse": "Venediger Au 4",
+    "m": 192,
+    "bezirk": 2,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.21977,
+    "lon": 16.396898
+   },
+   {
+    "adresse": "Lassallestraße 20",
+    "m": 194,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221864,
+    "lon": 16.39829
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 10",
+    "m": 195,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220587,
+    "lon": 16.398173
+   },
+   {
+    "adresse": "Ybbsstraße 14",
+    "m": 197,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220946,
+    "lon": 16.398387
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 12",
+    "m": 206,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220499,
+    "lon": 16.398279
+   },
+   {
+    "adresse": "Ybbsstraße 16",
+    "m": 210,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221055,
+    "lon": 16.398595
+   },
+   {
+    "adresse": "Lassallestraße 22",
+    "m": 212,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221974,
+    "lon": 16.398496
+   },
+   {
+    "adresse": "Arnezhoferstraße 3",
+    "m": 212,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219708,
+    "lon": 16.39728
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 9",
+    "m": 212,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220699,
+    "lon": 16.398494
+   },
+   {
+    "adresse": "Arnezhoferstraße 5",
+    "m": 217,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219754,
+    "lon": 16.397512
+   },
+   {
+    "adresse": "Ybbsstraße 18",
+    "m": 223,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221162,
+    "lon": 16.398795
+   },
+   {
+    "adresse": "Arnezhoferstraße 7",
+    "m": 223,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219796,
+    "lon": 16.397722
+   },
+   {
+    "adresse": "Lassallestraße 24",
+    "m": 226,
+    "bezirk": 2,
+    "bauzeit": "nach 1945",
+    "geschosse": 7,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222065,
+    "lon": 16.39864
+   },
+   {
+    "adresse": "Arnezhoferstraße 9",
+    "m": 230,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219838,
+    "lon": 16.397932
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 14",
+    "m": 230,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220306,
+    "lon": 16.398496
+   },
+   {
+    "adresse": "Ybbsstraße 20",
+    "m": 237,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22127,
+    "lon": 16.398998
+   },
+   {
+    "adresse": "Arnezhoferstraße 4",
+    "m": 238,
+    "bezirk": 2,
+    "bauzeit": 1912,
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219493,
+    "lon": 16.397439
+   },
+   {
+    "adresse": "Arnezhoferstraße 11",
+    "m": 240,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219892,
+    "lon": 16.3982
+   },
+   {
+    "adresse": "Venediger Au 5",
+    "m": 240,
+    "bezirk": 2,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219363,
+    "lon": 16.397117
+   },
+   {
+    "adresse": "Max-Winter-Platz 3",
+    "m": 243,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220542,
+    "lon": 16.398857
+   },
+   {
+    "adresse": "Arnezhoferstraße 13",
+    "m": 244,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219912,
+    "lon": 16.398302
+   },
+   {
+    "adresse": "Harkortstraße 2",
+    "m": 247,
+    "bezirk": 2,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222089,
+    "lon": 16.398924
+   },
+   {
+    "adresse": "Wolfgang-Schmälzl-Gasse 16",
+    "m": 248,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220109,
+    "lon": 16.398599
+   },
+   {
+    "adresse": "Ybbsstraße 22",
+    "m": 253,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221384,
+    "lon": 16.399214
+   },
+   {
+    "adresse": "Max-Winter-Platz 4",
+    "m": 254,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220657,
+    "lon": 16.399074
+   },
+   {
+    "adresse": "Ybbsstraße 23",
+    "m": 254,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221675,
+    "lon": 16.39919
+   },
+   {
+    "adresse": "Mumbgasse 2",
+    "m": 257,
+    "bezirk": 2,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.21945,
+    "lon": 16.397806
+   },
+   {
+    "adresse": "Venediger Au 6",
+    "m": 259,
+    "bezirk": 2,
+    "bauzeit": "1884-1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.219193,
+    "lon": 16.397162
+   }
+  ],
+  "kandidaten_radius_m": 259
+ },
+ {
+  "id": "wh-1142059625",
+  "ids": [
+   "wh-1142059625",
+   "is-756728323229",
+   "wh-1844153862"
+  ],
+  "titel": "Urbane Gartenwohnung mit großer Terrasse, Garagenplatz in zentraler Lage!",
+  "plz": 1170,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1170-hernals/urbane-gartenwohnung-mit-grosser-terrasse-garagenplatz-in-zentraler-lage-1142059625/",
+   "https://www.immobilienscout24.at/expose/6b1dd5b2d9da5e18a6167c3d"
+  ],
+  "anbieter": "HM Kaiser & Partner Immobilien",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 17. Bezirk bekannt",
+  "punkt": [
+   48.224858,
+   16.316784
+  ],
+  "versatz_m": 263,
+  "portalpunkt": [
+   48.223026,
+   16.317995
+  ],
+  "preis": 479000.0,
+  "flaeche": 77.64,
+  "zimmer": 3,
+  "stockwerk": "0",
+  "energie": {
+   "hwb": "51,7",
+   "hwb_class": null,
+   "fgee": "1,2",
+   "fgee_class": null
+  },
+  "grundrisse": "data/grundrisse/wh-1142059625/",
+  "im_nest": false,
+  "dokumente": [
+   {
+    "name": "Virtueller 360°Rundgang",
+    "url": "https://my.matterport.com/show/?m=ZczDznSVJZq"
+   },
+   {
+    "name": "Virtueller 360°Rundgang",
+    "url": "https://my.matterport.com/show/?m=ZczDznSVJZq"
+   }
+  ],
+  "erstmals": "2026-11-22",
+  "portaladresse_pruefen": false,
+  "frueher": "unklar: nur Stöberplatz (1170) im Lagetext, ohne Hausnummer; Schwester-Inserate keine, Grundriss = Einreichplan Top 1 ohne Adresse, Websuche 'Stöberplatz Gartenwohnung Top 1 Baujahr 2003' ohne Treffer. Lage liegt ca. 1,4 km westlich der Hernals-Zone, also ohnehin außerhalb.",
+  "kandidaten": [
+   {
+    "adresse": "Hernalser Hauptstraße 162",
+    "m": 14,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222899,
+    "lon": 16.318027
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 164",
+    "m": 18,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222987,
+    "lon": 16.317761
+   },
+   {
+    "adresse": "Gilmgasse 3",
+    "m": 25,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223079,
+    "lon": 16.318326
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 166",
+    "m": 36,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22307,
+    "lon": 16.317514
+   },
+   {
+    "adresse": "Gilmgasse 5",
+    "m": 39,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223246,
+    "lon": 16.318408
+   },
+   {
+    "adresse": "Gilmgasse 4",
+    "m": 44,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.222958,
+    "lon": 16.318585
+   },
+   {
+    "adresse": "Ferchergasse 17",
+    "m": 47,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223447,
+    "lon": 16.318026
+   },
+   {
+    "adresse": "Gilmgasse 6",
+    "m": 48,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223057,
+    "lon": 16.318634
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 160",
+    "m": 52,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222732,
+    "lon": 16.318532
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 168",
+    "m": 55,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223146,
+    "lon": 16.317281
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 161",
+    "m": 56,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222548,
+    "lon": 16.317766
+   },
+   {
+    "adresse": "Ferchergasse 19",
+    "m": 60,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223535,
+    "lon": 16.317726
+   },
+   {
+    "adresse": "Ferchergasse 13",
+    "m": 64,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223217,
+    "lon": 16.318806
+   },
+   {
+    "adresse": "Schultheßgasse 4",
+    "m": 64,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223398,
+    "lon": 16.317335
+   },
+   {
+    "adresse": "Römergasse 80",
+    "m": 68,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22257,
+    "lon": 16.317391
+   },
+   {
+    "adresse": "Ferchergasse 16",
+    "m": 69,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223643,
+    "lon": 16.318109
+   },
+   {
+    "adresse": "Ferchergasse 21",
+    "m": 73,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223597,
+    "lon": 16.317513
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 158",
+    "m": 75,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222686,
+    "lon": 16.31887
+   },
+   {
+    "adresse": "Gilmgasse 7",
+    "m": 75,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223581,
+    "lon": 16.318573
+   },
+   {
+    "adresse": "Lienfeldergasse 95",
+    "m": 76,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222342,
+    "lon": 16.31798
+   },
+   {
+    "adresse": "Ferchergasse 12",
+    "m": 76,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223436,
+    "lon": 16.318813
+   },
+   {
+    "adresse": "Ferchergasse 18",
+    "m": 77,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223712,
+    "lon": 16.317877
+   },
+   {
+    "adresse": "Ferchergasse 11",
+    "m": 78,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223152,
+    "lon": 16.319029
+   },
+   {
+    "adresse": "Römergasse 83",
+    "m": 79,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222635,
+    "lon": 16.3171
+   },
+   {
+    "adresse": "Schultheßgasse 3",
+    "m": 86,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223493,
+    "lon": 16.317066
+   },
+   {
+    "adresse": "Lienfeldergasse 98",
+    "m": 87,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222264,
+    "lon": 16.318262
+   },
+   {
+    "adresse": "Ferchergasse 9",
+    "m": 89,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223105,
+    "lon": 16.319186
+   },
+   {
+    "adresse": "Gilmgasse 9",
+    "m": 90,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22371,
+    "lon": 16.318635
+   },
+   {
+    "adresse": "Ferchergasse 20",
+    "m": 91,
+    "bezirk": 17,
+    "lat": 48.223812,
+    "lon": 16.317649
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 167",
+    "m": 92,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222878,
+    "lon": 16.316769
+   },
+   {
+    "adresse": "Römergasse 78",
+    "m": 92,
+    "bezirk": 17,
+    "lat": 48.222372,
+    "lon": 16.317234
+   },
+   {
+    "adresse": "Römergasse 81",
+    "m": 94,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222506,
+    "lon": 16.316999
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 153",
+    "m": 94,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222278,
+    "lon": 16.318579
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 170",
+    "m": 95,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223307,
+    "lon": 16.316791
+   },
+   {
+    "adresse": "Ferchergasse 10",
+    "m": 95,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223323,
+    "lon": 16.319198
+   },
+   {
+    "adresse": "Gilmgasse 12",
+    "m": 96,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223633,
+    "lon": 16.318917
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 156",
+    "m": 98,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222544,
+    "lon": 16.319099
+   },
+   {
+    "adresse": "Ferchergasse 5-7",
+    "m": 104,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223052,
+    "lon": 16.319398
+   },
+   {
+    "adresse": "Römergasse 76",
+    "m": 105,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.222267,
+    "lon": 16.317152
+   },
+   {
+    "adresse": "Lienfeldergasse 91-93",
+    "m": 107,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.222081,
+    "lon": 16.317774
+   },
+   {
+    "adresse": "Gilmgasse 14",
+    "m": 109,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223755,
+    "lon": 16.318978
+   },
+   {
+    "adresse": "Lienfeldergasse 96",
+    "m": 109,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222052,
+    "lon": 16.318094
+   },
+   {
+    "adresse": "Gilmgasse 11",
+    "m": 110,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223884,
+    "lon": 16.318722
+   },
+   {
+    "adresse": "Römergasse 79",
+    "m": 111,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222362,
+    "lon": 16.316884
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 151",
+    "m": 112,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22219,
+    "lon": 16.318845
+   },
+   {
+    "adresse": "Halirschgasse 17",
+    "m": 113,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.224005,
+    "lon": 16.318394
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 172",
+    "m": 116,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223395,
+    "lon": 16.316529
+   },
+   {
+    "adresse": "Seitenberggasse 78",
+    "m": 119,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222809,
+    "lon": 16.316421
+   },
+   {
+    "adresse": "Ferchergasse 6-8",
+    "m": 124,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223192,
+    "lon": 16.319642
+   },
+   {
+    "adresse": "Halirschgasse 11",
+    "m": 128,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223721,
+    "lon": 16.31937
+   },
+   {
+    "adresse": "Schadinagasse 1",
+    "m": 129,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222556,
+    "lon": 16.319582
+   },
+   {
+    "adresse": "Schadinagasse 3",
+    "m": 130,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222707,
+    "lon": 16.319677
+   },
+   {
+    "adresse": "Römergasse 77",
+    "m": 130,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222202,
+    "lon": 16.316758
+   },
+   {
+    "adresse": "Stöberplatz 11",
+    "m": 133,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 2,
+    "lat": 48.221944,
+    "lon": 16.317236
+   },
+   {
+    "adresse": "Stöberplatz 10",
+    "m": 133,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22202,
+    "lon": 16.31702
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 171",
+    "m": 135,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223073,
+    "lon": 16.316176
+   },
+   {
+    "adresse": "Stöberplatz 12",
+    "m": 135,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221869,
+    "lon": 16.31745
+   },
+   {
+    "adresse": "Lienfeldergasse 94",
+    "m": 137,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.2218,
+    "lon": 16.317896
+   },
+   {
+    "adresse": "Seitenberggasse 76",
+    "m": 140,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222567,
+    "lon": 16.316231
+   },
+   {
+    "adresse": "Redtenbachergasse 81",
+    "m": 145,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221975,
+    "lon": 16.319146
+   },
+   {
+    "adresse": "Sautergasse 56",
+    "m": 150,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222264,
+    "lon": 16.316333
+   },
+   {
+    "adresse": "Schadinagasse 4",
+    "m": 155,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22257,
+    "lon": 16.319974
+   },
+   {
+    "adresse": "Sautergasse 44",
+    "m": 156,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221631,
+    "lon": 16.318126
+   },
+   {
+    "adresse": "Seitenberggasse 74",
+    "m": 156,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222404,
+    "lon": 16.316102
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 173A",
+    "m": 158,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223201,
+    "lon": 16.315878
+   },
+   {
+    "adresse": "Schadinagasse 6",
+    "m": 159,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222726,
+    "lon": 16.320093
+   },
+   {
+    "adresse": "Redtenbachergasse 79",
+    "m": 159,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.221758,
+    "lon": 16.318976
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 152",
+    "m": 161,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222291,
+    "lon": 16.319863
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 173",
+    "m": 161,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223187,
+    "lon": 16.315837
+   },
+   {
+    "adresse": "Schadinagasse 7-9",
+    "m": 162,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 2,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.223385,
+    "lon": 16.320106
+   },
+   {
+    "adresse": "Sautergasse 40-42",
+    "m": 163,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221573,
+    "lon": 16.318274
+   },
+   {
+    "adresse": "Schadinagasse 11-13",
+    "m": 164,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223798,
+    "lon": 16.319877
+   },
+   {
+    "adresse": "Redtenbachergasse 86",
+    "m": 165,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221893,
+    "lon": 16.319423
+   },
+   {
+    "adresse": "Gilmgasse 18",
+    "m": 166,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 2,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.224269,
+    "lon": 16.319232
+   },
+   {
+    "adresse": "Gräffergasse 5",
+    "m": 167,
+    "bezirk": 17,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224258,
+    "lon": 16.316716
+   },
+   {
+    "adresse": "Halirschgasse 19",
+    "m": 167,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224374,
+    "lon": 16.316994
+   },
+   {
+    "adresse": "Balderichgasse 4",
+    "m": 169,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222936,
+    "lon": 16.31572
+   },
+   {
+    "adresse": "Halirschgasse 14",
+    "m": 170,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224492,
+    "lon": 16.317368
+   },
+   {
+    "adresse": "Stöberplatz 9",
+    "m": 172,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "name": "Römerhof",
+    "lat": 48.221858,
+    "lon": 16.316484
+   },
+   {
+    "adresse": "Redtenbachergasse 84",
+    "m": 172,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221755,
+    "lon": 16.319315
+   },
+   {
+    "adresse": "Balderichgasse 1",
+    "m": 173,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222701,
+    "lon": 16.315711
+   },
+   {
+    "adresse": "Schadinagasse 8",
+    "m": 173,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223085,
+    "lon": 16.32032
+   },
+   {
+    "adresse": "Stöberplatz 1",
+    "m": 176,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221464,
+    "lon": 16.317629
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 150",
+    "m": 177,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222227,
+    "lon": 16.320054
+   },
+   {
+    "adresse": "Sautergasse 45",
+    "m": 177,
+    "bezirk": 16,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222088,
+    "lon": 16.31607
+   },
+   {
+    "adresse": "Leopold-Kunschak-Platz 1",
+    "m": 177,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.224611,
+    "lon": 16.318217
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 145",
+    "m": 179,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.2219,
+    "lon": 16.319719
+   },
+   {
+    "adresse": "Halirschgasse 16",
+    "m": 179,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.22454,
+    "lon": 16.317191
+   },
+   {
+    "adresse": "Sautergasse 35-37",
+    "m": 180,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221407,
+    "lon": 16.317999
+   },
+   {
+    "adresse": "Redtenbachergasse 82",
+    "m": 182,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221595,
+    "lon": 16.31919
+   },
+   {
+    "adresse": "Schultheßgasse 7",
+    "m": 183,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224656,
+    "lon": 16.317674
+   },
+   {
+    "adresse": "Schadinagasse 10",
+    "m": 184,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223307,
+    "lon": 16.320442
+   },
+   {
+    "adresse": "Sautergasse 47",
+    "m": 184,
+    "bezirk": 16,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222148,
+    "lon": 16.315899
+   },
+   {
+    "adresse": "Sautergasse 60",
+    "m": 184,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222509,
+    "lon": 16.315637
+   },
+   {
+    "adresse": "Balderichgasse 6",
+    "m": 186,
+    "bezirk": 17,
+    "lat": 48.22302,
+    "lon": 16.315485
+   },
+   {
+    "adresse": "Balderichgasse 3",
+    "m": 187,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222825,
+    "lon": 16.315498
+   },
+   {
+    "adresse": "Halirschgasse 18",
+    "m": 190,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224595,
+    "lon": 16.316984
+   },
+   {
+    "adresse": "Stöberplatz 8",
+    "m": 192,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221692,
+    "lon": 16.316353
+   },
+   {
+    "adresse": "Stöberplatz 2",
+    "m": 194,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221314,
+    "lon": 16.317511
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 148",
+    "m": 194,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222158,
+    "lon": 16.320259
+   },
+   {
+    "adresse": "Redtenbachergasse 80",
+    "m": 195,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221419,
+    "lon": 16.31905
+   },
+   {
+    "adresse": "Richthausenstraße 5",
+    "m": 196,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224197,
+    "lon": 16.319977
+   },
+   {
+    "adresse": "Sautergasse 62",
+    "m": 197,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222581,
+    "lon": 16.31543
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 143",
+    "m": 197,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221825,
+    "lon": 16.319943
+   },
+   {
+    "adresse": "Sautergasse 33",
+    "m": 198,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221264,
+    "lon": 16.318403
+   },
+   {
+    "adresse": "Seitenberggasse 73",
+    "m": 202,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222186,
+    "lon": 16.315586
+   },
+   {
+    "adresse": "Halirschgasse 20",
+    "m": 203,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224656,
+    "lon": 16.316758
+   },
+   {
+    "adresse": "Gräffergasse 1",
+    "m": 205,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223845,
+    "lon": 16.315514
+   },
+   {
+    "adresse": "Heigerleinstraße 49",
+    "m": 206,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224087,
+    "lon": 16.315717
+   },
+   {
+    "adresse": "Halirschgasse 1",
+    "m": 209,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223309,
+    "lon": 16.320781
+   },
+   {
+    "adresse": "Leopold-Kunschak-Platz 3",
+    "m": 209,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224852,
+    "lon": 16.317369
+   },
+   {
+    "adresse": "Stöberplatz 7",
+    "m": 210,
+    "bezirk": 16,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221546,
+    "lon": 16.316237
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 146",
+    "m": 210,
+    "bezirk": 17,
+    "lat": 48.222142,
+    "lon": 16.320497
+   },
+   {
+    "adresse": "Schadinagasse 12",
+    "m": 211,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223674,
+    "lon": 16.320674
+   },
+   {
+    "adresse": "Seitenberggasse 70",
+    "m": 212,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221894,
+    "lon": 16.315699
+   },
+   {
+    "adresse": "Richthausenstraße 9",
+    "m": 213,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.224421,
+    "lon": 16.319953
+   },
+   {
+    "adresse": "Sautergasse 51-53",
+    "m": 216,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 1,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.22236,
+    "lon": 16.315255
+   },
+   {
+    "adresse": "Seitenberggasse 71",
+    "m": 217,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.222039,
+    "lon": 16.31547
+   },
+   {
+    "adresse": "Sautergasse 34-38",
+    "m": 218,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221242,
+    "lon": 16.319216
+   },
+   {
+    "adresse": "Leopold-Kunschak-Platz 4",
+    "m": 218,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224905,
+    "lon": 16.317165
+   },
+   {
+    "adresse": "Halirschgasse 2",
+    "m": 220,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223501,
+    "lon": 16.320878
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 177",
+    "m": 220,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.223234,
+    "lon": 16.315043
+   },
+   {
+    "adresse": "Schadinagasse 14-16",
+    "m": 222,
+    "bezirk": 17,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22375,
+    "lon": 16.32079
+   },
+   {
+    "adresse": "Paletzgasse 26",
+    "m": 223,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221056,
+    "lon": 16.317459
+   },
+   {
+    "adresse": "Paletzgasse 30",
+    "m": 223,
+    "bezirk": 16,
+    "bauzeit": "nach 1945",
+    "geschosse": 1,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221622,
+    "lon": 16.315849
+   },
+   {
+    "adresse": "Wurlitzergasse 93",
+    "m": 226,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221605,
+    "lon": 16.320169
+   },
+   {
+    "adresse": "Redtenbachergasse 78",
+    "m": 226,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221063,
+    "lon": 16.31877
+   },
+   {
+    "adresse": "Leopold-Kunschak-Platz 5",
+    "m": 227,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224953,
+    "lon": 16.316977
+   },
+   {
+    "adresse": "Heigerleinstraße 106",
+    "m": 227,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224813,
+    "lon": 16.316527
+   },
+   {
+    "adresse": "Redtenbachergasse 73",
+    "m": 228,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220994,
+    "lon": 16.318373
+   },
+   {
+    "adresse": "Paletzgasse 22-24",
+    "m": 229,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220981,
+    "lon": 16.317671
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 138",
+    "m": 230,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 1,
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.222824,
+    "lon": 16.321086
+   },
+   {
+    "adresse": "Paletzgasse 32",
+    "m": 230,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221705,
+    "lon": 16.315616
+   },
+   {
+    "adresse": "Seitenberggasse 69",
+    "m": 233,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221896,
+    "lon": 16.315357
+   },
+   {
+    "adresse": "Wurlitzergasse 89-91",
+    "m": 234,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "nutzung": "öffentliche Einrichtung",
+    "lat": 48.221401,
+    "lon": 16.319991
+   },
+   {
+    "adresse": "Stöberplatz 5",
+    "m": 235,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 3,
+    "nutzung": "betriebliche Nutzung",
+    "lat": 48.221135,
+    "lon": 16.31658
+   },
+   {
+    "adresse": "Stöberplatz 4",
+    "m": 236,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221058,
+    "lon": 16.316803
+   },
+   {
+    "adresse": "Sautergasse 27-29",
+    "m": 238,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22102,
+    "lon": 16.319091
+   },
+   {
+    "adresse": "Redtenbachergasse 76",
+    "m": 241,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220902,
+    "lon": 16.318643
+   },
+   {
+    "adresse": "Paletzgasse 20",
+    "m": 243,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220841,
+    "lon": 16.318066
+   },
+   {
+    "adresse": "Leopold-Kunschak-Platz 6",
+    "m": 243,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.225027,
+    "lon": 16.316689
+   },
+   {
+    "adresse": "Römergasse 72",
+    "m": 245,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221148,
+    "lon": 16.316263
+   },
+   {
+    "adresse": "Wurlitzergasse 94",
+    "m": 246,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221555,
+    "lon": 16.320471
+   },
+   {
+    "adresse": "Paletzgasse 37",
+    "m": 246,
+    "bezirk": 16,
+    "bauzeit": "nach 1945",
+    "geschosse": 6,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221467,
+    "lon": 16.31564
+   },
+   {
+    "adresse": "Römergasse 69",
+    "m": 248,
+    "bezirk": 16,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.22124,
+    "lon": 16.315995
+   },
+   {
+    "adresse": "Heigerleinstraße 53",
+    "m": 248,
+    "bezirk": 17,
+    "bauzeit": "nach 1945",
+    "geschosse": 5,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224909,
+    "lon": 16.316203
+   },
+   {
+    "adresse": "Hernalser Hauptstraße 182",
+    "m": 249,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.223939,
+    "lon": 16.314934
+   },
+   {
+    "adresse": "Dr.-Josef-Resch-Platz 1",
+    "m": 250,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.224324,
+    "lon": 16.315252
+   },
+   {
+    "adresse": "Wurlitzergasse 87",
+    "m": 252,
+    "bezirk": 17,
+    "bauzeit": "1848 -1918",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.221098,
+    "lon": 16.319768
+   },
+   {
+    "adresse": "Paletzgasse 17",
+    "m": 252,
+    "bezirk": 16,
+    "bauzeit": "1919 - 1945",
+    "geschosse": 4,
+    "nutzung": "Wohnnutzung",
+    "lat": 48.220797,
+    "lon": 16.317384
+   }
+  ],
+  "kandidaten_radius_m": 263
+ }
+]

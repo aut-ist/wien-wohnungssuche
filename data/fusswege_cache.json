@@ -60354,5 +60354,309 @@
    850,
    1063
   ]
+ },
+ "48.22486,16.31678": {
+  "Richthausenstraße": [
+   375,
+   468
+  ],
+  "Schöberweg": [
+   797,
+   996
+  ],
+  "Hernalser Friedhof": [
+   167,
+   209
+  ],
+  "Steinmüllergasse": [
+   878,
+   1097
+  ],
+  "Rosenackerstraße": [
+   896,
+   1120
+  ],
+  "Lazargasse": [
+   638,
+   797
+  ],
+  "Czartoryskigasse": [
+   780,
+   1036
+  ],
+  "Albrechtskreithgasse": [
+   707,
+   884
+  ],
+  "Gersthofer Friedhof": [
+   789,
+   987
+  ],
+  "Dornbach": [
+   602,
+   752
+  ],
+  "Gersthof, Herbeckstraße": [
+   1062,
+   1327
+  ],
+  "Hernals": [
+   210,
+   262
+  ],
+  "Hernals, Wattgasse": [
+   421,
+   526
+  ],
+  "Krenngasse": [
+   962,
+   1203
+  ],
+  "Liebknechtgasse": [
+   808,
+   1010
+  ],
+  "Alsegger Straße/Czartoryskigasse": [
+   772,
+   966
+  ]
+ },
+ "48.22308,16.39572": {
+  "Pensionsversicherungsanstalt": [
+   788,
+   984
+  ],
+  "Praterstern": [
+   316,
+   396
+  ],
+  "Rebhanngasse": [
+   778,
+   973
+  ],
+  "Rueppgasse": [
+   845,
+   1051
+  ],
+  "Vorgartenstraße": [
+   445,
+   552
+  ],
+  "Vorgartenstraße U": [
+   510,
+   637
+  ],
+  "Walcherstraße": [
+   498,
+   620
+  ],
+  "Joseph-Roth-Gasse": [
+   156,
+   195
+  ],
+  "Kleine Stadtgutgasse": [
+   670,
+   823
+  ],
+  "Volkertplatz": [
+   814,
+   1012
+  ],
+  "Messe-Prater": [
+   835,
+   1041
+  ],
+  "Leopold-Moses-Gasse": [
+   42,
+   52
+  ],
+  "Harkortstraße": [
+   284,
+   353
+  ],
+  "Erlafstraße": [
+   590,
+   736
+  ],
+  "Molkereistraße": [
+   694,
+   864
+  ],
+  "Max-Winter-Platz": [
+   417,
+   518
+  ],
+  "Krakauer Straße": [
+   286,
+   358
+  ],
+  "Bruno-Marek-Allee": [
+   624,
+   780
+  ],
+  "Haussteinstraße": [
+   622,
+   777
+  ],
+  "Am Tabor": [
+   890,
+   1105
+  ],
+  "Hillerstraße": [
+   979,
+   1224
+  ],
+  "Jungstraße": [
+   811,
+   1014
+  ],
+  "Jakov-Lind-Straße": [
+   175,
+   219
+  ],
+  "Mühlfeldgasse": [
+   640,
+   793
+  ],
+  "Nordbahnstraße": [
+   502,
+   625
+  ]
+ },
+ "48.25133,16.32182": {
+  "Bellevuestraße": [
+   507,
+   634
+  ],
+  "Sievering": [
+   429,
+   534
+  ],
+  "Strehlgasse": [
+   1026,
+   1283
+  ],
+  "Ährengrubenweg": [
+   814,
+   1018
+  ],
+  "Börnergasse": [
+   716,
+   896
+  ],
+  "Fröschelgasse": [
+   129,
+   161
+  ],
+  "Kammerergasse": [
+   1005,
+   1348
+  ],
+  "Karthäuserstraße": [
+   179,
+   224
+  ],
+  "Kleingartenverein Hackenberg": [
+   891,
+   1114
+  ]
+ },
+ "48.19431,16.40027": {
+  "Rabengasse": [
+   230,
+   287
+  ],
+  "Barichgasse": [
+   585,
+   732
+  ],
+  "Viehmarktgasse": [
+   449,
+   558
+  ],
+  "Baumgasse": [
+   334,
+   417
+  ],
+  "Schlachthausgasse": [
+   479,
+   599
+  ],
+  "Stadionbrücke": [
+   864,
+   1077
+  ],
+  "Barthgasse": [
+   500,
+   625
+  ],
+  "Neu Marx": [
+   866,
+   1080
+  ],
+  "St. Marx": [
+   603,
+   761
+  ],
+  "Hintzerstraße": [
+   802,
+   1003
+  ],
+  "Ziehrerplatz": [
+   856,
+   1071
+  ],
+  "Klimschgasse": [
+   400,
+   498
+  ],
+  "Hainburger Straße": [
+   627,
+   784
+  ],
+  "Wällischgasse": [
+   607,
+   759
+  ],
+  "Eslarngasse": [
+   426,
+   533
+  ],
+  "Klinik Landstraße": [
+   751,
+   939
+  ],
+  "Grasbergergasse": [
+   889,
+   1109
+  ],
+  "Oberzellergasse": [
+   491,
+   611
+  ],
+  "Kardinal-Nagl-Platz": [
+   343,
+   429
+  ],
+  "Kleistgasse": [
+   747,
+   931
+  ],
+  "Apostelgasse": [
+   708,
+   886
+  ],
+  "St. Marx S/Leberstr.": [
+   724,
+   900
+  ],
+  "Lechnerstraße": [
+   403,
+   504
+  ],
+  "Ludwig-Koeßler-Platz": [
+   670,
+   838
+  ]
  }
 }
