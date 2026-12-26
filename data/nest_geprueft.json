@@ -10734,5 +10734,24 @@
   "titel": "Dachgeschosswohnung mit Grünblick - 3 Zimmer im 18. Bezirk",
   "ergebnis": "ungefähr: Hockegasse 49 (Gersthof). Maklerpunkt lifestyle-properties.at Bastiengasse/Hockegasse + infina.at-Entfernungen (U-Bahn 2470 m, S45 930 m, Schule 90 m) passen zusammen; willhaben-Kreis Richard-Kralik-Platz widerspricht (dort U6 0,9 km). Hausnummer offen (Hockegasse 43/49, Bastiengasse 55-77).",
   "datum": "2026-12-25"
+ },
+ "wh-1142059625": {
+  "ids": [
+   "wh-1142059625",
+   "is-756728323229",
+   "wh-1844153862"
+  ],
+  "titel": "Urbane Gartenwohnung mit großer Terrasse, Garagenplatz in zentraler Lage!",
+  "ergebnis": "genau: Stöberplatz 11 (1170), Name des Matterport-Rundgangs im Inserat (my.matterport.com/api/v1/player/models/ZczDznSVJZq: \"Stöberplatz 11\"); außerhalb der Hernals-Zone",
+  "datum": "2026-12-26"
+ },
+ "wh-2043149795": {
+  "ids": [
+   "wh-2043149795",
+   "is-934141537236"
+  ],
+  "titel": "ALTBAU im STUWERVIERTEL + RUHELAGE + VENEDIGER-AU-PARK + nahe WU-CAMPUS und PRATER!",
+  "ergebnis": "ungefaehr: Wolfgang-Schmälzl-Gasse 4 (Text: zwischen Venediger-Au und Wolfgang-Schmälzl-Gasse, Altbau ~1900 mit Lift); Makler-Seite hackerreal.at/objekt/17526603 und Exposé ohne Hausnummer, keine Schwester-Inserate, keine Grundrisse (Plan nur auf Anfrage). Stuwerviertel ist außerhalb der Zone",
+  "datum": "2026-12-26"
  }
 }
