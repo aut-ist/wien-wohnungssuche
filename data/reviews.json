@@ -40233,5 +40233,53 @@
  "wh-1799455753": {
   "gleich_wie": "wh-942897670",
   "datum": "2026-12-26"
+ },
+ "wh-1542668534": {
+  "lage": {
+   "adresse": "Mittelgasse 3",
+   "lat": 48.193973,
+   "lon": 16.343772,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Makler (gottliebproperties.at Objekt 4236/4235) nennt nur \"Gumpendorferstraße / Stumpergasse\", Haus 1844 von Anton Hoppe, 5 Etagen, DG 2012-14. Straßenfoto im Inserat = Oskar-Werner-Platz (Gabelung Mittelgasse/Garbergasse), Parkblick nach Süden über den Vinzenz-von-Paul-Park: wahrscheinlich Mittelgasse 3 (Nordseite des Parks); Alternativen Mittelgasse 5/7, Garbergasse 20A. Jedenfalls westlich der Wieden-Zone."
+  },
+  "datum": "2026-12-27"
+ },
+ "is-178260118935": {
+  "lage": {
+   "adresse": "Mittelgasse 3",
+   "lat": 48.193973,
+   "lon": 16.343772,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie wh-1542668534 (gleiche Wohnung, Gottlieb Properties)"
+  },
+  "datum": "2026-12-27"
+ },
+ "is-231327408767": {
+  "lage": {
+   "adresse": "Kleistgasse 21",
+   "lat": 48.189881,
+   "lon": 16.389468,
+   "sicherheit": "ungefaehr",
+   "begruendung": "Kein Haus genannt (Makler-Seite immo-company.at ohne das Inserat, Grundriss KI-generiert). willhaben-Punkt 48.18984,16.38953 mit 263 m Umkreis: ganz südlich vom Rennweg (Fasanviertel, Nähe Schweizergarten mit Kinderfreibad, Fotos Belvedere/Schweizergarten). Baujahr 1974, 2. Stock mit Lift; Haus nicht bestimmbar, Kleistgasse 21 = Mitte des Umkreises. Außerhalb der Zone im 3."
+  },
+  "datum": "2026-12-27"
+ },
+ "wh-1811050699": {
+  "lage": {
+   "adresse": "Kleistgasse 21",
+   "lat": 48.189881,
+   "lon": 16.389468,
+   "sicherheit": "ungefaehr",
+   "begruendung": "wie is-231327408767 (gleiche Wohnung)"
+  },
+  "datum": "2026-12-27"
+ },
+ "wh-850754917": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-27"
+ },
+ "wh-1400206503": {
+  "gleich_wie": "wh-1522460197",
+  "datum": "2026-12-27"
  }
 }

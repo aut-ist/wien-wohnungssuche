@@ -1,48 +1,4 @@
 {
  "datum": "2026-12-27",
- "ohne_haus": [
-  {
-   "id": "wh-850754917",
-   "titel": "++NEU++ Gebrauchte 3-Zimmer-Altbauwohnung in der Josefstadt mit Wohnküche, Kabin",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "is-231327408767",
-   "titel": "Großzügige 4-Zimmer-Wohnung + Küche in begehrter Lage des 3. Bezirks! Belvedere!",
-   "adresse": null,
-   "erstmals": "2026-11-01",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1542668534",
-   "titel": "Grünruhelage nahe Raimundtheater! Lichtdurchflutete und barrierefreie 3-Zimmer-D",
-   "adresse": null,
-   "erstmals": "2026-12-09",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1400206503",
-   "titel": "JOSEFSTADT ALTBAU | Eigentumswohnungen im 8. Bezirk",
-   "adresse": "Blindengasse 4",
-   "erstmals": "2026-12-12",
-   "probleme": [
-    "kein Grundriss",
-    "vermutlich weggeworfen: gleich wie wh-1522460197 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }

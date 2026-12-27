@@ -10753,5 +10753,23 @@
   "titel": "ALTBAU im STUWERVIERTEL + RUHELAGE + VENEDIGER-AU-PARK + nahe WU-CAMPUS und PRATER!",
   "ergebnis": "ungefaehr: Wolfgang-Schmälzl-Gasse 4 (Text: zwischen Venediger-Au und Wolfgang-Schmälzl-Gasse, Altbau ~1900 mit Lift); Makler-Seite hackerreal.at/objekt/17526603 und Exposé ohne Hausnummer, keine Schwester-Inserate, keine Grundrisse (Plan nur auf Anfrage). Stuwerviertel ist außerhalb der Zone",
   "datum": "2026-12-26"
+ },
+ "wh-1542668534": {
+  "ids": [
+   "wh-1542668534",
+   "is-178260118935"
+  ],
+  "titel": "Grünruhelage nahe Raimundtheater! Lichtdurchflutete und barrierefreie 3-Zimmer-Dachgeschoss-Wohnung mit Parkblick",
+  "ergebnis": "ungefaehr: Mittelgasse 3 (1060). Makler-Seite gottliebproperties.at/immobilien/wohnung-eigentumswohnung-dachgeschoss-in-wien-kaufen-4236/ (und Schwester 4235, 2 Zi) nennt nur 'Gumpendorferstraße / Stumpergasse', 1844 von Anton Hoppe, 5 Etagen; Straßenfoto = Oskar-Werner-Platz (Gabelung Mittelgasse/Garbergasse), Blick nach Süden über Vinzenz-von-Paul-Park (Orthofoto Stadt Wien). Alternativen Mittelgasse 5/7, Garbergasse 20A. Schwester-Inserate: wh-1385545313/is-605803081715/ds-15303099 (offline, gleiche Wohnung, keine Adresse). Grundriss data/grundrisse/wh-1542668534 ohne Adresse. GEBAEUDEINFOOGD heute HTTP 500. Außerhalb der Zone -> raus",
+  "datum": "2026-12-27"
+ },
+ "is-231327408767": {
+  "ids": [
+   "is-231327408767",
+   "wh-1811050699"
+  ],
+  "titel": "Großzügige 4-Zimmer-Wohnung + Küche in begehrter Lage des 3. Bezirks! Belvedere! U1",
+  "ergebnis": "ungefaehr: Kleistgasse 21 (Mitte des willhaben-Umkreises 263 m, ganz südlich vom Rennweg, Fasanviertel/Schweizergarten). Keine Schwester-Inserate, Grundriss KI-generiert ohne Adresse, Makler-Seite immo-company.at listet das Inserat nicht, Websuche ohne Treffer, GEBAEUDEINFOOGD HTTP 500 (Baujahr 1974 nicht prüfbar). Jedenfalls außerhalb der Zone -> raus",
+  "datum": "2026-12-27"
  }
 }
