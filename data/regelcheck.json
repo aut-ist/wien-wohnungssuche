@@ -1,16 +1,4 @@
 {
  "datum": "2026-12-28",
- "ohne_haus": [
-  {
-   "id": "wh-1641861663",
-   "titel": "Stilvolle 3-Zimmer-Altbauwohnung, Nähe Kutschkermarkt und Währinger Straße",
-   "adresse": "Riglergasse",
-   "erstmals": "2026-12-28",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }

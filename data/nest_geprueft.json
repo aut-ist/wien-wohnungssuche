@@ -10771,5 +10771,14 @@
   "titel": "Großzügige 4-Zimmer-Wohnung + Küche in begehrter Lage des 3. Bezirks! Belvedere! U1",
   "ergebnis": "ungefaehr: Kleistgasse 21 (Mitte des willhaben-Umkreises 263 m, ganz südlich vom Rennweg, Fasanviertel/Schweizergarten). Keine Schwester-Inserate, Grundriss KI-generiert ohne Adresse, Makler-Seite immo-company.at listet das Inserat nicht, Websuche ohne Treffer, GEBAEUDEINFOOGD HTTP 500 (Baujahr 1974 nicht prüfbar). Jedenfalls außerhalb der Zone -> raus",
   "datum": "2026-12-27"
+ },
+ "wh-1641861663": {
+  "ids": [
+   "wh-1641861663",
+   "is-546128927970"
+  ],
+  "titel": "Stilvolle 3-Zimmer-Altbauwohnung, Nähe Kutschkermarkt und Währinger Straße",
+  "ergebnis": "genau: Riglergasse 8, Top 3 (Grundriss-Titelblock WINEGG 'Riglergasse 8 Top 3', 91,01 m², https://cache.willhaben.at/mmo/3/164/186/1663_-605943925.jpg); Neu-Inserat der Nest-Wohnung wh-1839129284 (gleicher Makler Thurner, HWB 148,4, fGEE 2,43, 91,01 m², Hochparterre), jetzt 599.000 statt 620.000 € -> gleich_wie wh-1839129284",
+  "datum": "2026-12-28"
  }
 }

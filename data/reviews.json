@@ -40293,5 +40293,27 @@
  "wh-1973863064": {
   "gleich_wie": "wh-1376899404",
   "datum": "2026-12-27"
+ },
+ "wh-1641861663": {
+  "lage": {
+   "adresse": "Riglergasse 8",
+   "lat": 48.227453,
+   "lon": 16.344068,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss im Inserat (WINEGG Ausstattungskatalog, Bild 1663_-605943925.jpg): '1180 Wien, Riglergasse 8 Top 3', Gesamtfläche 91,01 m² = Inseratsfläche; Koordinaten OSM-Hausnummer"
+  },
+  "gleich_wie": "wh-1839129284",
+  "datum": "2026-12-28"
+ },
+ "is-546128927970": {
+  "lage": {
+   "adresse": "Riglergasse 8",
+   "lat": 48.227453,
+   "lon": 16.344068,
+   "sicherheit": "genau",
+   "begruendung": "Grundriss im Inserat (WINEGG Ausstattungskatalog, Bild 1663_-605943925.jpg): '1180 Wien, Riglergasse 8 Top 3', Gesamtfläche 91,01 m² = Inseratsfläche; Koordinaten OSM-Hausnummer"
+  },
+  "gleich_wie": "wh-1839129284",
+  "datum": "2026-12-28"
  }
 }

@@ -7231,6 +7231,8 @@
   "ids": [
    "ds-15275604",
    "is-362856530979",
+   "is-546128927970",
+   "wh-1641861663",
    "wh-1839129284"
   ],
   "verlauf": [
@@ -7248,6 +7250,16 @@
     "2026-10-25",
     620000.0,
     "willhaben"
+   ],
+   [
+    "2026-12-28",
+    599000.0,
+    "ImmoScout24"
+   ],
+   [
+    "2026-12-28",
+    599000.0,
+    "willhaben"
    ]
   ],
   "online_seit": "2026-10-06",
@@ -7255,7 +7267,9 @@
    "id": "wh-1839129284",
    "ids": [
     "wh-1839129284",
+    "wh-1641861663",
     "is-362856530979",
+    "is-546128927970",
     "ds-15275604"
    ],
    "links": [
@@ -7267,26 +7281,38 @@
      "zuletzt": "2026-12-18"
     },
     {
+     "quelle": "willhaben",
+     "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1180-waehring/stilvolle-3-zimmer-altbauwohnung-naehe-kutschkermarkt-und-waehringer-strasse-1641861663/",
+     "preis": 599000.0,
+     "id": "wh-1641861663",
+     "zuletzt": "2026-12-28"
+    },
+    {
      "quelle": "ImmoScout24",
      "url": "https://www.immobilienscout24.at/expose/6ac56c98aa35f3b84980fc01",
      "preis": 620000.0,
      "id": "is-362856530979",
      "zuletzt": "2026-12-18"
+    },
+    {
+     "quelle": "ImmoScout24",
+     "url": "https://www.immobilienscout24.at/expose/6b31436641b9bb839d663287",
+     "preis": 599000.0,
+     "id": "is-546128927970",
+     "zuletzt": "2026-12-28"
     }
    ],
    "quelle": "willhaben",
-   "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1180-waehring/stilvolle-und-geraeumige-3-zimmer-altbauwohnung-naehe-kutschkermarkt-und-waehringer-strasse-1839129284/",
+   "url": "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1180-waehring/stilvolle-3-zimmer-altbauwohnung-naehe-kutschkermarkt-und-waehringer-strasse-1641861663/",
    "titel": "Stilvolle und geräumige 3-Zimmer-Altbauwohnung, Nähe Kutschkermarkt und Währinger Straße",
    "status": "gruen",
-   "gruende": [
-    "Nicht mehr online (zuletzt gesehen 18.12.)"
-   ],
-   "offline": true,
+   "gruende": [],
+   "offline": false,
    "lat": 48.227453,
    "lon": 16.344068,
    "ungefaehr": false,
    "radius": null,
-   "preis": 620000.0,
+   "preis": 599000.0,
    "preis_inserat": null,
    "preis_hinweis": null,
    "flaeche": 91.01,
@@ -7297,7 +7323,7 @@
    "heizung": {
     "ergebnis": "gas",
     "von": "automatisch",
-    "text": "Heizung: Etagenheizung (willhaben); Heizungsart: Gasheizung (willhaben); Heizung: Etagenheizung (ImmoScout24)"
+    "text": "Heizung: Etagenheizung (willhaben); Heizungsart: Gasheizung (willhaben); Angenehme Fußbodenheizung (willhaben)"
    },
    "bild": "https://cache.willhaben.at/mmo/4/183/912/9284_-495903093_hoved.jpg",
    "erstmals": "2026-10-25",
@@ -7317,6 +7343,16 @@
      "2026-10-25",
      620000.0,
      "willhaben"
+    ],
+    [
+     "2026-12-28",
+     599000.0,
+     "ImmoScout24"
+    ],
+    [
+     "2026-12-28",
+     599000.0,
+     "willhaben"
     ]
    ],
    "online_seit": "2026-10-06",
@@ -7325,29 +7361,34 @@
    "stockwerk": "0",
    "monatlich": 329.93,
    "bilder": [
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-495903093.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-1397091384.jpg",
     "grundrisse/wh-1839129284.svg?v=a5a4a307",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_113215662.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1487201774.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_927296326.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-495903093.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-475896759.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-812981.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_685631958.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-2046989359.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_991657407.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1819877532.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1389279556.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-1105036928.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1389897157.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_80460216.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_668334690.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_136537049.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1364735260.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1866351238.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_1243955870.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-897631103.jpg",
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-479598547.jpg",
     "https://cache.willhaben.at/mmo/4/183/912/9284_33917804.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_927296326.jpg",
     "https://cache.willhaben.at/mmo/4/183/912/9284_-402401722.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-812981.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_685631958.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-2046989359.jpg",
     "https://cache.willhaben.at/mmo/4/183/912/9284_-17017137.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_991657407.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_1819877532.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_1389279556.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-1105036928.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_1389897157.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_80460216.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_668334690.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_136537049.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_1866351238.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_1243955870.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-897631103.jpg",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-479598547.jpg",
     "https://pictures.immobilienscout24.de/prod.www.immobilienscout24.at/pictureserver/loadPicture?q=70&id=012.0015I00000OgQaI-1780835257-c861be83fa8446d5b65d52404a2f5523",
-    "https://cache.willhaben.at/mmo/4/183/912/9284_-605943925.jpg"
+    "https://cache.willhaben.at/mmo/3/164/186/1663_-605943925.jpg"
    ],
    "freiflaeche": [
     "Balkon"
@@ -7360,13 +7401,14 @@
     "ziel": null,
     "ungefaehr": false
    },
-   "zuletzt": "2026-12-18"
+   "zuletzt": "2026-12-28"
   },
   "details": {
-   "text": "## ===== willhaben =====\n## Ausstattung\n- Abstellraum Anzahl: 1\n- Bad mit Dusche\n- Einbauküche\n- Boden: Fliesenboden\n- Boden: Parkettboden\n- Heizung: Etagenheizung\n- Heizungsart: Gasheizung\n\n## Lage\nGentzgasse, Währinger Straße, Kutschker Markt\nRegion: Gentzgasse, Währinger Straße\nInfrastruktur / Entfernungen\nGesundheit\nArzt Kinder / Schulen\nSchule Nahversorgung\nSupermarkt Verkehr\nU-Bahn Sonstige\nBank <250m\nPost <250m\nPolizei <750m\n\n## Beschreibung\nStilvolle 3-Zimmerwohnung, im beliebten 18. Bezirk zum Kauf! \nDiese äusserst charmante 3-Zimmer Altbau-Wohnung befindet sich im Hochparterre (uneinsehbar) in einem schönen Altbau in einer ruhigen Wohnlage des begehrten 18. Wiener Gemeindebezirkes. Die Wohnung besticht durch die typischen Altbauelemente wie hohe Räumlichkeiten, wunderschönen Fischgrätparkettboden und hochwertigen Kassetten-Innetüren passend zum Altbaustil. Diese Wohnung bietet viel Platz und verleiht eine sehr angenehme Wohnatmosphäre, aufgeteilt auf drei Zimmer und extra Küche (DAN Küche mit Bosch Geräten). Die zwei sehr großen und hellen Wohnräume mit hohen Fenstern sind strassenseitig mit schönem Grünblick vis-a-vis ausgerichtet. Das geräumige Schlafzimmer und die Küche liegen in Richtung Innenhof des Gebäudes. Der Innenhof (allgemeiner Teil) kann für gemütliche Stunden im Freien genutzt werden und ist bereits mit einer Sitzgelegenheit ausgestattet oder die Erweiterung mit einem Easy-Balkon wäre andenkbar.\nDieser schöne Albtau befindet sich in einem sehr gepflegten Zustand und das Haus bietet den Eigentümern ein tolles Flair. Die Wohnung wurde 2019 kernsaniert und mit sehr hochwertigen Materialen ausgestattet. Zusätzlichen Komfort bieten die elektrischen Aussenjalousien, Insektenrollos und eine Sicherheitstüre.\nFür zusätzlichen Stauraum sorgt ein eigenes Kellerabteil sowie ein Fahrrad- und Kinderwagenraum im Haus.\nEin Stellplatz (2 Gehminuten entfernt) für Ihr Auto kann dazu gemietet werden : 130 EUR monatlich\nRaumaufteilung:\n- Vorzimmer\n- Wohnzimmer\n- 2 Schlafzimmer\n- Küche\n- Bad mit Doppelwaschbecken, Dusche\n- WC separat\n- Abstellraum mit Waschmaschinenanschluß\nLage:\nDas Objekt befindet sich im 18. Wiener Gemeindebezirk in der Nähe der Gentzgasse und der Währinger Straße. Zahlreiche Geschäfte des täglichen Bedarfs befinden sich in unmittelbarer Nähe und bieten zusammen mit der öffentlichen Verkehrsanbindung eine sehr gute Infrastruktur. Es gibt mehrere Kindergärten und Schulen in der Umgebung. Der nahe Türkenschanzpark (ca. 10 Gehminuten) bietet Erholung im Grünen.\nÖffentliche Verkehrsmittel\n- Straßenbahnlinien 40 und 41\n- U-Bahn U6 Währinger Straße\n- Bahnhof Wien Gersthof: Schnellbahn S45\nUnverbindliche Besichtigung:\nWir freuen uns, Ihnen das Objekt jederzeit persönlich vorzustellen zu dürfen.\nKontaktieren Sie gerne Frau Petra Gepp persönlich unter +43 660 201 89 47 sowie auch unter gepp@thurner-realitaeten.at. Unser Büro erreichen Sie unter office@thurner-realitaeten.at.\nNebenkosten:\nGrundbucheintragung: 1,1% d.KP. \nGrunderwerbssteuer: 3,5% d.KP.\nMaklerprovision: 3% d.KP. + 20% USt. \nMaklervereinbarung: Wir ersuchen um Verständnis, dass wir bei Anfragen zur Objektadresse, bzw. Besichtigungstermin aufgrund neuer gesetzlicher Bestimmungen Unterlagen erst dann zusenden können, wenn Sie vorab bestätigen, dass Sie unser sofortiges Tätigwerden wünschen und über Ihre Rücktrittsrechte aufgeklärt wurden. Sie bekommen nach Ihrer schriftlichen Anfrage mit vollständiger Angabe des Namens, Anschrift und Telefonnummer ein E-Mail, in dem Sie diese Punkte bestätigen müssen.\n Haftungsausschluss: Wir weisen darauf hin, dass sämtliche Daten im vorliegenden Angebot sowie die von unserem Büro an Sie weitergegebenen Auskünfte, vom Eigentümer der Immobilie zur Verfügung gestellt wurden. Ebenso sind Informationen von Dritten (z.B. behördliche Informationen) eingeholt worden, auch für diese können wir unsererseits keinerlei Haftung für deren uneingeschränkte Richtigkeit übernehmen.\nDer Vermittler ist als Doppelmakler tätig.\n\n## Preis - Detailinformation\n- monatliche Kosten (exkl. MWSt): 309,87 Eur\n- monatliche Kosten (inkl. MWSt): 329,93 Eur\n- Kaufpreis pro m²: 6812,44 Eur\n- Grunderwerbssteuer: 3.5% \n- Grundbucheintragung Kosten: 1.1% \n- Vertragserrichtungsgebuehr: 1,2 % Kanzlei Tiefenthaler Gnesda Rechtsanwälte GmbH \n- Monatliche Reparaturrücklage (excl. MWSt): 109,23 Eur\n- sonstige Kosten (exkl. MWSt): 109.23 Eur\n\n## Zusatzinformationen\n- Stockwerk: EG / Hochparterre\n- Anzahl Badezimmer: 1\n- Energiepass gültig bis: 2032-11-03\n- Energiepass HWB: 148.4 kWh/m²/Jahr\n- Verfügbar ab: ab September\n- Baujahr: 1898\n- Anzahl WC: 1\n\n## ===== ImmoScout24 =====\n## Beschreibung\nStilvolle 3-Zimmerwohnung, im beliebten 18. Bezirk zum Kauf!Diese äusserst charmante 3-Zimmer Altbau-Wohnung befindet sich im Hochparterre (uneinsehbar) in einem schönen Altbau in einer ruhigen Wohnlage des begehrten 18. Wiener Gemeindebezirkes. Die Wohnung besticht durch die typischen Altbauelemente wie hohe Räumlichkeiten, wunderschönen Fischgrätparkettboden und hochwertigen Kassetten-Innetüren passend zum Altbaustil. Diese Wohnung bietet viel Platz und verleiht eine sehr angenehme Wohnatmosphäre, aufgeteilt auf drei Zimmer und extra Küche (DAN Küche mit Bosch Geräten). Die zwei sehr großen und hellen Wohnräume mit hohen Fenstern sind strassenseitig mit schönem Grünblick vis-a-vis ausgerichtet. Das geräumige Schlafzimmer und die Küche liegen in Richtung Innenhof des Gebäudes. Der Innenhof (allgemeiner Teil) kann für gemütliche Stunden im Freien genutzt werden und ist bereits mit einer Sitzgelegenheit ausgestattet oder die Erweiterung mit einem Easy-Balkon wäre andenkbar.\nDieser schöne Albtau befindet sich in einem sehr gepflegten Zustand und das Haus bietet den Eigentümern ein tolles Flair. Die Wohnung wurde 2019 kernsaniert und mit sehr hochwertigen Materialen ausgestattet. Zusätzlichen Komfort bieten die elektrischen Aussenjalousien, Insektenrollos und eine Sicherheitstüre.\nFür zusätzlichen Stauraum sorgt ein eigenes Kellerabteil sowie ein Fahrrad- und Kinderwagenraum im Haus.\nEin Stellplatz (2 Gehminuten entfernt) für Ihr Auto kann dazu gemietet werden : 130 € monatlich\nRaumaufteilung:\n• Vorzimmer\n• Wohnzimmer\n• 2 Schlafzimmer\n• Küche\n• Bad mit Doppelwaschbecken, Dusche\n• WC separat\n• Abstellraum mit Waschmaschinenanschluß\nLage:\nDas Objekt befindet sich im 18. Wiener Gemeindebezirk in der Nähe der Gentzgasse und der Währinger Straße. Zahlreiche Geschäfte des täglichen Bedarfs befinden sich in unmittelbarer Nähe und bieten zusammen mit der öffentlichen Verkehrsanbindung eine sehr gute Infrastruktur. Es gibt mehrere Kindergärten und Schulen in der Umgebung. Der nahe Türkenschanzpark (ca. 10 Gehminuten) bietet Erholung im Grünen.\nÖffentliche Verkehrsmittel\n• Straßenbahnlinien 40 und 41\n• U-Bahn U6 Währinger Straße\n• Bahnhof Wien Gersthof: Schnellbahn S45\nUnverbindliche Besichtigung:\nWir freuen uns, Ihnen das Objekt jederzeit persönlich vorzustellen zu dürfen.\nKontaktieren Sie gerne Frau Petra Gepp persönlich unter [Telefonnummer entfernt] sowie auch unter [E-Mail-Adresse entfernt]. Unser Büro erreichen Sie unter [E-Mail-Adresse entfernt].\nNebenkosten:\nGrundbucheintragung: 1,1% d.KP.\nGrunderwerbssteuer: 3,5% d.KP.\nMaklerprovision: 3% d.KP. + 20% USt.\nMaklervereinbarung: Wir ersuchen um Verständnis, dass wir bei Anfragen zur Objektadresse, bzw. Besichtigungstermin aufgrund neuer gesetzlicher Bestimmungen Unterlagen erst dann zusenden können, wenn Sie vorab bestätigen, dass Sie unser sofortiges Tätigwerden wünschen und über Ihre Rücktrittsrechte aufgeklärt wurden. Sie bekommen nach Ihrer schriftlichen Anfrage mit vollständiger Angabe des Namens, Anschrift und Telefonnummer ein E-Mail, in dem Sie diese Punkte bestätigen müssen.\nHaftungsausschluss: Wir weisen darauf hin, dass sämtliche Daten im vorliegenden Angebot sowie die von unserem Büro an Sie weitergegebenen Auskünfte, vom Eigentümer der Immobilie zur Verfügung gestellt wurden. Ebenso sind Informationen von Dritten (z.B. behördliche Informationen) eingeholt worden, auch für diese können wir unsererseits keinerlei Haftung für deren uneingeschränkte Richtigkeit übernehmen.\nDer Vermittler ist als Doppelmakler tätig.\n\nInfrastruktur / Entfernungen\nGesundheit\nArzt <250m\nApotheke <250m\nKlinik <500m\nKrankenhaus <500m\n\nKinder & Schulen\nSchule <500m\nKindergarten <250m\nUniversität <500m\nHöhere Schule <500m\n\nNahversorgung\nSupermarkt <250m\nBäckerei <250m\nEinkaufszentrum <1.500m\n\nSonstige\nGeldautomat <250m\nBank <250m\nPost <250m\nPolizei <750m\n\nVerkehr\nBus <250m\nU-Bahn <500m\nStraßenbahn <250m\nBahnhof <500m\nAutobahnanschluss <2.000m\n\nAngaben Entfernung Luftlinie / Quelle: OpenStreetMap\n\n## Lage\nGentzgasse, Währinger Straße, Kutschker Markt\n\n## Merkmale\n- Verfügbar ab ab September\n- Etagenwohnung\n- Baujahr 1898\n- Altbau\n- Saniert\n- Unterkellert\n- letzte Modernisierung 2019\n- Parkett\n- Fliesen\n- Erdgeschoss\n- Wohnfläche 91,01 m²\n- 3 Zimmer\n- 1 Badezimmer\n- 1 Toilette\n- Gäste WC\n- Abstellraum\n- Parkplatz\n- Fahrradabstellraum\n- Einbauküche\n- Dusche\n- Personenaufzug",
+   "text": "## ===== willhaben =====\n## Ausstattung\n- Abstellraum Anzahl: 1\n- Bad mit Dusche\n- Einbauküche\n- Boden: Fliesenboden\n- Boden: Parkettboden\n- Heizung: Etagenheizung\n- Heizungsart: Gasheizung\n\n## Lage\nGentzgasse, Währinger Straße, Kutschker Markt\nRegion: Gentzgasse, Währinger Straße\nInfrastruktur / Entfernungen\nGesundheit\nArzt Kinder / Schulen\nSchule Nahversorgung\nSupermarkt Verkehr\nU-Bahn Sonstige\nBank <250m\nPost <250m\nPolizei <750m\n\n## Beschreibung\nStilvolle 3-Zimmerwohnung, im beliebten 18. Bezirk zum Kauf! \nDiese äusserst charmante 3-Zimmer Altbau-Wohnung befindet sich im Hochparterre (uneinsehbar) in einem schönen Altbau in einer ruhigen Wohnlage des begehrten 18. Wiener Gemeindebezirkes. Die Wohnung besticht durch die typischen Altbauelemente wie hohe Räumlichkeiten, wunderschönen Fischgrätparkettboden und hochwertigen Kassetten-Innetüren passend zum Altbaustil. Diese Wohnung bietet viel Platz und verleiht eine sehr angenehme Wohnatmosphäre, aufgeteilt auf drei Zimmer und extra Küche (DAN Küche mit Bosch Geräten). Die zwei sehr großen und hellen Wohnräume mit hohen Fenstern sind strassenseitig mit schönem Grünblick vis-a-vis ausgerichtet. Das geräumige Schlafzimmer und die Küche liegen in Richtung Innenhof des Gebäudes. Der Innenhof (allgemeiner Teil) kann für gemütliche Stunden im Freien genutzt werden und ist bereits mit einer Sitzgelegenheit ausgestattet oder die Erweiterung mit einem Easy-Balkon wäre andenkbar.\nDieser schöne Albtau befindet sich in einem sehr gepflegten Zustand und das Haus bietet den Eigentümern ein tolles Flair. Die Wohnung wurde 2019 kernsaniert und mit sehr hochwertigen Materialen ausgestattet. Zusätzlichen Komfort bieten die elektrischen Aussenjalousien, Insektenrollos und eine Sicherheitstüre.\nFür zusätzlichen Stauraum sorgt ein eigenes Kellerabteil sowie ein Fahrrad- und Kinderwagenraum im Haus.\nEin Stellplatz (2 Gehminuten entfernt) für Ihr Auto kann dazu gemietet werden : 130 EUR monatlich\nRaumaufteilung:\n- Vorzimmer\n- Wohnzimmer\n- 2 Schlafzimmer\n- Küche\n- Bad mit Doppelwaschbecken, Dusche\n- WC separat\n- Abstellraum mit Waschmaschinenanschluß\nLage:\nDas Objekt befindet sich im 18. Wiener Gemeindebezirk in der Nähe der Gentzgasse und der Währinger Straße. Zahlreiche Geschäfte des täglichen Bedarfs befinden sich in unmittelbarer Nähe und bieten zusammen mit der öffentlichen Verkehrsanbindung eine sehr gute Infrastruktur. Es gibt mehrere Kindergärten und Schulen in der Umgebung. Der nahe Türkenschanzpark (ca. 10 Gehminuten) bietet Erholung im Grünen.\nÖffentliche Verkehrsmittel\n- Straßenbahnlinien 40 und 41\n- U-Bahn U6 Währinger Straße\n- Bahnhof Wien Gersthof: Schnellbahn S45\nUnverbindliche Besichtigung:\nWir freuen uns, Ihnen das Objekt jederzeit persönlich vorzustellen zu dürfen.\nKontaktieren Sie gerne Frau Petra Gepp persönlich unter +43 660 201 89 47 sowie auch unter gepp@thurner-realitaeten.at. Unser Büro erreichen Sie unter office@thurner-realitaeten.at.\nNebenkosten:\nGrundbucheintragung: 1,1% d.KP. \nGrunderwerbssteuer: 3,5% d.KP.\nMaklerprovision: 3% d.KP. + 20% USt. \nMaklervereinbarung: Wir ersuchen um Verständnis, dass wir bei Anfragen zur Objektadresse, bzw. Besichtigungstermin aufgrund neuer gesetzlicher Bestimmungen Unterlagen erst dann zusenden können, wenn Sie vorab bestätigen, dass Sie unser sofortiges Tätigwerden wünschen und über Ihre Rücktrittsrechte aufgeklärt wurden. Sie bekommen nach Ihrer schriftlichen Anfrage mit vollständiger Angabe des Namens, Anschrift und Telefonnummer ein E-Mail, in dem Sie diese Punkte bestätigen müssen.\n Haftungsausschluss: Wir weisen darauf hin, dass sämtliche Daten im vorliegenden Angebot sowie die von unserem Büro an Sie weitergegebenen Auskünfte, vom Eigentümer der Immobilie zur Verfügung gestellt wurden. Ebenso sind Informationen von Dritten (z.B. behördliche Informationen) eingeholt worden, auch für diese können wir unsererseits keinerlei Haftung für deren uneingeschränkte Richtigkeit übernehmen.\nDer Vermittler ist als Doppelmakler tätig.\n\n## Preis - Detailinformation\n- monatliche Kosten (exkl. MWSt): 309,87 Eur\n- monatliche Kosten (inkl. MWSt): 329,93 Eur\n- Kaufpreis pro m²: 6812,44 Eur\n- Grunderwerbssteuer: 3.5% \n- Grundbucheintragung Kosten: 1.1% \n- Vertragserrichtungsgebuehr: 1,2 % Kanzlei Tiefenthaler Gnesda Rechtsanwälte GmbH \n- Monatliche Reparaturrücklage (excl. MWSt): 109,23 Eur\n- sonstige Kosten (exkl. MWSt): 109.23 Eur\n\n## Zusatzinformationen\n- Stockwerk: EG / Hochparterre\n- Anzahl Badezimmer: 1\n- Energiepass gültig bis: 2032-11-03\n- Energiepass HWB: 148.4 kWh/m²/Jahr\n- Verfügbar ab: ab September\n- Baujahr: 1898\n- Anzahl WC: 1\n\n## ===== willhaben =====\n## Ausstattung\n- Abstellraum Anzahl: 1\n- Bad mit Dusche\n- Einbauküche\n- Boden: Fliesenboden\n- Boden: Parkettboden\n- Heizung: Etagenheizung\n- Heizungsart: Gasheizung\n\n## Lage\nGentzgasse, Währinger Straße, Kutschker Markt\nRegion: Gentzgasse, Währinger Straße\nInfrastruktur / Entfernungen\nGesundheit\nArzt Kinder / Schulen\nSchule Nahversorgung\nSupermarkt Verkehr\nU-Bahn Sonstige\nBank <250m\nPost <250m\nPolizei <750m\n\n## Beschreibung\nCharmanter Altbau trifft auf modernen Wohnkomfort auf 91 m² zum Wohlfühlen,\n im beliebten 18. Bezirk zum Kauf!Eine stilvolle Wohnung für alle, die den besonderen Charme eines Wiener Altbaus schätzen und gleichzeitig nicht auf modernen Wohnkomfort verzichten möchten. Die Wohnung wurde 2019 gerneralsaniert und überzeugt durch hochwertige Materialien und eine stilvolle Ausstattung. Edler Fischgrätparkettboden, elegante Innentüren, eine Eingangs-Sicherheitstüre sowie Fußbodenheizung und Außenrollos sorgen für ein besonders angenehmes Wohngefühl.\n Die Wohnung befindet sich im Hochparterre (uneinsehbar) in einem schönen Altbau in einer ruhigen Wohnlage des begehrten 18. Wiener Gemeindebezirkes.\nAuf rund 91 m² erwarten Sie drei großzügige Zimmer sowie eine neuwertige, hochwertig ausgestattete Küche (DAN Küche mit Bosch Geräten). Die hohen Räume und der klassische Altbaucharakter verleihen der Wohnung eine besondere Atmosphäre.\n Die lichtdurchfluteten Wohnräume mit hohen Fenstern sind teilweise strassenseitig mit schönem Grünblick vis-a-vis ausgerichtet. Das geräumige Schlafzimmer und die Küche liegen in Richtung Innenhof des Gebäudes. Der Innenhof (allgemeiner Teil) kann für gemütliche Stunden im Freien genutzt werden und ist bereits mit einer Sitzgelegenheit ausgestattet. \n Für zusätzlichen Stauraum sorgt ein eigenes Kellerabteil sowie ein Fahrrad- und Kinderwagenraum im Haus.\n Ein Stellplatz (2 Gehminuten entfernt) für Ihr Auto kann dazu gemietet werden : 130 EUR monatlich\nDie Highlights auf einen Blick:\n- 91 m² Wohnfläche\n- 3 große Zimmer\n- Altbau mit hohen Räumen\n- Generalsanierung 2019\n- Hochwertige Innentüren im Altbaustil\n- Edler Fischgrätparkettboden\n- Angenehme Fußbodenheizung\n- Sicherheitstüre\n- Außenrollos \n- Neuwertige Küche\nRaumaufteilung:\n- Vorzimmer\n- Wohnzimmer\n- 2 Schlafzimmer\n- Küche (voll ausgestattete DAN Küche)\n- Bad mit Doppelwaschbecken, Dusche\n- WC separat\n- Abstellraum mit Waschmaschinenanschluß\nDie Fotos der 3 Zimmer mit Möblierungsvorschlägen sind KI-generiert zur besseren Veranschaulichung.\nLage:\nWohnen im beliebten Währing! Die Wohnung befindet sich in der begehrten Riglergasse im 18. Wiener Gemeindebezirk - einer charmanten und ruhigen Wohngegend mit typisch Wiener Flair. Die beliebte Währinger Straße sowie der Kutschkermarkt sind bequem zu Fuß erreichbar und bieten eine Vielzahl an Einkaufsmöglichkeiten, gemütlichen Cafés, Restaurants und Geschäften des täglichen Bedarfs.\nAuch die öffentliche Verkehrsanbindung ist hervorragend und ermöglichen eine unkomplizierte Verbindung in die Wiener Innenstadt.\nFür Erholung und Freizeit bieten der nahegelegene Schubertpark, der Sternwartepark und der Türkenschanzpark attraktive Grünflächen. Zahlreiche Geschäfte des täglichen Bedarfs befinden sich in unmittelbarer Nähe und bieten zusammen mit der öffentlichen Verkehrsanbindung eine sehr gute Infrastruktur. Es gibt mehrere Kindergärten und Schulen in der Umgebung. Der nahe Türkenschanzpark (ca. 10 Gehminuten) bietet Erholung im Grünen.\nÖffentliche Verkehrsmittel\n- Straßenbahnlinien 40 und 41\n- U-Bahn U6 Währinger Straße/Volksoper\n- Bahnhof Wien Gersthof: Schnellbahn S45\nUnverbindliche Besichtigung:\nWir freuen uns, Ihnen das Objekt jederzeit persönlich vorzustellen zu dürfen.\nKontaktieren Sie gerne Frau Petra Gepp persönlich unter +43 660 201 89 47 sowie auch unter gepp@thurner-realitaeten.at. Unser Büro erreichen Sie unter office@thurner-realitaeten.at.\nNebenkosten:\nGrundbucheintragung: 1,1% d.KP. \nGrunderwerbssteuer: 3,5% d.KP.\nMaklerprovision: 3% d.KP. + 20% USt. \nMaklervereinbarung: Wir ersuchen um Verständnis, dass wir bei Anfragen zur Objektadresse, bzw. Besichtigungstermin aufgrund neuer gesetzlicher Bestimmungen Unterlagen erst dann zusenden können, wenn Sie vorab bestätigen, dass Sie unser sofortiges Tätigwerden wünschen und über Ihre Rücktrittsrechte aufgeklärt wurden. Sie bekommen nach Ihrer schriftlichen Anfrage mit vollständiger Angabe des Namens, Anschrift und Telefonnummer ein E-Mail, in dem Sie diese Punkte bestätigen müssen.\n Haftungsausschluss: Wir weisen darauf hin, dass sämtliche Daten im vorliegenden Angebot sowie die von unserem Büro an Sie weitergegebenen Auskünfte, vom Eigentümer der Immobilie zur Verfügung gestellt wurden. Ebenso sind Informationen von Dritten (z.B. behördliche Informationen) eingeholt worden, auch für diese können wir unsererseits keinerlei Haftung für deren uneingeschränkte Richtigkeit übernehmen.\nDer Vermittler ist als Doppelmakler tätig.\n\n## Preis - Detailinformation\n- monatliche Kosten (exkl. MWSt): 309,87 Eur\n- monatliche Kosten (inkl. MWSt): 329,93 Eur\n- Kaufpreis pro m²: 6581,69 Eur\n- Grunderwerbssteuer: 3.5% \n- Grundbucheintragung Kosten: 1.1% \n- Vertragserrichtungsgebuehr: 1,2 % Kanzlei Tiefenthaler Gnesda Rechtsanwälte GmbH \n- Monatliche Reparaturrücklage (excl. MWSt): 109,23 Eur\n- sonstige Kosten (exkl. MWSt): 109.23 Eur\n\n## Zusatzinformationen\n- Stockwerk: Hochparterre\n- Anzahl Badezimmer: 1\n- Energiepass gültig bis: 2032-11-03\n- Energiepass HWB: 148.4 kWh/m²/Jahr\n- Verfügbar ab: ab September\n- Baujahr: 1898\n- Anzahl WC: 1\n\n## ===== ImmoScout24 =====\n## Beschreibung\nStilvolle 3-Zimmerwohnung, im beliebten 18. Bezirk zum Kauf!Diese äusserst charmante 3-Zimmer Altbau-Wohnung befindet sich im Hochparterre (uneinsehbar) in einem schönen Altbau in einer ruhigen Wohnlage des begehrten 18. Wiener Gemeindebezirkes. Die Wohnung besticht durch die typischen Altbauelemente wie hohe Räumlichkeiten, wunderschönen Fischgrätparkettboden und hochwertigen Kassetten-Innetüren passend zum Altbaustil. Diese Wohnung bietet viel Platz und verleiht eine sehr angenehme Wohnatmosphäre, aufgeteilt auf drei Zimmer und extra Küche (DAN Küche mit Bosch Geräten). Die zwei sehr großen und hellen Wohnräume mit hohen Fenstern sind strassenseitig mit schönem Grünblick vis-a-vis ausgerichtet. Das geräumige Schlafzimmer und die Küche liegen in Richtung Innenhof des Gebäudes. Der Innenhof (allgemeiner Teil) kann für gemütliche Stunden im Freien genutzt werden und ist bereits mit einer Sitzgelegenheit ausgestattet oder die Erweiterung mit einem Easy-Balkon wäre andenkbar.\nDieser schöne Albtau befindet sich in einem sehr gepflegten Zustand und das Haus bietet den Eigentümern ein tolles Flair. Die Wohnung wurde 2019 kernsaniert und mit sehr hochwertigen Materialen ausgestattet. Zusätzlichen Komfort bieten die elektrischen Aussenjalousien, Insektenrollos und eine Sicherheitstüre.\nFür zusätzlichen Stauraum sorgt ein eigenes Kellerabteil sowie ein Fahrrad- und Kinderwagenraum im Haus.\nEin Stellplatz (2 Gehminuten entfernt) für Ihr Auto kann dazu gemietet werden : 130 € monatlich\nRaumaufteilung:\n• Vorzimmer\n• Wohnzimmer\n• 2 Schlafzimmer\n• Küche\n• Bad mit Doppelwaschbecken, Dusche\n• WC separat\n• Abstellraum mit Waschmaschinenanschluß\nLage:\nDas Objekt befindet sich im 18. Wiener Gemeindebezirk in der Nähe der Gentzgasse und der Währinger Straße. Zahlreiche Geschäfte des täglichen Bedarfs befinden sich in unmittelbarer Nähe und bieten zusammen mit der öffentlichen Verkehrsanbindung eine sehr gute Infrastruktur. Es gibt mehrere Kindergärten und Schulen in der Umgebung. Der nahe Türkenschanzpark (ca. 10 Gehminuten) bietet Erholung im Grünen.\nÖffentliche Verkehrsmittel\n• Straßenbahnlinien 40 und 41\n• U-Bahn U6 Währinger Straße\n• Bahnhof Wien Gersthof: Schnellbahn S45\nUnverbindliche Besichtigung:\nWir freuen uns, Ihnen das Objekt jederzeit persönlich vorzustellen zu dürfen.\nKontaktieren Sie gerne Frau Petra Gepp persönlich unter [Telefonnummer entfernt] sowie auch unter [E-Mail-Adresse entfernt]. Unser Büro erreichen Sie unter [E-Mail-Adresse entfernt].\nNebenkosten:\nGrundbucheintragung: 1,1% d.KP.\nGrunderwerbssteuer: 3,5% d.KP.\nMaklerprovision: 3% d.KP. + 20% USt.\nMaklervereinbarung: Wir ersuchen um Verständnis, dass wir bei Anfragen zur Objektadresse, bzw. Besichtigungstermin aufgrund neuer gesetzlicher Bestimmungen Unterlagen erst dann zusenden können, wenn Sie vorab bestätigen, dass Sie unser sofortiges Tätigwerden wünschen und über Ihre Rücktrittsrechte aufgeklärt wurden. Sie bekommen nach Ihrer schriftlichen Anfrage mit vollständiger Angabe des Namens, Anschrift und Telefonnummer ein E-Mail, in dem Sie diese Punkte bestätigen müssen.\nHaftungsausschluss: Wir weisen darauf hin, dass sämtliche Daten im vorliegenden Angebot sowie die von unserem Büro an Sie weitergegebenen Auskünfte, vom Eigentümer der Immobilie zur Verfügung gestellt wurden. Ebenso sind Informationen von Dritten (z.B. behördliche Informationen) eingeholt worden, auch für diese können wir unsererseits keinerlei Haftung für deren uneingeschränkte Richtigkeit übernehmen.\nDer Vermittler ist als Doppelmakler tätig.\n\nInfrastruktur / Entfernungen\nGesundheit\nArzt <250m\nApotheke <250m\nKlinik <500m\nKrankenhaus <500m\n\nKinder & Schulen\nSchule <500m\nKindergarten <250m\nUniversität <500m\nHöhere Schule <500m\n\nNahversorgung\nSupermarkt <250m\nBäckerei <250m\nEinkaufszentrum <1.500m\n\nSonstige\nGeldautomat <250m\nBank <250m\nPost <250m\nPolizei <750m\n\nVerkehr\nBus <250m\nU-Bahn <500m\nStraßenbahn <250m\nBahnhof <500m\nAutobahnanschluss <2.000m\n\nAngaben Entfernung Luftlinie / Quelle: OpenStreetMap\n\n## Lage\nGentzgasse, Währinger Straße, Kutschker Markt\n\n## Merkmale\n- Verfügbar ab ab September\n- Etagenwohnung\n- Baujahr 1898\n- Altbau\n- Saniert\n- Unterkellert\n- letzte Modernisierung 2019\n- Parkett\n- Fliesen\n- Erdgeschoss\n- Wohnfläche 91,01 m²\n- 3 Zimmer\n- 1 Badezimmer\n- 1 Toilette\n- Gäste WC\n- Abstellraum\n- Parkplatz\n- Fahrradabstellraum\n- Einbauküche\n- Dusche\n- Personenaufzug",
    "heizung_felder": [
     "Heizung: Etagenheizung (willhaben)",
     "Heizungsart: Gasheizung (willhaben)",
+    "Angenehme Fußbodenheizung (willhaben)",
     "Heizung: Etagenheizung (ImmoScout24)",
     "Energieträger: Gas (ImmoScout24)"
    ]

@@ -487,5 +487,20 @@
   "heizung": null,
   "lat": 48.186873,
   "lon": 16.366501
+ },
+ {
+  "schluessel": "wohnen-beim-schloss-belvedere-1040",
+  "name": "Wohnen beim Schloss Belvedere",
+  "bautraeger": null,
+  "vermarkter": "WINEGG Makler GmbH",
+  "plz": 1040,
+  "adresse": "Theresianumgasse 10",
+  "url_projekt": "https://www.winegg.at/de/wohnprojekte/wohnen-beim-schloss-belvedere-1040-wien-theresianumgasse/",
+  "url_einheiten": "https://www.winegg.at/de/wohnprojekte/wohnen-beim-schloss-belvedere-1040-wien-theresianumgasse/",
+  "parser": "tabelle",
+  "fertigstellung": "bezugsfertig (laut Seite)",
+  "heizung": null,
+  "lat": 48.192768,
+  "lon": 16.376865
  }
 ]
