@@ -1,1 +1,40 @@
-[]
+[
+ {
+  "id": "wh-1641861663",
+  "ids": [
+   "wh-1641861663",
+   "is-546128927970"
+  ],
+  "titel": "Stilvolle 3-Zimmer-Altbauwohnung, Nähe Kutschkermarkt und Währinger Straße",
+  "plz": 1180,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1180-waehring/stilvolle-3-zimmer-altbauwohnung-naehe-kutschkermarkt-und-waehringer-strasse-1641861663/",
+   "https://www.immobilienscout24.at/expose/6b31436641b9bb839d663287"
+  ],
+  "anbieter": "Thurner Realitäten GmbH",
+  "adresse_im_inserat": "Riglergasse",
+  "lage": "18. Bezirk",
+  "punkt": [
+   48.227425,
+   16.34391
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 599000.0,
+  "flaeche": 91.01,
+  "zimmer": 3,
+  "stockwerk": null,
+  "energie": {
+   "hwb": "148,4",
+   "hwb_class": "E",
+   "fgee": "2,43",
+   "fgee_class": "D"
+  },
+  "grundrisse": "data/grundrisse/wh-1641861663/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-28",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ }
+]
