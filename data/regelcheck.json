@@ -1,4 +1,26 @@
 {
- "datum": "2026-12-28",
- "ohne_haus": []
+ "datum": "2026-12-29",
+ "ohne_haus": [
+  {
+   "id": "is-503327312858",
+   "titel": "Dachgeschoß-Einheit mit persönlicher Dachterrasse",
+   "adresse": null,
+   "erstmals": "2026-10-25",
+   "probleme": [
+    "keine Hausnummer",
+    "kein Grundriss"
+   ],
+   "im_nest": false
+  },
+  {
+   "id": "wh-1197510460",
+   "titel": "++NEU++ 3-Zimmer-Altbauwohnung in gebrauchtem Zustand mit hofseitigem Zimmer und",
+   "adresse": "Blindengasse",
+   "erstmals": "2026-10-31",
+   "probleme": [
+    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
+   ],
+   "im_nest": false
+  }
+ ]
 }

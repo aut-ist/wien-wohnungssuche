@@ -61018,5 +61018,47 @@
    860,
    1075
   ]
+ },
+ "48.20458,16.40982": {
+  "Trabrennstraße": [
+   1024,
+   1167
+  ],
+  "Stadionbrücke": [
+   817,
+   986
+  ],
+  "Stadionbad": [
+   518,
+   519
+  ],
+  "Wittelsbachstraße": [
+   782,
+   938
+  ],
+  "Rustenschacherallee": [
+   458,
+   538
+  ],
+  "Wasserwiese": [
+   826,
+   977
+  ],
+  "Ernst-Happel-Stadion": [
+   839,
+   921
+  ],
+  "Friedensgasse": [
+   652,
+   760
+  ],
+  "Prater, Hauptallee": [
+   764,
+   843
+  ],
+  "Lukschgasse": [
+   457,
+   515
+  ]
  }
 }

@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "is-503327312858",
+  "ids": [
+   "is-503327312858"
+  ],
+  "titel": "Dachgeschoß-Einheit mit persönlicher Dachterrasse",
+  "plz": 1020,
+  "links": [
+   "https://www.immobilienscout24.at/expose/6a7f52a3afe6ae3fc97ef02f"
+  ],
+  "anbieter": "TIMELESS ESTATES",
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 2. Bezirk bekannt",
+  "punkt": [
+   48.204576,
+   16.409821
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 449000.0,
+  "flaeche": 86.24,
+  "zimmer": 3,
+  "stockwerk": "5",
+  "energie": {
+   "hwb": 146.4,
+   "hwb_class": "D",
+   "fgee": 2.63,
+   "fgee_class": "E"
+  },
+  "grundrisse": "data/grundrisse/is-503327312858/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-10-25",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ }
+]
