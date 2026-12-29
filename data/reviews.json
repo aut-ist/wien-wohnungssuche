@@ -40315,5 +40315,23 @@
   },
   "gleich_wie": "wh-1839129284",
   "datum": "2026-12-28"
+ },
+ "is-503327312858": {
+  "lage": {
+   "adresse": "Wehlistraße 220",
+   "lat": 48.218727,
+   "lon": 16.412394,
+   "sicherheit": "genau",
+   "begruendung": "Grundbuchauszug und Kaufvertragsentwurf auf timeless-estates.net/objekt/17171113: \"EZ 2742 KG Leopoldstadt ... Grundstücksadresse Wehlistraße 220\"; Inserat Top 27 (DG, 86,24 m²)"
+  },
+  "zustand": {
+   "ergebnis": "raus",
+   "begruendung": "\"Wohnfläche: 86,24 m² im sanierungsbedürften Zustand zur freien Selbstgestaltung\", Kaufpreis \"(Bestands-Zustand)\""
+  },
+  "datum": "2026-12-29"
+ },
+ "wh-1197510460": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-29"
  }
 }
