@@ -1,37 +1,4 @@
 {
  "datum": "2026-12-30",
- "ohne_haus": [
-  {
-   "id": "wh-2126369202",
-   "titel": "++NEU++ 3-Zimmer-Altbauwohnung in gebrauchtem Zustand mit hofseitigem Zimmer und",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1149769794",
-   "titel": "Geräumige 3-Zimmer-Wohnung ca. 76 m² mit Balkon - zu kaufen in 1170 Wien",
-   "adresse": "Leopold-Ernst-Gasse 10",
-   "erstmals": "2026-11-13",
-   "probleme": [
-    "kein Grundriss",
-    "vermutlich weggeworfen: gleich wie wh-1093467092 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1748840337",
-   "titel": "Wiener Altbaujuwel: Zwei Wohneinheiten mit Garten & Vereinigungspotenzial zu ver",
-   "adresse": null,
-   "erstmals": "2026-12-30",
-   "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }
