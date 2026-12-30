@@ -61060,5 +61060,315 @@
    457,
    515
   ]
+ },
+ "48.25413,16.36305": {
+  "Perntergasse": [
+   865,
+   1081
+  ],
+  "Nußdorf, Beethovengang": [
+   622,
+   778
+  ],
+  "Sickenberggasse": [
+   472,
+   590
+  ],
+  "Michael-Neumann-Gasse": [
+   996,
+   1245
+  ],
+  "Boschstraße/Halteraugasse": [
+   442,
+   553
+  ],
+  "Amtshaus Muthgasse": [
+   644,
+   800
+  ],
+  "Döblinger Bad": [
+   785,
+   981
+  ],
+  "Heiligenstadt/12.-Februar-Platz": [
+   608,
+   760
+  ],
+  "Fernsprechamt Heiligenstadt": [
+   178,
+   223
+  ],
+  "Grinzinger Straße": [
+   147,
+   184
+  ],
+  "Halteraugasse": [
+   327,
+   409
+  ],
+  "Heiligenstadt": [
+   593,
+   741
+  ],
+  "Hohe Warte": [
+   654,
+   817
+  ],
+  "Kreilplatz": [
+   288,
+   354
+  ],
+  "Armbrustergasse": [
+   459,
+   573
+  ],
+  "Mooslackengasse": [
+   822,
+   1027
+  ],
+  "Neugebauerweg": [
+   660,
+   824
+  ],
+  "Nußdorf": [
+   662,
+   828
+  ]
+ },
+ "48.19849,16.39838": {
+  "Rasumofskygasse": [
+   802,
+   1002
+  ],
+  "Rabengasse": [
+   388,
+   485
+  ],
+  "Löwengasse": [
+   822,
+   1027
+  ],
+  "Barichgasse": [
+   340,
+   425
+  ],
+  "Rochusgasse": [
+   515,
+   644
+  ],
+  "Viehmarktgasse": [
+   865,
+   1081
+  ],
+  "Baumgasse": [
+   722,
+   903
+  ],
+  "Schlachthausgasse": [
+   669,
+   836
+  ],
+  "Sechskrügelgasse": [
+   889,
+   1111
+  ],
+  "Barthgasse": [
+   820,
+   1024
+  ],
+  "Hintzerstraße": [
+   464,
+   581
+  ],
+  "Wittelsbachstraße": [
+   959,
+   1196
+  ],
+  "Ziehrerplatz": [
+   529,
+   662
+  ],
+  "Klimschgasse": [
+   614,
+   765
+  ],
+  "Hainburger Straße": [
+   107,
+   134
+  ],
+  "Wällischgasse": [
+   640,
+   800
+  ],
+  "Eslarngasse": [
+   346,
+   433
+  ],
+  "Klinik Landstraße": [
+   636,
+   795
+  ],
+  "Friedensgasse": [
+   571,
+   710
+  ],
+  "Geusaugasse": [
+   675,
+   844
+  ],
+  "Oberzellergasse": [
+   727,
+   903
+  ],
+  "Kardinal-Nagl-Platz": [
+   146,
+   182
+  ],
+  "Kleistgasse": [
+   803,
+   1004
+  ],
+  "Apostelgasse": [
+   237,
+   296
+  ],
+  "Lechnerstraße": [
+   460,
+   574
+  ],
+  "Lukschgasse": [
+   730,
+   909
+  ],
+  "Ludwig-Koeßler-Platz": [
+   800,
+   1000
+  ],
+  "Ungargasse/Neulinggasse": [
+   756,
+   946
+  ]
+ },
+ "48.20987,16.38500": {
+  "Rasumofskygasse": [
+   775,
+   968
+  ],
+  "Nestroyplatz U/Praterstr.": [
+   844,
+   1054
+  ],
+  "Radetzkyplatz": [
+   383,
+   476
+  ],
+  "Löwengasse": [
+   852,
+   1065
+  ],
+  "Riemergasse": [
+   690,
+   862
+  ],
+  "Rochusgasse": [
+   872,
+   1090
+  ],
+  "Rotenturmstraße": [
+   863,
+   1079
+  ],
+  "Schwedenplatz": [
+   644,
+   844
+  ],
+  "Sechskrügelgasse": [
+   864,
+   1079
+  ],
+  "Stadtpark": [
+   844,
+   1051
+  ],
+  "Stephansplatz": [
+   974,
+   1217
+  ],
+  "Weihburggasse": [
+   758,
+   947
+  ],
+  "Weyrgasse": [
+   688,
+   860
+  ],
+  "Johannes-von-Gott-Platz": [
+   799,
+   999
+  ],
+  "Hollandstraße": [
+   949,
+   1186
+  ],
+  "Stubenbastei": [
+   622,
+   777
+  ],
+  "Liebenberggasse": [
+   743,
+   928
+  ],
+  "Stubentor": [
+   509,
+   636
+  ],
+  "Stubentor U": [
+   464,
+   580
+  ],
+  "Franzensbrücke": [
+   655,
+   814
+  ],
+  "Gredlerstraße": [
+   781,
+   976
+  ],
+  "Hetzgasse": [
+   643,
+   804
+  ],
+  "Hintere Zollamtsstraße": [
+   192,
+   240
+  ],
+  "Julius-Raab-Platz": [
+   324,
+   405
+  ],
+  "Karmeliterplatz": [
+   897,
+   1120
+  ],
+  "Kurzbauergasse": [
+   950,
+   1183
+  ],
+  "Mitte-Landstraße": [
+   298,
+   372
+  ],
+  "Marienbrücke": [
+   759,
+   948
+  ],
+  "Marxergasse": [
+   252,
+   316
+  ],
+  "Nestroyplatz": [
+   636,
+   795
+  ]
  }
 }
