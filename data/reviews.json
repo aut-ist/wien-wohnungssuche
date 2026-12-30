@@ -40333,5 +40333,44 @@
  "wh-1197510460": {
   "gleich_wie": "wh-942897670",
   "datum": "2026-12-29"
+ },
+ "wh-1628751478": {
+  "lage": {
+   "adresse": "Grinzinger Straße 111",
+   "lat": 48.254315,
+   "lon": 16.360638,
+   "sicherheit": "genau",
+   "begruendung": "Frühere Inserate derselben Wohnung (Herztraum, HWB 163,4, 77,66 m², Top 05; wh-1392292129, wh-1176638597): \"TOP 05 ... Grinzinger Straße 111, 1190 Wien\""
+  },
+  "datum": "2026-12-30"
+ },
+ "wh-1748840337": {
+  "lage": {
+   "adresse": "Löwengasse 2B",
+   "lat": 48.212204,
+   "lon": 16.388791,
+   "sicherheit": "genau",
+   "begruendung": "Dieselbe Wohnung bei Landaa (wh-1429718439, 107,02 m², gleiche Möbel/Küche/Grundriss): \"in der Löwengasse 2B ... Erdgeschoss der Stiege 3 ... Top 32 und Top 33\""
+  },
+  "gleich_wie": "wh-1429718439",
+  "datum": "2026-12-30"
+ },
+ "wh-2126369202": {
+  "gleich_wie": "wh-942897670",
+  "datum": "2026-12-30"
+ },
+ "wh-1149769794": {
+  "gleich_wie": "wh-1093467092",
+  "datum": "2026-12-30"
+ },
+ "is-177451363519": {
+  "lage": {
+   "adresse": "Grinzinger Straße 111",
+   "lat": 48.254315,
+   "lon": 16.360638,
+   "sicherheit": "genau",
+   "begruendung": "Dieselbe Wohnung (Herztraum Top 05, 77,66 m²); frühere Inserate: \"Grinzinger Straße 111, 1190 Wien\""
+  },
+  "datum": "2026-12-30"
  }
 }

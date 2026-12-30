@@ -10788,5 +10788,31 @@
   "titel": "Dachgeschoß-Einheit mit persönlicher Dachterrasse",
   "ergebnis": "genau: Wehlistraße 220, Top 27 (DG). Grundbuchauszug EZ 2742 KG Leopoldstadt + Kaufvertragsentwurf auf https://timeless-estates.net/objekt/17171113 (storage.justimmo.at/file/2TgPiwm6zcDcDM22QgPmAG.pdf). Außerhalb der Zone, sanierungsbedürftig -> raus.",
   "datum": "2026-12-29"
+ },
+ "wh-1628751478": {
+  "ids": [
+   "wh-1628751478",
+   "is-177451363519",
+   "wh-1440993987",
+   "wh-1327728427",
+   "wh-921541521",
+   "wh-2034866741",
+   "wh-1514741965",
+   "wh-1392292129",
+   "wh-1176638597",
+   "is-805333528094",
+   "is-790842183574"
+  ],
+  "titel": "Generalsanierter Designer-Altbau | Erker & Fernblick | 77,66 m² | 1190 Wien |",
+  "ergebnis": "genau: Grinzinger Straße 111, Top 05 (1. OG). Frühere Inserate desselben Maklers (Herztraum, HWB 163,4/fGEE 2,55, 77,66 m², wh-1392292129/wh-1176638597) nennen im Text \"TOP 05 ... Grinzinger Straße 111, 1190 Wien\"; Haus laut OSM/Nominatim 48.25432,16.36064. 3 Zi, 15 min zum Gürtel -> raus.",
+  "datum": "2026-12-30"
+ },
+ "wh-1748840337": {
+  "ids": [
+   "wh-1748840337"
+  ],
+  "titel": "Wiener Altbaujuwel: Zwei Wohneinheiten mit Garten & Vereinigungspotenzial zu verkaufen!!!",
+  "ergebnis": "genau: Löwengasse 2B, Stiege 3, EG, Top 32+33. Dieselbe Wohnung bei Landaa (wh-1429718439: \"Löwengasse 2B ... Erdgeschoss der Stiege 3 ... Top 32 und Top 33\", 107,02 m²; gleiche Möbel, Bilder, Küche, gleicher Grundriss) -> gleich_wie wh-1429718439. Rote Zone Weißgerberviertel -> raus. weekend.at OBGC202601252225534424513296ea2 ohne Adresse.",
+  "datum": "2026-12-30"
  }
 }
