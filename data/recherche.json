@@ -1,1 +1,76 @@
-[]
+[
+ {
+  "id": "wh-1687186971",
+  "ids": [
+   "wh-1687186971",
+   "is-632354311485"
+  ],
+  "titel": "Eleganter Wiener Altbau mit Kamin, Südwestloggia & Lift direkt in die Wohnung",
+  "plz": 1180,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1180-waehring/eleganter-wiener-altbau-mit-kamin-suedwestloggia-lift-direkt-in-die-wohnung-1687186971/",
+   "https://www.immobilienscout24.at/expose/6b354ce79064f86380f7ae1e"
+  ],
+  "anbieter": "ADVANTA - Immobilienvermittlungs GmbH",
+  "adresse_im_inserat": "Hofstattgasse",
+  "lage": "18. Bezirk",
+  "punkt": [
+   48.228497,
+   16.339895
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 595000.0,
+  "flaeche": 99.24,
+  "zimmer": 3,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": "105,8",
+   "hwb_class": "D",
+   "fgee": "1,95",
+   "fgee_class": "D"
+  },
+  "grundrisse": "data/grundrisse/wh-1687186971/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-31",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ },
+ {
+  "id": "wh-1869243230",
+  "ids": [
+   "wh-1869243230"
+  ],
+  "titel": "TRAUMHAFTES WOHNEN IN SIEVERING",
+  "plz": 1190,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1190-doebling/traumhaftes-wohnen-in-sievering-1869243230/"
+  ],
+  "anbieter": null,
+  "adresse_im_inserat": null,
+  "lage": "19. Bezirk (genaue Adresse nicht angegeben)",
+  "punkt": [
+   48.247423,
+   16.330061
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 710000.0,
+  "flaeche": 143.0,
+  "zimmer": 5,
+  "stockwerk": "1.Stock",
+  "energie": {
+   "hwb": null,
+   "hwb_class": "119",
+   "fgee": null,
+   "fgee_class": "2,90"
+  },
+  "grundrisse": "data/grundrisse/wh-1869243230/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2026-12-31",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ }
+]

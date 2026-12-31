@@ -61370,5 +61370,149 @@
    636,
    795
   ]
+ },
+ "48.22850,16.33989": {
+  "Aumannplatz": [
+   263,
+   329
+  ],
+  "Sommarugagasse": [
+   696,
+   869
+  ],
+  "Sternwartestraße": [
+   749,
+   936
+  ],
+  "Vinzenzgasse": [
+   589,
+   736
+  ],
+  "Weinhauser Gasse": [
+   598,
+   748
+  ],
+  "Weitlofgasse": [
+   726,
+   907
+  ],
+  "Währinger Park": [
+   729,
+   909
+  ],
+  "Währinger Straße-Volksoper": [
+   853,
+   1067
+  ],
+  "Simonygasse": [
+   875,
+   1093
+  ],
+  "Marsanogasse": [
+   998,
+   1242
+  ],
+  "Eduardgasse": [
+   661,
+   826
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   528,
+   660
+  ],
+  "Cottagegasse": [
+   519,
+   649
+  ],
+  "Anastasius-Grün-Gasse": [
+   824,
+   1029
+  ],
+  "Gersthof": [
+   758,
+   947
+  ],
+  "Gregor-Mendel-Straße": [
+   645,
+   806
+  ],
+  "Gymnasiumstraße": [
+   497,
+   618
+  ],
+  "Antonigasse": [
+   854,
+   1068
+  ],
+  "Kutschkergasse": [
+   459,
+   574
+  ],
+  "Martinstraße": [
+   313,
+   392
+  ],
+  "Michelbeuern-AKH": [
+   868,
+   1082
+  ]
+ },
+ "48.24742,16.33006": {
+  "Rodlergasse": [
+   912,
+   1140
+  ],
+  "Sauerburggasse": [
+   627,
+   784
+  ],
+  "Bellevuestraße": [
+   122,
+   152
+  ],
+  "Börnergasse": [
+   146,
+   183
+  ],
+  "Daringergasse": [
+   358,
+   448
+  ],
+  "Döblinger Friedhof/Felix-Dahn-Straße": [
+   839,
+   1049
+  ],
+  "Obkirchergasse": [
+   805,
+   1007
+  ],
+  "Fröschelgasse": [
+   714,
+   893
+  ],
+  "Glanzing": [
+   806,
+   1004
+  ],
+  "Gustav-Pick-Gasse": [
+   626,
+   783
+  ],
+  "Kammerergasse": [
+   970,
+   1305
+  ],
+  "Karthäuserstraße": [
+   522,
+   652
+  ],
+  "Kratzlgasse": [
+   683,
+   854
+  ],
+  "Paradisgasse": [
+   905,
+   1132
+  ]
  }
 }
