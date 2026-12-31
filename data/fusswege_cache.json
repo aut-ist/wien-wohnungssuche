@@ -61514,5 +61514,91 @@
    905,
    1132
   ]
+ },
+ "48.22821,16.34055": {
+  "Aumannplatz": [
+   308,
+   385
+  ],
+  "Sommarugagasse": [
+   741,
+   926
+  ],
+  "Sternwartestraße": [
+   690,
+   862
+  ],
+  "Vinzenzgasse": [
+   634,
+   792
+  ],
+  "Weinhauser Gasse": [
+   643,
+   804
+  ],
+  "Weitlofgasse": [
+   667,
+   833
+  ],
+  "Währinger Park": [
+   670,
+   836
+  ],
+  "Währinger Straße-Volksoper": [
+   807,
+   1009
+  ],
+  "Simonygasse": [
+   920,
+   1150
+  ],
+  "Marsanogasse": [
+   939,
+   1168
+  ],
+  "Eduardgasse": [
+   626,
+   783
+  ],
+  "Johann-Nepomuk-Vogl-Platz": [
+   573,
+   717
+  ],
+  "Cottagegasse": [
+   564,
+   705
+  ],
+  "Anastasius-Grün-Gasse": [
+   765,
+   956
+  ],
+  "Gersthof": [
+   803,
+   1003
+  ],
+  "Gregor-Mendel-Straße": [
+   690,
+   863
+  ],
+  "Gymnasiumstraße": [
+   447,
+   559
+  ],
+  "Antonigasse": [
+   899,
+   1124
+  ],
+  "Kutschkergasse": [
+   413,
+   517
+  ],
+  "Martinstraße": [
+   279,
+   349
+  ],
+  "Michelbeuern-AKH": [
+   822,
+   1025
+  ]
  }
 }

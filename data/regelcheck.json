@@ -4,21 +4,10 @@
   {
    "id": "wh-1687186971",
    "titel": "Eleganter Wiener Altbau mit Kamin, Südwestloggia & Lift direkt in die Wohnung",
-   "adresse": "Hofstattgasse",
+   "adresse": "Hofstattgasse 5/9",
    "erstmals": "2026-12-31",
    "probleme": [
-    "keine Hausnummer",
-    "kein Grundriss"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1869243230",
-   "titel": "TRAUMHAFTES WOHNEN IN SIEVERING",
-   "adresse": null,
-   "erstmals": "2026-12-31",
-   "probleme": [
-    "keine Hausnummer"
+    "kein Street-View-Punkt"
    ],
    "im_nest": false
   }
