@@ -40380,5 +40380,39 @@
  "wh-1795574731": {
   "gleich_wie": "wh-1684109519",
   "datum": "2026-12-30"
+ },
+ "wh-1869243230": {
+  "lage": {
+   "adresse": "Sieveringer Straße 105",
+   "lat": 48.24817,
+   "lon": 16.328391,
+   "sicherheit": "genau",
+   "begruendung": "Fassadenfoto im Inserat: Haus mit 'Blumen Böse Gärtnerei Sievering' im Erdgeschoß (Sieveringer Straße 105 laut Herold) und 'Wohnung zu verkaufen'-Schild im 1. Stock; Grundriss zeigt Sieveringer Straße und Haltestelle Bellevuestraße (39A) 'direkt vor dem Haus'"
+  },
+  "heizung": {
+   "ergebnis": "unklar",
+   "begruendung": "\"Etagenheizung\", \"Radiatoren\", \"eine Therme getauscht\"; Energieträger nicht genannt, Therme spricht für Gas – erfragen"
+  },
+  "datum": "2026-12-31"
+ },
+ "wh-1687186971": {
+  "lage": {
+   "adresse": "Hofstattgasse 5/9",
+   "lat": 48.228214,
+   "lon": 16.340546,
+   "sicherheit": "genau",
+   "begruendung": "ADVANTA verkauft im selben Haus (gleicher Energieausweis HWB 105,8 / fGEE 1,95, gültig bis 24.03.2028, Baujahr 1900) Top 5, 8, 10, 11 und ein Lager 'in der Hofstattgasse 5' (immobilien.advanta.at/objekt/17531046, 17532375); Plan im Inserat: Top 9"
+  },
+  "datum": "2026-12-31"
+ },
+ "is-632354311485": {
+  "lage": {
+   "adresse": "Hofstattgasse 5/9",
+   "lat": 48.228214,
+   "lon": 16.340546,
+   "sicherheit": "genau",
+   "begruendung": "gleiche Wohnung wie wh-1687186971: ADVANTA-Schwesterobjekte nennen Hofstattgasse 5 (gleicher Energieausweis); Plan: Top 9"
+  },
+  "datum": "2026-12-31"
  }
 }
