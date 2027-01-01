@@ -1,26 +1,4 @@
 {
  "datum": "2027-01-01",
- "ohne_haus": [
-  {
-   "id": "wh-2141373555",
-   "titel": "++NEU++ Altbauflair in der Josefstadt - 3-Zimmer-Wohnung mit Wohnküche in gebrau",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
-   "id": "wh-1164780615",
-   "titel": "Geräumige 3-Zimmer-Wohnung ca. 76 m² mit Balkon - zu kaufen in 1170 Wien",
-   "adresse": "Leopold-Ernst-Gasse 10",
-   "erstmals": "2026-11-13",
-   "probleme": [
-    "kein Grundriss",
-    "vermutlich weggeworfen: gleich wie wh-1093467092 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  }
- ]
+ "ohne_haus": []
 }
