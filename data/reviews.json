@@ -40427,7 +40427,11 @@
    "sicherheit": "unklar",
    "begruendung": "Nur \"1020 Wien\"; willhaben ohne Karte, Maklerseite sawco.eu/Exposé zeigt nur den Bezirksmittelpunkt (Krieau). Baujahr 1976, Loggia zur Straße gegenüber Gründerzeithäusern, Hof hinten; kein Haus eingrenzbar."
   },
-  "datum": "2027-01-02"
+  "datum": "2027-01-02",
+  "zustand": {
+   "ergebnis": "hinweis",
+   "begruendung": "Verlassenschaft, Baujahr 1976, \"komplett möbliert\", \"Wohnraum für individuelle Wohnideen\": Originalzustand/Modernisierungsbedarf erfragen"
+  }
  },
  "wh-1787352658": {
   "gleich_wie": "wh-942897670",
