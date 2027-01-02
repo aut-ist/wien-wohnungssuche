@@ -1,1 +1,38 @@
-[]
+[
+ {
+  "id": "wh-903561975",
+  "ids": [
+   "wh-903561975"
+  ],
+  "titel": "Beste Lage mit hervorragender Infrastruktur!",
+  "plz": 1020,
+  "links": [
+   "https://www.willhaben.at/iad/immobilien/d/eigentumswohnung/wien/wien-1020-leopoldstadt/beste-lage-mit-hervorragender-infrastruktur-903561975/"
+  ],
+  "anbieter": null,
+  "adresse_im_inserat": null,
+  "lage": "Lage unklar, nur 2. Bezirk bekannt",
+  "punkt": [
+   48.217047,
+   16.387098
+  ],
+  "versatz_m": 0,
+  "portalpunkt": null,
+  "preis": 699000.0,
+  "flaeche": 76.0,
+  "zimmer": 3,
+  "stockwerk": "2",
+  "energie": {
+   "hwb": "90,7",
+   "hwb_class": "D",
+   "fgee": "1,85",
+   "fgee_class": "D"
+  },
+  "grundrisse": "data/grundrisse/wh-903561975/",
+  "im_nest": false,
+  "dokumente": [],
+  "erstmals": "2027-01-02",
+  "portaladresse_pruefen": false,
+  "frueher": null
+ }
+]
