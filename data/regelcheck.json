@@ -2,16 +2,6 @@
  "datum": "2027-01-02",
  "ohne_haus": [
   {
-   "id": "wh-1787352658",
-   "titel": "++NEU++ 3-Zimmer-Altbauwohnung mit Wohnküche, Kabinett und Lift in der Josefstad",
-   "adresse": "Blindengasse",
-   "erstmals": "2026-10-31",
-   "probleme": [
-    "vermutlich weggeworfen: gleich wie wh-942897670 (Papierkorb) -> gleich_wie setzen"
-   ],
-   "im_nest": false
-  },
-  {
    "id": "wh-903561975",
    "titel": "Beste Lage mit hervorragender Infrastruktur!",
    "adresse": null,
